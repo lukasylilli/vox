@@ -5920,7 +5920,14 @@
     "ex-trennperf-5",
     "ex-trennperf-6",
     "ex-trennperf-7",
-    "ex-trennperf-8"
+    "ex-trennperf-8",
+    "ex-trennbar-perfekt-k1",
+    "ex-trennbar-perfekt-k2",
+    "ex-trennbar-perfekt-k3",
+    "ex-trennbar-perfekt-k4",
+    "ex-trennbar-perfekt-k5",
+    "ex-trennbar-perfekt-k6",
+    "ex-trennbar-perfekt-k7"
    ]
   },
   {
@@ -8341,6 +8348,350 @@
    ]
   },
   {
+   "id": "partizip-regelmaessig",
+   "slug": "partizip-regelmaessig",
+   "titleDE": "gekauft, eingekauft, verkauft, telefoniert: Partizip II",
+   "titleFA": "ساخت Partizip II برای فعل‌های باقاعده",
+   "titleEN": "The past participle of regular verbs",
+   "levels": [
+    "A2"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Das Muster: ge- und -t",
+     "headingFA": "الگوی ساده: ge- و -t",
+     "headingEN": "The pattern: ge- and -t",
+     "bodyDE": "Regelmäßige Verben bilden das Partizip II mit ge- und -t: kaufen, gekauft. Endet der Stamm auf -t oder -d, steht -et: gearbeitet, geredet.",
+     "teile": [
+      {
+       "fa": "ریشه‌ی فعل عوض نمی‌شود. فقط ge- اول و -t آخر می‌آید:",
+       "en": "The stem does not change. Just add ge- at the front and -t at the end:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kaufen · gekauft",
+         "fa": "خریدن",
+         "en": "to buy"
+        },
+        {
+         "de": "kochen · gekocht",
+         "fa": "پختن",
+         "en": "to cook"
+        },
+        {
+         "de": "arbeiten · gearbeitet",
+         "fa": "کار کردن، با -et",
+         "en": "to work, with -et"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe Suppe **gekocht**.",
+       "fa": "سوپ پختم.",
+       "en": "I made soup.",
+       "symbole": [
+        "habe=v.wl",
+        "gekocht=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Trennbar: ge in der Mitte",
+     "headingFA": "جداشدنی: ge وسط می‌آید",
+     "headingEN": "Separable: ge in the middle",
+     "bodyDE": "Bei trennbaren Verben steht ge zwischen Vorsilbe und Stamm: einkaufen, eingekauft. Alles ist ein Wort.",
+     "teile": [
+      {
+       "fa": "پیشوند اول می‌ماند و ge بعد از آن می‌آید. همه سر هم نوشته می‌شود:",
+       "en": "The prefix stays first and ge follows it. It is written as one word:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "einkaufen · eingekauft",
+         "fa": "خرید کردن",
+         "en": "to do the shopping"
+        },
+        {
+         "de": "aufmachen · aufgemacht",
+         "fa": "باز کردن",
+         "en": "to open"
+        },
+        {
+         "de": "abholen · abgeholt",
+         "fa": "دنبال کسی رفتن",
+         "en": "to pick up"
+        }
+       ]
+      },
+      {
+       "de": "Papa hat die Kinder **abgeholt**.",
+       "fa": "بابا دنبال بچه‌ها رفت.",
+       "en": "Dad picked up the children.",
+       "symbole": [
+        "hat=v.wl",
+        "abgeholt=v.k.p2"
+       ]
+      },
+      {
+       "de": "Papa hat die Kinder geabholt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Untrennbar: kein ge",
+     "headingFA": "جدانشدنی: بدون ge",
+     "headingEN": "Inseparable: no ge",
+     "bodyDE": "Nach be-, emp-, ent-, er-, ge-, ver- und zer- kommt kein ge: verkauft, bezahlt, erzählt.",
+     "teile": [
+      {
+       "fa": "بعد از این پیشوندها ge نمی‌آید، فقط -t آخر:",
+       "en": "After these prefixes there is no ge, just the final -t:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "verkaufen · verkauft",
+         "fa": "فروختن",
+         "en": "to sell"
+        },
+        {
+         "de": "bezahlen · bezahlt",
+         "fa": "پرداخت کردن",
+         "en": "to pay"
+        },
+        {
+         "de": "erzählen · erzählt",
+         "fa": "تعریف کردن",
+         "en": "to tell"
+        },
+        {
+         "de": "entschuldigen · entschuldigt",
+         "fa": "بخشیدن",
+         "en": "to excuse"
+        }
+       ]
+      },
+      {
+       "de": "Wer hat die Pizza **bezahlt**?",
+       "fa": "چه کسی پول پیتزا را داد؟",
+       "en": "Who paid for the pizza?",
+       "symbole": [
+        "hat=v.wl",
+        "bezahlt=v.k.p2"
+       ]
+      },
+      {
+       "de": "Wer hat die Pizza gebezahlt?",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Verben auf -ieren",
+     "headingFA": "فعل‌های -ieren",
+     "headingEN": "Verbs in -ieren",
+     "bodyDE": "Auch Verben auf -ieren haben kein ge. Am Ende steht -iert: telefoniert, studiert, repariert.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها هم ge نمی‌گیرند و همیشه به -iert تمام می‌شوند:",
+       "en": "These verbs take no ge either and always end in -iert:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "telefonieren · telefoniert",
+         "fa": "تلفنی حرف زدن",
+         "en": "to phone"
+        },
+        {
+         "de": "studieren · studiert",
+         "fa": "دانشگاه رفتن",
+         "en": "to study"
+        },
+        {
+         "de": "fotografieren · fotografiert",
+         "fa": "عکس گرفتن",
+         "en": "to take photos"
+        }
+       ]
+      },
+      {
+       "de": "Sie hat in Graz **studiert**.",
+       "fa": "او در گراتس درس خوانده.",
+       "en": "She studied in Graz.",
+       "symbole": [
+        "hat=v.wl",
+        "studiert=v.k.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mein Onkel hat sein Auto verkauft.",
+     "meaningFA": "دایی‌ام ماشینش را فروخت.",
+     "meaningEN": "My uncle has sold his car.",
+     "symbole": [
+      "hat=v.wl",
+      "verkauft=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir haben am Samstag die Wohnung geputzt.",
+     "meaningFA": "شنبه خانه را تمیز کردیم.",
+     "meaningEN": "We cleaned the flat on Saturday.",
+     "symbole": [
+      "haben=v.wl",
+      "geputzt=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Hast du schon Milch eingekauft?",
+     "meaningFA": "شیر خریده‌ای؟",
+     "meaningEN": "Have you bought milk yet?",
+     "symbole": [
+      "Hast=v.wl",
+      "eingekauft=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Techniker hat den Drucker repariert.",
+     "meaningFA": "تکنسین چاپگر را تعمیر کرد.",
+     "meaningEN": "The technician repaired the printer.",
+     "symbole": [
+      "hat=v.wl",
+      "repariert=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe zwei Stunden im Regen gewartet.",
+     "meaningFA": "دو ساعت زیر باران منتظر ماندم.",
+     "meaningEN": "I waited in the rain for two hours.",
+     "symbole": [
+      "habe=v.wl",
+      "gewartet=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Oma hat uns von früher erzählt.",
+     "meaningFA": "مادربزرگ از قدیم برایمان تعریف کرد.",
+     "meaningEN": "Grandma told us about the old days.",
+     "symbole": [
+      "hat=v.wl",
+      "erzählt=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Wer hat das Fenster aufgemacht?",
+     "meaningFA": "چه کسی پنجره را باز کرد؟",
+     "meaningEN": "Who opened the window?",
+     "symbole": [
+      "hat=v.wl",
+      "aufgemacht=v.k.p2"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Das Partizip II auf einen Blick",
+     "titleFA": "شکل Partizip II در یک نگاه",
+     "titleEN": "The past participle at a glance",
+     "style": "simple",
+     "columns": [
+      "regelmäßig: -t",
+      "unregelmäßig: -en"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ohne Vorsilbe",
+       "cells": [
+        "kaufen – gekauft",
+        "stehen – gestanden"
+       ]
+      },
+      {
+       "rowLabel": "trennbar",
+       "cells": [
+        "einkaufen – eingekauft",
+        "aufstehen – aufgestanden"
+       ]
+      },
+      {
+       "rowLabel": "untrennbar",
+       "cells": [
+        "verkaufen – verkauft",
+        "verstehen – verstanden"
+       ]
+      },
+      {
+       "rowLabel": "auf -ieren",
+       "cells": [
+        "telefonieren – telefoniert",
+        "–"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt",
+    "partizip-unregelmaessig",
+    "trennbar-perfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-partizip-regelmaessig-k1",
+    "ex-partizip-regelmaessig-k2",
+    "ex-partizip-regelmaessig-k3",
+    "ex-partizip-regelmaessig-k4",
+    "ex-partizip-regelmaessig-k5",
+    "ex-partizip-regelmaessig-k6",
+    "ex-partizip-regelmaessig-k7",
+    "ex-partizip-regelmaessig-k8",
+    "ex-partizip-regelmaessig-k9",
+    "ex-partizip-regelmaessig-k10",
+    "ex-partizip-regelmaessig-k11",
+    "ex-partizip-regelmaessig-k12",
+    "ex-partizip-regelmaessig-k13",
+    "ex-partizip-regelmaessig-k14",
+    "ex-partizip-regelmaessig-k15",
+    "ex-partizip-regelmaessig-k16",
+    "ex-partizip-regelmaessig-k17",
+    "ex-partizip-regelmaessig-k18",
+    "ex-partizip-regelmaessig-k19",
+    "ex-partizip-regelmaessig-k20",
+    "ex-partizip-regelmaessig-k21",
+    "ex-partizip-regelmaessig-k22",
+    "ex-partizip-regelmaessig-k23",
+    "ex-partizip-regelmaessig-k24",
+    "ex-partizip-regelmaessig-k25",
+    "ex-partizip-regelmaessig-k26",
+    "ex-partizip-regelmaessig-k27"
+   ]
+  },
+  {
    "id": "partizip-unregelmaessig",
    "slug": "partizip-unregelmaessig",
    "titleDE": "Partizip II: gesprochen, gebracht, bekommen",
@@ -8500,6 +8851,61 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Vom Partizip zurück zum Infinitiv",
+     "headingFA": "از Partizip به مصدر",
+     "headingEN": "From the participle back to the infinitive",
+     "bodyDE": "So findest du das Verb im Wörterbuch: ge weg, Endung -en, und den Vokal prüfen: genommen, nehmen; mitgebracht, mitbringen.",
+     "teile": [
+      {
+       "fa": "برای پیدا کردن فعل در لغت‌نامه ge را بردار و به مصوت دقت کن:",
+       "en": "To find the verb in a dictionary, take away ge and check the vowel:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "genommen",
+         "fa": "از nehmen",
+         "en": "from nehmen"
+        },
+        {
+         "de": "geschwommen",
+         "fa": "از schwimmen",
+         "en": "from schwimmen"
+        },
+        {
+         "de": "mitgebracht",
+         "fa": "از mitbringen",
+         "en": "from mitbringen"
+        },
+        {
+         "de": "gewusst",
+         "fa": "از wissen",
+         "en": "from wissen"
+        }
+       ]
+      },
+      {
+       "fa": "در این دو فعل پیشوند جزو خود فعل است، پس ge تازه‌ای نمی‌آید:",
+       "en": "In these two verbs the prefix belongs to the verb, so no new ge is added:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gewinnen · gewonnen",
+         "fa": "بردن",
+         "en": "to win"
+        },
+        {
+         "de": "verlieren · verloren",
+         "fa": "باختن، گم کردن",
+         "en": "to lose"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -8604,7 +9010,30 @@
      "symbole": [
       "habe=v.wl"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Unsere Mannschaft hat endlich gewonnen.",
+     "meaningFA": "تیممان بالاخره برد.",
+     "meaningEN": "Our team has finally won.",
+     "symbole": [
+      "hat=v.wl",
+      "gewonnen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Er hat seine Freunde zum Essen eingeladen.",
+     "meaningFA": "دوست‌هایش را به غذا دعوت کرد.",
+     "meaningEN": "He invited his friends for a meal.",
+     "symbole": [
+      "hat=v.wl",
+      "eingeladen=v.w.p2"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -8728,7 +9157,21 @@
     "ex-unregpart-6",
     "ex-unregpart-7",
     "ex-unregpart-8",
-    "ex-unregpart-9"
+    "ex-unregpart-9",
+    "ex-partizip-unregelmaessig-k1",
+    "ex-partizip-unregelmaessig-k2",
+    "ex-partizip-unregelmaessig-k3",
+    "ex-partizip-unregelmaessig-k4",
+    "ex-partizip-unregelmaessig-k5",
+    "ex-partizip-unregelmaessig-k6",
+    "ex-partizip-unregelmaessig-k7",
+    "ex-partizip-unregelmaessig-k8",
+    "ex-partizip-unregelmaessig-k9",
+    "ex-partizip-unregelmaessig-k10",
+    "ex-partizip-unregelmaessig-k11",
+    "ex-partizip-unregelmaessig-k12",
+    "ex-partizip-unregelmaessig-k13",
+    "ex-partizip-unregelmaessig-k14"
    ]
   },
   {
@@ -8928,6 +9371,89 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Diese Verben brauchst du oft",
+     "headingFA": "این فعل‌ها را زیاد لازم داری",
+     "headingEN": "Verbs you will often need",
+     "bodyDE": "Mit sein: ein-, aus- und umsteigen, um- und einziehen, abfahren, ankommen, landen, wandern, schwimmen; auch passieren, explodieren und wachsen.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها را با sein حفظ کن. دسته‌ی اول حرکت است:",
+       "en": "Learn these verbs with sein. The first group is movement:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "umsteigen · umgestiegen",
+         "fa": "عوض کردن قطار یا اتوبوس",
+         "en": "to change trains"
+        },
+        {
+         "de": "umziehen · umgezogen",
+         "fa": "اسباب‌کشی کردن",
+         "en": "to move house"
+        },
+        {
+         "de": "landen · gelandet",
+         "fa": "فرود آمدن",
+         "en": "to land"
+        },
+        {
+         "de": "schwimmen · geschwommen",
+         "fa": "شنا کردن",
+         "en": "to swim"
+        },
+        {
+         "de": "wandern · gewandert",
+         "fa": "کوه‌پیمایی کردن",
+         "en": "to hike"
+        }
+       ]
+      },
+      {
+       "fa": "دسته‌ی دوم تغییر یا اتفاق است:",
+       "en": "The second group is change or an event:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "passieren · passiert",
+         "fa": "اتفاق افتادن",
+         "en": "to happen"
+        },
+        {
+         "de": "wachsen · gewachsen",
+         "fa": "رشد کردن",
+         "en": "to grow"
+        },
+        {
+         "de": "explodieren · explodiert",
+         "fa": "منفجر شدن",
+         "en": "to explode"
+        }
+       ]
+      },
+      {
+       "de": "Wir **sind** in Linz **umgestiegen**.",
+       "fa": "در لینتس قطار عوض کردیم.",
+       "en": "We changed trains in Linz.",
+       "symbole": [
+        "sind=v.wl",
+        "umgestiegen=v.w.p2"
+       ]
+      },
+      {
+       "de": "Was **ist** denn **passiert**?",
+       "fa": "چه شده؟",
+       "en": "What happened?",
+       "symbole": [
+        "ist=v.wl",
+        "passiert=v.k.p2"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -9098,7 +9624,30 @@
       "bin=v.wl",
       "aufgewacht=v.k.p2"
      ]
+    },
+    {
+     "id": "ex-10",
+     "german": "Letztes Jahr sind wir nach Bregenz umgezogen.",
+     "meaningFA": "پارسال به برگنتس اسباب‌کشی کردیم.",
+     "meaningEN": "Last year we moved to Bregenz.",
+     "symbole": [
+      "sind=v.wl",
+      "umgezogen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-11",
+     "german": "Dein Sohn ist aber gewachsen!",
+     "meaningFA": "پسرت چقدر بزرگ شده!",
+     "meaningEN": "Hasn't your son grown!",
+     "symbole": [
+      "ist=v.wl",
+      "gewachsen=v.w.p2"
+     ]
     }
+   ],
+   "beispielStaende": [
+    9
    ],
    "tables": [
     {
@@ -9174,7 +9723,44 @@
     "ex-unreghs-8",
     "ex-unreghs-9",
     "ex-perfekt-1",
-    "ex-perfekt-2"
+    "ex-perfekt-2",
+    "ex-perfekt-haben-oder-sein-k1",
+    "ex-perfekt-haben-oder-sein-k2",
+    "ex-perfekt-haben-oder-sein-k3",
+    "ex-perfekt-haben-oder-sein-k4",
+    "ex-perfekt-haben-oder-sein-k5",
+    "ex-perfekt-haben-oder-sein-k6",
+    "ex-perfekt-haben-oder-sein-k7",
+    "ex-perfekt-haben-oder-sein-k8",
+    "ex-perfekt-haben-oder-sein-k9",
+    "ex-perfekt-haben-oder-sein-k10",
+    "ex-perfekt-haben-oder-sein-k11",
+    "ex-perfekt-haben-oder-sein-k12",
+    "ex-perfekt-haben-oder-sein-k13",
+    "ex-perfekt-haben-oder-sein-k14",
+    "ex-perfekt-haben-oder-sein-k15",
+    "ex-perfekt-haben-oder-sein-k16",
+    "ex-perfekt-haben-oder-sein-k17",
+    "ex-perfekt-haben-oder-sein-k18",
+    "ex-perfekt-haben-oder-sein-k19",
+    "ex-perfekt-haben-oder-sein-k20",
+    "ex-perfekt-haben-oder-sein-k21",
+    "ex-perfekt-haben-oder-sein-k22",
+    "ex-perfekt-haben-oder-sein-k23",
+    "ex-perfekt-haben-oder-sein-k24",
+    "ex-perfekt-haben-oder-sein-k25",
+    "ex-perfekt-haben-oder-sein-k26",
+    "ex-perfekt-haben-oder-sein-k27",
+    "ex-perfekt-haben-oder-sein-k28",
+    "ex-perfekt-haben-oder-sein-k29",
+    "ex-perfekt-haben-oder-sein-k30",
+    "ex-perfekt-haben-oder-sein-k31",
+    "ex-perfekt-haben-oder-sein-k32",
+    "ex-perfekt-haben-oder-sein-k33",
+    "ex-perfekt-haben-oder-sein-k34",
+    "ex-perfekt-haben-oder-sein-k35",
+    "ex-perfekt-haben-oder-sein-k36",
+    "ex-perfekt-haben-oder-sein-k37"
    ]
   },
   {
@@ -14747,6 +15333,47 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Früher und heute",
+     "headingFA": "قبلاً و حالا",
+     "headingEN": "Then and now",
+     "bodyDE": "Mit dem Präteritum vergleicht man früher und heute: Früher durfte ich nicht allein reisen, heute darf ich es. sollte heißt: Jemand hat es gesagt.",
+     "teile": [
+      {
+       "fa": "خیلی وقت‌ها با این شکل‌ها گذشته را با حالا مقایسه می‌کنیم:",
+       "en": "These forms are often used to compare the past with today:"
+      },
+      {
+       "de": "Früher **durfte** ich nicht allein reisen.",
+       "fa": "قبلاً اجازه نداشتم تنها سفر کنم.",
+       "en": "I didn't use to be allowed to travel alone.",
+       "symbole": [
+        "durfte=v.wo"
+       ]
+      },
+      {
+       "de": "Heute **darf** ich reisen, aber ich **habe** keine Zeit.",
+       "fa": "امروز اجازه دارم، ولی وقت ندارم.",
+       "en": "Today I may travel, but I have no time.",
+       "symbole": [
+        "darf=v.wo"
+       ]
+      },
+      {
+       "fa": "شکل sollte یعنی کس دیگری این را خواسته بود:",
+       "en": "sollte means that somebody else wanted it:"
+      },
+      {
+       "de": "Ich **sollte** Medizin studieren, sagte mein Vater.",
+       "fa": "پدرم می‌گفت باید پزشکی بخوانم.",
+       "en": "My father said I should study medicine.",
+       "symbole": [
+        "sollte=v.wo"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -14803,7 +15430,28 @@
      "symbole": [
       "mochte=v.wo"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Wir wollten ein Taxi rufen, aber der Akku war leer.",
+     "meaningFA": "می‌خواستیم تاکسی بگیریم، ولی باتری خالی بود.",
+     "meaningEN": "We wanted to call a taxi, but the battery was dead.",
+     "symbole": [
+      "wollten=v.wo"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Musstet ihr am Sonntag arbeiten?",
+     "meaningFA": "یکشنبه باید کار می‌کردید؟",
+     "meaningEN": "Did you have to work on Sunday?",
+     "symbole": [
+      "Musstet=v.wo"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -14906,7 +15554,34 @@
     "ex-mvpra-5",
     "ex-mvpra-6",
     "ex-mvpra-7",
-    "ex-mvpra-8"
+    "ex-mvpra-8",
+    "ex-modalverben-praeteritum-k1",
+    "ex-modalverben-praeteritum-k2",
+    "ex-modalverben-praeteritum-k3",
+    "ex-modalverben-praeteritum-k4",
+    "ex-modalverben-praeteritum-k5",
+    "ex-modalverben-praeteritum-k6",
+    "ex-modalverben-praeteritum-k7",
+    "ex-modalverben-praeteritum-k8",
+    "ex-modalverben-praeteritum-k9",
+    "ex-modalverben-praeteritum-k10",
+    "ex-modalverben-praeteritum-k11",
+    "ex-modalverben-praeteritum-k12",
+    "ex-modalverben-praeteritum-k13",
+    "ex-modalverben-praeteritum-k14",
+    "ex-modalverben-praeteritum-k15",
+    "ex-modalverben-praeteritum-k16",
+    "ex-modalverben-praeteritum-k17",
+    "ex-modalverben-praeteritum-k18",
+    "ex-modalverben-praeteritum-k19",
+    "ex-modalverben-praeteritum-k20",
+    "ex-modalverben-praeteritum-k21",
+    "ex-modalverben-praeteritum-k22",
+    "ex-modalverben-praeteritum-k23",
+    "ex-modalverben-praeteritum-k24",
+    "ex-modalverben-praeteritum-k25",
+    "ex-modalverben-praeteritum-k26",
+    "ex-modalverben-praeteritum-k27"
    ]
   },
   {
@@ -47128,6 +47803,3675 @@
    ],
    "symbole": [
     "anrufen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k1",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vorgestern ___ meine Oma aus Kiel gekommen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Vorgestern ist meine Oma aus Kiel gekommen.",
+     "fa": "پریروز مادربزرگم از کیل آمد.",
+     "en": "My grandma came from Kiel the day before yesterday."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k2",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr Zug ___ um elf Uhr angekommen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Ihr Zug ist um elf Uhr angekommen.",
+     "fa": "قطارش ساعت یازده رسید.",
+     "en": "Her train arrived at eleven."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "angekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k3",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ zu Fuß zum Bahnhof gegangen.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Ich bin zu Fuß zum Bahnhof gegangen.",
+     "fa": "پیاده به ایستگاه رفتم.",
+     "en": "I walked to the station."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "gegangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k4",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann ___ wir mit der U-Bahn gefahren.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Dann sind wir mit der U-Bahn gefahren.",
+     "fa": "بعد با مترو رفتیم.",
+     "en": "Then we took the underground."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k5",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beim Aussteigen ___ Oma fast gefallen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Beim Aussteigen ist Oma fast gefallen.",
+     "fa": "موقع پیاده شدن نزدیک بود مادربزرگ بیفتد.",
+     "en": "Grandma almost fell when getting off."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefallen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k6",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zu Hause ___ sie sofort eingeschlafen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder etwas passiert: sein",
+   "erklaerung": [
+    {
+     "fa": "حالت عوض می‌شود یا اتفاقی می‌افتد، پس Perfekt با sein می‌آید.",
+     "en": "The state changes or something happens, so the perfect takes sein."
+    },
+    {
+     "de": "Zu Hause ist sie sofort eingeschlafen.",
+     "fa": "در خانه فوراً خوابش برد.",
+     "en": "At home she fell asleep at once."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "eingeschlafen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k7",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach einer Stunde ___ sie wieder aufgewacht.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder etwas passiert: sein",
+   "erklaerung": [
+    {
+     "fa": "حالت عوض می‌شود یا اتفاقی می‌افتد، پس Perfekt با sein می‌آید.",
+     "en": "The state changes or something happens, so the perfect takes sein."
+    },
+    {
+     "de": "Nach einer Stunde ist sie wieder aufgewacht.",
+     "fa": "بعد از یک ساعت دوباره بیدار شد.",
+     "en": "After an hour she woke up again."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "aufgewacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k8",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend ___ auch meine Cousins gekommen.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Am Abend sind auch meine Cousins gekommen.",
+     "fa": "شب پسرعموهایم هم آمدند.",
+     "en": "In the evening my cousins came too."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k9",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle ___ bis zehn Uhr geblieben.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein und bleiben: Perfekt mit sein",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های sein و bleiben استثنا هستند و با sein می‌آیند.",
+     "en": "sein and bleiben are exceptions and take sein."
+    },
+    {
+     "de": "Alle sind bis zehn Uhr geblieben.",
+     "fa": "همه تا ساعت ده ماندند.",
+     "en": "Everyone stayed until ten."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "geblieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k10",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Oma kommt zu Besuch: Ergänze sein.",
+   "promptFA": "مادربزرگ مهمان است: شکل درست sein را کامل کن.",
+   "promptEN": "Grandma comes to visit: fill in the right form of sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ___ ein schöner Abend gewesen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein und bleiben: Perfekt mit sein",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های sein و bleiben استثنا هستند و با sein می‌آیند.",
+     "en": "sein and bleiben are exceptions and take sein."
+    },
+    {
+     "de": "Es ist ein schöner Abend gewesen.",
+     "fa": "شب قشنگی بود.",
+     "en": "It was a lovely evening."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gewesen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k11",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Ich bin oder ich habe? Verbinde.",
+   "promptFA": "با ich bin یا با ich habe؟ وصل کن.",
+   "promptEN": "Ich bin or ich habe? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "nach Athen geflogen",
+      "right": "Ich bin"
+     },
+     {
+      "left": "im Meer geschwommen",
+      "right": "Ich bin"
+     },
+     {
+      "left": "viel fotografiert",
+      "right": "Ich habe"
+     },
+     {
+      "left": "Oliven gegessen",
+      "right": "Ich habe"
+     },
+     {
+      "left": "früh aufgewacht",
+      "right": "Ich bin"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung und Veränderung mit sein, alles andere mit haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت و تغییر با sein، بقیه با haben.",
+     "en": "Movement and change take sein, everything else takes haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k12",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Ich bin oder ich habe? Verbinde.",
+   "promptFA": "با ich bin یا با ich habe؟ وصل کن.",
+   "promptEN": "Ich bin or ich habe? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zu Hause geblieben",
+      "right": "Ich bin"
+     },
+     {
+      "left": "lange geschlafen",
+      "right": "Ich habe"
+     },
+     {
+      "left": "Musik gehört",
+      "right": "Ich habe"
+     },
+     {
+      "left": "spazieren gegangen",
+      "right": "Ich bin"
+     },
+     {
+      "left": "ein Bild gemalt",
+      "right": "Ich habe"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung und Veränderung mit sein, alles andere mit haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت و تغییر با sein، بقیه با haben.",
+     "en": "Movement and change take sein, everything else takes haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k13",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute früh ___ ich mit dem Rad zur Arbeit gefahren.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Heute früh bin ich mit dem Rad zur Arbeit gefahren.",
+     "fa": "امروز صبح با دوچرخه سر کار رفتم.",
+     "en": "I cycled to work this morning."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k14",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um sieben Uhr ___ ich die Kollegen begrüßt.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "bin",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Um sieben Uhr habe ich die Kollegen begrüßt.",
+     "fa": "ساعت هفت به همکارها سلام کردم.",
+     "en": "At seven I greeted my colleagues."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "begrüßt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k15",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann ___ ich zu den Patienten gegangen.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Dann bin ich zu den Patienten gegangen.",
+     "fa": "بعد پیش بیمارها رفتم.",
+     "en": "Then I went to the patients."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "gegangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k16",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Patientin ___ sehr gut geschlafen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Eine Patientin hat sehr gut geschlafen.",
+     "fa": "یکی از بیمارها خیلی خوب خوابیده بود.",
+     "en": "One patient slept very well."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "geschlafen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k17",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Patient ___ aus dem Bett gefallen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Ein Patient ist aus dem Bett gefallen.",
+     "fa": "یک بیمار از تخت افتاد.",
+     "en": "A patient fell out of bed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefallen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k18",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ sofort die Ärztin gerufen.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sind",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Wir haben sofort die Ärztin gerufen.",
+     "fa": "فوراً پزشک را صدا زدیم.",
+     "en": "We called the doctor at once."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gerufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k19",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Ein Tag im Krankenhaus: haben oder sein?",
+   "promptFA": "یک روز در بیمارستان: haben یا sein؟",
+   "promptEN": "A day at the hospital: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum Glück ___ nichts Schlimmes passiert.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder etwas passiert: sein",
+   "erklaerung": [
+    {
+     "fa": "حالت عوض می‌شود یا اتفاقی می‌افتد، پس Perfekt با sein می‌آید.",
+     "en": "The state changes or something happens, so the perfect takes sein."
+    },
+    {
+     "de": "Zum Glück ist nichts Schlimmes passiert.",
+     "fa": "خوشبختانه اتفاق بدی نیفتاد.",
+     "en": "Luckily nothing bad happened."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "passiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k20",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letzten Sommer ___ wir im Wald gezeltet.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sind",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Letzten Sommer haben wir im Wald gezeltet.",
+     "fa": "تابستان گذشته در جنگل چادر زدیم.",
+     "en": "Last summer we camped in the forest."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gezeltet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k21",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Nacht ___ ein Fuchs gekommen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "In der Nacht ist ein Fuchs gekommen.",
+     "fa": "شب یک روباه آمد.",
+     "en": "A fox came in the night."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k22",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ unsere Wurst gefressen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Er hat unsere Wurst gefressen.",
+     "fa": "سوسیسمان را خورد.",
+     "en": "It ate our sausage."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gefressen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k23",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder ___ laut gerufen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Mein Bruder hat laut gerufen.",
+     "fa": "برادرم بلند داد زد.",
+     "en": "My brother shouted loudly."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gerufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k24",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ schnell aus dem Zelt gelaufen.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Ich bin schnell aus dem Zelt gelaufen.",
+     "fa": "من زود از چادر بیرون دویدم.",
+     "en": "I ran out of the tent quickly."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "gelaufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k25",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann ___ es stark geregnet.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Dann hat es stark geregnet.",
+     "fa": "بعد باران شدیدی بارید.",
+     "en": "Then it rained heavily."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "geregnet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k26",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ alle ins Auto gestiegen.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Wir sind alle ins Auto gestiegen.",
+     "fa": "همه سوار ماشین شدیم.",
+     "en": "We all got into the car."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gestiegen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k27",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort ___ wir bis zum Morgen gesessen.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sind",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Dort haben wir bis zum Morgen gesessen.",
+     "fa": "تا صبح آنجا نشستیم.",
+     "en": "We sat there until morning."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gesessen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k28",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um sechs ___ wir nach Hause gefahren.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Um sechs sind wir nach Hause gefahren.",
+     "fa": "ساعت شش به خانه رفتیم.",
+     "en": "We drove home at six."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k29",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "fillBlank",
+   "promptDE": "Eine Nacht im Zelt: haben oder sein?",
+   "promptFA": "یک شب در چادر: haben یا sein؟",
+   "promptEN": "A night in a tent: haben or sein?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotzdem ___ es lustig gewesen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein und bleiben: Perfekt mit sein",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های sein و bleiben استثنا هستند و با sein می‌آیند.",
+     "en": "sein and bleiben are exceptions and take sein."
+    },
+    {
+     "de": "Trotzdem ist es lustig gewesen.",
+     "fa": "با این حال بامزه بود.",
+     "en": "It was fun anyway."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gewesen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k30",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir fliegen nach Island.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir sind nach Island geflogen."
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Wir sind nach Island geflogen.",
+     "fa": "به ایسلند پرواز کردیم.",
+     "en": "We flew to Iceland."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "geflogen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k31",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Flugzeug landet um neun Uhr.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Das Flugzeug ist um neun Uhr gelandet."
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Das Flugzeug ist um neun Uhr gelandet.",
+     "fa": "هواپیما ساعت نه نشست.",
+     "en": "The plane landed at nine."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gelandet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k32",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir besichtigen die Stadt.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben die Stadt besichtigt."
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Wir haben die Stadt besichtigt.",
+     "fa": "از شهر دیدن کردیم.",
+     "en": "We toured the city."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "besichtigt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k33",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich stehe früh auf.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich bin früh aufgestanden."
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Ich bin früh aufgestanden.",
+     "fa": "زود بیدار شدم.",
+     "en": "I got up early."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "aufgestanden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k34",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir packen die Koffer aus.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben die Koffer ausgepackt."
+   },
+   "explanationAfterAnswerDE": "Kein Ortswechsel, kein neuer Zustand: haben",
+   "erklaerung": [
+    {
+     "fa": "نه جا عوض می‌شود و نه حالت، پس haben می‌آید.",
+     "en": "Neither place nor state changes, so use haben."
+    },
+    {
+     "de": "Wir haben die Koffer ausgepackt.",
+     "fa": "چمدان‌ها را باز کردیم.",
+     "en": "We unpacked the suitcases."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "ausgepackt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k35",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kinder bleiben am Strand.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Kinder sind am Strand geblieben."
+   },
+   "explanationAfterAnswerDE": "sein und bleiben: Perfekt mit sein",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های sein و bleiben استثنا هستند و با sein می‌آیند.",
+     "en": "sein and bleiben are exceptions and take sein."
+    },
+    {
+     "de": "Die Kinder sind am Strand geblieben.",
+     "fa": "بچه‌ها در ساحل ماندند.",
+     "en": "The children stayed on the beach."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "geblieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k36",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Meine Tochter hat Ärztin geworden.",
+     "Meine Tochter ist Ärztin geworden.",
+     "Meine Tochter ist Ärztin gewerdet."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder etwas passiert: sein",
+   "erklaerung": [
+    {
+     "fa": "حالت عوض می‌شود یا اتفاقی می‌افتد، پس Perfekt با sein می‌آید.",
+     "en": "The state changes or something happens, so the perfect takes sein."
+    },
+    {
+     "de": "Meine Tochter ist Ärztin geworden.",
+     "fa": "دخترم پزشک شد.",
+     "en": "My daughter became a doctor."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k37",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Seid",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Seid",
+   "promptEN": "Put the words in order. Start with: Seid",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Seid",
+     "ihr",
+     "Kino",
+     "ins",
+     "gegangen",
+     "gestern"
+    ],
+    "correctSentence": "Seid ihr gestern ins Kino gegangen?"
+   },
+   "explanationAfterAnswerDE": "Von A nach B: sein",
+   "erklaerung": [
+    {
+     "fa": "جا عوض می‌شود، پس Perfekt با sein می‌آید.",
+     "en": "The place changes, so the perfect takes sein."
+    },
+    {
+     "de": "Seid ihr gestern ins Kino gegangen?",
+     "fa": "دیروز به سینما رفتید؟",
+     "en": "Did you go to the cinema yesterday?"
+    }
+   ],
+   "symbole": [
+    "Seid=v.wl",
+    "gegangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k1",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "matching",
+   "promptDE": "Wie ist das Partizip gebaut? Verbinde.",
+   "promptFA": "این Partizip چطور ساخته شده؟ وصل کن.",
+   "promptEN": "How is the participle built? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gekocht",
+      "right": "ge-…-t"
+     },
+     {
+      "left": "abgeholt",
+      "right": "…-ge-…-t"
+     },
+     {
+      "left": "erklärt",
+      "right": "ohne ge"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ge- vorn, ge in der Mitte oder kein ge. Am Ende immer -t.",
+   "erklaerung": [
+    {
+     "fa": "قسمت ge یا اول است، یا وسط، یا اصلاً نیست. آخر همیشه -t است.",
+     "en": "ge goes first, in the middle or not at all. The ending is always -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k2",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "matching",
+   "promptDE": "Wie ist das Partizip gebaut? Verbinde.",
+   "promptFA": "این Partizip چطور ساخته شده؟ وصل کن.",
+   "promptEN": "How is the participle built? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gearbeitet",
+      "right": "ge-…-t"
+     },
+     {
+      "left": "zugemacht",
+      "right": "…-ge-…-t"
+     },
+     {
+      "left": "verkauft",
+      "right": "ohne ge"
+     },
+     {
+      "left": "repariert",
+      "right": "ohne ge"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ge- vorn, ge in der Mitte oder kein ge. Am Ende immer -t.",
+   "erklaerung": [
+    {
+     "fa": "قسمت ge یا اول است، یا وسط، یا اصلاً نیست. آخر همیشه -t است.",
+     "en": "ge goes first, in the middle or not at all. The ending is always -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k3",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kaufen",
+      "right": "gekauft"
+     },
+     {
+      "left": "einkaufen",
+      "right": "eingekauft"
+     },
+     {
+      "left": "verkaufen",
+      "right": "verkauft"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ge- vorn, ge in der Mitte oder kein ge. Am Ende immer -t.",
+   "erklaerung": [
+    {
+     "fa": "قسمت ge یا اول است، یا وسط، یا اصلاً نیست. آخر همیشه -t است.",
+     "en": "ge goes first, in the middle or not at all. The ending is always -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k4",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "stellen",
+      "right": "gestellt"
+     },
+     {
+      "left": "vorstellen",
+      "right": "vorgestellt"
+     },
+     {
+      "left": "bestellen",
+      "right": "bestellt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ge- vorn, ge in der Mitte oder kein ge. Am Ende immer -t.",
+   "erklaerung": [
+    {
+     "fa": "قسمت ge یا اول است، یا وسط، یا اصلاً نیست. آخر همیشه -t است.",
+     "en": "ge goes first, in the middle or not at all. The ending is always -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k5",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Nachbar hat früher in Genf ___. (studieren)",
+    "correctAnswer": "studiert",
+    "alternatives": [
+     "gestudiert",
+     "studieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Mein Nachbar hat früher in Genf studiert.",
+     "fa": "همسایه‌ام قبلاً در ژنو درس خوانده.",
+     "en": "My neighbour used to study in Geneva."
+    }
+   ],
+   "symbole": [
+    "studiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k6",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern hat er ein neues Rezept ___. (probieren)",
+    "correctAnswer": "probiert",
+    "alternatives": [
+     "geprobiert",
+     "probieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Gestern hat er ein neues Rezept probiert.",
+     "fa": "دیروز یک دستور غذای تازه را امتحان کرد.",
+     "en": "Yesterday he tried a new recipe."
+    }
+   ],
+   "symbole": [
+    "probiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k7",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Plötzlich ist eine Flasche ___. (explodieren)",
+    "correctAnswer": "explodiert",
+    "alternatives": [
+     "geexplodiert",
+     "explodieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Plötzlich ist eine Flasche explodiert.",
+     "fa": "ناگهان یک بطری ترکید.",
+     "en": "Suddenly a bottle exploded."
+    }
+   ],
+   "symbole": [
+    "explodiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k8",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben lange ___. (diskutieren)",
+    "correctAnswer": "diskutiert",
+    "alternatives": [
+     "gediskutiert",
+     "diskutieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Wir haben lange diskutiert.",
+     "fa": "مدت زیادی بحث کردیم.",
+     "en": "We discussed it for a long time."
+    }
+   ],
+   "symbole": [
+    "diskutiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k9",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann hat er den Herd selbst ___. (reparieren)",
+    "correctAnswer": "repariert",
+    "alternatives": [
+     "gerepariert",
+     "reparieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Dann hat er den Herd selbst repariert.",
+     "fa": "بعد اجاق را خودش تعمیر کرد.",
+     "en": "Then he repaired the cooker himself."
+    }
+   ],
+   "symbole": [
+    "repariert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k10",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Der Nachbar kocht: Ergänze das Partizip II.",
+   "promptFA": "همسایه آشپزی می‌کند: Partizip II را کامل کن.",
+   "promptEN": "The neighbour is cooking: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend hat er allen Nudeln ___. (servieren)",
+    "correctAnswer": "serviert",
+    "alternatives": [
+     "geserviert",
+     "servieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Am Abend hat er allen Nudeln serviert.",
+     "fa": "شب برای همه ماکارونی سرو کرد.",
+     "en": "In the evening he served everyone pasta."
+    }
+   ],
+   "symbole": [
+    "serviert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k11",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat schon den Tisch ___. (decken)",
+    "correctAnswer": "gedeckt",
+    "alternatives": [
+     "gedecken",
+     "deckt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Normales Verb: ge- und -t",
+   "erklaerung": [
+    {
+     "fa": "فعل ساده و باقاعده است: ge- در اول و -t در آخر.",
+     "en": "A simple regular verb: ge- at the start and -t at the end."
+    },
+    {
+     "de": "Sie hat schon den Tisch gedeckt.",
+     "fa": "او میز را چیده است.",
+     "en": "She has already laid the table."
+    }
+   ],
+   "symbole": [
+    "gedeckt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k12",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe eine Stunde auf dich ___. (warten)",
+    "correctAnswer": "gewartet",
+    "alternatives": [
+     "gewart",
+     "warten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ge- und -et",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d تمام می‌شود، پس آخرش -et می‌آید.",
+     "en": "The stem ends in -t or -d, so the ending is -et."
+    },
+    {
+     "de": "Ich habe eine Stunde auf dich gewartet.",
+     "fa": "یک ساعت منتظرت بودم.",
+     "en": "I waited an hour for you."
+    }
+   ],
+   "symbole": [
+    "gewartet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k13",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat das Licht ___. (ausmachen)",
+    "correctAnswer": "ausgemacht",
+    "alternatives": [
+     "geausmacht",
+     "ausmacht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte, -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است: ge وسط می‌آید و -t آخر.",
+     "en": "A separable verb: ge goes in the middle and -t at the end."
+    },
+    {
+     "de": "Er hat das Licht ausgemacht.",
+     "fa": "چراغ را خاموش کرد.",
+     "en": "He turned off the light."
+    }
+   ],
+   "symbole": [
+    "ausgemacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k14",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben die Großeltern ___. (besuchen)",
+    "correctAnswer": "besucht",
+    "alternatives": [
+     "gebesucht",
+     "besuchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Wir haben die Großeltern besucht.",
+     "fa": "به دیدن پدربزرگ و مادربزرگ رفتیم.",
+     "en": "We visited our grandparents."
+    }
+   ],
+   "symbole": [
+    "besucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k15",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du dein Zimmer schon ___? (aufräumen)",
+    "correctAnswer": "aufgeräumt",
+    "alternatives": [
+     "geaufräumt",
+     "aufräumt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte, -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است: ge وسط می‌آید و -t آخر.",
+     "en": "A separable verb: ge goes in the middle and -t at the end."
+    },
+    {
+     "de": "Hast du dein Zimmer schon aufgeräumt?",
+     "fa": "اتاقت را مرتب کرده‌ای؟",
+     "en": "Have you tidied your room yet?"
+    }
+   ],
+   "symbole": [
+    "aufgeräumt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k16",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lehrerin hat uns die Regel ___. (erklären)",
+    "correctAnswer": "erklärt",
+    "alternatives": [
+     "geerklärt",
+     "erklären"
+    ]
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Die Lehrerin hat uns die Regel erklärt.",
+     "fa": "معلم قاعده را برایمان توضیح داد.",
+     "en": "The teacher explained the rule to us."
+    }
+   ],
+   "symbole": [
+    "erklärt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k17",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat sich sofort ___. (entschuldigen)",
+    "correctAnswer": "entschuldigt",
+    "alternatives": [
+     "geentschuldigt",
+     "entschuldigen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Er hat sich sofort entschuldigt.",
+     "fa": "فوراً عذرخواهی کرد.",
+     "en": "He apologised at once."
+    }
+   ],
+   "symbole": [
+    "entschuldigt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k18",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Reparatur hat viel Geld ___. (kosten)",
+    "correctAnswer": "gekostet",
+    "alternatives": [
+     "gekost",
+     "kosten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ge- und -et",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d تمام می‌شود، پس آخرش -et می‌آید.",
+     "en": "The stem ends in -t or -d, so the ending is -et."
+    },
+    {
+     "de": "Die Reparatur hat viel Geld gekostet.",
+     "fa": "تعمیر پول زیادی خرج برداشت.",
+     "en": "The repair cost a lot of money."
+    }
+   ],
+   "symbole": [
+    "gekostet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k19",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "„Ich habe dich am Bahnhof abgeholt.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "abgeholen",
+     "geabholen",
+     "abholen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte, -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است: ge وسط می‌آید و -t آخر.",
+     "en": "A separable verb: ge goes in the middle and -t at the end."
+    },
+    {
+     "de": "Ich habe dich am Bahnhof abgeholt.",
+     "fa": "در ایستگاه دنبالت آمدم.",
+     "en": "I picked you up at the station."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "abgeholt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k20",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "„Er hat uns alles erzählt.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zählen",
+     "erzählen",
+     "geerzählen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Er hat uns alles erzählt.",
+     "fa": "همه چیز را برایمان تعریف کرد.",
+     "en": "He told us everything."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "erzählt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k21",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "„Sie hat das Fenster zugemacht.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zumachen",
+     "machen",
+     "zugemachen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte, -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است: ge وسط می‌آید و -t آخر.",
+     "en": "A separable verb: ge goes in the middle and -t at the end."
+    },
+    {
+     "de": "Sie hat das Fenster zugemacht.",
+     "fa": "پنجره را بست.",
+     "en": "She closed the window."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "zugemacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k22",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "„Wir haben zwei Karten bestellt.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "stellen",
+     "bestellen",
+     "gebestellen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Wir haben zwei Karten bestellt.",
+     "fa": "دو بلیت سفارش دادیم.",
+     "en": "We ordered two tickets."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "bestellt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k23",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie hat lange telefoniert.",
+     "Sie hat lange getelefoniert.",
+     "Sie hat lange telefonieren."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Sie hat lange telefoniert.",
+     "fa": "مدت زیادی تلفنی حرف زد.",
+     "en": "She was on the phone for a long time."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "telefoniert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k24",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hast",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hast",
+   "promptEN": "Put the words in order. Start with: Hast",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "du",
+     "schon",
+     "heute",
+     "gefrühstückt",
+     "Hast"
+    ],
+    "correctSentence": "Hast du heute schon gefrühstückt?"
+   },
+   "explanationAfterAnswerDE": "Normales Verb: ge- und -t",
+   "erklaerung": [
+    {
+     "fa": "فعل ساده و باقاعده است: ge- در اول و -t در آخر.",
+     "en": "A simple regular verb: ge- at the start and -t at the end."
+    },
+    {
+     "de": "Hast du heute schon gefrühstückt?",
+     "fa": "امروز صبحانه خورده‌ای؟",
+     "en": "Have you had breakfast today?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl",
+    "gefrühstückt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k25",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kaufe Brot ein.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe Brot eingekauft."
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte, -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است: ge وسط می‌آید و -t آخر.",
+     "en": "A separable verb: ge goes in the middle and -t at the end."
+    },
+    {
+     "de": "Ich habe Brot eingekauft.",
+     "fa": "نان خریدم.",
+     "en": "I bought bread."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "eingekauft=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k26",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Mädchen telefonieren lange.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Mädchen haben lange telefoniert."
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren: kein ge, am Ende -iert",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren بدون ge هستند و به -iert تمام می‌شوند.",
+     "en": "Verbs in -ieren have no ge and end in -iert."
+    },
+    {
+     "de": "Die Mädchen haben lange telefoniert.",
+     "fa": "دخترها مدت زیادی تلفنی حرف زدند.",
+     "en": "The girls were on the phone for a long time."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "telefoniert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-regelmaessig-k27",
+   "lessonSlug": "partizip-regelmaessig",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bezahlt die Rechnung.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat die Rechnung bezahlt."
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge, nur -t am Ende",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد: بدون ge، فقط -t در آخر.",
+     "en": "An inseparable prefix: no ge, just -t at the end."
+    },
+    {
+     "de": "Er hat die Rechnung bezahlt.",
+     "fa": "صورت‌حساب را پرداخت.",
+     "en": "He paid the bill."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "bezahlt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k1",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "fliegen",
+      "right": "geflogen"
+     },
+     {
+      "left": "laufen",
+      "right": "gelaufen"
+     },
+     {
+      "left": "essen",
+      "right": "gegessen"
+     },
+     {
+      "left": "trinken",
+      "right": "getrunken"
+     },
+     {
+      "left": "sehen",
+      "right": "gesehen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: am Ende -en, oft mit anderem Vokal",
+   "erklaerung": [
+    {
+     "fa": "فعل بی‌قاعده است: آخرش -en می‌آید و خیلی وقت‌ها مصوت عوض می‌شود.",
+     "en": "An irregular verb: it ends in -en, often with a vowel change."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k2",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gewinnen",
+      "right": "gewonnen"
+     },
+     {
+      "left": "verlieren",
+      "right": "verloren"
+     },
+     {
+      "left": "empfehlen",
+      "right": "empfohlen"
+     },
+     {
+      "left": "schwimmen",
+      "right": "geschwommen"
+     },
+     {
+      "left": "nehmen",
+      "right": "genommen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "gewonnen gehört zu gewinnen, verloren zu verlieren: ge oder ver ist hier Vorsilbe.",
+   "erklaerung": [
+    {
+     "fa": "در gewinnen و verlieren پیشوند جزو خود فعل است و ge دیگری اضافه نمی‌شود.",
+     "en": "In gewinnen and verlieren the prefix belongs to the verb, so no extra ge is added."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k3",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II کدام است؟ وصل کن.",
+   "promptEN": "What is the past participle? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kennen",
+      "right": "gekannt"
+     },
+     {
+      "left": "denken",
+      "right": "gedacht"
+     },
+     {
+      "left": "bringen",
+      "right": "gebracht"
+     },
+     {
+      "left": "wissen",
+      "right": "gewusst"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gemischt: anderer Vokal, aber am Ende -t",
+   "erklaerung": [
+    {
+     "fa": "مصوت عوض می‌شود، ولی آخرش -t است.",
+     "en": "The vowel changes, but the ending is -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k4",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "matching",
+   "promptDE": "Wie heißt der Infinitiv? Verbinde.",
+   "promptFA": "مصدر کدام است؟ وصل کن.",
+   "promptEN": "What is the infinitive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "angefangen",
+      "right": "anfangen"
+     },
+     {
+      "left": "ausgestiegen",
+      "right": "aussteigen"
+     },
+     {
+      "left": "eingeladen",
+      "right": "einladen"
+     },
+     {
+      "left": "mitgebracht",
+      "right": "mitbringen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge وسط می‌آید.",
+     "en": "A separable verb, so ge goes in the middle."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k5",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letztes Jahr habe ich an einer Rundreise ___. (teilnehmen)",
+    "correctAnswer": "teilgenommen",
+    "alternatives": [
+     "geteilnehmen",
+     "teilgenehmt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge وسط می‌آید.",
+     "en": "A separable verb, so ge goes in the middle."
+    },
+    {
+     "de": "Letztes Jahr habe ich an einer Rundreise teilgenommen.",
+     "fa": "پارسال در یک تور شرکت کردم.",
+     "en": "Last year I took part in a tour."
+    }
+   ],
+   "symbole": [
+    "teilgenommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k6",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind vier Stunden nach Marokko ___. (fliegen)",
+    "correctAnswer": "geflogen",
+    "alternatives": [
+     "gefliegt",
+     "fliegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: am Ende -en, oft mit anderem Vokal",
+   "erklaerung": [
+    {
+     "fa": "فعل بی‌قاعده است: آخرش -en می‌آید و خیلی وقت‌ها مصوت عوض می‌شود.",
+     "en": "An irregular verb: it ends in -en, often with a vowel change."
+    },
+    {
+     "de": "Wir sind vier Stunden nach Marokko geflogen.",
+     "fa": "چهار ساعت تا مراکش پرواز کردیم.",
+     "en": "We flew to Morocco for four hours."
+    }
+   ],
+   "symbole": [
+    "geflogen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k7",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Flugzeug habe ich viel Wasser ___. (trinken)",
+    "correctAnswer": "getrunken",
+    "alternatives": [
+     "getrinkt",
+     "trinken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: am Ende -en, oft mit anderem Vokal",
+   "erklaerung": [
+    {
+     "fa": "فعل بی‌قاعده است: آخرش -en می‌آید و خیلی وقت‌ها مصوت عوض می‌شود.",
+     "en": "An irregular verb: it ends in -en, often with a vowel change."
+    },
+    {
+     "de": "Im Flugzeug habe ich viel Wasser getrunken.",
+     "fa": "در هواپیما آب زیادی خوردم.",
+     "en": "I drank a lot of water on the plane."
+    }
+   ],
+   "symbole": [
+    "getrunken=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k8",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bus ist sofort ___. (losfahren)",
+    "correctAnswer": "losgefahren",
+    "alternatives": [
+     "gelosfahren",
+     "losgefahrt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge وسط می‌آید.",
+     "en": "A separable verb, so ge goes in the middle."
+    },
+    {
+     "de": "Der Bus ist sofort losgefahren.",
+     "fa": "اتوبوس فوراً راه افتاد.",
+     "en": "The coach set off at once."
+    }
+   ],
+   "symbole": [
+    "losgefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k9",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf dem Markt haben wir Datteln ___. (essen)",
+    "correctAnswer": "gegessen",
+    "alternatives": [
+     "geesst",
+     "geessen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: am Ende -en, oft mit anderem Vokal",
+   "erklaerung": [
+    {
+     "fa": "فعل بی‌قاعده است: آخرش -en می‌آید و خیلی وقت‌ها مصوت عوض می‌شود.",
+     "en": "An irregular verb: it ends in -en, often with a vowel change."
+    },
+    {
+     "de": "Auf dem Markt haben wir Datteln gegessen.",
+     "fa": "در بازار خرما خوردیم.",
+     "en": "We ate dates at the market."
+    }
+   ],
+   "symbole": [
+    "gegessen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k10",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind durch die ganze Altstadt ___. (laufen)",
+    "correctAnswer": "gelaufen",
+    "alternatives": [
+     "gelauft",
+     "laufen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: am Ende -en, oft mit anderem Vokal",
+   "erklaerung": [
+    {
+     "fa": "فعل بی‌قاعده است: آخرش -en می‌آید و خیلی وقت‌ها مصوت عوض می‌شود.",
+     "en": "An irregular verb: it ends in -en, often with a vowel change."
+    },
+    {
+     "de": "Wir sind durch die ganze Altstadt gelaufen.",
+     "fa": "تمام شهر قدیمی را پیاده گشتیم.",
+     "en": "We walked through the whole old town."
+    }
+   ],
+   "symbole": [
+    "gelaufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k11",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Museum haben wir alte Teppiche ___. (ansehen)",
+    "correctAnswer": "angesehen",
+    "alternatives": [
+     "geansehen",
+     "angeseht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- in der Mitte",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge وسط می‌آید.",
+     "en": "A separable verb, so ge goes in the middle."
+    },
+    {
+     "de": "Im Museum haben wir alte Teppiche angesehen.",
+     "fa": "در موزه فرش‌های قدیمی را تماشا کردیم.",
+     "en": "We looked at old carpets in the museum."
+    }
+   ],
+   "symbole": [
+    "angesehen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k12",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Reiseführer hat uns ein Café ___. (empfehlen)",
+    "correctAnswer": "empfohlen",
+    "alternatives": [
+     "geempfohlen",
+     "empfehlt"
+    ]
+   },
+   "explanationAfterAnswerDE": "be-, emp-, ent-, er-, ver-, zer-: kein ge",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد، پس ge نمی‌آید.",
+     "en": "An inseparable prefix, so there is no ge."
+    },
+    {
+     "de": "Der Reiseführer hat uns ein Café empfohlen.",
+     "fa": "راهنما یک کافه به ما پیشنهاد کرد.",
+     "en": "The guide recommended a café to us."
+    }
+   ],
+   "symbole": [
+    "empfohlen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k13",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am letzten Tag habe ich meine Kamera ___. (verlieren)",
+    "correctAnswer": "verloren",
+    "alternatives": [
+     "geverloren",
+     "verliert"
+    ]
+   },
+   "explanationAfterAnswerDE": "be-, emp-, ent-, er-, ver-, zer-: kein ge",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدانشدنی دارد، پس ge نمی‌آید.",
+     "en": "An inseparable prefix, so there is no ge."
+    },
+    {
+     "de": "Am letzten Tag habe ich meine Kamera verloren.",
+     "fa": "روز آخر دوربینم را گم کردم.",
+     "en": "On the last day I lost my camera."
+    }
+   ],
+   "symbole": [
+    "verloren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-partizip-unregelmaessig-k14",
+   "lessonSlug": "partizip-unregelmaessig",
+   "type": "fillBlank",
+   "promptDE": "Eine Reise durch Marokko: Ergänze das Partizip II.",
+   "promptFA": "سفری در مراکش: Partizip II را کامل کن.",
+   "promptEN": "A trip through Morocco: fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine nette Frau hat sie ins Hotel ___. (bringen)",
+    "correctAnswer": "gebracht",
+    "alternatives": [
+     "gebringt",
+     "gebringen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gemischt: anderer Vokal, aber am Ende -t",
+   "erklaerung": [
+    {
+     "fa": "مصوت عوض می‌شود، ولی آخرش -t است.",
+     "en": "The vowel changes, but the ending is -t."
+    },
+    {
+     "de": "Eine nette Frau hat sie ins Hotel gebracht.",
+     "fa": "خانم مهربانی آن را به هتل آورد.",
+     "en": "A kind woman brought it to the hotel."
+    }
+   ],
+   "symbole": [
+    "gebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k1",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "matching",
+   "promptDE": "Wie beginnt das Partizip II? Verbinde.",
+   "promptFA": "شکل Partizip II با چه شروع می‌شود؟ وصل کن.",
+   "promptEN": "How does the participle begin? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "anrufen",
+      "right": "ange-"
+     },
+     {
+      "left": "versuchen",
+      "right": "ver-"
+     },
+     {
+      "left": "waschen",
+      "right": "ge-"
+     },
+     {
+      "left": "umziehen",
+      "right": "umge-"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Vorsilbe ge-, trennbar -ge- in der Mitte, untrennbar kein ge.",
+   "erklaerung": [
+    {
+     "fa": "بدون پیشوند ge اول می‌آید؛ در جداشدنی وسط؛ در جدانشدنی اصلاً نمی‌آید.",
+     "en": "Without a prefix ge comes first, with a separable one in the middle, with an inseparable one not at all."
+    }
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k2",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin in den falschen Zug ___. (einsteigen)",
+    "correctAnswer": "eingestiegen",
+    "alternatives": [
+     "geeinstiegen",
+     "einstiegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- zwischen Vorsilbe und Verb",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge بین پیشوند و فعل می‌آید.",
+     "en": "A separable verb, so ge goes between prefix and verb."
+    },
+    {
+     "de": "Ich bin in den falschen Zug eingestiegen.",
+     "fa": "سوار قطار اشتباهی شدم.",
+     "en": "I got on the wrong train."
+    }
+   ],
+   "symbole": [
+    "eingestiegen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k3",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ihm das Buch schon ___? (zurückgeben)",
+    "correctAnswer": "zurückgegeben",
+    "alternatives": [
+     "gezurückgeben",
+     "zurückgibt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- zwischen Vorsilbe und Verb",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge بین پیشوند و فعل می‌آید.",
+     "en": "A separable verb, so ge goes between prefix and verb."
+    },
+    {
+     "de": "Hast du ihm das Buch schon zurückgegeben?",
+     "fa": "کتاب را به او پس داده‌ای؟",
+     "en": "Have you given him the book back yet?"
+    }
+   ],
+   "symbole": [
+    "zurückgegeben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k4",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat die Tür nicht ___. (abschließen)",
+    "correctAnswer": "abgeschlossen",
+    "alternatives": [
+     "geabschlossen",
+     "abschlossen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- zwischen Vorsilbe und Verb",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge بین پیشوند و فعل می‌آید.",
+     "en": "A separable verb, so ge goes between prefix and verb."
+    },
+    {
+     "de": "Er hat die Tür nicht abgeschlossen.",
+     "fa": "در را قفل نکرده.",
+     "en": "He didn't lock the door."
+    }
+   ],
+   "symbole": [
+    "abgeschlossen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k5",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat die Einladung ___. (annehmen)",
+    "correctAnswer": "angenommen",
+    "alternatives": [
+     "geannommen",
+     "annommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbar: -ge- zwischen Vorsilbe und Verb",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی است، پس ge بین پیشوند و فعل می‌آید.",
+     "en": "A separable verb, so ge goes between prefix and verb."
+    },
+    {
+     "de": "Sie hat die Einladung angenommen.",
+     "fa": "دعوت را قبول کرد.",
+     "en": "She accepted the invitation."
+    }
+   ],
+   "symbole": [
+    "angenommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k6",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind hat die Vase ___. (zerbrechen)",
+    "correctAnswer": "zerbrochen",
+    "alternatives": [
+     "zergebrochen",
+     "gezerbrochen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدا نمی‌شود، پس ge نمی‌آید.",
+     "en": "The prefix is inseparable, so there is no ge."
+    },
+    {
+     "de": "Das Kind hat die Vase zerbrochen.",
+     "fa": "بچه گلدان را شکست.",
+     "en": "The child broke the vase."
+    }
+   ],
+   "symbole": [
+    "zerbrochen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-trennbar-perfekt-k7",
+   "lessonSlug": "trennbar-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit der Brille habe ich dich nicht ___. (erkennen)",
+    "correctAnswer": "erkannt",
+    "alternatives": [
+     "ergekannt",
+     "geerkannt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Untrennbar: kein ge",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جدا نمی‌شود، پس ge نمی‌آید.",
+     "en": "The prefix is inseparable, so there is no ge."
+    },
+    {
+     "de": "Mit der Brille habe ich dich nicht erkannt.",
+     "fa": "با عینک تو را نشناختم.",
+     "en": "I didn't recognise you in those glasses."
+    }
+   ],
+   "symbole": [
+    "erkannt=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k1",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als Kind ___ ich jeden Abend abwaschen. (müssen)",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "mussten",
+     "musstest"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Als Kind musste ich jeden Abend abwaschen.",
+     "fa": "بچه که بودم باید هر شب ظرف می‌شستم.",
+     "en": "As a child I had to wash up every evening."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k2",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du abends lange lesen? (dürfen)",
+    "correctAnswer": "Durftest",
+    "alternatives": [
+     "Durfte",
+     "Durftet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Durftest du abends lange lesen?",
+     "fa": "شب‌ها اجازه داشتی زیاد کتاب بخوانی؟",
+     "en": "Were you allowed to read late in the evening?"
+    }
+   ],
+   "symbole": [
+    "Durftest=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k3",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Nein, ich ___ um acht ins Bett gehen.“ (müssen)",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "mussten",
+     "musstet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "„Nein, ich musste um acht ins Bett gehen.“",
+     "fa": "نه، باید ساعت هشت به رختخواب می‌رفتم.",
+     "en": "No, I had to go to bed at eight."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k4",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Brüder ___ immer Fußball spielen. (wollen)",
+    "correctAnswer": "wollten",
+    "alternatives": [
+     "wollte",
+     "wolltet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Meine Brüder wollten immer Fußball spielen.",
+     "fa": "برادرهایم همیشه می‌خواستند فوتبال بازی کنند.",
+     "en": "My brothers always wanted to play football."
+    }
+   ],
+   "symbole": [
+    "wollten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k5",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Opa ___ sehr gut singen. (können)",
+    "correctAnswer": "konnte",
+    "alternatives": [
+     "konnten",
+     "konntest"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Mein Opa konnte sehr gut singen.",
+     "fa": "پدربزرگم خیلی خوب آواز می‌خواند.",
+     "en": "My grandad could sing very well."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k6",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ sonntags ins Kino gehen. (dürfen)",
+    "correctAnswer": "durften",
+    "alternatives": [
+     "durfte",
+     "durftet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Wir durften sonntags ins Kino gehen.",
+     "fa": "یکشنبه‌ها اجازه داشتیم به سینما برویم.",
+     "en": "On Sundays we were allowed to go to the cinema."
+    }
+   ],
+   "symbole": [
+    "durften=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k7",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ nie im Garten helfen! (müssen)",
+    "correctAnswer": "musstet",
+    "alternatives": [
+     "mussten",
+     "musstest"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Ihr musstet nie im Garten helfen!",
+     "fa": "شما هیچ‌وقت مجبور نبودید در باغچه کمک کنید!",
+     "en": "You never had to help in the garden!"
+    }
+   ],
+   "symbole": [
+    "musstet=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k8",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ Klavier lernen, hat Mama gesagt. (sollen)",
+    "correctAnswer": "sollte",
+    "alternatives": [
+     "solltet",
+     "sollten"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Ich sollte Klavier lernen, hat Mama gesagt.",
+     "fa": "مامان می‌گفت باید پیانو یاد بگیرم.",
+     "en": "I was supposed to learn the piano, Mum said."
+    }
+   ],
+   "symbole": [
+    "sollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k9",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber ich ___ lieber Gitarre spielen. (wollen)",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "wollten",
+     "wolltest"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Aber ich wollte lieber Gitarre spielen.",
+     "fa": "ولی من ترجیح می‌دادم گیتار بزنم.",
+     "en": "But I wanted to play the guitar instead."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k10",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit wie vielen Jahren ___ du schwimmen? (können)",
+    "correctAnswer": "konntest",
+    "alternatives": [
+     "konnte",
+     "konntet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Mit wie vielen Jahren konntest du schwimmen?",
+     "fa": "از چند سالگی شنا بلد بودی؟",
+     "en": "At what age could you swim?"
+    }
+   ],
+   "symbole": [
+    "konntest=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k11",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester ___ Tierärztin werden. (wollen)",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "wollten",
+     "wolltet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Meine Schwester wollte Tierärztin werden.",
+     "fa": "خواهرم می‌خواست دامپزشک شود.",
+     "en": "My sister wanted to become a vet."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k12",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Meine Kindheit: Ergänze das Präteritum.",
+   "promptFA": "کودکی من: شکل گذشته را کامل کن.",
+   "promptEN": "My childhood: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Eltern ___ viel arbeiten. (müssen)",
+    "correctAnswer": "mussten",
+    "alternatives": [
+     "musste",
+     "musstet"
+    ]
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Unsere Eltern mussten viel arbeiten.",
+     "fa": "پدر و مادرمان باید زیاد کار می‌کردند.",
+     "en": "Our parents had to work a lot."
+    }
+   ],
+   "symbole": [
+    "mussten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k13",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Firma war pleite, deshalb ___ ich einen neuen Job suchen.",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "durfte",
+     "mochte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Meine Firma war pleite, deshalb musste ich einen neuen Job suchen.",
+     "fa": "شرکتم ورشکست شده بود، برای همین باید دنبال کار تازه می‌گشتم.",
+     "en": "My company was bankrupt, so I had to look for a new job."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k14",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Traum war klar: Ich ___ in einem Hotel arbeiten.",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "musste",
+     "durfte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Mein Traum war klar: Ich wollte in einem Hotel arbeiten.",
+     "fa": "آرزویم روشن بود: می‌خواستم در هتل کار کنم.",
+     "en": "My dream was clear: I wanted to work in a hotel."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k15",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Leider ___ ich kein Englisch.",
+    "correctAnswer": "konnte",
+    "alternatives": [
+     "musste",
+     "durfte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Leider konnte ich kein Englisch.",
+     "fa": "متأسفانه انگلیسی بلد نبودم.",
+     "en": "Unfortunately I couldn't speak English."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k16",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Englisch ging es nicht, also ___ ich einen Kurs machen.",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "durfte",
+     "mochte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Ohne Englisch ging es nicht, also musste ich einen Kurs machen.",
+     "fa": "بدون انگلیسی نمی‌شد، پس باید دوره می‌رفتم.",
+     "en": "It didn't work without English, so I had to take a course."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k17",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Handys waren im Kurs verboten: Wir ___ nicht telefonieren.",
+    "correctAnswer": "durften",
+    "alternatives": [
+     "mussten",
+     "wollten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Handys waren im Kurs verboten: Wir durften nicht telefonieren.",
+     "fa": "موبایل در کلاس ممنوع بود: اجازه نداشتیم تلفن کنیم.",
+     "en": "Mobiles were banned in class: we weren't allowed to make calls."
+    }
+   ],
+   "symbole": [
+    "durften=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k18",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach drei Monaten ___ ich endlich alles verstehen.",
+    "correctAnswer": "konnte",
+    "alternatives": [
+     "musste",
+     "durfte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Nach drei Monaten konnte ich endlich alles verstehen.",
+     "fa": "بعد از سه ماه بالاخره همه چیز را می‌فهمیدم.",
+     "en": "After three months I could finally understand everything."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k19",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "fillBlank",
+   "promptDE": "Ein neuer Job: Welches Modalverb passt?",
+   "promptFA": "یک کار تازه: کدام فعل وجهی می‌خورد؟",
+   "promptEN": "A new job: which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Ausweis ___ man nicht ins Hotel gehen, das war streng verboten.",
+    "correctAnswer": "durfte",
+    "alternatives": [
+     "musste",
+     "wollte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Bedeutung entscheidet: Pflicht, Erlaubnis, Fähigkeit oder Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "معنی تعیین می‌کند: اجبار، اجازه، توانایی یا خواستن.",
+     "en": "The meaning decides: obligation, permission, ability or wish."
+    },
+    {
+     "de": "Ohne Ausweis durfte man nicht ins Hotel gehen, das war streng verboten.",
+     "fa": "بدون کارت شناسایی اجازه نداشتی وارد هتل شوی، اکیداً ممنوع بود.",
+     "en": "You weren't allowed into the hotel without ID, it was strictly forbidden."
+    }
+   ],
+   "symbole": [
+    "durfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k20",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute kann Mia schon lesen.",
+    "instructionDE": "Beginne mit „Letztes Jahr“ und sag: noch nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Letztes Jahr شروع کن و بگو noch nicht. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Letztes Jahr\" and say: noch nicht. Write the whole sentence.",
+    "correctAnswer": "Letztes Jahr konnte Mia noch nicht lesen."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Letztes Jahr konnte Mia noch nicht lesen.",
+     "fa": "پارسال میا هنوز خواندن بلد نبود.",
+     "en": "Last year Mia couldn't read yet."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k21",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute muss ich nicht früh aufstehen.",
+    "instructionDE": "Früher war es anders. Beginne mit „Früher“, ohne „nicht“. Schreib den ganzen Satz.",
+    "instructionFA": "قبلاً برعکس بود. با Früher شروع کن، بدون nicht. کل جمله را بنویس.",
+    "instructionEN": "It used to be different. Start with \"Früher\", without \"nicht\". Write the whole sentence.",
+    "correctAnswer": "Früher musste ich früh aufstehen."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Früher musste ich früh aufstehen.",
+     "fa": "قبلاً باید زود بیدار می‌شدم.",
+     "en": "I used to have to get up early."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k22",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute darf Jan Auto fahren.",
+    "instructionDE": "Beginne mit „Letztes Jahr“ und sag: noch nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Letztes Jahr شروع کن و بگو noch nicht. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Letztes Jahr\" and say: noch nicht. Write the whole sentence.",
+    "correctAnswer": "Letztes Jahr durfte Jan noch nicht Auto fahren."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Letztes Jahr durfte Jan noch nicht Auto fahren.",
+     "fa": "پارسال یان هنوز اجازه‌ی رانندگی نداشت.",
+     "en": "Last year Jan wasn't allowed to drive yet."
+    }
+   ],
+   "symbole": [
+    "durfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k23",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute möchte ich Tee.",
+    "instructionDE": "Beginne mit „Gestern“ und sag: Kaffee. Schreib den ganzen Satz.",
+    "instructionFA": "با Gestern شروع کن و بگو Kaffee. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Gestern\" and say: Kaffee. Write the whole sentence.",
+    "correctAnswer": "Gestern wollte ich Kaffee."
+   },
+   "explanationAfterAnswerDE": "Vergangenheit von möchten: wollte",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی möchten گذشته ندارد و به‌جایش wollte می‌آید.",
+     "en": "möchten has no past form; use wollte instead."
+    },
+    {
+     "de": "Gestern wollte ich Kaffee.",
+     "fa": "دیروز قهوه می‌خواستم.",
+     "en": "Yesterday I wanted coffee."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k24",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute darf man hier nicht parken.",
+    "instructionDE": "Früher war es anders. Beginne mit „Früher“, ohne „nicht“. Schreib den ganzen Satz.",
+    "instructionFA": "قبلاً برعکس بود. با Früher شروع کن، بدون nicht. کل جمله را بنویس.",
+    "instructionEN": "It used to be different. Start with \"Früher\", without \"nicht\". Write the whole sentence.",
+    "correctAnswer": "Früher durfte man hier parken."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Früher durfte man hier parken.",
+     "fa": "قبلاً می‌شد اینجا پارک کرد.",
+     "en": "You used to be allowed to park here."
+    }
+   ],
+   "symbole": [
+    "durfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k25",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute wollen wir Salat essen.",
+    "instructionDE": "Beginne mit „Früher“ und sag: nie. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو nie. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: nie. Write the whole sentence.",
+    "correctAnswer": "Früher wollten wir nie Salat essen."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Früher wollten wir nie Salat essen.",
+     "fa": "قبلاً هیچ‌وقت نمی‌خواستیم سالاد بخوریم.",
+     "en": "We never used to want to eat salad."
+    }
+   ],
+   "symbole": [
+    "wollten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k26",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Früher",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Früher",
+   "promptEN": "Put the words in order. Start with: Früher",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Früher",
+     "konnte",
+     "kochen",
+     "gut",
+     "ich",
+     "nicht"
+    ],
+    "correctSentence": "Früher konnte ich nicht gut kochen."
+   },
+   "explanationAfterAnswerDE": "Früher oder letztes Jahr: Präteritum auf Position 2, Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "با زمان گذشته، فعل وجهی به Präteritum می‌رود و جای دوم می‌ماند؛ مصدر آخر است.",
+     "en": "With a past time word the modal goes into the past and stays second; the infinitive comes last."
+    },
+    {
+     "de": "Früher konnte ich nicht gut kochen.",
+     "fa": "قبلاً آشپزی‌ام خوب نبود.",
+     "en": "I couldn't cook well in the past."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-praeteritum-k27",
+   "lessonSlug": "modalverben-praeteritum",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ihr solltet um acht zu Hause sein.",
+     "Ihr sollten um acht zu Hause sein.",
+     "Ihr solltest um acht zu Hause sein."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "-te, -test, -te, -ten, -tet, -ten",
+   "erklaerung": [
+    {
+     "fa": "پایان گذشته: ich و er بدون چیز اضافه، du با -st، ihr با -t، wir و sie با -n.",
+     "en": "Past endings: ich and er add nothing, du adds -st, ihr adds -t, wir and sie add -n."
+    },
+    {
+     "de": "Ihr solltet um acht zu Hause sein.",
+     "fa": "قرار بود ساعت هشت خانه باشید.",
+     "en": "You were supposed to be home at eight."
+    }
+   ],
+   "symbole": [
+    "solltet=v.wo"
    ]
   }
  ]

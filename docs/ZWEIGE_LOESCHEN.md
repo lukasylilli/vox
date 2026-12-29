@@ -173,3 +173,4 @@
 - `temp/stufe4-a17-a19` (2026-12-29 gemergt: Stufe 4, Kapitel A17–A19)
 - `temp/stufe4-a21-a24` (2026-12-29 gemergt: Stufe 4, Kapitel A21–A24)
 - `temp/deck-grammatik-zuordnung` (2026-12-29 gemergt: Lektionen in ihren Decks)
+- `temp/stufe4-a25-a28` (2026-12-29 gemergt: Stufe 4, Kapitel A25–A28)

@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۶ ✅ (2026-12-29):** فصل‌های A25 تا A28 کامل شد؛ دو درس تازه: `partizip-regelmaessig` (A26، چون فعل‌های باقاعده و -ieren درس نداشتند)، `perfekt-oder-praeteritum` (A28).
+
 **مرحله‌ی ۴، دور ۵ ✅ (2026-12-29):** فصل‌های A21 تا A24 کامل شد؛ دو درس تازه: `verb-und-ergaenzungen` (A21)، `praeteritum-sein-haben` (A23). هشت تمرین Perfekt از `regelmaessige-verben` با `key` به `perfekt` رفت؛ شش مثال Perfekt همان‌جا ماند، چون تمرین‌های خودکارشان (و پیشرفت لایتنر) به جایشان وصل است. فصل A2 جایشان ۸ تمرین تازه گرفت.
 
 **مرحله‌ی ۴، دور ۴ ✅ (2026-12-29):** فصل‌های A17 تا A19 کامل شد (Dativ، آرتیکل ملکی، welcher و dieser)؛ دو درس تازه برای A17: `dativ-artikel`، `dativ-ein-kein-mein`. حالا A1 تا A20 کامل است.
@@ -169,10 +171,10 @@
 |---|---|---|---|---|---|---|
 | A23 | Präteritum von sein und haben | A1 | 58 | ✅ | ✅ | ✅ |
 | A24 | Perfekt mit haben | A1 | 60 | ✅ | ✅ | ✅ |
-| A25 | Perfekt mit sein | A2 | 62 | ✅ | ✅ | [ ] |
-| A26 | Partizip II: Formen | A2 | 64 | ✅ | ✅ | [ ] |
-| A27 | Präteritum der Modalverben | A2 | 66 | ✅ | ✅ | [ ] |
-| A28 | Perfekt oder Präteritum: Gebrauch | A2 | 68 | ✅ | خالی | [ ] |
+| A25 | Perfekt mit sein | A2 | 62 | ✅ | ✅ | ✅ |
+| A26 | Partizip II: Formen | A2 | 64 | ✅ | ✅ | ✅ |
+| A27 | Präteritum der Modalverben | A2 | 66 | ✅ | ✅ | ✅ |
+| A28 | Perfekt oder Präteritum: Gebrauch | A2 | 68 | ✅ | ✅ | ✅ |
 | A29 | Reflexive und reziproke Verben | A2 | 70 | ✅ | ✅ | [ ] |
 
 #### A-5. Präpositionen 1
@@ -476,8 +478,9 @@
 | A23 Präteritum von sein und haben | A1 | 58، 59 | `praeteritum-sein-haben` (تازه، مرحله‌ی ۴) |
 | A24 Perfekt mit haben | A1 | 60، 61 | `perfekt` |
 | A25 Perfekt mit sein | A2 | 62، 63 | `perfekt-haben-oder-sein` |
-| A26 Partizip II: Formen | A2 | 64، 65 | `partizip-unregelmaessig` · `trennbar-perfekt` |
+| A26 Partizip II: Formen | A2 | 64، 65 | `partizip-regelmaessig` (تازه، مرحله‌ی ۴) · `partizip-unregelmaessig` · `trennbar-perfekt` |
 | A27 Präteritum der Modalverben | A2 | 66، 67 | `modalverben-praeteritum` |
+| A28 Perfekt oder Präteritum: Gebrauch | A2 | 68، 69 | `perfekt-oder-praeteritum` (تازه، مرحله‌ی ۴) |
 | A29 Reflexive und reziproke Verben | A2 | 70، 71 | `reflexive-verben` · `reflexiv-mit-ohne-sich` · `reflexiv-perfekt-modalverb` · `reziproke-verben` (B1 ⇐ حالا A2) |
 | A31 Präpositionen mit Dativ | A1 | 76، 77 | `praepositionen-dativ` |
 | A32 Präpositionen mit Akkusativ | A1 | 78، 79 | `praepositionen-akkusativ` · `bis-gegen-um` (A2 ⇐ حالا A1) |
@@ -775,3 +778,7 @@
 | **A22** (با صفحه‌ی دونفره) | 78 | 39 | 85 |
 | **A23** | 66 | 0 | 72 |
 | **A24** | 42 | 11 | 56 |
+| **A25** | 51 | 16 | 61 |
+| **A26** | 71 | 24 | 98 |
+| **A27** | 38 | 13 | 40 |
+| **A28** | 55 | 0 | 55 |
