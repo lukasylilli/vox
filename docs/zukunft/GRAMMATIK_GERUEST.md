@@ -94,6 +94,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱ ✅ (2026-12-29):** فصل‌های A1 تا A8 و A20 کامل شد (تیک `م۴` در بند ۹، عددها در بند ۱۱). درس تازه: `personalpronomen-akkusativ-dativ` (A20)، از `personalpronomen` جدا شد. ⏳ یک کار برای فصل A24: مثال و تمرین‌های Perfekt در `regelmaessige-verben` (A2) بعد از خواندن ص ۶۰ به درس Perfekt بروند (با `key`).
+
 **مرحله‌ی ۱ ✅ (2026-12-28):**
 - داده: `teile` (۲۷ بخش) و `kapitel` (۱۶۸ فصل، id = شماره‌ی جدول: `a08`، `b31`) در `assets/data/grammatik_katalog.json`، فارسی و انگلیسی. دو نام با شماره ادامه یافت تا دو پوشه یک نام نداشته باشند: Präpositionen 3 و Adjektive 3.
 - نمایش: Grammatik › فیلتر › «Niveau › Kapitel» (`GrammatikAnsicht.geruest`): `سطح › بخش › فصل`، فصل خالی «به‌زودی»؛ کنارش `Auswendiglernen › دک › سطح` با همه‌ی ۳۲۷ درس دک‌ها.
@@ -119,14 +121,14 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A1 | Personalpronomen im Nominativ | A1 | 8 | ✅ | ✅ | [ ] |
-| A2 | Präsens: Konjugation | A1 | 10 | ✅ | ✅ | [ ] |
-| A3 | sein, haben und besondere Verben | A1 | 12 | ✅ | ✅ | [ ] |
-| A4 | Verben mit Vokalwechsel | A1 | 14 | ✅ | ✅ | [ ] |
-| A5 | Modalverben: Formen und Satzstellung | A1 | 16 | ✅ | ✅ | [ ] |
-| A6 | Modalverben: Gebrauch | A1 | 18 | ✅ | ✅ | [ ] |
-| A7 | Trennbare Verben | A1 | 20 | ✅ | ✅ | [ ] |
-| A8 | Imperativ | A1 | 22 | ✅ | ✅ | [ ] |
+| A1 | Personalpronomen im Nominativ | A1 | 8 | ✅ | ✅ | ✅ |
+| A2 | Präsens: Konjugation | A1 | 10 | ✅ | ✅ | ✅ |
+| A3 | sein, haben und besondere Verben | A1 | 12 | ✅ | ✅ | ✅ |
+| A4 | Verben mit Vokalwechsel | A1 | 14 | ✅ | ✅ | ✅ |
+| A5 | Modalverben: Formen und Satzstellung | A1 | 16 | ✅ | ✅ | ✅ |
+| A6 | Modalverben: Gebrauch | A1 | 18 | ✅ | ✅ | ✅ |
+| A7 | Trennbare Verben | A1 | 20 | ✅ | ✅ | ✅ |
+| A8 | Imperativ | A1 | 22 | ✅ | ✅ | ✅ |
 
 #### A-2. Sätze und Fragen
 
@@ -148,7 +150,7 @@
 | A17 | Dativ | A1 | 44 | ✅ | خالی | [ ] |
 | A18 | Possessivartikel | A1 | 46 | ✅ | ✅ | [ ] |
 | A19 | Frage- und Demonstrativartikel | A1 | 48 | ✅ | ✅ | [ ] |
-| A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | ✅ | [ ] |
+| A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | ✅ | ✅ |
 | A21 | Verben mit Dativ und Akkusativ | A2 | 52 | ✅ | ✅ | [ ] |
 | A22 | Verben mit Dativ | A2 | 54 | ✅ | ✅ | [ ] |
 
@@ -731,3 +733,19 @@
 | **B86** | 4 | 33 | 0 | 0 |
 | **B87** | 6 | 20 | 0 | 0 |
 | **B88** | 5 | 17 | 0 | 0 |
+
+### کتاب A: شمارش از روی صفحه
+
+«سؤال کتاب» از روی خود صفحه شمرده شد، با جاهای خالی داخل متن. «سؤال اپ» تمرین‌های نوشته‌شده است؛ در تمرین وصل‌کردنی هر جفت یک سؤال است، مثل کتاب. تمرین‌های خودکار از مثال‌ها در این عدد نیست. شمارش: `python3 tool/grammatik_kapitel.py --zahl a01 a02`.
+
+| فصل | سؤال کتاب | سؤال اپ قبل | سؤال اپ حالا |
+|---|---|---|---|
+| **A1** | 46 | 15 | 49 |
+| **A2** | 76 | 22 | 81 |
+| **A3** | 73 | 36 | 75 |
+| **A4** | 64 | 15 | 68 |
+| **A5** | 52 | 23 | 58 |
+| **A6** | 70 | 49 | 77 |
+| **A7** | 52 | 13 | 54 |
+| **A8** | 56 | 22 | 58 |
+| **A20** | 53 | 0 | 56 |
