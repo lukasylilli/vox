@@ -52,12 +52,76 @@
 
 بازی‌های تاس، بینگو و خانه‌ها به گفت‌وگو تبدیل شدند، چون فعلاً «فقط متن و ترجمه» خواسته شده. خود بازی‌ها می‌توانند بعداً تمرین شوند.
 
+## ۳ب. Sprechtraining
+
+یک نفر جمله می‌گوید، تو فوراً جواب می‌دهی (نقش‌ها: Trainerin و Du). برای هر فصل کتاب یک متن، هر Übung یک بخش. متن‌ها تازه‌اند، گرامر و تعداد مثل کتاب. فعلاً بدون تمرین. در پوشه‌ها بعد از گفت‌وگوهای همان بخش می‌آیند؛ هشتگ مشترک: `#Sprechtraining`.
+
+**کتاب A ✅ (2026-12-29): ص ۱۹۰ تا ۲۱۱، ۵۴ فصل، در کتاب ۷۱۷ جفت جمله، در اپ ۷۲۱ جفت.** از جمله ۶۸ فعل بی‌قاعده با ریتم (`training-praeteritum`).
+**کتاب B ⏳:** ص ۲۳۲ تا ۲۴۴.
+
+| فصل | متن | سطح | جمله |
+|---|---|---|---|
+| A02 | `training-verben-im-praesens` | A1 | 32 |
+| A03 | `training-sein-und-haben` | A1 | 16 |
+| A04 | `training-verben-mit-neuem-vokal` | A1 | 18 |
+| A05 | `training-modalverben` | A1 | 16 |
+| A07 | `training-trennbare-verben` | A1 | 36 |
+| A09 | `training-w-fragen` | A1 | 20 |
+| A10 | `training-ja-nein-fragen` | A1 | 16 |
+| A11 | `training-zeit-am-anfang` | A1 | 16 |
+| A14 | `training-ein-und-der` | A1 | 18 |
+| A15 | `training-nicht-oder-kein` | A1 | 18 |
+| A16 | `training-akkusativ` | A1 | 62 |
+| A17 | `training-mit-dativ` | A1 | 16 |
+| A18 | `training-mein-dein-sein-ihr` | A1 | 36 |
+| A19 | `training-welcher` | A1 | 18 |
+| A20 | `training-ihn-sie-es-ihm-ihr` | A1 | 40 |
+| A22 | `training-gefallen` | A2 | 16 |
+| A23 | `training-frueher-war-ich` | A1 | 16 |
+| A24 | `training-perfekt-mit-haben` | A1 | 54 |
+| A25 | `training-perfekt-mit-sein` | A2 | 36 |
+| A26 | `training-partizip-schnell` | A2 | 46 |
+| A27 | `training-modalverben-gestern` | A2 | 18 |
+| A29 | `training-reflexive-verben` | A2 | 20 |
+| A31 | `training-bei-zu-von` | A1 | 36 |
+| A34 | `training-ins-kino-im-kino` | A2 | 40 |
+| A35 | `training-wo-wohin-woher` | A2 | 18 |
+| A36 | `training-der-nette-ein-netter` | A2 | 36 |
+| A37 | `training-mit-einem-netten` | A2 | 18 |
+| A38 | `training-komparativ` | A2 | 20 |
+| A39 | `training-superlativ` | B1 | 16 |
+| A42 | `training-dass-weil-wenn` | A2 | 68 |
+| A43 | `training-oben-nach-unten` | A2 | 20 |
+| A47 | `training-an-aus-auf-zu` | A1 | 16 |
+| A49 | `training-praeteritum` | B1 | 152 |
+| A51 | `training-reflexiv-dativ` | B1 | 16 |
+| A52 | `training-trennbar-oder-nicht` | B1 | 16 |
+| A53 | `training-worauf-auf-wen` | B1 | 16 |
+| A54 | `training-darauf-auf-ihn` | B1 | 16 |
+| A55 | `training-ich-haette-gern` | B1 | 32 |
+| A57 | `training-passiv-praesens` | B1 | 30 |
+| A58 | `training-passiv-vergangenheit` | B1 | 18 |
+| A59 | `training-futur-vermutung` | B1 | 16 |
+| A61 | `training-lassen` | B1 | 30 |
+| A62 | `training-gelegt-und-liegt` | B1 | 32 |
+| A63 | `training-genitiv` | B1 | 16 |
+| A66 | `training-etwas-schoenes` | B1 | 16 |
+| A67 | `training-indirekte-fragen` | B1 | 32 |
+| A68 | `training-infinitiv-mit-zu` | B1 | 16 |
+| A69 | `training-mit-oder-ohne-zu` | B1 | 16 |
+| A70 | `training-relativsatz-nominativ` | B1 | 16 |
+| A71 | `training-relativsatz-praeposition` | B1 | 16 |
+| A72 | `training-wenn-und-als` | B1 | 20 |
+| A74 | `training-um-zu` | B1 | 16 |
+| A79 | `training-adjektiv-ohne-artikel` | B1 | 16 |
+| A80 | `training-partizip-eins` | B1 | 16 |
+
 ## ۴. 🔔 صفحه‌های متفاوت دو کتاب که هنوز دستوری ندارند
 
 | کتاب، صفحه | چیست | وضعیت |
 |---|---|---|
 | A ص ۴ | سؤال‌های پرتکرار («چرا er schläft ولی ich schlafe؟») با شماره‌ی فصل | Lukas: بخش تازه در Grammatik (PLAN) |
-| A ص ۱۹۰ تا ۲۱۱ (۲۲ صفحه) | **Sprechtraining:** تمرین صوتی: یک جمله می‌شنوی، فوراً جواب می‌دهی | Lukas: در Sprechen (PLAN) |
+| A ص ۱۹۰ تا ۲۱۱ (۲۲ صفحه) | **Sprechtraining:** تمرین صوتی: یک جمله می‌شنوی، فوراً جواب می‌دهی | ✅ بند ۳ب |
 | B ص ۲۳۲ تا ۲۴۴ (۱۳ صفحه) | همان Sprechtraining برای B2–C1 | Lukas: در Sprechen (PLAN) |
 | A ص ۲۱۲ تا ۲۱۶ | جدول فعل با Dativ، با Akkusativ و Dativ، با حرف اضافه، فعل‌های بی‌قاعده | دک‌ها هستند؛ مقایسه نشده |
 | A ص ۲۱۷ | عددهای ترتیبی | مقایسه نشده |

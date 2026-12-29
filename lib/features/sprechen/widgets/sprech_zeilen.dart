@@ -50,7 +50,10 @@ class SprechTextZeile extends StatelessWidget {
         margin: const EdgeInsets.only(bottom: AppSizes.sm),
         child: ListTile(
           key: ValueKey('sprechtext_${text.slug}'),
-          leading: Icon(Icons.forum_rounded,
+          leading: Icon(
+              text.formen.contains('Sprechtraining')
+                  ? Icons.record_voice_over_rounded
+                  : Icons.forum_rounded,
               color: Theme.of(context).colorScheme.primary),
           title: Text(
             text.de,
