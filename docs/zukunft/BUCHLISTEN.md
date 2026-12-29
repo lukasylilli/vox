@@ -1,0 +1,66 @@
+# BUCHLISTEN — مقایسه‌ی فهرست‌های آخر دو کتاب با دک‌ها
+
+> **دستور Lukas (2026-12-29):** مقایسه‌ی دقیق (A ص ۲۱۲ تا ۲۱۷، B ص ۲۴۵ تا ۲۶۴)، **فقط گزارش**. هیچ کارتی ساخته نشد. ⛔ اضافه کردن فقط با تصمیم Lukas.
+> ⚠️ = این کلمه (فعل ساده) در Wortschatz هم هنوز کارت ندارد.
+
+## ۱. خلاصه
+
+| دک | فهرست کتاب | در کتاب | در دک | نیست |
+|---|---|---|---|---|
+| Dativ und Akkusativ Verben | A ص ۲۱۲، فعل با Akkusativ و Dativ | 26 | 20 | 6 |
+| Dativ und Akkusativ Verben | A ص ۲۱۲، فعل با Dativ | 15 | 13 | 2 |
+| Dativ und Akkusativ Verben | B ص ۲۵۵ و ۲۵۶، فعل با Dativ | 49 | 39 | 10 |
+| Dativ und Akkusativ Verben | B ص ۲۵۶، فعل با دو Akkusativ | 6 | 1 | 5 |
+| Unregelmäßige Verben | A ص ۲۱۴ تا ۲۱۶ | 129 | 94 | 35 |
+| Unregelmäßige Verben | B ص ۲۵۸ تا ۲۶۴ | 137 | 71 | 66 |
+| Verben mit Präpositionen و Nomen · Verb · Adjektiv + Präposition، با هم | Verben با حرف اضافه (A ص ۲۱۳، B ص ۲۴۷ تا ۲۵۴) | 228 | 138 | 90 |
+| Verben mit Präpositionen و Nomen · Verb · Adjektiv + Präposition، با هم | Adjektive با حرف اضافه (A ص ۲۱۳، B ص ۲۴۷ تا ۲۵۴) | 35 | 17 | 18 |
+| Verben mit Präpositionen و Nomen · Verb · Adjektiv + Präposition، با هم | Nomen با حرف اضافه (A ص ۲۱۳، B ص ۲۴۷ تا ۲۵۴) | 154 | 60 | 94 |
+| هیچ دکی ندارد | B ص ۲۵۶، صفت با Dativ | 22 | 0 | 22 |
+| هیچ دکی ندارد | B ص ۲۵۷، فعل با Genitiv | 22 | 0 | 22 |
+| Wortschatz | A ص ۲۱۷، عددهای ترتیبی | 24 نوع | 24 | 0 |
+
+فعل‌های بی‌قاعده‌ی دو کتاب با هم: 190، در دک نیست: 82. دک چیزهایی هم دارد که در کتاب نیست (دک ۱۷۰ فعل دارد).
+
+## ۲. چیزهایی که در دک نیست
+
+**Dativ und Akkusativ Verben، A ص ۲۱۲، فعل با Akkusativ و Dativ:** bezahlen, holen, renovieren, reparieren, sagen, schneiden
+
+**Dativ und Akkusativ Verben، A ص ۲۱۲، فعل با Dativ:** gehen, stehen
+
+**Dativ und Akkusativ Verben، B ص ۲۵۵ و ۲۵۶، فعل با Dativ:** abraten, absagen, hinterherlaufen, gehen, missfallen, nachlaufen, reichen, stehen, trauen, zuwenden
+
+**Dativ und Akkusativ Verben، B ص ۲۵۶، فعل با دو Akkusativ:** abfragen, kosten, lehren, schimpfen, taufen
+
+**Unregelmäßige Verben، A ص ۲۱۴ تا ۲۱۶:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, aussteigen ⚠️, biegen, braten, brechen, brennen ⚠️, einfallen, einziehen, fangen, geben, geschehen, klingen, laden, leihen, raten, rufen, schlagen, schneiden, singen, sinken, spazierengehen ⚠️, springen, stehlen, treiben, treten, übertragen, versprechen, wegwerfen ⚠️, zurechtkommen
+
+**Unregelmäßige Verben، B ص ۲۵۸ تا ۲۶۴:** bergen ⚠️, besinnen ⚠️, betrügen ⚠️, bewegen, beweisen, binden ⚠️, braten, brechen, brennen ⚠️, dringen ⚠️, erschrecken ⚠️, fangen, fliehen ⚠️, fließen ⚠️, fressen, frieren ⚠️, geben, gelten, geschehen, gleichen ⚠️, greifen ⚠️, heben ⚠️, klingen, kriechen ⚠️, laden, leihen, meiden ⚠️, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schleifen ⚠️, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwellen ⚠️, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, überwinden ⚠️, verderben ⚠️, verzeihen, weichen ⚠️, weisen ⚠️, wenden, werben, wiegen, zwingen
+
+از فعل‌های بی‌قاعده‌ی بالا این‌ها در دک Trennbare und untrennbare Verben هستند: abfliegen, abgeben, anbieten, anfangen, anziehen, einziehen
+
+**Verben با حرف اضافه، خود کلمه در دک نیست:** abbringen von, adressieren an, anregen zu, ansehen als, anrufen bei, auffordern zu, befördern zu, beglückwünschen zu, beschreiben als, bezeichnen als, bringen zu, debattieren mit/über, dienen als/zu, enden mit, entstehen aus, ernennen zu, erschrecken über/vor, erziehen zu, gehen um, fliehen vor, flüchten vor, fordern von, fußen auf, gliedern in, liegen an, rufen nach, schicken an, schreiben an, senden an, schießen auf, schmecken nach, auseinandersetzen mit, beziehen auf, einigen auf/mit, ekeln vor, richten nach/an, schützen vor, umstellen auf, unterscheiden in, versetzen in, verteidigen gegen, vertragen mit, verwandeln in, zusammensetzen aus, spielen mit/um, spotten über, staunen über, sterben an, stimmen für/gegen, stinken nach, übersetzen aus/in, verheimlichen vor, verlangen nach/von, verleiten zu, verstoßen gegen, wählen zu, weinen über, werben für, werden zu, wetten mit/um, wissen von/über, zielen auf, zögern mit
+
+**Verben، کلمه هست ولی این حرف اضافه نیست:** arbeiten als, bestehen in, diskutieren mit, erzählen über, handeln um/mit, kämpfen mit, reden mit, schimpfen auf, ängstigen um, beklagen bei, informieren bei, sorgen um, unterhalten mit, streiten mit, warten mit
+
+**Adjektive با حرف اضافه، خود کلمه در دک نیست:** befreundet mit, beliebt bei, bereit zu, entsetzt über, erkrankt an, fähig zu, fertig mit, glücklich über, immun gegen, müde von, neugierig auf, schuldig an, süchtig nach, verheiratet mit, verrückt nach
+
+**Adjektive، کلمه هست ولی این حرف اضافه نیست:** bekannt bei/als, wütend über
+
+**Nomen با حرف اضافه، خود کلمه در دک نیست:** Anregung zu, Anruf bei, Ansehen als, Aufforderung zu, Auseinandersetzung mit, Beförderung zu, Bereitschaft zu, Beschreibung als, Bezeichnung als, Bezug auf, Debatte mit/über, Demonstration für/gegen, Duft nach, Einigung auf/mit, Ekel vor, Entsetzen über, Entstehung aus, Erkrankung an, Ernennung zu, Erziehung zu, Fähigkeit zu, Flucht vor, Frage nach, Freundschaft mit, Geruch nach, Geschmack nach, Gespräch mit/über, Gestank nach, Gliederung in, Glück über, Glückwunsch zu, Gratulation zu, Immunität gegen, Irrtum in, Neugier auf, Ruf nach, Schuld an, Schutz vor, Sorge um/für, Spannung auf, Spiel mit/um, Spott über, Stimme für/gegen, Streit über/um/mit, Telefonat mit, Überredung zu, Übersetzung aus/in, Überzeugung von, Unterscheidung in, Verstoß gegen, Verteidigung gegen, Verwandlung in, Wahl zu, Werbung für, Wette mit/um, Wissen über/von, Wut auf/über, Zugehörigkeit zu, Zusammensetzung aus
+
+**Nomen، کلمه هست ولی این حرف اضافه نیست:** Angst um, Arbeit bei, Bemühen um, Beschwerde bei, Bewerbung bei, Diskussion mit, Eignung zu, Entscheidung gegen, Entschuldigung bei, Erwartung von, Freude auf, Kampf gegen/um/mit, Leiden an/unter, Rache für, Rede über, Täuschung in, Trauer über, Unterhaltung mit, Vertrauen auf
+
+**صفت با Dativ (بدون دک):** ähnlich, bekannt, bewusst, böse, dankbar, fremd, gefährlich, klar, lästig, möglich, neu, nützlich, peinlich, schlecht, schuldig, sympathisch, treu, überlegen, unterlegen ⚠️, verbunden, wichtig, willkommen
+
+**فعل با Genitiv (بدون دک):** annehmen, bedienen ⚠️, bedürfen ⚠️, bemächtigen, entbehren, enthalten, entledigen, erbarmen, erfreuen, erinnern, erwehren ⚠️, gedenken, rühmen, schämen, anklagen ⚠️, beschuldigen, bezichtigen, entbinden, entheben, überführen ⚠️, verdächtigen, berauben ⚠️
+
+**حرف اضافه‌هایی که در Wortschatz کارت ندارند (B ص ۲۴۶):** ab, entsprechend, gegenüber, zuliebe, beiderseits, diesseits, vonseiten, zeit, zugunsten, zuungunsten, lang, zwischen
+
+**فعل‌های این فهرست‌ها که هیچ کارتی در اپ ندارند (30):** bergen, besinnen, betrügen, binden, brennen, dringen, erschrecken, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, schleifen, schwellen, überwinden, verderben, weichen, weisen, aussteigen, spazierengehen, wegwerfen, bedienen, bedürfen, erwehren, anklagen, überführen, berauben
+
+## ۳. نکته‌ها
+
+- جدول جای کلمه در جمله (B ص ۲۴۵) ⇒ `TABELLEN_MINDMAPS.md`.
+- `sitzen` و `stehen` در کتاب A با hat/ist آمده؛ در اپ فقط hat (Hochdeutsch، REGELN ۵.۸).
+- در کتاب A `sich bewerben um` و `sich gewöhnen an` زیر Dativ آمده؛ درست Akkusativ است و دک همین را دارد.
+- روش: فهرست‌های کتاب با `assets/data/*_data.json` و کارت‌های دک در `assets/buecher/buecher.json` مقایسه شد، نه با حدس.

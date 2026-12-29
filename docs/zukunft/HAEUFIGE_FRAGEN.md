@@ -10,7 +10,7 @@
 - سؤال تازه = یک خط در `fragen`. سطحش باید سطح یکی از فصل‌هایش باشد. جمله‌ها از کتاب نیست.
 - کد: `KatalogFrage`، `fragenIn` (`grammatik_ordner.dart`)، `grammatik_frage_screen.dart`، `katalog_frage_tile.dart`. نگهبان: `test/grammatik_fragen_test.dart`.
 
-## ۲. نام‌های دیگر ✅ (۷۲ نام)
+## ۲. نام‌های دیگر ✅ (۷۸ نام)
 
 - **داده:** فهرست `begriffe` در همان کاتالوگ: نام + فصل‌ها (مثلاً Imperfekt ⇒ فصل‌های Präteritum). هیچ جا نشان داده نمی‌شود؛ جست‌وجوی Grammatik و جست‌وجوی سراسری با آن درس‌ها را پیدا می‌کنند.
 - درس تازه در یک فصل خودکار با نام‌های همان فصل پیدا می‌شود.

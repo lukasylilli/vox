@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۹ ✅ (2026-12-29):** فصل‌های A36 تا A39 (صفت‌ها) کامل شد؛ درس تازه `adjektivendungen-dativ` (A37، چون صفت در Dativ درس نداشت). صفحه‌ی دونفره‌ی ۹۶ در Sprechen است.
+
 **مرحله‌ی ۴، دور ۷ ✅ (2026-12-29):** فصل‌های A29 تا A32 و صفحه‌ی دونفره‌ی Perfekt کامل شد؛ درس تازه لازم نبود.
 
 **مرحله‌ی ۴، دور ۸ ✅ (2026-12-29):** فصل‌های A33 تا A35 کامل شد؛ درس تازه `wo-mit-dativ` (A33 قبلاً خالی بود). فایل ۱ کتاب A تمام شد.
@@ -196,10 +198,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A36 | Adjektivendungen: Nominativ und Akkusativ | A2 | 88 | ✅ | ✅ | [ ] |
-| A37 | Adjektivendungen: mit Dativ | A2 | 90 | ✅ | ✅ | [ ] |
-| A38 | Komparativ und Vergleich | A2 | 92 | ✅ | ✅ | [ ] |
-| A39 | Superlativ | B1 | 94 | ✅ | ✅ | [ ] |
+| A36 | Adjektivendungen: Nominativ und Akkusativ | A2 | 88 | ✅ | ✅ | ✅ |
+| A37 | Adjektivendungen: mit Dativ | A2 | 90 | ✅ | ✅ | ✅ |
+| A38 | Komparativ und Vergleich | A2 | 92 | ✅ | ✅ | ✅ |
+| A39 | Superlativ | B1 | 94 | ✅ | ✅ | ✅ |
 
 #### A-7. Sätze und Satzverbindungen 1
 
@@ -492,7 +494,7 @@
 | A34 Wechselpräpositionen mit Dativ und Akkusativ | A2 | 82، 83 | `wechselpraepositionen` |
 | A35 Lokale Präpositionen | A2 | 84، 85 | `aus-von-nach-zu` |
 | A36 Adjektivendungen: Nominativ und Akkusativ | A2 | 88، 89 | `adjektivendungen-anfang` |
-| A37 Adjektivendungen: mit Dativ | A2 | 90، 91 | `ordnungszahlen-datum` |
+| A37 Adjektivendungen: mit Dativ | A2 | 90، 91 | `ordnungszahlen-datum` · `adjektivendungen-dativ` (تازه، دور ۹) |
 | A38 Komparativ und Vergleich | A2 | 92، 93 | `komparativ-superlativ` |
 | A40 Hauptsätze verbinden: Position 0 | A2 | 98، 99 | `und-oder-aber-denn` (A1 ⇐ حالا A2) · `konjunktionen` |
 | A41 Hauptsätze verbinden: Position 1 | A2 | 100، 101 | `deshalb-trotzdem-dann` |
@@ -795,4 +797,8 @@
 | **A33** | 51 | 0 | 56 |
 | **A34** | 58 | 15 | 79 |
 | **A35** | 98 | 22 | 126 |
+| **A36** | 71 | 11 | 76 |
+| **A37** | 70 | 12 | 81 |
+| **A38** | 50 | 12 | 62 |
+| **A39** | 67 | 12 | 77 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |
