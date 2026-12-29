@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۷ ✅ (2026-12-29):** فصل‌های A29 تا A32 و صفحه‌ی دونفره‌ی Perfekt کامل شد؛ درس تازه لازم نبود.
+
 **مرحله‌ی ۴، دور ۶ ✅ (2026-12-29):** فصل‌های A25 تا A28 کامل شد؛ دو درس تازه: `partizip-regelmaessig` (A26، چون فعل‌های باقاعده و -ieren درس نداشتند)، `perfekt-oder-praeteritum` (A28).
 
 **مرحله‌ی ۴، دور ۵ ✅ (2026-12-29):** فصل‌های A21 تا A24 کامل شد؛ دو درس تازه: `verb-und-ergaenzungen` (A21)، `praeteritum-sein-haben` (A23). هشت تمرین Perfekt از `regelmaessige-verben` با `key` به `perfekt` رفت؛ شش مثال Perfekt همان‌جا ماند، چون تمرین‌های خودکارشان (و پیشرفت لایتنر) به جایشان وصل است. فصل A2 جایشان ۸ تمرین تازه گرفت.
@@ -175,15 +177,15 @@
 | A26 | Partizip II: Formen | A2 | 64 | ✅ | ✅ | ✅ |
 | A27 | Präteritum der Modalverben | A2 | 66 | ✅ | ✅ | ✅ |
 | A28 | Perfekt oder Präteritum: Gebrauch | A2 | 68 | ✅ | ✅ | ✅ |
-| A29 | Reflexive und reziproke Verben | A2 | 70 | ✅ | ✅ | [ ] |
+| A29 | Reflexive und reziproke Verben | A2 | 70 | ✅ | ✅ | ✅ |
 
 #### A-5. Präpositionen 1
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A30 | Temporale Präpositionen | A1 | 74 | ✅ | ✅ | [ ] |
-| A31 | Präpositionen mit Dativ | A1 | 76 | ✅ | ✅ | [ ] |
-| A32 | Präpositionen mit Akkusativ | A1 | 78 | ✅ | ✅ | [ ] |
+| A30 | Temporale Präpositionen | A1 | 74 | ✅ | ✅ | ✅ |
+| A31 | Präpositionen mit Dativ | A1 | 76 | ✅ | ✅ | ✅ |
+| A32 | Präpositionen mit Akkusativ | A1 | 78 | ✅ | ✅ | ✅ |
 | A33 | Wechselpräpositionen mit Dativ (wo?) | A1 | 80 | ✅ | خالی | [ ] |
 | A34 | Wechselpräpositionen mit Dativ und Akkusativ | A2 | 82 | ✅ | ✅ | [ ] |
 | A35 | Lokale Präpositionen | A2 | 84 | ✅ | ✅ | [ ] |
@@ -778,7 +780,12 @@
 | **A22** (با صفحه‌ی دونفره) | 78 | 39 | 85 |
 | **A23** | 66 | 0 | 72 |
 | **A24** | 42 | 11 | 56 |
-| **A25** | 51 | 16 | 61 |
+| **A25** | 51 | 16 | 101 |
 | **A26** | 71 | 24 | 98 |
 | **A27** | 38 | 13 | 40 |
 | **A28** | 55 | 0 | 55 |
+| **صفحه‌ی دونفره ۴** (Perfekt، ص ۷۲ و ۷۳) | 62 | — | در A25 و A26: کتاب ۱۸۴، اپ ۱۹۹ |
+| **A29** | 48 | 47 | 88 |
+| **A30** | 63 | 13 | 63 |
+| **A31** | 42 | 10 | 45 |
+| **A32** | 34 | 20 | 43 |

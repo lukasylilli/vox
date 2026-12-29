@@ -1083,6 +1083,75 @@
        "richtig": true
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Diese Verben hörst du jeden Tag",
+     "headingFA": "این‌ها را هر روز می‌شنوی",
+     "headingEN": "You hear these every day",
+     "bodyDE": "Rund um den Körper: sich waschen, sich duschen, sich rasieren, sich schminken, sich anziehen, sich umziehen. Bei duschen kann sich auch fehlen. Im Kurs: sich vorstellen, sich anmelden.",
+     "teile": [
+      {
+       "fa": "برای بدن و لباس:",
+       "en": "For body and clothes:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich rasieren",
+         "fa": "ریش زدن",
+         "en": "to shave"
+        },
+        {
+         "de": "sich schminken",
+         "fa": "آرایش کردن",
+         "en": "to put on make-up"
+        },
+        {
+         "de": "sich anziehen",
+         "fa": "لباس پوشیدن",
+         "en": "to get dressed"
+        },
+        {
+         "de": "sich umziehen",
+         "fa": "لباس عوض کردن",
+         "en": "to get changed"
+        }
+       ]
+      },
+      {
+       "fa": "در کلاس و اداره:",
+       "en": "In class and at the office:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich vorstellen",
+         "fa": "خود را معرفی کردن",
+         "en": "to introduce oneself"
+        },
+        {
+         "de": "sich anmelden",
+         "fa": "ثبت‌نام کردن",
+         "en": "to register"
+        }
+       ]
+      },
+      {
+       "fa": "فعل duschen هم با sich می‌آید و هم بدون آن:",
+       "en": "duschen works both with and without sich:"
+      },
+      {
+       "de": "Ich dusche **mich**.",
+       "fa": "دوش می‌گیرم.",
+       "en": "I'm having a shower."
+      },
+      {
+       "de": "Ich dusche.",
+       "fa": "دوش می‌گیرم.",
+       "en": "I'm having a shower."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1126,7 +1195,25 @@
      "meaningFA": "دانشجویان پشت میز می‌نشینند.",
      "meaningFAFluessig": "دانشجوها سر میز می‌نشینند.",
      "meaningEN": "The students sit down at the table."
+    },
+    {
+     "id": "ex-7",
+     "german": "Stellen Sie sich bitte kurz vor!",
+     "meaningFA": "لطفاً کوتاه خودتان را معرفی کنید!",
+     "meaningEN": "Please introduce yourself briefly!"
+    },
+    {
+     "id": "ex-8",
+     "german": "Meine Mutter schminkt sich nur am Wochenende.",
+     "meaningFA": "مادرم فقط آخر هفته آرایش می‌کند.",
+     "meaningEN": "My mother only wears make-up at weekends.",
+     "symbole": [
+      "Meine Mutter=fNun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1302,7 +1389,15 @@
     "ex-reflex-7",
     "ex-reflex-8",
     "ex-reflex-9",
-    "ex-reflex-10"
+    "ex-reflex-10",
+    "ex-reflexive-verben-k1",
+    "ex-reflexive-verben-k2",
+    "ex-reflexive-verben-k3",
+    "ex-reflexive-verben-k4",
+    "ex-reflexive-verben-k5",
+    "ex-reflexive-verben-k6",
+    "ex-reflexive-verben-k7",
+    "ex-reflexive-verben-k8"
    ]
   },
   {
@@ -3045,6 +3140,59 @@
        "en": "Learn a verb that always needs 'sich' together with it: not 'beeilen' but 'sich beeilen'. Dictionaries show it this way too."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Im Deutschen ohne sich",
+     "headingFA": "این‌ها sich ندارند",
+     "headingEN": "No sich in German",
+     "bodyDE": "heiraten, aufwachen, aufstehen und werden haben kein Reflexivpronomen: Sie heiraten im Mai. Aber: sich verlieben, sich kennenlernen, sich kümmern.",
+     "teile": [
+      {
+       "fa": "در موضوع عشق و خانواده حواست باشد؛ بعضی‌ها sich دارند و بعضی‌ها نه:",
+       "en": "Be careful with love and family; some verbs have sich and some do not:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich kennenlernen",
+         "fa": "با هم آشنا شدن",
+         "en": "to get to know each other"
+        },
+        {
+         "de": "sich verlieben",
+         "fa": "عاشق شدن",
+         "en": "to fall in love"
+        },
+        {
+         "de": "heiraten",
+         "fa": "ازدواج کردن، بدون sich",
+         "en": "to marry, no sich"
+        },
+        {
+         "de": "sich kümmern um",
+         "fa": "مراقب کسی بودن",
+         "en": "to look after"
+        }
+       ]
+      },
+      {
+       "de": "Sie haben **sich** im Urlaub kennengelernt.",
+       "fa": "در سفر با هم آشنا شدند.",
+       "en": "They met on holiday."
+      },
+      {
+       "de": "Im Mai heiraten sie.",
+       "fa": "در ماه مه ازدواج می‌کنند.",
+       "en": "They are getting married in May."
+      },
+      {
+       "de": "Im Mai heiraten sie sich.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
     }
    ],
    "examples": [
@@ -3097,7 +3245,29 @@
      "german": "Das Kind hat sich verändert.",
      "meaningFA": "بچه تغییر کرده است.",
      "meaningEN": "The child has changed."
+    },
+    {
+     "id": "ex-7",
+     "german": "Die Mutter wäscht das Kind, dann wäscht sie sich.",
+     "meaningFA": "مادر بچه را می‌شوید، بعد خودش را.",
+     "meaningEN": "The mother washes the child, then she washes herself.",
+     "symbole": [
+      "Die Mutter=fNan",
+      "das Kind=nAan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Meine Schwester hat letztes Jahr geheiratet.",
+     "meaningFA": "خواهرم پارسال ازدواج کرد.",
+     "meaningEN": "My sister got married last year.",
+     "symbole": [
+      "Meine Schwester=fNun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -3211,7 +3381,21 @@
     "ex-reflohne-5",
     "ex-reflohne-6",
     "ex-reflohne-7",
-    "ex-reflohne-8"
+    "ex-reflohne-8",
+    "ex-reflexiv-mit-ohne-sich-k1",
+    "ex-reflexiv-mit-ohne-sich-k2",
+    "ex-reflexiv-mit-ohne-sich-k3",
+    "ex-reflexiv-mit-ohne-sich-k4",
+    "ex-reflexiv-mit-ohne-sich-k5",
+    "ex-reflexiv-mit-ohne-sich-k6",
+    "ex-reflexiv-mit-ohne-sich-k7",
+    "ex-reflexiv-mit-ohne-sich-k8",
+    "ex-reflexiv-mit-ohne-sich-k9",
+    "ex-reflexiv-mit-ohne-sich-k10",
+    "ex-reflexiv-mit-ohne-sich-k11",
+    "ex-reflexiv-mit-ohne-sich-k12",
+    "ex-reflexiv-mit-ohne-sich-k13",
+    "ex-reflexiv-mit-ohne-sich-k14"
    ]
   },
   {
@@ -3683,6 +3867,29 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Im Nebensatz",
+     "headingFA": "در جمله‌ی فرعی",
+     "headingEN": "In a subordinate clause",
+     "bodyDE": "Im Nebensatz mit weil, dass oder wenn steht das Reflexivpronomen direkt nach dem Subjekt, das Verb ganz am Ende.",
+     "teile": [
+      {
+       "fa": "بعد از weil، dass و wenn ضمیر انعکاسی کنار فاعل می‌ماند و فعل به آخر می‌رود:",
+       "en": "After weil, dass and wenn the reflexive pronoun stays next to the subject and the verb goes to the end:"
+      },
+      {
+       "de": "Ich gehe früh, weil **ich mich** nicht gut **fühle**.",
+       "fa": "زود می‌روم، چون حالم خوب نیست.",
+       "en": "I'm leaving early because I don't feel well."
+      },
+      {
+       "de": "Er sagt, dass **er sich** sehr **gefreut hat**.",
+       "fa": "می‌گوید خیلی خوشحال شده.",
+       "en": "He says he was very pleased."
+      }
+     ]
     }
    ],
    "examples": [
@@ -3721,7 +3928,22 @@
      "german": "Hast du dich schon bedankt?",
      "meaningFA": "تشکر کرده‌ای؟",
      "meaningEN": "Have you already said thank you?"
+    },
+    {
+     "id": "ex-7",
+     "german": "Wir bleiben zu Hause, weil wir uns erkältet haben.",
+     "meaningFA": "خانه می‌مانیم، چون سرما خورده‌ایم.",
+     "meaningEN": "We're staying at home because we've caught a cold."
+    },
+    {
+     "id": "ex-8",
+     "german": "Schön, dass ihr euch so gut versteht!",
+     "meaningFA": "چه خوب که این‌قدر با هم کنار می‌آیید!",
+     "meaningEN": "How nice that you get on so well!"
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -3787,7 +4009,19 @@
     "ex-reflsatz-6",
     "ex-reflsatz-7",
     "ex-reflsatz-8",
-    "ex-reflsatz-9"
+    "ex-reflsatz-9",
+    "ex-reflexiv-perfekt-modalverb-k1",
+    "ex-reflexiv-perfekt-modalverb-k2",
+    "ex-reflexiv-perfekt-modalverb-k3",
+    "ex-reflexiv-perfekt-modalverb-k4",
+    "ex-reflexiv-perfekt-modalverb-k5",
+    "ex-reflexiv-perfekt-modalverb-k6",
+    "ex-reflexiv-perfekt-modalverb-k7",
+    "ex-reflexiv-perfekt-modalverb-k8",
+    "ex-reflexiv-perfekt-modalverb-k9",
+    "ex-reflexiv-perfekt-modalverb-k10",
+    "ex-reflexiv-perfekt-modalverb-k11",
+    "ex-reflexiv-perfekt-modalverb-k12"
    ]
   },
   {
@@ -9760,7 +9994,15 @@
     "ex-perfekt-haben-oder-sein-k34",
     "ex-perfekt-haben-oder-sein-k35",
     "ex-perfekt-haben-oder-sein-k36",
-    "ex-perfekt-haben-oder-sein-k37"
+    "ex-perfekt-haben-oder-sein-k37",
+    "ex-perfekt-haben-oder-sein-k38",
+    "ex-perfekt-haben-oder-sein-k39",
+    "ex-perfekt-haben-oder-sein-k40",
+    "ex-perfekt-haben-oder-sein-k41",
+    "ex-perfekt-haben-oder-sein-k42",
+    "ex-perfekt-haben-oder-sein-k43",
+    "ex-perfekt-haben-oder-sein-k44",
+    "ex-perfekt-haben-oder-sein-k45"
    ]
   },
   {
@@ -51472,6 +51714,1345 @@
    ],
    "symbole": [
     "solltet=v.wo"
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k38",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "holen",
+      "right": "hat geholt"
+     },
+     {
+      "left": "gehen",
+      "right": "ist gegangen"
+     },
+     {
+      "left": "treffen",
+      "right": "hat getroffen"
+     },
+     {
+      "left": "abfahren",
+      "right": "ist abgefahren"
+     },
+     {
+      "left": "wohnen",
+      "right": "hat gewohnt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k39",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "einsteigen",
+      "right": "ist eingestiegen"
+     },
+     {
+      "left": "öffnen",
+      "right": "hat geöffnet"
+     },
+     {
+      "left": "umziehen",
+      "right": "ist umgezogen"
+     },
+     {
+      "left": "duschen",
+      "right": "hat geduscht"
+     },
+     {
+      "left": "bestellen",
+      "right": "hat bestellt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k40",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "teilnehmen",
+      "right": "hat teilgenommen"
+     },
+     {
+      "left": "fernsehen",
+      "right": "hat ferngesehen"
+     },
+     {
+      "left": "helfen",
+      "right": "hat geholfen"
+     },
+     {
+      "left": "bleiben",
+      "right": "ist geblieben"
+     },
+     {
+      "left": "sprechen",
+      "right": "hat gesprochen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k41",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sterben",
+      "right": "ist gestorben"
+     },
+     {
+      "left": "frühstücken",
+      "right": "hat gefrühstückt"
+     },
+     {
+      "left": "beginnen",
+      "right": "hat begonnen"
+     },
+     {
+      "left": "einziehen",
+      "right": "ist eingezogen"
+     },
+     {
+      "left": "geben",
+      "right": "hat gegeben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k42",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sein",
+      "right": "ist gewesen"
+     },
+     {
+      "left": "haben",
+      "right": "hat gehabt"
+     },
+     {
+      "left": "werden",
+      "right": "ist geworden"
+     },
+     {
+      "left": "wissen",
+      "right": "hat gewusst"
+     },
+     {
+      "left": "denken",
+      "right": "hat gedacht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k43",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "besichtigen",
+      "right": "hat besichtigt"
+     },
+     {
+      "left": "wandern",
+      "right": "ist gewandert"
+     },
+     {
+      "left": "versuchen",
+      "right": "hat versucht"
+     },
+     {
+      "left": "ausmachen",
+      "right": "hat ausgemacht"
+     },
+     {
+      "left": "fallen",
+      "right": "ist gefallen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k44",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "einladen",
+      "right": "hat eingeladen"
+     },
+     {
+      "left": "ankommen",
+      "right": "ist angekommen"
+     },
+     {
+      "left": "verlieren",
+      "right": "hat verloren"
+     },
+     {
+      "left": "nehmen",
+      "right": "hat genommen"
+     },
+     {
+      "left": "laufen",
+      "right": "ist gelaufen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-perfekt-haben-oder-sein-k45",
+   "lessonSlug": "perfekt-haben-oder-sein",
+   "type": "matching",
+   "promptDE": "Wie heißt das Perfekt mit er? Verbinde.",
+   "promptFA": "شکل Perfekt با er کدام است؟ وصل کن.",
+   "promptEN": "What is the perfect form with er? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "anfangen",
+      "right": "hat angefangen"
+     },
+     {
+      "left": "schwimmen",
+      "right": "ist geschwommen"
+     },
+     {
+      "left": "gewinnen",
+      "right": "hat gewonnen"
+     },
+     {
+      "left": "aufstehen",
+      "right": "ist aufgestanden"
+     },
+     {
+      "left": "mitbringen",
+      "right": "hat mitgebracht"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst haben oder sein wählen, dann das Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "اول haben یا sein را انتخاب کن، بعد Partizip II را بساز.",
+     "en": "First choose haben or sein, then form the participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k1",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film beginnt um acht. Wo sehen wir ___ vorher?",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "sich",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich mich, du dich, wir uns, ihr euch",
+   "erklaerung": [
+    {
+     "fa": "ضمیر با فاعل جور می‌شود؛ در این شخص‌ها همان ضمیر Akkusativ است.",
+     "en": "The pronoun matches the subject; for these persons it is the same as the accusative pronoun."
+    },
+    {
+     "de": "Der Film beginnt um acht. Wo sehen wir uns vorher?",
+     "fa": "فیلم ساعت هشت شروع می‌شود. قبلش کجا همدیگر را ببینیم؟",
+     "en": "The film starts at eight. Where shall we meet before?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k2",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin gleich fertig, ich ziehe ___ nur schnell um.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "sich",
+     "dich"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich mich, du dich, wir uns, ihr euch",
+   "erklaerung": [
+    {
+     "fa": "ضمیر با فاعل جور می‌شود؛ در این شخص‌ها همان ضمیر Akkusativ است.",
+     "en": "The pronoun matches the subject; for these persons it is the same as the accusative pronoun."
+    },
+    {
+     "de": "Ich bin gleich fertig, ich ziehe mich nur schnell um.",
+     "fa": "الان آماده می‌شوم، فقط زود لباسم را عوض می‌کنم.",
+     "en": "I'm almost ready, I'm just getting changed."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k3",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Keine Sorge, du musst ___ nicht beeilen.",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "sich",
+     "mich"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich mich, du dich, wir uns, ihr euch",
+   "erklaerung": [
+    {
+     "fa": "ضمیر با فاعل جور می‌شود؛ در این شخص‌ها همان ضمیر Akkusativ است.",
+     "en": "The pronoun matches the subject; for these persons it is the same as the accusative pronoun."
+    },
+    {
+     "de": "Keine Sorge, du musst dich nicht beeilen.",
+     "fa": "نگران نباش، لازم نیست عجله کنی.",
+     "en": "Don't worry, you don't have to hurry."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k4",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Guten Abend, darf ich ___ vorstellen? Ich heiße Pavel.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "sich",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich mich, du dich, wir uns, ihr euch",
+   "erklaerung": [
+    {
+     "fa": "ضمیر با فاعل جور می‌شود؛ در این شخص‌ها همان ضمیر Akkusativ است.",
+     "en": "The pronoun matches the subject; for these persons it is the same as the accusative pronoun."
+    },
+    {
+     "de": "Guten Abend, darf ich mich vorstellen? Ich heiße Pavel.",
+     "fa": "شب بخیر، اجازه هست خودم را معرفی کنم؟ اسمم پاول است.",
+     "en": "Good evening, may I introduce myself? My name is Pavel."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k5",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie ___ schon für den Kurs angemeldet?",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "euch",
+     "Ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "er, sie, es, man, Sie: immer sich",
+   "erklaerung": [
+    {
+     "fa": "در سوم‌شخص و با Sie همیشه sich می‌آید.",
+     "en": "In the third person and with Sie it is always sich."
+    },
+    {
+     "de": "Haben Sie sich schon für den Kurs angemeldet?",
+     "fa": "برای دوره ثبت‌نام کرده‌اید؟",
+     "en": "Have you registered for the course yet?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k6",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Könnt ihr ___ an euren ersten Schultag erinnern?",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "sich",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich mich, du dich, wir uns, ihr euch",
+   "erklaerung": [
+    {
+     "fa": "ضمیر با فاعل جور می‌شود؛ در این شخص‌ها همان ضمیر Akkusativ است.",
+     "en": "The pronoun matches the subject; for these persons it is the same as the accusative pronoun."
+    },
+    {
+     "de": "Könnt ihr euch an euren ersten Schultag erinnern?",
+     "fa": "روز اول مدرسه‌تان یادتان هست؟",
+     "en": "Can you remember your first day at school?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k7",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Tina liest viel. Darum langweilt sie ___ nie.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "er, sie, es, man, Sie: immer sich",
+   "erklaerung": [
+    {
+     "fa": "در سوم‌شخص و با Sie همیشه sich می‌آید.",
+     "en": "In the third person and with Sie it is always sich."
+    },
+    {
+     "de": "Tina liest viel. Darum langweilt sie sich nie.",
+     "fa": "تینا زیاد کتاب می‌خواند، برای همین هیچ‌وقت حوصله‌اش سر نمی‌رود.",
+     "en": "Tina reads a lot, so she is never bored."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexive-verben-k8",
+   "lessonSlug": "reflexive-verben",
+   "type": "fillBlank",
+   "promptDE": "Kurze Gespräche: Ergänze das Reflexivpronomen.",
+   "promptFA": "گفت‌وگوهای کوتاه: ضمیر انعکاسی را کامل کن.",
+   "promptEN": "Short conversations: fill in the reflexive pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Opa rasiert ___ jeden Morgen.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "er, sie, es, man, Sie: immer sich",
+   "erklaerung": [
+    {
+     "fa": "در سوم‌شخص و با Sie همیشه sich می‌آید.",
+     "en": "In the third person and with Sie it is always sich."
+    },
+    {
+     "de": "Opa rasiert sich jeden Morgen.",
+     "fa": "پدربزرگ هر روز صبح ریشش را می‌زند.",
+     "en": "Grandpa shaves every morning."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k1",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kämme das Baby. Ich kämme ___.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "ihm",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Ich kämme das Baby. Ich kämme es.",
+     "fa": "موهای نوزاد را شانه می‌کنم. موهایش را شانه می‌کنم.",
+     "en": "I comb the baby's hair. I comb it."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k2",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach kämme ich ___ selbst.",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "sich",
+     "mir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach kämme ich mich selbst.",
+     "fa": "بعد موهای خودم را شانه می‌کنم.",
+     "en": "Then I comb my own hair."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k3",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ziehst deinen Sohn an. Du ziehst ___ an.",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Du ziehst deinen Sohn an. Du ziehst ihn an.",
+     "fa": "به پسرت لباس می‌پوشانی. به او لباس می‌پوشانی.",
+     "en": "You dress your son. You dress him."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k4",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach ziehst du ___ selbst an.",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "sich",
+     "dir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach ziehst du dich selbst an.",
+     "fa": "بعد خودت لباس می‌پوشی.",
+     "en": "Then you get dressed yourself."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k5",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie schminkt ihre Freundin. Sie schminkt ___.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Sie schminkt ihre Freundin. Sie schminkt sie.",
+     "fa": "دوستش را آرایش می‌کند. او را آرایش می‌کند.",
+     "en": "She does her friend's make-up. She does it for her."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k6",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach schminkt Eva ___ selbst.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach schminkt Eva sich selbst.",
+     "fa": "بعد اوا خودش را آرایش می‌کند.",
+     "en": "Then Eva does her own make-up."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k7",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er meldet seine Eltern an. Er meldet ___ an.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihnen",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Er meldet seine Eltern an. Er meldet sie an.",
+     "fa": "پدر و مادرش را ثبت‌نام می‌کند. آن‌ها را ثبت‌نام می‌کند.",
+     "en": "He registers his parents. He registers them."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k8",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach meldet er ___ selbst an.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihm",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach meldet er sich selbst an.",
+     "fa": "بعد خودش را ثبت‌نام می‌کند.",
+     "en": "Then he registers himself."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k9",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir setzen die Gäste ans Fenster. Wir setzen ___ ans Fenster.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihnen",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Wir setzen die Gäste ans Fenster. Wir setzen sie ans Fenster.",
+     "fa": "مهمان‌ها را کنار پنجره می‌نشانیم. آن‌ها را کنار پنجره می‌نشانیم.",
+     "en": "We seat the guests by the window. We seat them by the window."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k10",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach setzen wir ___ selbst.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "sich",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach setzen wir uns selbst.",
+     "fa": "بعد خودمان می‌نشینیم.",
+     "en": "Then we sit down ourselves."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k11",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind versteckt den Teddy. Es versteckt ___.",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person oder Sache: Pronomen im Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "کار روی کس یا چیز دیگری انجام می‌شود، پس ضمیر معمولی Akkusativ می‌آید.",
+     "en": "The action affects someone or something else, so use the normal accusative pronoun."
+    },
+    {
+     "de": "Das Kind versteckt den Teddy. Es versteckt ihn.",
+     "fa": "بچه خرس عروسکی را قایم می‌کند. آن را قایم می‌کند.",
+     "en": "The child hides the teddy. It hides it."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k12",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "fillBlank",
+   "promptDE": "Zuerst eine andere Person, dann man selbst: Ergänze das Pronomen.",
+   "promptFA": "اول کس دیگر، بعد خود آدم: ضمیر را کامل کن.",
+   "promptEN": "First someone else, then oneself: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach versteckt sich das Kind. Und ihr? Versteckt ihr ___ auch?",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "euer",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man selbst: Reflexivpronomen",
+   "erklaerung": [
+    {
+     "fa": "کار به خود فاعل برمی‌گردد، پس ضمیر انعکاسی می‌آید.",
+     "en": "The action goes back to the subject, so use the reflexive pronoun."
+    },
+    {
+     "de": "Danach versteckt sich das Kind. Und ihr? Versteckt ihr euch auch?",
+     "fa": "بعد خود بچه قایم می‌شود. شما چطور؟ شما هم قایم می‌شوید؟",
+     "en": "Then the child hides. And you? Are you hiding too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k13",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "matching",
+   "promptDE": "Mit sich oder ohne sich? Verbinde.",
+   "promptFA": "با sich یا بدون sich؟ وصل کن.",
+   "promptEN": "With sich or without? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er interessiert … für Kunst.",
+      "right": "mit sich"
+     },
+     {
+      "left": "Sie haben 2020 … geheiratet.",
+      "right": "ohne sich"
+     },
+     {
+      "left": "Sie haben … im Zug kennengelernt.",
+      "right": "mit sich"
+     },
+     {
+      "left": "Sie haben … sofort verliebt.",
+      "right": "mit sich"
+     },
+     {
+      "left": "Er betreut … zwei Kinder.",
+      "right": "ohne sich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sich interessieren, sich verlieben, sich kümmern, aber: heiraten, werden, betreuen",
+   "erklaerung": [
+    {
+     "fa": "این را با خود فعل حفظ کن؛ مثلاً heiraten و werden بدون sich هستند.",
+     "en": "Learn this with each verb; heiraten and werden, for example, have no sich."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-mit-ohne-sich-k14",
+   "lessonSlug": "reflexiv-mit-ohne-sich",
+   "type": "matching",
+   "promptDE": "Mit sich oder ohne sich? Verbinde.",
+   "promptFA": "با sich یا بدون sich؟ وصل کن.",
+   "promptEN": "With sich or without? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie kümmert … um ihren Opa.",
+      "right": "mit sich"
+     },
+     {
+      "left": "Er möchte … Koch werden.",
+      "right": "ohne sich"
+     },
+     {
+      "left": "Sie wollen … bald heiraten.",
+      "right": "ohne sich"
+     },
+     {
+      "left": "Er freut … über den Brief.",
+      "right": "mit sich"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sich interessieren, sich verlieben, sich kümmern, aber: heiraten, werden, betreuen",
+   "erklaerung": [
+    {
+     "fa": "این را با خود فعل حفظ کن؛ مثلاً heiraten و werden بدون sich هستند.",
+     "en": "Learn this with each verb; heiraten and werden, for example, have no sich."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k1",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Lena freut sich über den Anruf.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Lena hat sich über den Anruf gefreut."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Lena hat sich über den Anruf gefreut.",
+     "fa": "لنا از تماس خوشحال شد.",
+     "en": "Lena was pleased about the call."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k2",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir erinnern uns an die Reise.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben uns an die Reise erinnert."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Wir haben uns an die Reise erinnert.",
+     "fa": "سفر را به یاد آوردیم.",
+     "en": "We remembered the trip."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k3",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich ziehe mich warm an.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe mich warm angezogen."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Ich habe mich warm angezogen.",
+     "fa": "لباس گرم پوشیدم.",
+     "en": "I dressed warmly."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k4",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er beschwert sich beim Chef.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Er hat sich beim Chef beschwert."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Er hat sich beim Chef beschwert.",
+     "fa": "پیش رئیس شکایت کرد.",
+     "en": "He complained to the boss."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k5",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr ärgert euch über den Lärm.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ihr habt euch über den Lärm geärgert."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Ihr habt euch über den Lärm geärgert.",
+     "fa": "از سروصدا عصبانی شدید.",
+     "en": "You got annoyed about the noise."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k6",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Gäste entschuldigen sich.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Gäste haben sich entschuldigt."
+   },
+   "explanationAfterAnswerDE": "Perfekt immer mit haben, Pronomen nach haben",
+   "erklaerung": [
+    {
+     "fa": "فعل انعکاسی در Perfekt همیشه haben می‌گیرد و ضمیر بعد از haben می‌آید.",
+     "en": "Reflexive verbs always take haben in the perfect, and the pronoun follows haben."
+    },
+    {
+     "de": "Die Gäste haben sich entschuldigt.",
+     "fa": "مهمان‌ها عذرخواهی کردند.",
+     "en": "The guests apologised."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k7",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Eva",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Eva",
+   "promptEN": "Put the words in order. Start with: Eva",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "weil",
+     "sie",
+     "sich",
+     "schminkt",
+     "kommt",
+     "noch",
+     "Eva",
+     "später"
+    ],
+    "correctSentence": "Eva kommt später, weil sie sich noch schminkt."
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Eva kommt später, weil sie sich noch schminkt.",
+     "fa": "اوا دیرتر می‌آید، چون هنوز دارد آرایش می‌کند.",
+     "en": "Eva is coming later because she is still doing her make-up."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k8",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Papa",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Papa",
+   "promptEN": "Put the words in order. Start with: Papa",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Papa",
+     "Bad",
+     "im",
+     "ist",
+     "er",
+     "sich",
+     "will",
+     "rasieren",
+     "weil"
+    ],
+    "correctSentence": "Papa ist im Bad, weil er sich rasieren will."
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Papa ist im Bad, weil er sich rasieren will.",
+     "fa": "بابا در حمام است، چون می‌خواهد ریشش را بزند.",
+     "en": "Dad is in the bathroom because he wants to shave."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k9",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Heute",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Heute",
+   "promptEN": "Put the words in order. Start with: Heute",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Heute",
+     "mich",
+     "ich",
+     "ich",
+     "muss",
+     "weil",
+     "hier",
+     "bleibe",
+     "ausruhen"
+    ],
+    "correctSentence": "Heute bleibe ich hier, weil ich mich ausruhen muss."
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Heute bleibe ich hier, weil ich mich ausruhen muss.",
+     "fa": "امروز اینجا می‌مانم، چون باید استراحت کنم.",
+     "en": "I'm staying here today because I have to rest."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k10",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Was",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Was",
+   "promptEN": "Put the words in order. Start with: Was",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihr",
+     "ihr",
+     "euch",
+     "Was",
+     "wenn",
+     "macht",
+     "langweilt"
+    ],
+    "correctSentence": "Was macht ihr, wenn ihr euch langweilt?"
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Was macht ihr, wenn ihr euch langweilt?",
+     "fa": "وقتی حوصله‌تان سر می‌رود چه کار می‌کنید؟",
+     "en": "What do you do when you are bored?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k11",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen im Nebensatz.",
+   "promptFA": "ضمیر انعکاسی را در جمله‌ی فرعی کامل کن.",
+   "promptEN": "Fill in the reflexive pronoun in the subordinate clause.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind müde, weil wir ___ so beeilt haben.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "sich",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Wir sind müde, weil wir uns so beeilt haben.",
+     "fa": "خسته‌ایم، چون خیلی عجله کردیم.",
+     "en": "We are tired because we hurried so much."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-perfekt-modalverb-k12",
+   "lessonSlug": "reflexiv-perfekt-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Reflexivpronomen im Nebensatz.",
+   "promptFA": "ضمیر انعکاسی را در جمله‌ی فرعی کامل کن.",
+   "promptEN": "Fill in the reflexive pronoun in the subordinate clause.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich glaube, dass die Kinder ___ sehr gefreut haben.",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "ihnen",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nebensatz: Pronomen direkt nach dem Subjekt, Verb am Ende",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی ضمیر درست بعد از فاعل می‌آید و فعل آخر جمله است.",
+     "en": "In a subordinate clause the pronoun follows the subject and the verb comes last."
+    },
+    {
+     "de": "Ich glaube, dass die Kinder sich sehr gefreut haben.",
+     "fa": "فکر می‌کنم بچه‌ها خیلی خوشحال شدند.",
+     "en": "I think the children were very pleased."
+    }
    ]
   }
  ]

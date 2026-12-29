@@ -110,7 +110,7 @@ void main() {
       };
 
   group('Daten', () {
-    test('alle 4876 Übungen werden gelesen, keine fällt weg', () {
+    test('alle 5011 Übungen werden gelesen, keine fällt weg', () {
       // 336 (alte Quelle) + 6 (Buch-Lektion 1 → personalpronomen) + 3 (Buch-Lektion 2 → konjugation-praesens), L.6.
       // + 4 (adjektive-als-nomen, Vier Fälle Fall 4, 2026-11-15).
       // + 33 (modalverben, Übungen aus Lukas' PDF «Modalverben», 2026-12-15).
@@ -123,13 +123,13 @@ void main() {
       // + 159 (Deck Verben mit Präpositionen, 17 Lektionen, 2026-12-26).
       // + 122 (Deck Nomen · Verb · Adjektiv + Präposition, 12 neue Lektionen,
       //   2026-12-26).
-      expect(roh.length, 4876);
+      expect(roh.length, 5011);
       final fehlend = [
         for (var i = 0; i < roh.length; i++)
           if (uebungen[i] == null) roh[i]['id'],
       ];
       expect(fehlend, isEmpty, reason: 'nicht lesbar: $fehlend');
-      expect(gueltig.map((u) => u.schluessel).toSet().length, 4876,
+      expect(gueltig.map((u) => u.schluessel).toSet().length, 5011,
           reason: 'Lektion + id doppelt');
     });
 
@@ -158,11 +158,11 @@ void main() {
       // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10;
       // Reflexivverben 27 · 18 · 11 · 19 · 8.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 884);
-      expect(zahl(UebungsArt.fillBlank), 2068);
-      expect(zahl(UebungsArt.wordOrder), 675);
-      expect(zahl(UebungsArt.transform), 721);
-      expect(zahl(UebungsArt.matching), 528);
+      expect(zahl(UebungsArt.multipleChoice), 885);
+      expect(zahl(UebungsArt.fillBlank), 2176);
+      expect(zahl(UebungsArt.wordOrder), 680);
+      expect(zahl(UebungsArt.transform), 728);
+      expect(zahl(UebungsArt.matching), 542);
     });
 
     // Die Karte zeigt multipleChoice in der Reihenfolge der Quelle: steht die

@@ -192,6 +192,80 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Noch mehr Bedeutungen",
+     "headingFA": "چند معنی پرکاربرد دیگر",
+     "headingEN": "Some more useful meanings",
+     "bodyDE": "gegen: beim Sport (gegen Italien spielen) und bei Krankheiten (Tabletten gegen Fieber). um: eine Kette um den Hals. ohne steht meistens ohne Artikel: ohne Salz.",
+     "teile": [
+      {
+       "fa": "در ورزش و برای دارو gegen می‌آید:",
+       "en": "Use gegen in sport and for medicine:"
+      },
+      {
+       "de": "Wir spielen heute **gegen** die Nachbarschule.",
+       "fa": "امروز با مدرسه‌ی همسایه بازی داریم.",
+       "en": "We are playing against the neighbouring school today.",
+       "symbole": [
+        "die Nachbarschule=fAan"
+       ]
+      },
+      {
+       "de": "Diese Tabletten sind **gegen** Fieber.",
+       "fa": "این قرص‌ها برای تب است.",
+       "en": "These tablets are for fever.",
+       "symbole": [
+        "Diese Tabletten=pNqn"
+       ]
+      },
+      {
+       "fa": "بعد از ohne معمولاً آرتیکل نمی‌آید:",
+       "en": "ohne is usually followed by no article:"
+      },
+      {
+       "de": "Ich esse Pommes **ohne** Salz.",
+       "fa": "سیب‌زمینی سرخ‌کرده را بدون نمک می‌خورم.",
+       "en": "I eat chips without salt."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Dativ oder Akkusativ?",
+     "headingFA": "Dativ یا Akkusativ؟",
+     "headingEN": "Dative or accusative?",
+     "bodyDE": "Fünf Präpositionen mit Akkusativ: für, um, durch, ohne, gegen. Diese mit Dativ: aus, bei, mit, nach, seit, von, zu.",
+     "teile": [
+      {
+       "fa": "این دو گروه را جدا از هم حفظ کن:",
+       "en": "Learn these two groups separately:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "für, um, durch, ohne, gegen",
+         "fa": "همیشه Akkusativ",
+         "en": "always accusative"
+        },
+        {
+         "de": "aus, bei, mit, nach, seit, von, zu",
+         "fa": "همیشه Dativ",
+         "en": "always dative"
+        }
+       ]
+      },
+      {
+       "de": "Ich gehe **mit meinem** Bruder und **ohne meinen** Hund.",
+       "fa": "با برادرم و بدون سگم می‌روم.",
+       "en": "I'm going with my brother and without my dog.",
+       "symbole": [
+        "meinem Bruder=mDun",
+        "meinen Hund=mAun"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -252,7 +326,29 @@
       "Der Weg=mNan",
       "den Fluss entlang=mAan+praep_akkusativ"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Der Vogel ist gegen das Fenster geflogen.",
+     "meaningFA": "پرنده به پنجره خورد.",
+     "meaningEN": "The bird flew into the window.",
+     "symbole": [
+      "Der Vogel=mNan",
+      "gegen das Fenster=praep_akkusativ+nAan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Ohne meine Brille kann ich nicht lesen.",
+     "meaningFA": "بدون عینکم نمی‌توانم بخوانم.",
+     "meaningEN": "I can't read without my glasses.",
+     "symbole": [
+      "Ohne meine Brille=praep_akkusativ+fAun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -315,7 +411,30 @@
     "ex-akkpraep-5",
     "ex-akkpraep-6",
     "ex-akkpraep-7",
-    "ex-akkpraep-8"
+    "ex-akkpraep-8",
+    "ex-praepositionen-akkusativ-k1",
+    "ex-praepositionen-akkusativ-k2",
+    "ex-praepositionen-akkusativ-k3",
+    "ex-praepositionen-akkusativ-k4",
+    "ex-praepositionen-akkusativ-k5",
+    "ex-praepositionen-akkusativ-k6",
+    "ex-praepositionen-akkusativ-k7",
+    "ex-praepositionen-akkusativ-k8",
+    "ex-praepositionen-akkusativ-k9",
+    "ex-praepositionen-akkusativ-k10",
+    "ex-praepositionen-akkusativ-k11",
+    "ex-praepositionen-akkusativ-k12",
+    "ex-praepositionen-akkusativ-k13",
+    "ex-praepositionen-akkusativ-k14",
+    "ex-praepositionen-akkusativ-k15",
+    "ex-praepositionen-akkusativ-k16",
+    "ex-praepositionen-akkusativ-k17",
+    "ex-praepositionen-akkusativ-k18",
+    "ex-praepositionen-akkusativ-k19",
+    "ex-praepositionen-akkusativ-k20",
+    "ex-praepositionen-akkusativ-k21",
+    "ex-praepositionen-akkusativ-k22",
+    "ex-praepositionen-akkusativ-k23"
    ]
   },
   {
@@ -795,6 +914,165 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "aus, bei, mit: mehr als eine Bedeutung",
+     "headingFA": "هر کدام چند معنی دارد",
+     "headingEN": "More than one meaning each",
+     "bodyDE": "aus: aus dem Haus, aus Italien, aus Holz. bei: bei Oma, bei einer Firma, bei Köln (in der Nähe). mit: mit Freunden, mit dem Zug, mit dem Messer.",
+     "teile": [
+      {
+       "fa": "همین سه حرف اضافه را هر روز با معنی‌های مختلف می‌شنوی:",
+       "en": "You will hear these three every day with different meanings:"
+      },
+      {
+       "de": "Der Ring ist **aus** Gold.",
+       "fa": "انگشتر از طلاست.",
+       "en": "The ring is made of gold.",
+       "analyse": [
+        {
+         "de": "aus",
+         "fa": "جنس",
+         "en": "material"
+        }
+       ],
+       "symbole": [
+        "Der Ring=mNan"
+       ]
+      },
+      {
+       "de": "Er arbeitet **bei** einer Bank.",
+       "fa": "او در یک بانک کار می‌کند.",
+       "en": "He works at a bank.",
+       "analyse": [
+        {
+         "de": "bei",
+         "fa": "شرکت",
+         "en": "company"
+        }
+       ],
+       "symbole": [
+        "einer Bank=fDun"
+       ]
+      },
+      {
+       "de": "Das Dorf liegt **bei** Bremen.",
+       "fa": "روستا نزدیک برمن است.",
+       "en": "The village is near Bremen.",
+       "analyse": [
+        {
+         "de": "bei",
+         "fa": "نزدیک",
+         "en": "near"
+        }
+       ],
+       "symbole": [
+        "Das Dorf=nNan"
+       ]
+      },
+      {
+       "de": "Ich schreibe **mit** dem Kugelschreiber.",
+       "fa": "با خودکار می‌نویسم.",
+       "en": "I write with a ballpoint pen.",
+       "analyse": [
+        {
+         "de": "mit",
+         "fa": "ابزار",
+         "en": "tool"
+        }
+       ],
+       "symbole": [
+        "dem Kugelschreiber=mDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "zum, beim, vom: Wohin? Wo? Woher?",
+     "headingFA": "به کجا؟ کجا؟ از کجا؟",
+     "headingEN": "Where to? Where? Where from?",
+     "bodyDE": "Bei Personen und Terminen: Ich gehe zum Friseur. Ich bin beim Friseur. Ich komme vom Friseur. In Städte und Länder ohne Artikel fährt man nach.",
+     "teile": [
+      {
+       "fa": "برای آدم‌ها و قرارها این سه را با هم یاد بگیر:",
+       "en": "Learn these three together for people and appointments:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zum Friseur",
+         "fa": "به کجا؟",
+         "en": "where to?"
+        },
+        {
+         "de": "beim Friseur",
+         "fa": "کجا؟",
+         "en": "where?"
+        },
+        {
+         "de": "vom Friseur",
+         "fa": "از کجا؟",
+         "en": "where from?"
+        }
+       ]
+      },
+      {
+       "fa": "برای شهر و کشور بدون آرتیکل nach می‌آید:",
+       "en": "For towns and countries without an article use nach:"
+      },
+      {
+       "de": "Wir fahren **nach** Italien, **zu** meinem Onkel.",
+       "fa": "به ایتالیا می‌رویم، پیش دایی‌ام.",
+       "en": "We're going to Italy, to my uncle's.",
+       "symbole": [
+        "meinem Onkel=mDun"
+       ]
+      },
+      {
+       "de": "Wir fahren zu Italien.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "von: Wem gehört es? Und wo liegt es?",
+     "headingFA": "کاربردهای دیگر von",
+     "headingEN": "More uses of von",
+     "bodyDE": "von zeigt auch, zu wem etwas gehört: das Auto von meinem Bruder. Und es steht bei Himmelsrichtungen: nördlich von Wien. Bei Mahlzeiten sagt man zum: zum Frühstück.",
+     "teile": [
+      {
+       "fa": "با von صاحب چیزی یا جهت جغرافیایی را می‌گوییم:",
+       "en": "von names the owner or a compass direction:"
+      },
+      {
+       "de": "Das ist die Tochter **von** meinem Chef.",
+       "fa": "این دختر رئیسم است.",
+       "en": "This is my boss's daughter.",
+       "symbole": [
+        "die Tochter=fNan",
+        "meinem Chef=mDun"
+       ]
+      },
+      {
+       "de": "Graz liegt südlich **von** Wien.",
+       "fa": "گراتس در جنوب وین است.",
+       "en": "Graz is south of Vienna."
+      },
+      {
+       "fa": "و برای وعده‌ی غذا zum می‌آید:",
+       "en": "And for meals use zum:"
+      },
+      {
+       "de": "**Zum** Mittagessen gibt es Fisch.",
+       "fa": "برای ناهار ماهی داریم.",
+       "en": "There is fish for lunch."
+      }
+     ]
     }
    ],
    "examples": [
@@ -854,7 +1132,29 @@
       "Das Geschenk=nNan",
       "von meiner Schwester=praep_dativ+fDun"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Der Pullover ist aus Wolle.",
+     "meaningFA": "پلیور از پشم است.",
+     "meaningEN": "The jumper is made of wool.",
+     "symbole": [
+      "Der Pullover=mNan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wir kommen gerade vom Markt und gehen jetzt zur Oma.",
+     "meaningFA": "همین الان از بازار می‌آییم و پیش مادربزرگ می‌رویم.",
+     "meaningEN": "We're just coming from the market and are now going to Grandma's.",
+     "symbole": [
+      "vom Markt=praep_artikel_dativ:m+mDn",
+      "zur Oma=praep_artikel_dativ:f+fDn"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -917,7 +1217,42 @@
     "ex-datpraep-5",
     "ex-datpraep-6",
     "ex-datpraep-7",
-    "ex-datpraep-8"
+    "ex-datpraep-8",
+    "ex-praepositionen-dativ-k1",
+    "ex-praepositionen-dativ-k2",
+    "ex-praepositionen-dativ-k3",
+    "ex-praepositionen-dativ-k4",
+    "ex-praepositionen-dativ-k5",
+    "ex-praepositionen-dativ-k6",
+    "ex-praepositionen-dativ-k7",
+    "ex-praepositionen-dativ-k8",
+    "ex-praepositionen-dativ-k9",
+    "ex-praepositionen-dativ-k10",
+    "ex-praepositionen-dativ-k11",
+    "ex-praepositionen-dativ-k12",
+    "ex-praepositionen-dativ-k13",
+    "ex-praepositionen-dativ-k14",
+    "ex-praepositionen-dativ-k15",
+    "ex-praepositionen-dativ-k16",
+    "ex-praepositionen-dativ-k17",
+    "ex-praepositionen-dativ-k18",
+    "ex-praepositionen-dativ-k19",
+    "ex-praepositionen-dativ-k20",
+    "ex-praepositionen-dativ-k21",
+    "ex-praepositionen-dativ-k22",
+    "ex-praepositionen-dativ-k23",
+    "ex-praepositionen-dativ-k24",
+    "ex-praepositionen-dativ-k25",
+    "ex-praepositionen-dativ-k26",
+    "ex-praepositionen-dativ-k27",
+    "ex-praepositionen-dativ-k28",
+    "ex-praepositionen-dativ-k29",
+    "ex-praepositionen-dativ-k30",
+    "ex-praepositionen-dativ-k31",
+    "ex-praepositionen-dativ-k32",
+    "ex-praepositionen-dativ-k33",
+    "ex-praepositionen-dativ-k34",
+    "ex-praepositionen-dativ-k35"
    ]
   },
   {
@@ -2058,6 +2393,99 @@
        "en": "I am not here between two and four."
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "vom … bis zum: mit Datum",
+     "headingFA": "شروع و پایان با تاریخ",
+     "headingEN": "Start and end with dates",
+     "bodyDE": "Bei Tagen, Monaten und Uhrzeiten ohne Artikel: von … bis. Bei einem Datum braucht man den Artikel: vom … bis zum.",
+     "teile": [
+      {
+       "fa": "روز، ماه و ساعت بدون آرتیکل‌اند. ولی تاریخ آرتیکل می‌خواهد، پس حرف اضافه با آن یکی می‌شود:",
+       "en": "Days, months and times have no article. A date needs one, so the preposition merges with it:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "von Mai bis Juli",
+         "fa": "ماه، بدون آرتیکل",
+         "en": "months, no article"
+        },
+        {
+         "de": "von acht bis zehn Uhr",
+         "fa": "ساعت",
+         "en": "clock times"
+        },
+        {
+         "de": "vom 3. bis zum 9. Mai",
+         "fa": "تاریخ، با آرتیکل",
+         "en": "dates, with an article"
+        }
+       ]
+      },
+      {
+       "de": "Das Museum ist **vom** 1. **bis zum** 6. Januar geschlossen.",
+       "fa": "موزه از اول تا ششم ژانویه بسته است.",
+       "en": "The museum is closed from 1 to 6 January.",
+       "symbole": [
+        "Das Museum=nNan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Alles in einem Satz",
+     "headingFA": "همه با هم در یک جمله",
+     "headingEN": "All in one sentence",
+     "bodyDE": "Man geht oft vom Großen zum Kleinen: Jahr, Jahreszeit oder Monat, Tag, Uhrzeit. Jede Angabe behält ihre Präposition.",
+     "teile": [
+      {
+       "fa": "از بزرگ به کوچک برو؛ هر کدام حرف اضافه‌ی خودش را نگه می‌دارد:",
+       "en": "Go from big to small; each part keeps its own preposition:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "2027",
+         "fa": "سال، بدون حرف اضافه",
+         "en": "year, no preposition"
+        },
+        {
+         "de": "im Herbst",
+         "fa": "فصل",
+         "en": "season"
+        },
+        {
+         "de": "am 9. Oktober",
+         "fa": "تاریخ",
+         "en": "date"
+        },
+        {
+         "de": "um elf Uhr",
+         "fa": "ساعت",
+         "en": "time"
+        }
+       ]
+      },
+      {
+       "de": "Die Hochzeit ist **am** 9. Oktober **um** elf Uhr.",
+       "fa": "عروسی نهم اکتبر ساعت یازده است.",
+       "en": "The wedding is on 9 October at eleven.",
+       "symbole": [
+        "Die Hochzeit=fNan"
+       ]
+      },
+      {
+       "de": "**Um** Mitternacht ist das Fest zu Ende.",
+       "fa": "جشن نیمه‌شب تمام می‌شود.",
+       "en": "The party ends at midnight.",
+       "symbole": [
+        "das Fest=nNan"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2139,7 +2567,28 @@
       "Nach der Arbeit=praep_dativ+fDan",
       "im Café=praep_artikel_dativ:n+nDn"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Vom 10. bis zum 20. August ist die Praxis zu.",
+     "meaningFA": "مطب از دهم تا بیستم اوت بسته است.",
+     "meaningEN": "The practice is closed from 10 to 20 August.",
+     "symbole": [
+      "die Praxis=fNan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Am Vormittag habe ich zwischen neun und elf Uhr Zeit.",
+     "meaningFA": "پیش از ظهر بین نه و یازده وقت دارم.",
+     "meaningEN": "In the morning I'm free between nine and eleven.",
+     "symbole": [
+      "Am Vormittag=praep_artikel_dativ:m+mDn"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2207,7 +2656,42 @@
     "ex-loktemp-8",
     "ex-loktemp-9",
     "ex-loktemp-10",
-    "ex-loktemp-11"
+    "ex-loktemp-11",
+    "ex-lokale-temporale-praepositionen-k1",
+    "ex-lokale-temporale-praepositionen-k2",
+    "ex-lokale-temporale-praepositionen-k3",
+    "ex-lokale-temporale-praepositionen-k4",
+    "ex-lokale-temporale-praepositionen-k5",
+    "ex-lokale-temporale-praepositionen-k6",
+    "ex-lokale-temporale-praepositionen-k7",
+    "ex-lokale-temporale-praepositionen-k8",
+    "ex-lokale-temporale-praepositionen-k9",
+    "ex-lokale-temporale-praepositionen-k10",
+    "ex-lokale-temporale-praepositionen-k11",
+    "ex-lokale-temporale-praepositionen-k12",
+    "ex-lokale-temporale-praepositionen-k13",
+    "ex-lokale-temporale-praepositionen-k14",
+    "ex-lokale-temporale-praepositionen-k15",
+    "ex-lokale-temporale-praepositionen-k16",
+    "ex-lokale-temporale-praepositionen-k17",
+    "ex-lokale-temporale-praepositionen-k18",
+    "ex-lokale-temporale-praepositionen-k19",
+    "ex-lokale-temporale-praepositionen-k20",
+    "ex-lokale-temporale-praepositionen-k21",
+    "ex-lokale-temporale-praepositionen-k22",
+    "ex-lokale-temporale-praepositionen-k23",
+    "ex-lokale-temporale-praepositionen-k24",
+    "ex-lokale-temporale-praepositionen-k25",
+    "ex-lokale-temporale-praepositionen-k26",
+    "ex-lokale-temporale-praepositionen-k27",
+    "ex-lokale-temporale-praepositionen-k28",
+    "ex-lokale-temporale-praepositionen-k29",
+    "ex-lokale-temporale-praepositionen-k30",
+    "ex-lokale-temporale-praepositionen-k31",
+    "ex-lokale-temporale-praepositionen-k32",
+    "ex-lokale-temporale-praepositionen-k33",
+    "ex-lokale-temporale-praepositionen-k34",
+    "ex-lokale-temporale-praepositionen-k35"
    ]
   },
   {
@@ -16112,6 +16596,2868 @@
     "Am Sonntag=praep_artikel_dativ:m+mDn",
     "die Kinder=pNan",
     "auf den Spielplatz=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k1",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "matching",
+   "promptDE": "im, am, um oder nichts? Verbinde.",
+   "promptFA": "im، am، um یا هیچ‌کدام؟ وصل کن.",
+   "promptEN": "im, am, um or nothing? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Juni",
+      "right": "im"
+     },
+     {
+      "left": "Donnerstag",
+      "right": "am"
+     },
+     {
+      "left": "14 Uhr",
+      "right": "um"
+     },
+     {
+      "left": "Herbst",
+      "right": "im"
+     },
+     {
+      "left": "Vormittag",
+      "right": "am"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "im: Monat und Jahreszeit. am: Tag, Datum, Tageszeit. um: Uhrzeit.",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im، روز و تاریخ و بخش روز با am، ساعت با um.",
+     "en": "im for months and seasons, am for days, dates and parts of the day, um for clock times."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k2",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "matching",
+   "promptDE": "im, am, um oder nichts? Verbinde.",
+   "promptFA": "im، am، um یا هیچ‌کدام؟ وصل کن.",
+   "promptEN": "im, am, um or nothing? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mitternacht",
+      "right": "um"
+     },
+     {
+      "left": "Wochenende",
+      "right": "am"
+     },
+     {
+      "left": "3. Oktober",
+      "right": "am"
+     },
+     {
+      "left": "Februar",
+      "right": "im"
+     },
+     {
+      "left": "2015",
+      "right": "ohne Präposition"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "im: Monat und Jahreszeit. am: Tag, Datum, Tageszeit. um: Uhrzeit.",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im، روز و تاریخ و بخش روز با am، ساعت با um.",
+     "en": "im for months and seasons, am for days, dates and parts of the day, um for clock times."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k3",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "matching",
+   "promptDE": "im, am, um oder nichts? Verbinde.",
+   "promptFA": "im، am، um یا هیچ‌کدام؟ وصل کن.",
+   "promptEN": "im, am, um or nothing? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Frühling",
+      "right": "im"
+     },
+     {
+      "left": "Nacht",
+      "right": "in der"
+     },
+     {
+      "left": "Sonntag",
+      "right": "am"
+     },
+     {
+      "left": "halb neun",
+      "right": "um"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "im: Monat und Jahreszeit. am: Tag, Datum, Tageszeit. um: Uhrzeit.",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im، روز و تاریخ و بخش روز با am، ساعت با um.",
+     "en": "im for months and seasons, am for days, dates and parts of the day, um for clock times."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k4",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wann ist es heiß?",
+      "right": "Im Sommer."
+     },
+     {
+      "left": "Wann feiert man Silvester?",
+      "right": "Am 31. Dezember."
+     },
+     {
+      "left": "Wann schlafen die meisten Leute?",
+      "right": "In der Nacht."
+     },
+     {
+      "left": "Wann arbeiten viele nicht?",
+      "right": "Am Wochenende."
+     },
+     {
+      "left": "Bis wann ist der Laden offen?",
+      "right": "Bis 19 Uhr."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "im: Monat und Jahreszeit. am: Tag, Datum, Tageszeit. um: Uhrzeit.",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im، روز و تاریخ و بخش روز با am، ساعت با um.",
+     "en": "im for months and seasons, am for days, dates and parts of the day, um for clock times."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k5",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Leos Schule beginnt ___ acht Uhr.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "am",
+     "im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Uhrzeit und Mitternacht: um",
+   "erklaerung": [
+    {
+     "fa": "ساعت و نیمه‌شب با um می‌آیند.",
+     "en": "Clock times and midnight take um."
+    },
+    {
+     "de": "Leos Schule beginnt um acht Uhr.",
+     "fa": "مدرسه‌ی لئو ساعت هشت شروع می‌شود.",
+     "en": "Leo's school starts at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k6",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die große Pause ist ___ zehn Uhr bis halb elf.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "um",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "von … bis, mit Datum vom … bis zum",
+   "erklaerung": [
+    {
+     "fa": "شروع و پایان: von … bis، و با تاریخ vom … bis zum.",
+     "en": "Start and end: von … bis, and with dates vom … bis zum."
+    },
+    {
+     "de": "Die große Pause ist von zehn Uhr bis halb elf.",
+     "fa": "زنگ تفریح بزرگ از ساعت ده تا ده و نیم است.",
+     "en": "The long break is from ten until half past ten."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k7",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Mittwoch hat er Schwimmen.",
+    "correctAnswer": "Am",
+    "alternatives": [
+     "Im",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Am Mittwoch hat er Schwimmen.",
+     "fa": "چهارشنبه شنا دارد.",
+     "en": "On Wednesday he has swimming."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k8",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Nachmittag spielt er Fußball.",
+    "correctAnswer": "Am",
+    "alternatives": [
+     "Im",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Am Nachmittag spielt er Fußball.",
+     "fa": "بعدازظهر فوتبال بازی می‌کند.",
+     "en": "In the afternoon he plays football."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k9",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Training ist er immer sehr müde.",
+    "correctAnswer": "Nach",
+    "alternatives": [
+     "Ab",
+     "Zwischen"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher, nach = später, beide mit Dativ",
+   "erklaerung": [
+    {
+     "fa": "حرف vor یعنی قبل و nach یعنی بعد؛ هر دو با Dativ.",
+     "en": "vor means before, nach means after; both take the dative."
+    },
+    {
+     "de": "Nach dem Training ist er immer sehr müde.",
+     "fa": "بعد از تمرین همیشه خیلی خسته است.",
+     "en": "After training he is always very tired."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k10",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Wochenende besucht er seine Oma.",
+    "correctAnswer": "Am",
+    "alternatives": [
+     "Im",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Am Wochenende besucht er seine Oma.",
+     "fa": "آخر هفته به دیدن مادربزرگش می‌رود.",
+     "en": "At the weekend he visits his grandma."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k11",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Nacht schläft er tief.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "dem",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ausnahme: in der Nacht",
+   "erklaerung": [
+    {
+     "fa": "استثنا: برای شب می‌گوییم in der Nacht.",
+     "en": "Exception: in der Nacht."
+    },
+    {
+     "de": "In der Nacht schläft er tief.",
+     "fa": "شب عمیق می‌خوابد.",
+     "en": "At night he sleeps soundly."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k12",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Juli hat er Ferien.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Monat oder Jahreszeit: im",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im می‌آیند.",
+     "en": "Months and seasons take im."
+    },
+    {
+     "de": "Im Juli hat er Ferien.",
+     "fa": "در ژوئیه تعطیلات دارد.",
+     "en": "He has holidays in July."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k13",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Ferien dauern vom 5. Juli ___ 10. September.",
+    "correctAnswer": "bis zum",
+    "alternatives": [
+     "bis",
+     "bis im"
+    ]
+   },
+   "explanationAfterAnswerDE": "von … bis, mit Datum vom … bis zum",
+   "erklaerung": [
+    {
+     "fa": "شروع و پایان: von … bis، و با تاریخ vom … bis zum.",
+     "en": "Start and end: von … bis, and with dates vom … bis zum."
+    },
+    {
+     "de": "Die Ferien dauern vom 5. Juli bis zum 10. September.",
+     "fa": "تعطیلات از پنجم ژوئیه تا دهم سپتامبر است.",
+     "en": "The holidays last from 5 July until 10 September."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k14",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Winter fährt er gern Schlitten.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Monat oder Jahreszeit: im",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im می‌آیند.",
+     "en": "Months and seasons take im."
+    },
+    {
+     "de": "Im Winter fährt er gern Schlitten.",
+     "fa": "زمستان دوست دارد سورتمه‌سواری کند.",
+     "en": "He likes sledging in winter."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k15",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sein Geburtstag ist ___ 20. Mai.",
+    "correctAnswer": "am",
+    "alternatives": [
+     "im",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Sein Geburtstag ist am 20. Mai.",
+     "fa": "تولدش بیستم مه است.",
+     "en": "His birthday is on 20 May."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k16",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Leos Woche: Ergänze.",
+   "promptFA": "هفته‌ی لئو: کامل کن.",
+   "promptEN": "Leo's week: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An Silvester darf er ___ Mitternacht noch wach sein.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "am",
+     "im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Uhrzeit und Mitternacht: um",
+   "erklaerung": [
+    {
+     "fa": "ساعت و نیمه‌شب با um می‌آیند.",
+     "en": "Clock times and midnight take um."
+    },
+    {
+     "de": "An Silvester darf er um Mitternacht noch wach sein.",
+     "fa": "شب سال نو اجازه دارد نیمه‌شب هنوز بیدار باشد.",
+     "en": "On New Year's Eve he may still be up at midnight."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k17",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich arbeite ___ acht Jahren im Krankenhaus.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "vor",
+     "ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so. ab: beginnt jetzt oder später.",
+   "erklaerung": [
+    {
+     "fa": "حرف seit برای کاری است که از قبل شروع شده و ادامه دارد؛ ab برای شروع از الان یا بعد.",
+     "en": "seit is for something that began earlier and continues; ab is for a start now or later."
+    },
+    {
+     "de": "Ich arbeite seit acht Jahren im Krankenhaus.",
+     "fa": "هشت سال است در بیمارستان کار می‌کنم.",
+     "en": "I have been working at the hospital for eight years."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k18",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Frühdienst geht ___ sieben bis fünfzehn Uhr.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "um",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "von … bis, mit Datum vom … bis zum",
+   "erklaerung": [
+    {
+     "fa": "شروع و پایان: von … bis، و با تاریخ vom … bis zum.",
+     "en": "Start and end: von … bis, and with dates vom … bis zum."
+    },
+    {
+     "de": "Der Frühdienst geht von sieben bis fünfzehn Uhr.",
+     "fa": "شیفت صبح از هفت تا پانزده است.",
+     "en": "The early shift is from seven until three."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k19",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Dienst trinke ich schnell einen Kaffee, dann fange ich an.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Nach",
+     "Seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher, nach = später, beide mit Dativ",
+   "erklaerung": [
+    {
+     "fa": "حرف vor یعنی قبل و nach یعنی بعد؛ هر دو با Dativ.",
+     "en": "vor means before, nach means after; both take the dative."
+    },
+    {
+     "de": "Vor dem Dienst trinke ich schnell einen Kaffee, dann fange ich an.",
+     "fa": "قبل از شیفت زود یک قهوه می‌خورم، بعد شروع می‌کنم.",
+     "en": "Before my shift I have a quick coffee, then I start."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k20",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ neun und zehn Uhr kommt die Ärztin.",
+    "correctAnswer": "Zwischen",
+    "alternatives": [
+     "Von",
+     "Bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "zwischen: nach dem ersten und vor dem zweiten Zeitpunkt",
+   "erklaerung": [
+    {
+     "fa": "حرف zwischen یعنی بین دو زمان.",
+     "en": "zwischen means between two points in time."
+    },
+    {
+     "de": "Zwischen neun und zehn Uhr kommt die Ärztin.",
+     "fa": "بین ساعت نه و ده پزشک می‌آید.",
+     "en": "The doctor comes between nine and ten."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k21",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ zwölf Uhr gibt es Mittagessen.",
+    "correctAnswer": "Um",
+    "alternatives": [
+     "Am",
+     "Im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Uhrzeit und Mitternacht: um",
+   "erklaerung": [
+    {
+     "fa": "ساعت و نیمه‌شب با um می‌آیند.",
+     "en": "Clock times and midnight take um."
+    },
+    {
+     "de": "Um zwölf Uhr gibt es Mittagessen.",
+     "fa": "ساعت دوازده ناهار است.",
+     "en": "Lunch is at twelve."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k22",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Herbst haben wir viele Patienten.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Monat oder Jahreszeit: im",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im می‌آیند.",
+     "en": "Months and seasons take im."
+    },
+    {
+     "de": "Im Herbst haben wir viele Patienten.",
+     "fa": "پاییز بیمار زیاد داریم.",
+     "en": "In autumn we have a lot of patients."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k23",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ 24. Dezember muss ich dieses Jahr arbeiten.",
+    "correctAnswer": "Am",
+    "alternatives": [
+     "Im",
+     "Um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Am 24. Dezember muss ich dieses Jahr arbeiten.",
+     "fa": "امسال بیست و چهارم دسامبر باید کار کنم.",
+     "en": "This year I have to work on 24 December."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k24",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ nächster Woche habe ich endlich Urlaub.",
+    "correctAnswer": "Ab",
+    "alternatives": [
+     "Seit",
+     "Vor"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so. ab: beginnt jetzt oder später.",
+   "erklaerung": [
+    {
+     "fa": "حرف seit برای کاری است که از قبل شروع شده و ادامه دارد؛ ab برای شروع از الان یا بعد.",
+     "en": "seit is for something that began earlier and continues; ab is for a start now or later."
+    },
+    {
+     "de": "Ab nächster Woche habe ich endlich Urlaub.",
+     "fa": "از هفته‌ی بعد بالاخره مرخصی دارم.",
+     "en": "From next week I'm finally on holiday."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k25",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine Pflegerin erzählt: Welche Präposition passt?",
+   "promptFA": "یک پرستار تعریف می‌کند: کدام حرف اضافه می‌خورد؟",
+   "promptEN": "A nurse talks about her job: which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bleibe ___ Sonntag am Meer.",
+    "correctAnswer": "bis",
+    "alternatives": [
+     "zwischen",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "bis: das Ende",
+   "erklaerung": [
+    {
+     "fa": "حرف bis پایان را نشان می‌دهد.",
+     "en": "bis marks the end."
+    },
+    {
+     "de": "Ich bleibe bis Sonntag am Meer.",
+     "fa": "تا یکشنبه کنار دریا می‌مانم.",
+     "en": "I'm staying at the seaside until Sunday."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k26",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lieber Ben, ich wohne schon ___ drei Monaten in Zürich.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "vor",
+     "ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so. ab: beginnt jetzt oder später.",
+   "erklaerung": [
+    {
+     "fa": "حرف seit برای کاری است که از قبل شروع شده و ادامه دارد؛ ab برای شروع از الان یا بعد.",
+     "en": "seit is for something that began earlier and continues; ab is for a start now or later."
+    },
+    {
+     "de": "Lieber Ben, ich wohne schon seit drei Monaten in Zürich.",
+     "fa": "بن عزیز، سه ماه است در زوریخ زندگی می‌کنم.",
+     "en": "Dear Ben, I have been living in Zurich for three months."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k27",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ drei Monaten bin ich umgezogen.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Seit",
+     "Ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor + Zeit: ein Punkt in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "حرف vor با مدت زمان یعنی «… پیش».",
+     "en": "vor with a length of time means \"ago\"."
+    },
+    {
+     "de": "Vor drei Monaten bin ich umgezogen.",
+     "fa": "سه ماه پیش اسباب‌کشی کردم.",
+     "en": "I moved three months ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k28",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Umzug habe ich alles in Kisten gepackt.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Seit",
+     "Ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher, nach = später, beide mit Dativ",
+   "erklaerung": [
+    {
+     "fa": "حرف vor یعنی قبل و nach یعنی بعد؛ هر دو با Dativ.",
+     "en": "vor means before, nach means after; both take the dative."
+    },
+    {
+     "de": "Vor dem Umzug habe ich alles in Kisten gepackt.",
+     "fa": "قبل از اسباب‌کشی همه چیز را در کارتن گذاشتم.",
+     "en": "Before the move I packed everything into boxes."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k29",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Umzug habe ich alles wieder ausgepackt.",
+    "correctAnswer": "Nach",
+    "alternatives": [
+     "Vor",
+     "Bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher, nach = später, beide mit Dativ",
+   "erklaerung": [
+    {
+     "fa": "حرف vor یعنی قبل و nach یعنی بعد؛ هر دو با Dativ.",
+     "en": "vor means before, nach means after; both take the dative."
+    },
+    {
+     "de": "Nach dem Umzug habe ich alles wieder ausgepackt.",
+     "fa": "بعد از اسباب‌کشی همه را دوباره باز کردم.",
+     "en": "After the move I unpacked everything again."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k30",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Montag habe ich einen neuen Job, ich freue mich schon.",
+    "correctAnswer": "Ab",
+    "alternatives": [
+     "Seit",
+     "Vor"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so. ab: beginnt jetzt oder später.",
+   "erklaerung": [
+    {
+     "fa": "حرف seit برای کاری است که از قبل شروع شده و ادامه دارد؛ ab برای شروع از الان یا بعد.",
+     "en": "seit is for something that began earlier and continues; ab is for a start now or later."
+    },
+    {
+     "de": "Ab Montag habe ich einen neuen Job, ich freue mich schon.",
+     "fa": "از دوشنبه کار تازه دارم، از الان خوشحالم.",
+     "en": "From Monday I'll have a new job, I'm looking forward to it."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k31",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich arbeite dort jeden Tag von neun ___ siebzehn Uhr.",
+    "correctAnswer": "bis",
+    "alternatives": [
+     "ab",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "bis: das Ende",
+   "erklaerung": [
+    {
+     "fa": "حرف bis پایان را نشان می‌دهد.",
+     "en": "bis marks the end."
+    },
+    {
+     "de": "Ich arbeite dort jeden Tag von neun bis siebzehn Uhr.",
+     "fa": "آنجا هر روز از نه تا هفده کار می‌کنم.",
+     "en": "I work there every day from nine to five."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k32",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail nach dem Umzug: Ergänze.",
+   "promptFA": "ایمیلی بعد از اسباب‌کشی: کامل کن.",
+   "promptEN": "An e-mail after moving house: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Besuch mich doch! ___ Juni und September ist es hier am schönsten.",
+    "correctAnswer": "Zwischen",
+    "alternatives": [
+     "Seit",
+     "Ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "zwischen: nach dem ersten und vor dem zweiten Zeitpunkt",
+   "erklaerung": [
+    {
+     "fa": "حرف zwischen یعنی بین دو زمان.",
+     "en": "zwischen means between two points in time."
+    },
+    {
+     "de": "Besuch mich doch! Zwischen Juni und September ist es hier am schönsten.",
+     "fa": "به دیدنم بیا! بین ژوئن و سپتامبر اینجا از همیشه قشنگ‌تر است.",
+     "en": "Do visit me! It's at its most beautiful here between June and September."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k33",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe am August Urlaub.",
+     "Ich habe um August Urlaub.",
+     "Ich habe im August Urlaub."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Monat oder Jahreszeit: im",
+   "erklaerung": [
+    {
+     "fa": "ماه و فصل با im می‌آیند.",
+     "en": "Months and seasons take im."
+    },
+    {
+     "de": "Ich habe im August Urlaub.",
+     "fa": "در ماه اوت مرخصی دارم.",
+     "en": "I'm on holiday in August."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k34",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Am",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Am",
+   "promptEN": "Put the words in order. Start with: Am",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wochenende",
+     "bis",
+     "zehn",
+     "Am",
+     "Uhr",
+     "schlafen",
+     "wir"
+    ],
+    "correctSentence": "Am Wochenende schlafen wir bis zehn Uhr."
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Am Wochenende schlafen wir bis zehn Uhr.",
+     "fa": "آخر هفته تا ساعت ده می‌خوابیم.",
+     "en": "At the weekend we sleep until ten."
+    }
+   ]
+  },
+  {
+   "id": "ex-lokale-temporale-praepositionen-k35",
+   "lessonSlug": "lokale-temporale-praepositionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Kurs ist im Mai.",
+    "instructionDE": "Ersetze „Mai“ durch „Dienstag“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Mai بگو Dienstag. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Mai\" with \"Dienstag\". Write the whole sentence.",
+    "correctAnswer": "Der Kurs ist am Dienstag."
+   },
+   "explanationAfterAnswerDE": "Tag, Datum oder Tageszeit: am",
+   "erklaerung": [
+    {
+     "fa": "روز، تاریخ و بخش‌های روز با am می‌آیند.",
+     "en": "Days, dates and parts of the day take am."
+    },
+    {
+     "de": "Der Kurs ist am Dienstag.",
+     "fa": "کلاس سه‌شنبه است.",
+     "en": "The course is on Tuesday."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k1",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe um halb sieben ___ Haus.",
+    "correctAnswer": "aus dem",
+    "alternatives": [
+     "zu dem",
+     "aus der"
+    ]
+   },
+   "explanationAfterAnswerDE": "aus: von innen nach außen, Herkunft, Material",
+   "erklaerung": [
+    {
+     "fa": "حرف aus برای بیرون آمدن از جایی، اهل جایی بودن و جنس چیزهاست.",
+     "en": "aus is for coming out of a place, origin and material."
+    },
+    {
+     "de": "Ich gehe um halb sieben aus dem Haus.",
+     "fa": "ساعت شش و نیم از خانه بیرون می‌روم.",
+     "en": "I leave the house at half past six."
+    }
+   ],
+   "symbole": [
+    "dem Haus=nDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k2",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann laufe ich ___ Bushaltestelle.",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "zum",
+     "beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu: Weg zu einer Person oder zu einem Ziel, zum Essen",
+   "erklaerung": [
+    {
+     "fa": "حرف zu برای رفتن پیش کسی یا به مقصدی است، و برای وعده‌ی غذا.",
+     "en": "zu is for going to a person or a destination, and for meals."
+    },
+    {
+     "de": "Dann laufe ich zur Bushaltestelle.",
+     "fa": "بعد تا ایستگاه اتوبوس پیاده می‌روم.",
+     "en": "Then I walk to the bus stop."
+    }
+   ],
+   "symbole": [
+    "zur Bushaltestelle=praep_artikel_dativ:f+fDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k3",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich fahre zwanzig Minuten ___ Bus.",
+    "correctAnswer": "mit dem",
+    "alternatives": [
+     "mit der",
+     "bei dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit: zusammen, Verkehrsmittel, Werkzeug",
+   "erklaerung": [
+    {
+     "fa": "حرف mit برای همراهی، وسیله‌ی نقلیه و ابزار است.",
+     "en": "mit is for company, transport and tools."
+    },
+    {
+     "de": "Ich fahre zwanzig Minuten mit dem Bus.",
+     "fa": "بیست دقیقه با اتوبوس می‌روم.",
+     "en": "I go by bus for twenty minutes."
+    }
+   ],
+   "symbole": [
+    "dem Bus=mDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k4",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt ist es zehn ___ sieben, ich bin da.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "seit",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach: Stadt, Land, Uhrzeit, später als",
+   "erklaerung": [
+    {
+     "fa": "حرف nach برای رفتن به شهر و کشور، برای ساعت، و به معنی «بعد از» است.",
+     "en": "nach is for going to towns and countries, for clock times, and for \"after\"."
+    },
+    {
+     "de": "Jetzt ist es zehn nach sieben, ich bin da.",
+     "fa": "الان هفت و ده دقیقه است، رسیده‌ام.",
+     "en": "It's ten past seven now, I'm there."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k5",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Firma liegt ___ Salzburg, fünf Kilometer vor der Stadt.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "mit",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei: Person, Firma, in der Nähe",
+   "erklaerung": [
+    {
+     "fa": "حرف bei برای پیشِ کسی، در شرکتی، یا نزدیک جایی است.",
+     "en": "bei is for being at someone's place, at a company, or near somewhere."
+    },
+    {
+     "de": "Meine Firma liegt bei Salzburg, fünf Kilometer vor der Stadt.",
+     "fa": "شرکتم نزدیک زالتسبورگ است، پنج کیلومتر قبل از شهر.",
+     "en": "My company is near Salzburg, five kilometres outside the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k6",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das mache ich schon ___ zwei Jahren.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "bei",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so",
+   "erklaerung": [
+    {
+     "fa": "حرف seit یعنی از گذشته تا الان.",
+     "en": "seit means from the past until now."
+    },
+    {
+     "de": "Das mache ich schon seit zwei Jahren.",
+     "fa": "دو سال است این کار را می‌کنم.",
+     "en": "I have been doing this for two years."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k7",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Der Weg zur Arbeit: Ergänze.",
+   "promptFA": "راه رفتن سر کار: کامل کن.",
+   "promptEN": "The way to work: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Wohnung ist nicht weit ___ Zentrum.",
+    "correctAnswer": "vom",
+    "alternatives": [
+     "beim",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "von: Ausgangspunkt, Besitzer, Himmelsrichtung",
+   "erklaerung": [
+    {
+     "fa": "حرف von برای نقطه‌ی شروع، صاحب چیزی، و جهت جغرافیایی است.",
+     "en": "von is for the starting point, the owner and compass directions."
+    },
+    {
+     "de": "Meine Wohnung ist nicht weit vom Zentrum.",
+     "fa": "آپارتمانم از مرکز شهر دور نیست.",
+     "en": "My flat isn't far from the centre."
+    }
+   ],
+   "symbole": [
+    "vom Zentrum=praep_artikel_dativ:n+nDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k8",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen muss ich ___ Zahnarzt gehen.",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "beim",
+     "vom"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Morgen muss ich zum Zahnarzt gehen.",
+     "fa": "فردا باید پیش دندان‌پزشک بروم.",
+     "en": "I have to go to the dentist tomorrow."
+    }
+   ],
+   "symbole": [
+    "zum Zahnarzt=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k9",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich sitze gerade ___ Zahnarzt und warte.",
+    "correctAnswer": "beim",
+    "alternatives": [
+     "zum",
+     "vom"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Ich sitze gerade beim Zahnarzt und warte.",
+     "fa": "الان پیش دندان‌پزشک نشسته‌ام و منتظرم.",
+     "en": "I'm sitting at the dentist's, waiting."
+    }
+   ],
+   "symbole": [
+    "beim Zahnarzt=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k10",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aua! Ich komme gerade ___ Zahnarzt.",
+    "correctAnswer": "vom",
+    "alternatives": [
+     "beim",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Aua! Ich komme gerade vom Zahnarzt.",
+     "fa": "آخ! همین الان از پیش دندان‌پزشک می‌آیم.",
+     "en": "Ouch! I'm just coming from the dentist."
+    }
+   ],
+   "symbole": [
+    "vom Zahnarzt=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k11",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Geh bitte sofort ___ Chefin!",
+    "correctAnswer": "zur",
+    "alternatives": [
+     "bei der",
+     "von der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Geh bitte sofort zur Chefin!",
+     "fa": "لطفاً فوراً پیش رئیس برو!",
+     "en": "Please go to the boss at once!"
+    }
+   ],
+   "symbole": [
+    "zur Chefin=praep_artikel_dativ:f+fDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k12",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er sitzt gerade ___ Chefin im Büro.",
+    "correctAnswer": "bei der",
+    "alternatives": [
+     "zur",
+     "von der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Er sitzt gerade bei der Chefin im Büro.",
+     "fa": "الان در دفتر پیش رئیس نشسته.",
+     "en": "He is in the boss's office right now."
+    }
+   ],
+   "symbole": [
+    "der Chefin=fDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k13",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diese Nachricht hier ist ___ Chefin.",
+    "correctAnswer": "von der",
+    "alternatives": [
+     "zur",
+     "bei der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Diese Nachricht hier ist von der Chefin.",
+     "fa": "این پیام از طرف رئیس است.",
+     "en": "This message is from the boss."
+    }
+   ],
+   "symbole": [
+    "der Chefin=fDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k14",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Komm, wir gehen ___ Nachbarn und klingeln.",
+    "correctAnswer": "zu den",
+    "alternatives": [
+     "bei den",
+     "von den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Komm, wir gehen zu den Nachbarn und klingeln.",
+     "fa": "بیا، پیش همسایه‌ها برویم و زنگ بزنیم.",
+     "en": "Come on, let's go to the neighbours and ring the bell."
+    }
+   ],
+   "symbole": [
+    "den Nachbarn=pDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k15",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "zum, beim oder vom? Ergänze.",
+   "promptFA": "به، پیشِ یا از؟ کامل کن.",
+   "promptEN": "To, at or from? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sitzen heute ___ Nachbarn im Garten.",
+    "correctAnswer": "bei den",
+    "alternatives": [
+     "zu den",
+     "von den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? zu. Wo? bei. Woher? von.",
+   "erklaerung": [
+    {
+     "fa": "به کجا؟ zu. کجا؟ bei. از کجا؟ von.",
+     "en": "Where to? zu. Where? bei. Where from? von."
+    },
+    {
+     "de": "Wir sitzen heute bei den Nachbarn im Garten.",
+     "fa": "امروز در باغ همسایه‌ها نشسته‌ایم.",
+     "en": "Today we are sitting in the neighbours' garden."
+    }
+   ],
+   "symbole": [
+    "den Nachbarn=pDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k16",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Schneid das Brot bitte ___ dem großen Messer!",
+    "correctAnswer": "mit",
+    "alternatives": [
+     "bei",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit: zusammen, Verkehrsmittel, Werkzeug",
+   "erklaerung": [
+    {
+     "fa": "حرف mit برای همراهی، وسیله‌ی نقلیه و ابزار است.",
+     "en": "mit is for company, transport and tools."
+    },
+    {
+     "de": "Schneid das Brot bitte mit dem großen Messer!",
+     "fa": "لطفاً نان را با چاقوی بزرگ ببر!",
+     "en": "Please cut the bread with the big knife!"
+    }
+   ],
+   "symbole": [
+    "dem großen Messer=nDaen"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k17",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester arbeitet ___ der Post.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "mit",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei: Person, Firma, in der Nähe",
+   "erklaerung": [
+    {
+     "fa": "حرف bei برای پیشِ کسی، در شرکتی، یا نزدیک جایی است.",
+     "en": "bei is for being at someone's place, at a company, or near somewhere."
+    },
+    {
+     "de": "Meine Schwester arbeitet bei der Post.",
+     "fa": "خواهرم در پست کار می‌کند.",
+     "en": "My sister works at the post office."
+    }
+   ],
+   "symbole": [
+    "der Post=fDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k18",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Potsdam liegt ___ Berlin.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "mit",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei: Person, Firma, in der Nähe",
+   "erklaerung": [
+    {
+     "fa": "حرف bei برای پیشِ کسی، در شرکتی، یا نزدیک جایی است.",
+     "en": "bei is for being at someone's place, at a company, or near somewhere."
+    },
+    {
+     "de": "Potsdam liegt bei Berlin.",
+     "fa": "پوتسدام نزدیک برلین است.",
+     "en": "Potsdam is near Berlin."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k19",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dieser Tisch ist ___ Holz.",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "bei",
+     "mit"
+    ]
+   },
+   "explanationAfterAnswerDE": "aus: von innen nach außen, Herkunft, Material",
+   "erklaerung": [
+    {
+     "fa": "حرف aus برای بیرون آمدن از جایی، اهل جایی بودن و جنس چیزهاست.",
+     "en": "aus is for coming out of a place, origin and material."
+    },
+    {
+     "de": "Dieser Tisch ist aus Holz.",
+     "fa": "این میز از چوب است.",
+     "en": "This table is made of wood."
+    }
+   ],
+   "symbole": [
+    "Dieser Tisch=mNqn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k20",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Mai fliegen wir ___ Griechenland.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach: Stadt, Land, Uhrzeit, später als",
+   "erklaerung": [
+    {
+     "fa": "حرف nach برای رفتن به شهر و کشور، برای ساعت، و به معنی «بعد از» است.",
+     "en": "nach is for going to towns and countries, for clock times, and for \"after\"."
+    },
+    {
+     "de": "Im Mai fliegen wir nach Griechenland.",
+     "fa": "در ماه مه به یونان می‌رویم.",
+     "en": "We're flying to Greece in May."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k21",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Entschuldigung, wie komme ich ___ Flughafen?",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "nach",
+     "zur"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu: Weg zu einer Person oder zu einem Ziel, zum Essen",
+   "erklaerung": [
+    {
+     "fa": "حرف zu برای رفتن پیش کسی یا به مقصدی است، و برای وعده‌ی غذا.",
+     "en": "zu is for going to a person or a destination, and for meals."
+    },
+    {
+     "de": "Entschuldigung, wie komme ich zum Flughafen?",
+     "fa": "ببخشید، چطور به فرودگاه بروم؟",
+     "en": "Excuse me, how do I get to the airport?"
+    }
+   ],
+   "symbole": [
+    "zum Flughafen=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k22",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag fahren wir ___ meiner Tante.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu: Weg zu einer Person oder zu einem Ziel, zum Essen",
+   "erklaerung": [
+    {
+     "fa": "حرف zu برای رفتن پیش کسی یا به مقصدی است، و برای وعده‌ی غذا.",
+     "en": "zu is for going to a person or a destination, and for meals."
+    },
+    {
+     "de": "Am Sonntag fahren wir zu meiner Tante.",
+     "fa": "یکشنبه پیش خاله‌ام می‌رویم.",
+     "en": "On Sunday we are going to my aunt's."
+    }
+   ],
+   "symbole": [
+    "meiner Tante=fDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k23",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Termin ist um Viertel ___ elf.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach: Stadt, Land, Uhrzeit, später als",
+   "erklaerung": [
+    {
+     "fa": "حرف nach برای رفتن به شهر و کشور، برای ساعت، و به معنی «بعد از» است.",
+     "en": "nach is for going to towns and countries, for clock times, and for \"after\"."
+    },
+    {
+     "de": "Der Termin ist um Viertel nach elf.",
+     "fa": "قرار ساعت یازده و ربع است.",
+     "en": "The appointment is at quarter past eleven."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k24",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Frühstück esse ich nur Obst.",
+    "correctAnswer": "Zum",
+    "alternatives": [
+     "Seit",
+     "Aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu: Weg zu einer Person oder zu einem Ziel, zum Essen",
+   "erklaerung": [
+    {
+     "fa": "حرف zu برای رفتن پیش کسی یا به مقصدی است، و برای وعده‌ی غذا.",
+     "en": "zu is for going to a person or a destination, and for meals."
+    },
+    {
+     "de": "Zum Frühstück esse ich nur Obst.",
+     "fa": "برای صبحانه فقط میوه می‌خورم.",
+     "en": "I only have fruit for breakfast."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k25",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Abendessen waschen wir zusammen ab.",
+    "correctAnswer": "Nach",
+    "alternatives": [
+     "Zum",
+     "Aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach: Stadt, Land, Uhrzeit, später als",
+   "erklaerung": [
+    {
+     "fa": "حرف nach برای رفتن به شهر و کشور، برای ساعت، و به معنی «بعد از» است.",
+     "en": "nach is for going to towns and countries, for clock times, and for \"after\"."
+    },
+    {
+     "de": "Nach dem Abendessen waschen wir zusammen ab.",
+     "fa": "بعد از شام با هم ظرف می‌شوییم.",
+     "en": "After dinner we do the dishes together."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k26",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt?",
+   "promptFA": "کدام حرف اضافه می‌خورد؟",
+   "promptEN": "Which preposition fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ gestern nichts gegessen.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "nach",
+     "zum"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so",
+   "erklaerung": [
+    {
+     "fa": "حرف seit یعنی از گذشته تا الان.",
+     "en": "seit means from the past until now."
+    },
+    {
+     "de": "Ich habe seit gestern nichts gegessen.",
+     "fa": "از دیروز چیزی نخورده‌ام.",
+     "en": "I haven't eaten anything since yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k27",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Liebe Jana, viele Grüße ___ den Bergen!",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "bei",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "aus: von innen nach außen, Herkunft, Material",
+   "erklaerung": [
+    {
+     "fa": "حرف aus برای بیرون آمدن از جایی، اهل جایی بودن و جنس چیزهاست.",
+     "en": "aus is for coming out of a place, origin and material."
+    },
+    {
+     "de": "Liebe Jana, viele Grüße aus den Bergen!",
+     "fa": "یانای عزیز، سلام فراوان از کوهستان!",
+     "en": "Dear Jana, lots of love from the mountains!"
+    }
+   ],
+   "symbole": [
+    "den Bergen=pDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k28",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind ___ einer Woche hier.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "aus",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "seit: begann früher und ist noch so",
+   "erklaerung": [
+    {
+     "fa": "حرف seit یعنی از گذشته تا الان.",
+     "en": "seit means from the past until now."
+    },
+    {
+     "de": "Wir sind seit einer Woche hier.",
+     "fa": "یک هفته است اینجاییم.",
+     "en": "We have been here for a week."
+    }
+   ],
+   "symbole": [
+    "einer Woche=fDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k29",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wandere jeden Tag ___ meinem Bruder.",
+    "correctAnswer": "mit",
+    "alternatives": [
+     "aus",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit: zusammen, Verkehrsmittel, Werkzeug",
+   "erklaerung": [
+    {
+     "fa": "حرف mit برای همراهی، وسیله‌ی نقلیه و ابزار است.",
+     "en": "mit is for company, transport and tools."
+    },
+    {
+     "de": "Ich wandere jeden Tag mit meinem Bruder.",
+     "fa": "هر روز با برادرم کوه‌پیمایی می‌کنم.",
+     "en": "I go hiking with my brother every day."
+    }
+   ],
+   "symbole": [
+    "meinem Bruder=mDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k30",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen fahren wir ___ Bozen.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach: Stadt, Land, Uhrzeit, später als",
+   "erklaerung": [
+    {
+     "fa": "حرف nach برای رفتن به شهر و کشور، برای ساعت، و به معنی «بعد از» است.",
+     "en": "nach is for going to towns and countries, for clock times, and for \"after\"."
+    },
+    {
+     "de": "Morgen fahren wir nach Bozen.",
+     "fa": "فردا به بوتسن می‌رویم.",
+     "en": "Tomorrow we are going to Bolzano."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k31",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort besuchen wir eine Freundin ___ meiner Mutter.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "zu",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "von: Ausgangspunkt, Besitzer, Himmelsrichtung",
+   "erklaerung": [
+    {
+     "fa": "حرف von برای نقطه‌ی شروع، صاحب چیزی، و جهت جغرافیایی است.",
+     "en": "von is for the starting point, the owner and compass directions."
+    },
+    {
+     "de": "Dort besuchen wir eine Freundin von meiner Mutter.",
+     "fa": "آنجا به دیدن یکی از دوست‌های مادرم می‌رویم.",
+     "en": "There we'll visit a friend of my mother's."
+    }
+   ],
+   "symbole": [
+    "meiner Mutter=fDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k32",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir können ___ ihr schlafen.",
+    "correctAnswer": "bei",
+    "alternatives": [
+     "zu",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei: Person, Firma, in der Nähe",
+   "erklaerung": [
+    {
+     "fa": "حرف bei برای پیشِ کسی، در شرکتی، یا نزدیک جایی است.",
+     "en": "bei is for being at someone's place, at a company, or near somewhere."
+    },
+    {
+     "de": "Wir können bei ihr schlafen.",
+     "fa": "می‌توانیم پیش او بخوابیم.",
+     "en": "We can stay at her place."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k33",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Dorf liegt nördlich ___ Bozen.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "mit",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "von: Ausgangspunkt, Besitzer, Himmelsrichtung",
+   "erklaerung": [
+    {
+     "fa": "حرف von برای نقطه‌ی شروع، صاحب چیزی، و جهت جغرافیایی است.",
+     "en": "von is for the starting point, the owner and compass directions."
+    },
+    {
+     "de": "Das Dorf liegt nördlich von Bozen.",
+     "fa": "روستا در شمال بوتسن است.",
+     "en": "The village is north of Bolzano."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k34",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nächste Woche fahren wir wieder ___ Hause.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "zu",
+     "bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "nach Hause = Richtung, zu Hause = Ort",
+   "erklaerung": [
+    {
+     "fa": "عبارت nach Hause یعنی به خانه، zu Hause یعنی در خانه.",
+     "en": "nach Hause means going home, zu Hause means at home."
+    },
+    {
+     "de": "Nächste Woche fahren wir wieder nach Hause.",
+     "fa": "هفته‌ی بعد دوباره به خانه برمی‌گردیم.",
+     "en": "Next week we're going home again."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-dativ-k35",
+   "lessonSlug": "praepositionen-dativ",
+   "type": "fillBlank",
+   "promptDE": "Eine Karte aus den Bergen: Ergänze.",
+   "promptFA": "کارت پستالی از کوهستان: کامل کن.",
+   "promptEN": "A postcard from the mountains: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kommst du dann ___ mir?",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "nach",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu: Weg zu einer Person oder zu einem Ziel, zum Essen",
+   "erklaerung": [
+    {
+     "fa": "حرف zu برای رفتن پیش کسی یا به مقصدی است، و برای وعده‌ی غذا.",
+     "en": "zu is for going to a person or a destination, and for meals."
+    },
+    {
+     "de": "Kommst du dann zu mir?",
+     "fa": "آن وقت پیش من می‌آیی؟",
+     "en": "Will you come to my place then?"
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k1",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie trägt einen Schal ___ den Hals.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "durch",
+     "ohne"
+    ]
+   },
+   "explanationAfterAnswerDE": "um: im Kreis, um etwas herum",
+   "erklaerung": [
+    {
+     "fa": "حرف um یعنی دورِ چیزی.",
+     "en": "um means around something."
+    },
+    {
+     "de": "Sie trägt einen Schal um den Hals.",
+     "fa": "شال‌گردنی دور گردنش دارد.",
+     "en": "She is wearing a scarf around her neck."
+    }
+   ],
+   "symbole": [
+    "einen Schal=mAun",
+    "den Hals=mAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k2",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund springt ___ den Reifen und landet auf der anderen Seite.",
+    "correctAnswer": "durch",
+    "alternatives": [
+     "ohne",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "durch: hinein und wieder hinaus",
+   "erklaerung": [
+    {
+     "fa": "حرف durch یعنی از میان چیزی رد شدن.",
+     "en": "durch means through something."
+    },
+    {
+     "de": "Der Hund springt durch den Reifen und landet auf der anderen Seite.",
+     "fa": "سگ از میان حلقه می‌پرد و آن طرف فرود می‌آید.",
+     "en": "The dog jumps through the hoop and lands on the other side."
+    }
+   ],
+   "symbole": [
+    "den Reifen=mAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k3",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diese Suppe ist ___ dich, iss sie bitte!",
+    "correctAnswer": "für",
+    "alternatives": [
+     "um",
+     "durch"
+    ]
+   },
+   "explanationAfterAnswerDE": "für: Person oder Zweck",
+   "erklaerung": [
+    {
+     "fa": "حرف für برای کسی یا برای هدفی است.",
+     "en": "für is for a person or a purpose."
+    },
+    {
+     "de": "Diese Suppe ist für dich, iss sie bitte!",
+     "fa": "این سوپ برای توست، لطفاً بخورش!",
+     "en": "This soup is for you, please eat it!"
+    }
+   ],
+   "symbole": [
+    "Diese Suppe=fNqn"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k4",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Einen Tee bitte, aber ___ Milch!",
+    "correctAnswer": "ohne",
+    "alternatives": [
+     "gegen",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "ohne: nicht mit, meistens ohne Artikel",
+   "erklaerung": [
+    {
+     "fa": "حرف ohne یعنی بدون و معمولاً بعدش آرتیکل نمی‌آید.",
+     "en": "ohne means without, usually with no article after it."
+    },
+    {
+     "de": "Einen Tee bitte, aber ohne Milch!",
+     "fa": "یک چای لطفاً، ولی بدون شیر!",
+     "en": "A tea, please, but without milk!"
+    }
+   ],
+   "symbole": [
+    "Einen Tee=mAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k5",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Österreich spielt heute Abend ___ Kroatien.",
+    "correctAnswer": "gegen",
+    "alternatives": [
+     "durch",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "gegen: Kontakt, Gegner oder Krankheit",
+   "erklaerung": [
+    {
+     "fa": "حرف gegen برای برخورد، حریف، یا دارو برای بیماری است.",
+     "en": "gegen is for contact, an opponent, or medicine for an illness."
+    },
+    {
+     "de": "Österreich spielt heute Abend gegen Kroatien.",
+     "fa": "امشب اتریش با کرواسی بازی دارد.",
+     "en": "Austria is playing against Croatia tonight."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k6",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren nicht ins Zentrum, sondern ___ die Stadt herum.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "ohne",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "um: im Kreis, um etwas herum",
+   "erklaerung": [
+    {
+     "fa": "حرف um یعنی دورِ چیزی.",
+     "en": "um means around something."
+    },
+    {
+     "de": "Wir fahren nicht ins Zentrum, sondern um die Stadt herum.",
+     "fa": "به مرکز نمی‌رویم، بلکه شهر را دور می‌زنیم.",
+     "en": "We aren't driving into the centre but around the city."
+    }
+   ],
+   "symbole": [
+    "die Stadt=fAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k7",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Pass auf, sonst läufst du ___ die Glastür!",
+    "correctAnswer": "gegen",
+    "alternatives": [
+     "ohne",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "gegen: Kontakt, Gegner oder Krankheit",
+   "erklaerung": [
+    {
+     "fa": "حرف gegen برای برخورد، حریف، یا دارو برای بیماری است.",
+     "en": "gegen is for contact, an opponent, or medicine for an illness."
+    },
+    {
+     "de": "Pass auf, sonst läufst du gegen die Glastür!",
+     "fa": "مواظب باش، وگرنه به در شیشه‌ای می‌خوری!",
+     "en": "Watch out or you'll walk into the glass door!"
+    }
+   ],
+   "symbole": [
+    "die Glastür=fAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k8",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie etwas ___ Husten?",
+    "correctAnswer": "gegen",
+    "alternatives": [
+     "um",
+     "durch"
+    ]
+   },
+   "explanationAfterAnswerDE": "gegen: Kontakt, Gegner oder Krankheit",
+   "erklaerung": [
+    {
+     "fa": "حرف gegen برای برخورد، حریف، یا دارو برای بیماری است.",
+     "en": "gegen is for contact, an opponent, or medicine for an illness."
+    },
+    {
+     "de": "Haben Sie etwas gegen Husten?",
+     "fa": "چیزی برای سرفه دارید؟",
+     "en": "Do you have anything for a cough?"
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k9",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "für, um, durch, ohne oder gegen?",
+   "promptFA": "کدام می‌خورد: für، um، durch، ohne یا gegen؟",
+   "promptEN": "für, um, durch, ohne or gegen?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche ein Kleid ___ eine Taufe.",
+    "correctAnswer": "für",
+    "alternatives": [
+     "durch",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "für: Person oder Zweck",
+   "erklaerung": [
+    {
+     "fa": "حرف für برای کسی یا برای هدفی است.",
+     "en": "für is for a person or a purpose."
+    },
+    {
+     "de": "Ich suche ein Kleid für eine Taufe.",
+     "fa": "دنبال پیراهنی برای یک مراسم غسل تعمید می‌گردم.",
+     "en": "I'm looking for a dress for a christening."
+    }
+   ],
+   "symbole": [
+    "ein Kleid=nAun",
+    "eine Taufe=fAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k10",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Akkusativ.",
+   "promptFA": "آرتیکل را در حالت Akkusativ کامل کن.",
+   "promptEN": "Fill in the article in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir laufen eine Stunde durch ___ Wald. (der Wald)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Wir laufen eine Stunde durch den Wald.",
+     "fa": "یک ساعت در جنگل راه می‌رویم.",
+     "en": "We walk through the forest for an hour."
+    }
+   ],
+   "symbole": [
+    "den Wald=mAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k11",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Akkusativ.",
+   "promptFA": "آرتیکل را در حالت Akkusativ کامل کن.",
+   "promptEN": "Fill in the article in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe nie ohne ___ Hund spazieren. (mein Hund)",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "meinem",
+     "mein"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Ich gehe nie ohne meinen Hund spazieren.",
+     "fa": "هیچ‌وقت بدون سگم پیاده‌روی نمی‌روم.",
+     "en": "I never go for a walk without my dog."
+    }
+   ],
+   "symbole": [
+    "meinen Hund=mAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k12",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Akkusativ.",
+   "promptFA": "آرتیکل را در حالت Akkusativ کامل کن.",
+   "promptEN": "Fill in the article in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Rad ist gegen ___ Zaun gefallen. (der Zaun)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Das Rad ist gegen den Zaun gefallen.",
+     "fa": "دوچرخه به نرده خورد.",
+     "en": "The bike fell against the fence."
+    }
+   ],
+   "symbole": [
+    "den Zaun=mAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k13",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Akkusativ.",
+   "promptFA": "آرتیکل را در حالت Akkusativ کامل کن.",
+   "promptEN": "Fill in the article in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle Stühle stehen um ___ Tisch. (ein Tisch)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "einem",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Alle Stühle stehen um einen Tisch.",
+     "fa": "همه‌ی صندلی‌ها دور یک میزند.",
+     "en": "All the chairs are around one table."
+    }
+   ],
+   "symbole": [
+    "einen Tisch=mAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k14",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Liebe Kira, ich suche ein Geschenk für ___ Bruder. (mein Bruder)",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "meinem",
+     "mein"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Liebe Kira, ich suche ein Geschenk für meinen Bruder.",
+     "fa": "کیرای عزیز، دنبال هدیه‌ای برای برادرم می‌گردم.",
+     "en": "Dear Kira, I'm looking for a present for my brother."
+    }
+   ],
+   "symbole": [
+    "meinen Bruder=mAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k15",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche schon seit ___ Monat. (ein Monat)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit, seit, zu, bei, von, aus, nach: immer Dativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید.",
+     "en": "These prepositions always take the dative."
+    },
+    {
+     "de": "Ich suche schon seit einem Monat.",
+     "fa": "یک ماه است می‌گردم.",
+     "en": "I have been looking for a month."
+    }
+   ],
+   "symbole": [
+    "einem Monat=mDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k16",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern war ich mit ___ Freundin in der Stadt. (eine Freundin)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit, seit, zu, bei, von, aus, nach: immer Dativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید.",
+     "en": "These prepositions always take the dative."
+    },
+    {
+     "de": "Gestern war ich mit einer Freundin in der Stadt.",
+     "fa": "دیروز با یک دوست در شهر بودم.",
+     "en": "Yesterday I was in town with a friend."
+    }
+   ],
+   "symbole": [
+    "einer Freundin=fDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k17",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind durch ___ Altstadt gelaufen.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Wir sind durch die Altstadt gelaufen.",
+     "fa": "در شهر قدیمی گشتیم.",
+     "en": "We walked through the old town."
+    }
+   ],
+   "symbole": [
+    "die Altstadt=fAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k18",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann sind wir zu ___ Buchhändler gegangen. (ein Buchhändler)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit, seit, zu, bei, von, aus, nach: immer Dativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید.",
+     "en": "These prepositions always take the dative."
+    },
+    {
+     "de": "Dann sind wir zu einem Buchhändler gegangen.",
+     "fa": "بعد پیش یک کتاب‌فروش رفتیم.",
+     "en": "Then we went to a bookseller."
+    }
+   ],
+   "symbole": [
+    "einem Buchhändler=mDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k19",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ im Laden war es sehr voll. (er)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit, seit, zu, bei, von, aus, nach: immer Dativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید.",
+     "en": "These prepositions always take the dative."
+    },
+    {
+     "de": "Bei ihm im Laden war es sehr voll.",
+     "fa": "مغازه‌اش خیلی شلوغ بود.",
+     "en": "His shop was very crowded."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k20",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ein Kochbuch für meinen Bruder gefunden. Hoffentlich ist es gut für ___. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Ich habe ein Kochbuch für meinen Bruder gefunden. Hoffentlich ist es gut für ihn.",
+     "fa": "یک کتاب آشپزی برای برادرم پیدا کردم. امیدوارم برایش خوب باشد.",
+     "en": "I found a cookbook for my brother. I hope it's right for him."
+    }
+   ],
+   "symbole": [
+    "ein Kochbuch=nAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k21",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Für ___ Eltern habe ich auch etwas.",
+    "correctAnswer": "meine",
+    "alternatives": [
+     "meinen",
+     "meiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Für meine Eltern habe ich auch etwas.",
+     "fa": "برای پدر و مادرم هم چیزی دارم.",
+     "en": "I have something for my parents too."
+    }
+   ],
+   "symbole": [
+    "meine Eltern=pAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k22",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Geschenken bin ich jetzt fertig. (die Geschenke)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "mit, seit, zu, bei, von, aus, nach: immer Dativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید.",
+     "en": "These prepositions always take the dative."
+    },
+    {
+     "de": "Mit den Geschenken bin ich jetzt fertig.",
+     "fa": "حالا کارم با هدیه‌ها تمام شده.",
+     "en": "I've finished with the presents now."
+    }
+   ],
+   "symbole": [
+    "den Geschenken=pDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-akkusativ-k23",
+   "lessonSlug": "praepositionen-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Dativ oder Akkusativ? Ein Brief an Kira.",
+   "promptFA": "Dativ یا Akkusativ؟ نامه‌ای به کیرا.",
+   "promptEN": "Dative or accusative? A letter to Kira.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne ___ macht Einkaufen keinen Spaß! (du)",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "für, um, durch, ohne, gegen: immer Akkusativ",
+   "erklaerung": [
+    {
+     "fa": "بعد از این پنج حرف اضافه همیشه Akkusativ می‌آید؛ فقط مذکر عوض می‌شود.",
+     "en": "These five prepositions always take the accusative; only the masculine changes."
+    },
+    {
+     "de": "Ohne dich macht Einkaufen keinen Spaß!",
+     "fa": "خرید بدون تو کیف ندارد!",
+     "en": "Shopping is no fun without you!"
+    }
    ]
   }
  ]
