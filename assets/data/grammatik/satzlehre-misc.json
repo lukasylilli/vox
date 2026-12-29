@@ -2828,17 +2828,19 @@
   {
    "id": "ex-kasus-4",
    "lessonSlug": "die-vier-faelle",
-   "type": "transform",
-   "promptDE": "Identifiziere den Kasus des unterstrichenen Teils.",
-   "promptFA": "کاسوس بخش موردنظر را مشخص کن.",
-   "promptEN": "Identify the case of the highlighted part.",
+   "type": "multipleChoice",
+   "promptDE": "„Wir helfen unseren Nachbarn.“ In welchem Kasus steht „unseren Nachbarn“?",
+   "promptFA": "بخش «unseren Nachbarn» در چه حالتی است؟",
+   "promptEN": "Which case is \"unseren Nachbarn\" in?",
    "payload": {
-    "type": "transform",
-    "sourceSentence": "Wir helfen unseren Nachbarn.",
-    "instructionDE": "Welcher Kasus ist 'unseren Nachbarn'?",
-    "instructionFA": "«unseren Nachbarn» چه کاسوسی است؟",
-    "instructionEN": "What case is 'unseren Nachbarn'?",
-    "correctAnswer": "Dativ"
+    "type": "multipleChoice",
+    "options": [
+     "Akkusativ",
+     "Genitiv",
+     "Dativ",
+     "Nominativ"
+    ],
+    "correctIndex": 2
    },
    "explanationAfterAnswerDE": "'helfen' verlangt immer den Dativ.",
    "erklaerung": [

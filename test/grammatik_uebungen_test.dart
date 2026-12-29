@@ -158,10 +158,10 @@ void main() {
       // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10;
       // Reflexivverben 27 · 18 · 11 · 19 · 8.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 863);
+      expect(zahl(UebungsArt.multipleChoice), 864);
       expect(zahl(UebungsArt.fillBlank), 1971);
       expect(zahl(UebungsArt.wordOrder), 670);
-      expect(zahl(UebungsArt.transform), 696);
+      expect(zahl(UebungsArt.transform), 695);
       expect(zahl(UebungsArt.matching), 515);
     });
 

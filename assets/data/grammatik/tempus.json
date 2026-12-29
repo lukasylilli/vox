@@ -3275,9 +3275,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Die Firma stellt neue Mitarbeiter ein.",
-    "instructionDE": "Perfekt-Form.",
-    "instructionFA": "به شکل Perfekt تبدیل کن.",
-    "instructionEN": "Transform to Perfect tense.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
     "correctAnswer": "Die Firma hat neue Mitarbeiter eingestellt."
    },
    "explanationAfterAnswerDE": "'einstellen' ist trennbar: ein-ge-stellt.",
@@ -4280,9 +4280,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Ich vergaß meine Schlüssel. Ich musste zurückgehen.",
-    "instructionDE": "Verbinde mit 'und' im Plusquamperfekt.",
-    "instructionFA": "با «und» در Plusquamperfekt وصل کن.",
-    "instructionEN": "Connect with 'und' in the Plusquamperfekt.",
+    "instructionDE": "Verbinde mit 'und' im Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "با «und» در Plusquamperfekt وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Connect with 'und' in the Plusquamperfekt. Write the whole sentence.",
     "correctAnswer": "Ich hatte meine Schlüssel vergessen und musste zurückgehen."
    },
    "explanationAfterAnswerDE": "Das erste Ereignis (vergessen) steht im Plusquamperfekt.",
@@ -4369,17 +4369,17 @@
    "promptEN": "Complete with the correct form. (Meaning: She was nervous because she had never flown before)",
    "payload": {
     "type": "fillBlank",
-    "sentenceWithBlank": "Sie war nervös, weil sie noch nie geflogen ___.",
+    "sentenceWithBlank": "Sie hatte Angst, weil sie noch nie geflogen ___.",
     "correctAnswer": "war",
     "alternatives": [
      "hatte",
      "ist"
     ]
    },
-   "explanationAfterAnswerDE": "Sie war nervös, weil sie noch nie geflogen war.",
+   "explanationAfterAnswerDE": "Sie hatte Angst, weil sie noch nie geflogen war.",
    "erklaerung": [
     {
-     "de": "Sie war nervös, weil sie noch nie geflogen war.",
+     "de": "Sie hatte Angst, weil sie noch nie geflogen war.",
      "fa": "او نگران بود، چون هیچ‌وقت پرواز نکرده بود.",
      "en": "She was nervous because she had never flown before."
     }
@@ -5556,9 +5556,9 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Die Kollegen organisieren das Meeting.",
-    "instructionDE": "Wandle den Satz ins Perfekt um.",
-    "instructionFA": "جمله را به زمان Perfekt تبدیل کن.",
-    "instructionEN": "Transform the sentence into the Perfect tense.",
+    "instructionDE": "Wandle den Satz ins Perfekt um. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt تبدیل کن. کل جمله را بنویس.",
+    "instructionEN": "Transform the sentence into the Perfect tense. Write the whole sentence.",
     "correctAnswer": "Die Kollegen haben das Meeting organisiert."
    },
    "explanationAfterAnswerDE": "Regelmäßige Verben bilden das Perfekt mit 'haben' + Partizip II (ge-...-t).",
