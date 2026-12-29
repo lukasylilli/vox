@@ -148,7 +148,7 @@
 | A17 | Dativ | A1 | 44 | ✅ | خالی | [ ] |
 | A18 | Possessivartikel | A1 | 46 | ✅ | ✅ | [ ] |
 | A19 | Frage- und Demonstrativartikel | A1 | 48 | ✅ | ✅ | [ ] |
-| A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | خالی | [ ] |
+| A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | ✅ | [ ] |
 | A21 | Verben mit Dativ und Akkusativ | A2 | 52 | ✅ | ✅ | [ ] |
 | A22 | Verben mit Dativ | A2 | 54 | ✅ | ✅ | [ ] |
 

@@ -153,6 +153,64 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wann benutzt man das Präsens?",
+     "headingFA": "زمان حال را کی به کار می‌بریم؟",
+     "headingEN": "When do we use the present tense?",
+     "bodyDE": "Das Präsens steht für jetzt, für Gewohnheiten und – mit einer Zeitangabe – für die Zukunft.",
+     "teile": [
+      {
+       "fa": "همین یک زمان سه کار می‌کند: چیزی که الان اتفاق می‌افتد، عادت‌ها و برنامه‌ی آینده:",
+       "en": "This one tense does three jobs: what is happening now, habits, and plans for the future:"
+      },
+      {
+       "de": "Ich **koche** gerade.",
+       "fa": "دارم آشپزی می‌کنم.",
+       "en": "I am cooking right now.",
+       "analyse": [
+        {
+         "de": "gerade",
+         "fa": "همین الان",
+         "en": "right now"
+        }
+       ],
+       "symbole": [
+        "koche=v.k"
+       ]
+      },
+      {
+       "de": "Ich **koche** jeden Tag.",
+       "fa": "هر روز آشپزی می‌کنم.",
+       "en": "I cook every day.",
+       "analyse": [
+        {
+         "de": "jeden Tag",
+         "fa": "عادت",
+         "en": "habit"
+        }
+       ],
+       "symbole": [
+        "koche=v.k"
+       ]
+      },
+      {
+       "de": "Morgen **koche** ich Fisch.",
+       "fa": "فردا ماهی می‌پزم.",
+       "en": "Tomorrow I am going to cook fish.",
+       "analyse": [
+        {
+         "de": "morgen",
+         "fa": "آینده",
+         "en": "future"
+        }
+       ],
+       "symbole": [
+        "koche=v.k"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -260,6 +318,24 @@
      "symbole": [
       "heißt=v.w",
       "sitzt=v.w"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Du tanzt wirklich toll!",
+     "meaningFA": "واقعاً عالی می‌رقصی!",
+     "meaningEN": "You really dance brilliantly!",
+     "symbole": [
+      "tanzt=v.k"
+     ]
+    },
+    {
+     "id": "ex-10",
+     "german": "Warum antwortet ihr nicht?",
+     "meaningFA": "چرا جواب نمی‌دهید؟",
+     "meaningEN": "Why don't you answer?",
+     "symbole": [
+      "antwortet=v.k"
      ]
     }
    ],
@@ -382,7 +458,29 @@
     "ex-konjugation-5",
     "ex-konjugation-6",
     "ex-konjugation-7",
-    "ex-konjugation-8"
+    "ex-konjugation-8",
+    "ex-konjugation-praesens-k1",
+    "ex-konjugation-praesens-k2",
+    "ex-konjugation-praesens-k3",
+    "ex-konjugation-praesens-k4",
+    "ex-konjugation-praesens-k5",
+    "ex-konjugation-praesens-k6",
+    "ex-konjugation-praesens-k7",
+    "ex-konjugation-praesens-k8",
+    "ex-konjugation-praesens-k9",
+    "ex-konjugation-praesens-k10",
+    "ex-konjugation-praesens-k11",
+    "ex-konjugation-praesens-k12",
+    "ex-konjugation-praesens-k13",
+    "ex-konjugation-praesens-k14",
+    "ex-konjugation-praesens-k15",
+    "ex-konjugation-praesens-k16",
+    "ex-konjugation-praesens-k17",
+    "ex-konjugation-praesens-k18",
+    "ex-konjugation-praesens-k19",
+    "ex-konjugation-praesens-k20",
+    "ex-konjugation-praesens-k21",
+    "ex-konjugation-praesens-k22"
    ]
   },
   {
@@ -585,6 +683,16 @@
      "symbole": [
       "sind=v.wl"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Seid ihr Geschwister? – Nein, wir sind Freunde.",
+     "meaningFA": "شما خواهر و برادرید؟ نه، دوستیم.",
+     "meaningEN": "Are you brother and sister? No, we are friends.",
+     "symbole": [
+      "Seid=v.wl",
+      "sind=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -649,7 +757,17 @@
     "ex-sein-5",
     "ex-sein-6",
     "ex-sein-7",
-    "ex-sein-8"
+    "ex-sein-8",
+    "ex-verb-sein-k1",
+    "ex-verb-sein-k2",
+    "ex-verb-sein-k3",
+    "ex-verb-sein-k4",
+    "ex-verb-sein-k5",
+    "ex-verb-sein-k6",
+    "ex-verb-sein-k7",
+    "ex-verb-sein-k8",
+    "ex-verb-sein-k9",
+    "ex-verb-sein-k10"
    ]
   },
   {
@@ -856,6 +974,25 @@
      "symbole": [
       "haben=v.wl"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Haben Sie Kinder?",
+     "meaningFA": "بچه دارید؟",
+     "meaningEN": "Do you have children?",
+     "symbole": [
+      "Haben=v.wl"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Unsere Katze hat grüne Augen und ist sehr faul.",
+     "meaningFA": "گربه‌ی ما چشم‌های سبز دارد و خیلی تنبل است.",
+     "meaningEN": "Our cat has green eyes and is very lazy.",
+     "symbole": [
+      "hat=v.wl",
+      "ist=v.wl"
+     ]
     }
    ],
    "tables": [
@@ -920,7 +1057,17 @@
     "ex-haben-5",
     "ex-haben-6",
     "ex-haben-7",
-    "ex-haben-8"
+    "ex-haben-8",
+    "ex-verb-haben-k1",
+    "ex-verb-haben-k2",
+    "ex-verb-haben-k3",
+    "ex-verb-haben-k4",
+    "ex-verb-haben-k5",
+    "ex-verb-haben-k6",
+    "ex-verb-haben-k7",
+    "ex-verb-haben-k8",
+    "ex-verb-haben-k9",
+    "ex-verb-haben-k10"
    ]
   },
   {
@@ -1060,6 +1207,46 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Regelmäßig im Präsens heißt nicht: überall regelmäßig",
+     "headingFA": "باقاعده در حال، بی‌قاعده در گذشته",
+     "headingEN": "Regular in the present, irregular in the past",
+     "bodyDE": "Verben wie kommen, gehen, trinken und schreiben haben im Präsens ganz normale Endungen. Unregelmäßig sind sie erst in der Vergangenheit.",
+     "teile": [
+      {
+       "fa": "فعل‌هایی مثل این‌ها در گذشته بی‌قاعده‌اند، ولی در زمان حال درست مثل lernen صرف می‌شوند:",
+       "en": "Verbs like these are irregular in the past, but in the present they work exactly like lernen:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "kommen · du kommst",
+         "fa": "آمدن",
+         "en": "to come"
+        },
+        {
+         "de": "trinken · du trinkst",
+         "fa": "نوشیدن",
+         "en": "to drink"
+        },
+        {
+         "de": "schreiben · du schreibst",
+         "fa": "نوشتن",
+         "en": "to write"
+        }
+       ]
+      },
+      {
+       "de": "Sie **schreibt** eine Nachricht.",
+       "fa": "او یک پیام می‌نویسد.",
+       "en": "She is writing a message.",
+       "symbole": [
+        "schreibt=v.w"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1130,6 +1317,33 @@
      "symbole": [
       "haben=v.wl",
       "organisiert=v.k"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Frau Keller öffnet um acht Uhr die Praxis.",
+     "meaningFA": "خانم کلر ساعت هشت مطب را باز می‌کند.",
+     "meaningEN": "Ms Keller opens the surgery at eight.",
+     "symbole": [
+      "öffnet=v.k"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Meine Mitbewohner kochen heute für alle.",
+     "meaningFA": "هم‌خانه‌هایم امروز برای همه آشپزی می‌کنند.",
+     "meaningEN": "My flatmates are cooking for everyone today.",
+     "symbole": [
+      "kochen=v.k"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Findest du den Kurs auch interessant?",
+     "meaningFA": "به نظر تو هم کلاس جالب است؟",
+     "meaningEN": "Do you find the course interesting too?",
+     "symbole": [
+      "Findest=v.w"
      ]
     }
    ],
@@ -1208,7 +1422,26 @@
     "ex-regelmaessig-5",
     "ex-regelmaessig-6",
     "ex-regelmaessig-7",
-    "ex-regelmaessig-8"
+    "ex-regelmaessig-8",
+    "ex-regelmaessige-verben-k1",
+    "ex-regelmaessige-verben-k2",
+    "ex-regelmaessige-verben-k3",
+    "ex-regelmaessige-verben-k4",
+    "ex-regelmaessige-verben-k5",
+    "ex-regelmaessige-verben-k6",
+    "ex-regelmaessige-verben-k7",
+    "ex-regelmaessige-verben-k8",
+    "ex-regelmaessige-verben-k9",
+    "ex-regelmaessige-verben-k10",
+    "ex-regelmaessige-verben-k11",
+    "ex-regelmaessige-verben-k12",
+    "ex-regelmaessige-verben-k13",
+    "ex-regelmaessige-verben-k14",
+    "ex-regelmaessige-verben-k15",
+    "ex-regelmaessige-verben-k16",
+    "ex-regelmaessige-verben-k17",
+    "ex-regelmaessige-verben-k18",
+    "ex-regelmaessige-verben-k19"
    ]
   }
  ],
@@ -2167,6 +2400,1984 @@
    ],
    "symbole": [
     "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k1",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ___ du am Wochenende? (machen)",
+    "correctAnswer": "machst",
+    "alternatives": [
+     "macht",
+     "mache"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Was machst du am Wochenende?",
+     "fa": "آخر هفته چه کار می‌کنی؟",
+     "en": "What are you doing at the weekend?"
+    }
+   ],
+   "symbole": [
+    "machst=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k2",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ am Samstag Tennis. (spielen)",
+    "correctAnswer": "spiele",
+    "alternatives": [
+     "spielst",
+     "spielt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Ich spiele am Samstag Tennis.",
+     "fa": "شنبه تنیس بازی می‌کنم.",
+     "en": "I'm playing tennis on Saturday."
+    }
+   ],
+   "symbole": [
+    "spiele=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k3",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ___ ihr? – In Salzburg. (wohnen)",
+    "correctAnswer": "wohnt",
+    "alternatives": [
+     "wohnen",
+     "wohnst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Wo wohnt ihr? – In Salzburg.",
+     "fa": "کجا زندگی می‌کنید؟ در زالتسبورگ.",
+     "en": "Where do you live? In Salzburg."
+    }
+   ],
+   "symbole": [
+    "wohnt=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k4",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Kollegin ___ aus Kroatien. (kommen)",
+    "correctAnswer": "kommt",
+    "alternatives": [
+     "komme",
+     "kommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Meine Kollegin kommt aus Kroatien.",
+     "fa": "همکارم اهل کرواسی است.",
+     "en": "My colleague comes from Croatia."
+    }
+   ],
+   "symbole": [
+    "kommt=v.w"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k5",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ jeden Abend zusammen. (kochen)",
+    "correctAnswer": "kochen",
+    "alternatives": [
+     "kocht",
+     "koche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Wir kochen jeden Abend zusammen.",
+     "fa": "هر شب با هم آشپزی می‌کنیم.",
+     "en": "We cook together every evening."
+    }
+   ],
+   "symbole": [
+    "kochen=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k6",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie gern Musik, Frau Alt? (hören)",
+    "correctAnswer": "Hören",
+    "alternatives": [
+     "Hört",
+     "Hörst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Hören Sie gern Musik, Frau Alt?",
+     "fa": "موسیقی دوست دارید، خانم آلت؟",
+     "en": "Do you like listening to music, Ms Alt?"
+    }
+   ],
+   "symbole": [
+    "Hören=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k7",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Vater ___ in einem Hotel. (arbeiten)",
+    "correctAnswer": "arbeitet",
+    "alternatives": [
+     "arbeitt",
+     "arbeiten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Mein Vater arbeitet in einem Hotel.",
+     "fa": "پدرم در یک هتل کار می‌کند.",
+     "en": "My father works in a hotel."
+    }
+   ],
+   "symbole": [
+    "arbeitet=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k8",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warum ___ du nicht? (antworten)",
+    "correctAnswer": "antwortest",
+    "alternatives": [
+     "antwortst",
+     "antwortet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Warum antwortest du nicht?",
+     "fa": "چرا جواب نمی‌دهی؟",
+     "en": "Why don't you answer?"
+    }
+   ],
+   "symbole": [
+    "antwortest=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k9",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Chef ___ sehr viel. (reden)",
+    "correctAnswer": "redet",
+    "alternatives": [
+     "redt",
+     "reden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Der Chef redet sehr viel.",
+     "fa": "رئیس خیلی حرف می‌زند.",
+     "en": "The boss talks a lot."
+    }
+   ],
+   "symbole": [
+    "redet=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k10",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Geschäft ___ um neun Uhr. (öffnen)",
+    "correctAnswer": "öffnet",
+    "alternatives": [
+     "öffnt",
+     "öffnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Das Geschäft öffnet um neun Uhr.",
+     "fa": "مغازه ساعت نه باز می‌شود.",
+     "en": "The shop opens at nine o'clock."
+    }
+   ],
+   "symbole": [
+    "öffnet=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k11",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du gern Salsa? (tanzen)",
+    "correctAnswer": "Tanzt",
+    "alternatives": [
+     "Tanzst",
+     "Tanzest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -s, -ß, -z: du nur mit -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به s، ß یا z ختم می‌شود. برای du فقط -t می‌آید.",
+     "en": "The stem ends in s, ß or z, so du takes only -t."
+    },
+    {
+     "de": "Tanzt du gern Salsa?",
+     "fa": "رقص سالسا دوست داری؟",
+     "en": "Do you like dancing salsa?"
+    }
+   ],
+   "symbole": [
+    "Tanzt=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k12",
+   "lessonSlug": "konjugation-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Entschuldigung, wie ___ du? (heißen)",
+    "correctAnswer": "heißt",
+    "alternatives": [
+     "heißst",
+     "heiße"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -s, -ß, -z: du nur mit -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به s، ß یا z ختم می‌شود. برای du فقط -t می‌آید.",
+     "en": "The stem ends in s, ß or z, so du takes only -t."
+    },
+    {
+     "de": "Entschuldigung, wie heißt du?",
+     "fa": "ببخشید، اسمت چیست؟",
+     "en": "Excuse me, what's your name?"
+    }
+   ],
+   "symbole": [
+    "heißt=v.w"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k13",
+   "lessonSlug": "konjugation-praesens",
+   "type": "matching",
+   "promptDE": "Wer? Verbinde Person und Satz.",
+   "promptFA": "چه کسی؟ شخص را به جمله وصل کن.",
+   "promptEN": "Who? Match the person to the rest of the sentence.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich",
+      "right": "lerne seit März Deutsch."
+     },
+     {
+      "left": "Du",
+      "right": "lernst sehr schnell."
+     },
+     {
+      "left": "Meine Schwester",
+      "right": "lernt Spanisch."
+     },
+     {
+      "left": "Mein Freund und ich",
+      "right": "lernen zusammen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k14",
+   "lessonSlug": "konjugation-praesens",
+   "type": "matching",
+   "promptDE": "Wer? Verbinde Person und Satz.",
+   "promptFA": "چه کسی؟ شخص را به جمله وصل کن.",
+   "promptEN": "Who? Match the person to the rest of the sentence.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ihr",
+      "right": "trinkt viel Kaffee."
+     },
+     {
+      "left": "Du",
+      "right": "trinkst nie Tee."
+     },
+     {
+      "left": "Ich",
+      "right": "trinke nur Wasser."
+     },
+     {
+      "left": "Die Gäste",
+      "right": "trinken Saft."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k15",
+   "lessonSlug": "konjugation-praesens",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt zur Frage? Verbinde.",
+   "promptFA": "کدام جواب به سؤال می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer goes with the question? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wo wohnst du?",
+      "right": "Ich wohne in Bern."
+     },
+     {
+      "left": "Wo wohnt ihr?",
+      "right": "Wir wohnen in Wien."
+     },
+     {
+      "left": "Wo wohnt Karim?",
+      "right": "Er wohnt in Ulm."
+     },
+     {
+      "left": "Wo wohnen deine Eltern?",
+      "right": "Sie wohnen in Köln."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k16",
+   "lessonSlug": "konjugation-praesens",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt zur Frage? Verbinde.",
+   "promptFA": "کدام جواب به سؤال می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer goes with the question? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Arbeitest du heute?",
+      "right": "Nein, ich arbeite morgen."
+     },
+     {
+      "left": "Arbeitet Eva heute?",
+      "right": "Nein, sie arbeitet morgen."
+     },
+     {
+      "left": "Arbeitet ihr heute?",
+      "right": "Nein, wir arbeiten morgen."
+     },
+     {
+      "left": "Arbeiten die Männer heute?",
+      "right": "Nein, sie arbeiten morgen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k17",
+   "lessonSlug": "konjugation-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ihr findt den Weg allein.",
+     "Ihr finden den Weg allein.",
+     "Ihr findet den Weg allein."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Ihr findet den Weg allein.",
+     "fa": "خودتان راه را پیدا می‌کنید.",
+     "en": "You will find the way on your own."
+    }
+   ],
+   "symbole": [
+    "findet=v.w"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k18",
+   "lessonSlug": "konjugation-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Du sitzt am Fenster.",
+     "Du sitzst am Fenster.",
+     "Du sitze am Fenster."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Stamm auf -s, -ß, -z: du nur mit -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به s، ß یا z ختم می‌شود. برای du فقط -t می‌آید.",
+     "en": "The stem ends in s, ß or z, so du takes only -t."
+    },
+    {
+     "de": "Du sitzt am Fenster.",
+     "fa": "تو کنار پنجره نشسته‌ای.",
+     "en": "You are sitting by the window."
+    }
+   ],
+   "symbole": [
+    "sitzt=v.w"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k19",
+   "lessonSlug": "konjugation-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Meine Eltern reist gern.",
+     "Meine Eltern reise gern.",
+     "Meine Eltern reisen gern."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Meine Eltern reisen gern.",
+     "fa": "پدر و مادرم سفر را دوست دارند.",
+     "en": "My parents like travelling."
+    }
+   ],
+   "symbole": [
+    "reisen=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k20",
+   "lessonSlug": "konjugation-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lerne Deutsch.",
+    "instructionDE": "Schreib den ganzen Satz mit „wir“.",
+    "instructionFA": "کل جمله را با wir بنویس.",
+    "instructionEN": "Write the whole sentence with \"wir\".",
+    "correctAnswer": "Wir lernen Deutsch."
+   },
+   "explanationAfterAnswerDE": "Endungen: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "پایانه به فاعل بستگی دارد: ich با -e، du با -st، er و ihr با -t، wir و sie با -en.",
+     "en": "The ending depends on the subject: ich -e, du -st, er and ihr -t, wir and sie -en."
+    },
+    {
+     "de": "Wir lernen Deutsch.",
+     "fa": "ما آلمانی یاد می‌گیریم.",
+     "en": "We are learning German."
+    }
+   ],
+   "symbole": [
+    "lernen=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k21",
+   "lessonSlug": "konjugation-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir warten auf den Zug.",
+    "instructionDE": "Schreib den ganzen Satz mit „sie“ (eine Frau).",
+    "instructionFA": "کل جمله را با sie (یک زن) بنویس.",
+    "instructionEN": "Write the whole sentence with \"sie\" (one woman).",
+    "correctAnswer": "Sie wartet auf den Zug."
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Sie wartet auf den Zug.",
+     "fa": "او منتظر قطار است.",
+     "en": "She is waiting for the train."
+    }
+   ],
+   "symbole": [
+    "wartet=v.k"
+   ]
+  },
+  {
+   "id": "ex-konjugation-praesens-k22",
+   "lessonSlug": "konjugation-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich arbeite am Sonntag.",
+    "instructionDE": "Schreib den ganzen Satz mit „du“.",
+    "instructionFA": "کل جمله را با du بنویس.",
+    "instructionEN": "Write the whole sentence with \"du\".",
+    "correctAnswer": "Du arbeitest am Sonntag."
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d, -n (öffnen): vor -st und -t steht ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود، یا مثل öffnen تلفظش سخت است. پس قبل از پایانه یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, or is hard to pronounce like öffnen. So an -e- comes before the ending."
+    },
+    {
+     "de": "Du arbeitest am Sonntag.",
+     "fa": "تو یکشنبه کار می‌کنی.",
+     "en": "You work on Sunday."
+    }
+   ],
+   "symbole": [
+    "arbeitest=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k1",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Liebe Nora, ich ___ dir aus Graz. (schreiben)",
+    "correctAnswer": "schreibe",
+    "alternatives": [
+     "schreibt",
+     "schreiben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Liebe Nora, ich schreibe dir aus Graz.",
+     "fa": "نورای عزیز، از گراتس برایت می‌نویسم.",
+     "en": "Dear Nora, I'm writing to you from Graz."
+    }
+   ],
+   "symbole": [
+    "schreibe=v.w"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k2",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ hier einen Deutschkurs. (besuchen)",
+    "correctAnswer": "besuche",
+    "alternatives": [
+     "besucht",
+     "besuchst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Ich besuche hier einen Deutschkurs.",
+     "fa": "اینجا به کلاس آلمانی می‌روم.",
+     "en": "I'm attending a German course here."
+    }
+   ],
+   "symbole": [
+    "besuche=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k3",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kurs ___ jeden Tag drei Stunden. (dauern)",
+    "correctAnswer": "dauert",
+    "alternatives": [
+     "dauern",
+     "dauerst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Der Kurs dauert jeden Tag drei Stunden.",
+     "fa": "کلاس هر روز سه ساعت طول می‌کشد.",
+     "en": "The course lasts three hours every day."
+    }
+   ],
+   "symbole": [
+    "dauert=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k4",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Nachmittag ___ wir zusammen Hausaufgaben. (machen)",
+    "correctAnswer": "machen",
+    "alternatives": [
+     "macht",
+     "mache"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Am Nachmittag machen wir zusammen Hausaufgaben.",
+     "fa": "بعدازظهر با هم تکلیف‌ها را انجام می‌دهیم.",
+     "en": "In the afternoon we do homework together."
+    }
+   ],
+   "symbole": [
+    "machen=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k5",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Mitbewohnerin ___ als Kellnerin. (arbeiten)",
+    "correctAnswer": "arbeitet",
+    "alternatives": [
+     "arbeitt",
+     "arbeitest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ein -e- vor -st und -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود یا مثل öffnen است. پس یک -e- اضافه می‌آید.",
+     "en": "The stem ends in -t or -d, or is like öffnen, so an extra -e- is needed."
+    },
+    {
+     "de": "Meine Mitbewohnerin arbeitet als Kellnerin.",
+     "fa": "هم‌خانه‌ام پیشخدمت است.",
+     "en": "My flatmate works as a waitress."
+    }
+   ],
+   "symbole": [
+    "arbeitet=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k6",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag ___ meine Eltern. (kommen)",
+    "correctAnswer": "kommen",
+    "alternatives": [
+     "kommt",
+     "komme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Am Sonntag kommen meine Eltern.",
+     "fa": "یکشنبه پدر و مادرم می‌آیند.",
+     "en": "My parents are coming on Sunday."
+    }
+   ],
+   "symbole": [
+    "kommen=v.w"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k7",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست فعل را کامل کن.",
+   "promptEN": "From an e-mail: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann ___ du mich? (besuchen)",
+    "correctAnswer": "besuchst",
+    "alternatives": [
+     "besucht",
+     "besuche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Wann besuchst du mich?",
+     "fa": "کی به دیدنم می‌آیی؟",
+     "en": "When will you visit me?"
+    }
+   ],
+   "symbole": [
+    "besuchst=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k8",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Sommer ___ um acht Uhr ins Büro. (gehen)",
+    "correctAnswer": "geht",
+    "alternatives": [
+     "gehst",
+     "gehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Herr Sommer geht um acht Uhr ins Büro.",
+     "fa": "آقای زومر ساعت هشت به دفتر می‌رود.",
+     "en": "Mr Sommer goes to the office at eight."
+    }
+   ],
+   "symbole": [
+    "geht=v.w"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k9",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst ___ er das Fenster. (öffnen)",
+    "correctAnswer": "öffnet",
+    "alternatives": [
+     "öffnt",
+     "öffne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ein -e- vor -st und -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود یا مثل öffnen است. پس یک -e- اضافه می‌آید.",
+     "en": "The stem ends in -t or -d, or is like öffnen, so an extra -e- is needed."
+    },
+    {
+     "de": "Zuerst öffnet er das Fenster.",
+     "fa": "اول پنجره را باز می‌کند.",
+     "en": "First he opens the window."
+    }
+   ],
+   "symbole": [
+    "öffnet=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k10",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann ___ er einen Kaffee. (trinken)",
+    "correctAnswer": "trinkt",
+    "alternatives": [
+     "trinke",
+     "trinken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Dann trinkt er einen Kaffee.",
+     "fa": "بعد یک قهوه می‌نوشد.",
+     "en": "Then he drinks a coffee."
+    }
+   ],
+   "symbole": [
+    "trinkt=v.w"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k11",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei Kunden ___ schon. (warten)",
+    "correctAnswer": "warten",
+    "alternatives": [
+     "wartet",
+     "wartest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Zwei Kunden warten schon.",
+     "fa": "دو مشتری منتظرند.",
+     "en": "Two customers are already waiting."
+    }
+   ],
+   "symbole": [
+    "warten=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k12",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ viele Fragen. (stellen)",
+    "correctAnswer": "stellt",
+    "alternatives": [
+     "stellst",
+     "stellen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Er stellt viele Fragen.",
+     "fa": "سؤال‌های زیادی می‌پرسد.",
+     "en": "He asks many questions."
+    }
+   ],
+   "symbole": [
+    "stellt=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k13",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Kollegin ___ am Computer. (arbeiten)",
+    "correctAnswer": "arbeitet",
+    "alternatives": [
+     "arbeiten",
+     "arbeitt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ein -e- vor -st und -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود یا مثل öffnen است. پس یک -e- اضافه می‌آید.",
+     "en": "The stem ends in -t or -d, or is like öffnen, so an extra -e- is needed."
+    },
+    {
+     "de": "Seine Kollegin arbeitet am Computer.",
+     "fa": "همکارش با کامپیوتر کار می‌کند.",
+     "en": "His colleague is working at the computer."
+    }
+   ],
+   "symbole": [
+    "arbeitet=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k14",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Arbeitstag: Ergänze die richtige Form.",
+   "promptFA": "یک روز کاری: شکل درست فعل را کامل کن.",
+   "promptEN": "A working day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um fünf Uhr ___ die beiden nach Hause. (gehen)",
+    "correctAnswer": "gehen",
+    "alternatives": [
+     "geht",
+     "gehst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Um fünf Uhr gehen die beiden nach Hause.",
+     "fa": "ساعت پنج هر دو به خانه می‌روند.",
+     "en": "At five o'clock both of them go home."
+    }
+   ],
+   "symbole": [
+    "gehen=v.w"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k15",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "finde"
+     },
+     {
+      "left": "du",
+      "right": "findest"
+     },
+     {
+      "left": "er",
+      "right": "findet"
+     },
+     {
+      "left": "wir",
+      "right": "finden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ein -e- vor -st und -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود یا مثل öffnen است. پس یک -e- اضافه می‌آید.",
+     "en": "The stem ends in -t or -d, or is like öffnen, so an extra -e- is needed."
+    }
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k16",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "kaufe"
+     },
+     {
+      "left": "du",
+      "right": "kaufst"
+     },
+     {
+      "left": "Tina",
+      "right": "kauft"
+     },
+     {
+      "left": "die Leute",
+      "right": "kaufen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    }
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k17",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Du redst zu viel.",
+     "Du redest zu viel.",
+     "Du redet zu viel."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: ein -e- vor -st und -t.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d ختم می‌شود یا مثل öffnen است. پس یک -e- اضافه می‌آید.",
+     "en": "The stem ends in -t or -d, or is like öffnen, so an extra -e- is needed."
+    },
+    {
+     "de": "Du redest zu viel.",
+     "fa": "زیاد حرف می‌زنی.",
+     "en": "You talk too much."
+    }
+   ],
+   "symbole": [
+    "redest=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k18",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Meine",
+     "lernt",
+     "heute",
+     "Mathematik",
+     "Schwester"
+    ],
+    "correctSentence": "Meine Schwester lernt heute Mathematik."
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Meine Schwester lernt heute Mathematik.",
+     "fa": "خواهرم امروز ریاضی می‌خواند.",
+     "en": "My sister is studying maths today."
+    }
+   ],
+   "symbole": [
+    "lernt=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k19",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Kaufst",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Kaufst",
+   "promptEN": "Put the words in order. Start with: Kaufst",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Brot",
+     "du",
+     "morgen",
+     "Kaufst"
+    ],
+    "correctSentence": "Kaufst du morgen Brot?"
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "erklaerung": [
+    {
+     "fa": "اول -en را بردار، بعد پایانه‌ی همان شخص را بگذار.",
+     "en": "First take off -en, then add the ending for that person."
+    },
+    {
+     "de": "Kaufst du morgen Brot?",
+     "fa": "فردا نان می‌خری؟",
+     "en": "Are you buying bread tomorrow?"
+    }
+   ],
+   "symbole": [
+    "Kaufst=v.k"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k1",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hallo! ___ ihr neu im Haus?",
+    "correctAnswer": "Seid",
+    "alternatives": [
+     "Sind",
+     "Bist"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Hallo! Seid ihr neu im Haus?",
+     "fa": "سلام! شما تازه به این ساختمان آمده‌اید؟",
+     "en": "Hello! Are you new in the building?"
+    }
+   ],
+   "symbole": [
+    "Seid=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k2",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ja, wir ___ die Familie Demir.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "seid",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Ja, wir sind die Familie Demir.",
+     "fa": "بله، ما خانواده‌ی دمیر هستیم.",
+     "en": "Yes, we are the Demir family."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k3",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und wer ___ du?",
+    "correctAnswer": "bist",
+    "alternatives": [
+     "ist",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Und wer bist du?",
+     "fa": "و تو کی هستی؟",
+     "en": "And who are you?"
+    }
+   ],
+   "symbole": [
+    "bist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k4",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ Jonas und wohne oben.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "ist",
+     "bist"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Ich bin Jonas und wohne oben.",
+     "fa": "من یوناس هستم و طبقه‌ی بالا زندگی می‌کنم.",
+     "en": "I'm Jonas and I live upstairs."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k5",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Eltern ___ gerade nicht da.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "seid",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Meine Eltern sind gerade nicht da.",
+     "fa": "پدر و مادرم الان نیستند.",
+     "en": "My parents are not here at the moment."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k6",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Aufzug ___ leider kaputt.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "bist",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Der Aufzug ist leider kaputt.",
+     "fa": "آسانسور متأسفانه خراب است.",
+     "en": "Unfortunately the lift is broken."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k7",
+   "lessonSlug": "verb-sein",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „sein“.",
+   "promptFA": "شکل درست sein را کامل کن.",
+   "promptEN": "Fill in the correct form of \"sein\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie die Lehrerin?",
+    "correctAnswer": "Sind",
+    "alternatives": [
+     "Seid",
+     "Ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Sind Sie die Lehrerin?",
+     "fa": "شما معلم هستید؟",
+     "en": "Are you the teacher?"
+    }
+   ],
+   "symbole": [
+    "Sind=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k8",
+   "lessonSlug": "verb-sein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mein",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mein",
+   "promptEN": "Put the words in order. Start with: Mein",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Mein",
+     "sehr",
+     "klein",
+     "Zimmer",
+     "ist"
+    ],
+    "correctSentence": "Mein Zimmer ist sehr klein."
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Mein Zimmer ist sehr klein.",
+     "fa": "اتاقم خیلی کوچک است.",
+     "en": "My room is very small."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k9",
+   "lessonSlug": "verb-sein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Seid",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Seid",
+   "promptEN": "Put the words in order. Start with: Seid",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "fertig",
+     "schon",
+     "Seid",
+     "ihr"
+    ],
+    "correctSentence": "Seid ihr schon fertig?"
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Seid ihr schon fertig?",
+     "fa": "حاضرید؟",
+     "en": "Are you ready yet?"
+    }
+   ],
+   "symbole": [
+    "Seid=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-sein-k10",
+   "lessonSlug": "verb-sein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin im Kino.",
+    "instructionDE": "Schreib den ganzen Satz mit „meine Freunde“.",
+    "instructionFA": "کل جمله را با meine Freunde بنویس.",
+    "instructionEN": "Write the whole sentence with \"meine Freunde\".",
+    "correctAnswer": "Meine Freunde sind im Kino."
+   },
+   "explanationAfterAnswerDE": "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein بی‌قاعده است و شش شکلش را باید حفظ کرد: ich bin، du bist، er ist، wir sind، ihr seid، sie sind.",
+     "en": "sein is irregular; learn its forms by heart: ich bin, du bist, er ist, wir sind, ihr seid, sie sind."
+    },
+    {
+     "de": "Meine Freunde sind im Kino.",
+     "fa": "دوستانم در سینما هستند.",
+     "en": "My friends are at the cinema."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k1",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „haben“.",
+   "promptFA": "شکل درست haben را کامل کن.",
+   "promptEN": "Fill in the correct form of \"haben\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ zwei Kinder.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "habt",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "erklaerung": [
+    {
+     "fa": "در شکل‌های du و er حرف b می‌افتد: du hast، er hat. بقیه عادی‌اند.",
+     "en": "In the du and er forms the b drops out: du hast, er hat. The other forms are regular."
+    },
+    {
+     "de": "Wir haben zwei Kinder.",
+     "fa": "ما دو بچه داریم.",
+     "en": "We have two children."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k2",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „haben“.",
+   "promptFA": "شکل درست haben را کامل کن.",
+   "promptEN": "Fill in the correct form of \"haben\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr morgen Unterricht?",
+    "correctAnswer": "Habt",
+    "alternatives": [
+     "Haben",
+     "Hast"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "erklaerung": [
+    {
+     "fa": "در شکل‌های du و er حرف b می‌افتد: du hast، er hat. بقیه عادی‌اند.",
+     "en": "In the du and er forms the b drops out: du hast, er hat. The other forms are regular."
+    },
+    {
+     "de": "Habt ihr morgen Unterricht?",
+     "fa": "فردا کلاس دارید؟",
+     "en": "Do you have lessons tomorrow?"
+    }
+   ],
+   "symbole": [
+    "Habt=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k3",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „haben“.",
+   "promptFA": "شکل درست haben را کامل کن.",
+   "promptEN": "Fill in the correct form of \"haben\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tante ___ einen Garten.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "habt",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "erklaerung": [
+    {
+     "fa": "در شکل‌های du و er حرف b می‌افتد: du hast، er hat. بقیه عادی‌اند.",
+     "en": "In the du and er forms the b drops out: du hast, er hat. The other forms are regular."
+    },
+    {
+     "de": "Meine Tante hat einen Garten.",
+     "fa": "خاله‌ام یک باغچه دارد.",
+     "en": "My aunt has a garden."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k4",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „haben“.",
+   "promptFA": "شکل درست haben را کامل کن.",
+   "promptEN": "Fill in the correct form of \"haben\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie eine Frage, Herr Lind?",
+    "correctAnswer": "Haben",
+    "alternatives": [
+     "Habt",
+     "Hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "erklaerung": [
+    {
+     "fa": "در شکل‌های du و er حرف b می‌افتد: du hast، er hat. بقیه عادی‌اند.",
+     "en": "In the du and er forms the b drops out: du hast, er hat. The other forms are regular."
+    },
+    {
+     "de": "Haben Sie eine Frage, Herr Lind?",
+     "fa": "سؤالی دارید، آقای لیند؟",
+     "en": "Do you have a question, Mr Lind?"
+    }
+   ],
+   "symbole": [
+    "Haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k5",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ müde und gehe ins Bett.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Ich bin müde und gehe ins Bett.",
+     "fa": "خسته‌ام و می‌روم بخوابم.",
+     "en": "I'm tired and I'm going to bed."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k6",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hund ___ Angst.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Der Hund hat Angst.",
+     "fa": "سگ می‌ترسد.",
+     "en": "The dog is afraid."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k7",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tochter ___ sechs Jahre alt.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Meine Tochter ist sechs Jahre alt.",
+     "fa": "دخترم شش سالش است.",
+     "en": "My daughter is six years old."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k8",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ heute keine Zeit.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sind",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Wir haben heute keine Zeit.",
+     "fa": "امروز وقت نداریم.",
+     "en": "We don't have time today."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k9",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Ott ___ Ingenieur.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Herr Ott ist Ingenieur.",
+     "fa": "آقای اُت مهندس است.",
+     "en": "Mr Ott is an engineer."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-haben-k10",
+   "lessonSlug": "verb-haben",
+   "type": "fillBlank",
+   "promptDE": "sein oder haben? Ergänze.",
+   "promptFA": "sein یا haben؟ کامل کن.",
+   "promptEN": "sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du Hunger?",
+    "correctAnswer": "Hast",
+    "alternatives": [
+     "Bist",
+     "Seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Besitz, Zeit, Hunger, Angst: haben. Eigenschaft, Beruf, Ort, Alter: sein.",
+   "erklaerung": [
+    {
+     "fa": "برای داشتن چیزی، وقت، گرسنگی و ترس haben می‌آید. برای صفت، شغل، جا و سن sein.",
+     "en": "Possession, time, hunger and fear take haben. Qualities, jobs, places and age take sein."
+    },
+    {
+     "de": "Hast du Hunger?",
+     "fa": "گرسنه‌ای؟",
+     "en": "Are you hungry?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl"
    ]
   }
  ]

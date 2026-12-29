@@ -531,6 +531,154 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Im Nebensatz: ein Wort",
+     "headingFA": "در جمله‌ی فرعی: دوباره سر هم",
+     "headingEN": "In a subordinate clause: one word",
+     "bodyDE": "Nach weil, dass, wenn steht das Verb am Ende. Präfix und Verb sind dann wieder ein Wort: weil ich früh aufstehe.",
+     "teile": [
+      {
+       "fa": "بعد از weil، dass و wenn فعل آخر جمله می‌رود. آنجا پیشوند و فعل دوباره یک کلمه می‌شوند:",
+       "en": "After weil, dass and wenn the verb goes to the end. There prefix and verb become one word again:"
+      },
+      {
+       "de": "Ich gehe jetzt, weil der Bus gleich **abfährt**.",
+       "fa": "الان می‌روم، چون اتوبوس دارد راه می‌افتد.",
+       "en": "I am leaving now because the bus is about to go.",
+       "symbole": [
+        "abfährt=v.w.t"
+       ]
+      },
+      {
+       "de": "Schreib mir, wenn du **ankommst**.",
+       "fa": "وقتی رسیدی به من پیام بده.",
+       "en": "Text me when you arrive.",
+       "symbole": [
+        "ankommst=v.w.t"
+       ]
+      },
+      {
+       "de": "Ich gehe jetzt, weil der Bus fährt gleich ab.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Diese Präfixe sind trennbar",
+     "headingFA": "این پیشوندها جدا می‌شوند",
+     "headingEN": "These prefixes are separable",
+     "bodyDE": "Trennbar sind zum Beispiel: ab, an, auf, aus, ein, fern, her, hin, los, mit, statt, teil, um, vor, weg, weiter, zu, zurück, zusammen. Man betont sie: ANkommen, AUFstehen.",
+     "teile": [
+      {
+       "fa": "پیشوند جداشدنی خودش تکیه دارد؛ یعنی آن را بلندتر می‌گوییم. معنی فعل با پیشوند عوض می‌شود:",
+       "en": "A separable prefix is stressed, so we say it louder. The prefix changes the meaning of the verb:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ab · abfahren",
+         "fa": "راه افتادن",
+         "en": "to depart"
+        },
+        {
+         "de": "an · ankommen",
+         "fa": "رسیدن",
+         "en": "to arrive"
+        },
+        {
+         "de": "auf · aufmachen",
+         "fa": "باز کردن",
+         "en": "to open"
+        },
+        {
+         "de": "aus · aussteigen",
+         "fa": "پیاده شدن",
+         "en": "to get off"
+        },
+        {
+         "de": "ein · einsteigen",
+         "fa": "سوار شدن",
+         "en": "to get on"
+        },
+        {
+         "de": "um · umsteigen",
+         "fa": "خط عوض کردن",
+         "en": "to change trains"
+        },
+        {
+         "de": "her · herkommen",
+         "fa": "به این طرف آمدن",
+         "en": "to come here"
+        },
+        {
+         "de": "mit · mitbringen",
+         "fa": "همراه آوردن",
+         "en": "to bring along"
+        },
+        {
+         "de": "statt · stattfinden",
+         "fa": "برگزار شدن",
+         "en": "to take place"
+        },
+        {
+         "de": "teil · teilnehmen",
+         "fa": "شرکت کردن",
+         "en": "to take part"
+        },
+        {
+         "de": "vor · vorlesen",
+         "fa": "بلند خواندن برای کسی",
+         "en": "to read aloud"
+        },
+        {
+         "de": "weg · weggehen",
+         "fa": "از جایی رفتن",
+         "en": "to go away"
+        },
+        {
+         "de": "weiter · weitermachen",
+         "fa": "ادامه دادن",
+         "en": "to continue"
+        },
+        {
+         "de": "zu · zuhören",
+         "fa": "گوش دادن",
+         "en": "to listen"
+        },
+        {
+         "de": "zurück · zurückkommen",
+         "fa": "برگشتن",
+         "en": "to come back"
+        },
+        {
+         "de": "zusammen · zusammenarbeiten",
+         "fa": "با هم کار کردن",
+         "en": "to work together"
+        }
+       ]
+      },
+      {
+       "de": "Das Fest **findet** im Garten **statt**.",
+       "fa": "جشن در باغ برگزار می‌شود.",
+       "en": "The party takes place in the garden.",
+       "symbole": [
+        "findet … statt=v.w.t"
+       ]
+      },
+      {
+       "de": "Wir **steigen** in Ulm **um**.",
+       "fa": "در اولم قطار عوض می‌کنیم.",
+       "en": "We change trains in Ulm.",
+       "symbole": [
+        "steigen … um=v.w.t"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -599,6 +747,33 @@
      "meaningEN": "The children are putting on their shoes.",
      "symbole": [
       "ziehen … an=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Steigen Sie bitte hinten ein!",
+     "meaningFA": "لطفاً از در عقب سوار شوید!",
+     "meaningEN": "Please get on at the back!",
+     "symbole": [
+      "Steigen … ein=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wir müssen in München umsteigen.",
+     "meaningFA": "باید در مونیخ قطار عوض کنیم.",
+     "meaningEN": "We have to change in Munich.",
+     "symbole": [
+      "umsteigen=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Ich bleibe zu Hause, weil meine Tante vorbeikommt.",
+     "meaningFA": "خانه می‌مانم، چون خاله‌ام سر می‌زند.",
+     "meaningEN": "I am staying at home because my aunt is dropping by.",
+     "symbole": [
+      "vorbeikommt=v.w.t"
      ]
     }
    ],
@@ -710,6 +885,12 @@
        "cells": [
         "Ich muss früh aufstehen."
        ]
+      },
+      {
+       "rowLabel": "Nebensatz",
+       "cells": [
+        "…, weil ich früh aufstehe."
+       ]
       }
      ]
     }
@@ -728,7 +909,42 @@
     "ex-trenn-8",
     "ex-trenn-9",
     "ex-trenn-10",
-    "ex-trenn-11"
+    "ex-trenn-11",
+    "ex-trennbare-verben-k1",
+    "ex-trennbare-verben-k2",
+    "ex-trennbare-verben-k3",
+    "ex-trennbare-verben-k4",
+    "ex-trennbare-verben-k5",
+    "ex-trennbare-verben-k6",
+    "ex-trennbare-verben-k7",
+    "ex-trennbare-verben-k8",
+    "ex-trennbare-verben-k9",
+    "ex-trennbare-verben-k10",
+    "ex-trennbare-verben-k11",
+    "ex-trennbare-verben-k12",
+    "ex-trennbare-verben-k13",
+    "ex-trennbare-verben-k14",
+    "ex-trennbare-verben-k15",
+    "ex-trennbare-verben-k16",
+    "ex-trennbare-verben-k17",
+    "ex-trennbare-verben-k18",
+    "ex-trennbare-verben-k19",
+    "ex-trennbare-verben-k20",
+    "ex-trennbare-verben-k21",
+    "ex-trennbare-verben-k22",
+    "ex-trennbare-verben-k23",
+    "ex-trennbare-verben-k24",
+    "ex-trennbare-verben-k25",
+    "ex-trennbare-verben-k26",
+    "ex-trennbare-verben-k27",
+    "ex-trennbare-verben-k28",
+    "ex-trennbare-verben-k29",
+    "ex-trennbare-verben-k30",
+    "ex-trennbare-verben-k31",
+    "ex-trennbare-verben-k32",
+    "ex-trennbare-verben-k33",
+    "ex-trennbare-verben-k34",
+    "ex-trennbare-verben-k35"
    ]
   },
   {
@@ -1329,6 +1545,24 @@
      "symbole": [
       "mag=v.wo"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Am Wochenende möchte ich nur schlafen.",
+     "meaningFA": "آخر هفته فقط می‌خواهم بخوابم.",
+     "meaningEN": "At the weekend I just want to sleep.",
+     "symbole": [
+      "möchte=v.wo"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Könnt ihr bitte etwas leiser sein?",
+     "meaningFA": "می‌شود لطفاً کمی آرام‌تر باشید؟",
+     "meaningEN": "Could you please be a bit quieter?",
+     "symbole": [
+      "Könnt=v.wo"
+     ]
     }
    ],
    "tables": [
@@ -1470,7 +1704,33 @@
     "ex-modal-7",
     "ex-modal-8",
     "ex-modal-9",
-    "ex-modal-12"
+    "ex-modal-12",
+    "ex-modalverben-k1",
+    "ex-modalverben-k2",
+    "ex-modalverben-k3",
+    "ex-modalverben-k4",
+    "ex-modalverben-k5",
+    "ex-modalverben-k6",
+    "ex-modalverben-k7",
+    "ex-modalverben-k8",
+    "ex-modalverben-k9",
+    "ex-modalverben-k10",
+    "ex-modalverben-k11",
+    "ex-modalverben-k12",
+    "ex-modalverben-k13",
+    "ex-modalverben-k14",
+    "ex-modalverben-k15",
+    "ex-modalverben-k16",
+    "ex-modalverben-k17",
+    "ex-modalverben-k18",
+    "ex-modalverben-k19",
+    "ex-modalverben-k20",
+    "ex-modalverben-k21",
+    "ex-modalverben-k22",
+    "ex-modalverben-k23",
+    "ex-modalverben-k24",
+    "ex-modalverben-k25",
+    "ex-modalverben-k26"
    ]
   },
   {
@@ -2026,6 +2286,64 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wofür braucht man den Imperativ?",
+     "headingFA": "امر فقط دستور نیست",
+     "headingEN": "The imperative is not only for orders",
+     "bodyDE": "Der Imperativ steht für Bitten, Ratschläge, Anleitungen und gute Wünsche.",
+     "teile": [
+      {
+       "fa": "فعل امر را برای خواهش، توصیه، راهنمایی و آرزوی خوب هم به کار می‌بریم:",
+       "en": "We also use the imperative for requests, advice, instructions and good wishes:"
+      },
+      {
+       "de": "**Trink** einen Tee, das hilft!",
+       "fa": "یک چای بنوش، کمک می‌کند!",
+       "en": "Have a tea; that helps!",
+       "analyse": [
+        {
+         "de": "Rat",
+         "fa": "توصیه",
+         "en": "advice"
+        }
+       ],
+       "symbole": [
+        "Trink=v.w.im"
+       ]
+      },
+      {
+       "de": "**Schneiden Sie** die Zwiebeln klein.",
+       "fa": "پیازها را ریز خرد کنید.",
+       "en": "Chop the onions finely.",
+       "analyse": [
+        {
+         "de": "Anleitung",
+         "fa": "راهنمایی",
+         "en": "instructions"
+        }
+       ],
+       "symbole": [
+        "Schneiden=v.w.im"
+       ]
+      },
+      {
+       "de": "**Komm** gut nach Hause!",
+       "fa": "به سلامت به خانه برسی!",
+       "en": "Get home safely!",
+       "analyse": [
+        {
+         "de": "Wunsch",
+         "fa": "آرزو",
+         "en": "wish"
+        }
+       ],
+       "symbole": [
+        "Komm=v.w.im"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2083,6 +2401,24 @@
      "symbole": [
       "Vergesst=v.w.im"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Lest bitte den Text auf Seite zwölf!",
+     "meaningFA": "لطفاً متن صفحه‌ی دوازده را بخوانید!",
+     "meaningEN": "Please read the text on page twelve!",
+     "symbole": [
+      "Lest=v.w.im"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Schreiben Sie bitte Ihren Namen hier!",
+     "meaningFA": "لطفاً اسمتان را اینجا بنویسید!",
+     "meaningEN": "Please write your name here!",
+     "symbole": [
+      "Schreiben=v.w.im"
+     ]
     }
    ],
    "tables": [
@@ -2129,6 +2465,46 @@
         "gebt",
         "geben Sie"
        ]
+      },
+      {
+       "rowLabel": "kommen",
+       "cells": [
+        "komm",
+        "kommt",
+        "kommen Sie"
+       ]
+      },
+      {
+       "rowLabel": "lesen",
+       "cells": [
+        "lies",
+        "lest",
+        "lesen Sie"
+       ]
+      },
+      {
+       "rowLabel": "essen",
+       "cells": [
+        "iss",
+        "esst",
+        "essen Sie"
+       ]
+      },
+      {
+       "rowLabel": "helfen",
+       "cells": [
+        "hilf",
+        "helft",
+        "helfen Sie"
+       ]
+      },
+      {
+       "rowLabel": "schreiben",
+       "cells": [
+        "schreib",
+        "schreibt",
+        "schreiben Sie"
+       ]
       }
      ]
     }
@@ -2145,7 +2521,20 @@
     "ex-imp-5",
     "ex-imp-6",
     "ex-imp-7",
-    "ex-imp-8"
+    "ex-imp-8",
+    "ex-imperativ-k1",
+    "ex-imperativ-k2",
+    "ex-imperativ-k3",
+    "ex-imperativ-k4",
+    "ex-imperativ-k5",
+    "ex-imperativ-k6",
+    "ex-imperativ-k7",
+    "ex-imperativ-k8",
+    "ex-imperativ-k9",
+    "ex-imperativ-k10",
+    "ex-imperativ-k11",
+    "ex-imperativ-k12",
+    "ex-imperativ-k13"
    ]
   },
   {
@@ -2400,6 +2789,24 @@
      "symbole": [
       "Fangen … an=v.w.im"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Hab keine Angst, wir helfen dir!",
+     "meaningFA": "نترس، ما کمکت می‌کنیم!",
+     "meaningEN": "Don't be afraid, we will help you!",
+     "symbole": [
+      "Hab=v.wl"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Lade doch auch die Nachbarn ein!",
+     "meaningFA": "همسایه‌ها را هم دعوت کن!",
+     "meaningEN": "Why don't you invite the neighbours too!",
+     "symbole": [
+      "Lade … ein=v.w.t"
+     ]
     }
    ],
    "tables": [
@@ -2477,7 +2884,21 @@
     "ex-imperativ-besonderheiten-5",
     "ex-imperativ-besonderheiten-6",
     "ex-imperativ-besonderheiten-7",
-    "ex-imperativ-besonderheiten-8"
+    "ex-imperativ-besonderheiten-8",
+    "ex-imperativ-besonderheiten-k1",
+    "ex-imperativ-besonderheiten-k2",
+    "ex-imperativ-besonderheiten-k3",
+    "ex-imperativ-besonderheiten-k4",
+    "ex-imperativ-besonderheiten-k5",
+    "ex-imperativ-besonderheiten-k6",
+    "ex-imperativ-besonderheiten-k7",
+    "ex-imperativ-besonderheiten-k8",
+    "ex-imperativ-besonderheiten-k9",
+    "ex-imperativ-besonderheiten-k10",
+    "ex-imperativ-besonderheiten-k11",
+    "ex-imperativ-besonderheiten-k12",
+    "ex-imperativ-besonderheiten-k13",
+    "ex-imperativ-besonderheiten-k14"
    ]
   },
   {
@@ -7349,6 +7770,114 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Mit Präfix: einladen, anfangen, fernsehen",
+     "headingFA": "با پیشوند: einladen، anfangen، fernsehen",
+     "headingEN": "With a prefix: einladen, anfangen, fernsehen",
+     "bodyDE": "Auch trennbare Verben wechseln den Vokal: ich lade ein, du lädst ein, er lädt ein. Das Präfix steht am Ende.",
+     "teile": [
+      {
+       "fa": "در فعل‌های جداشدنی هم صدا عوض می‌شود و پیشوند آخر جمله می‌رود:",
+       "en": "Separable verbs change their vowel too, and the prefix goes to the end:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "einladen · er lädt ein",
+         "fa": "دعوت کردن",
+         "en": "to invite"
+        },
+        {
+         "de": "anfangen · er fängt an",
+         "fa": "شروع شدن",
+         "en": "to begin"
+        },
+        {
+         "de": "einschlafen · er schläft ein",
+         "fa": "به خواب رفتن",
+         "en": "to fall asleep"
+        },
+        {
+         "de": "fernsehen · er sieht fern",
+         "fa": "تلویزیون دیدن",
+         "en": "to watch TV"
+        },
+        {
+         "de": "mitnehmen · er nimmt mit",
+         "fa": "همراه بردن",
+         "en": "to take along"
+        }
+       ]
+      },
+      {
+       "de": "Der Film **fängt** gleich **an**.",
+       "fa": "فیلم الان شروع می‌شود.",
+       "en": "The film is about to start.",
+       "symbole": [
+        "fängt … an=v.w.t"
+       ]
+      },
+      {
+       "fa": "در einladen برای er فقط -t تنها می‌آید و e اضافه نمی‌شود:",
+       "en": "With einladen the er form has no extra e:"
+      },
+      {
+       "de": "Sie **lädt** ihre Nachbarn **ein**.",
+       "fa": "او همسایه‌هایش را دعوت می‌کند.",
+       "en": "She invites her neighbours.",
+       "symbole": [
+        "lädt … ein=v.w.t"
+       ]
+      },
+      {
+       "de": "Sie ladet ihre Nachbarn ein.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Vom Satz zum Wörterbuch",
+     "headingFA": "از جمله به لغت‌نامه",
+     "headingEN": "From the sentence to the dictionary",
+     "bodyDE": "Im Wörterbuch steht der Infinitiv. ä in der Verbform kommt meistens von a, i oder ie kommt oft von e.",
+     "teile": [
+      {
+       "fa": "در لغت‌نامه فقط مصدر هست. اگر فعلی را با ä دیدی، زیر a بگرد. اگر با i یا ie دیدی، شاید مصدرش e دارد:",
+       "en": "The dictionary lists only the infinitive. If you see ä in a verb, look under a. If you see i or ie, the infinitive may have e:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er wäscht",
+         "fa": "در لغت‌نامه: waschen",
+         "en": "in the dictionary: waschen"
+        },
+        {
+         "de": "es gibt",
+         "fa": "در لغت‌نامه: geben",
+         "en": "in the dictionary: geben"
+        },
+        {
+         "de": "sie empfiehlt",
+         "fa": "در لغت‌نامه: empfehlen",
+         "en": "in the dictionary: empfehlen"
+        }
+       ]
+      },
+      {
+       "de": "Der Kellner **empfiehlt** die Suppe.",
+       "fa": "گارسون سوپ را پیشنهاد می‌کند.",
+       "en": "The waiter recommends the soup.",
+       "symbole": [
+        "empfiehlt=v.w"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -7493,6 +8022,33 @@
      "symbole": [
       "kommt=v.w"
      ]
+    },
+    {
+     "id": "ex-8",
+     "german": "In der Kantine gibt es heute Reis.",
+     "meaningFA": "امروز در غذاخوری برنج هست.",
+     "meaningEN": "There is rice in the canteen today.",
+     "symbole": [
+      "gibt=v.w"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Du wirst immer besser!",
+     "meaningFA": "داری بهتر و بهتر می‌شوی!",
+     "meaningEN": "You are getting better and better!",
+     "symbole": [
+      "wirst=v.wl"
+     ]
+    },
+    {
+     "id": "ex-10",
+     "german": "Unser Chef lädt alle zum Essen ein.",
+     "meaningFA": "رئیسمان همه را به غذا دعوت می‌کند.",
+     "meaningEN": "Our boss is inviting everyone to a meal.",
+     "symbole": [
+      "lädt … ein=v.w.t"
+     ]
     }
    ],
    "tables": [
@@ -7612,6 +8168,54 @@
         "läufst",
         "läuft"
        ]
+      },
+      {
+       "rowLabel": "geben",
+       "cells": [
+        "gebe",
+        "gibst",
+        "gibt"
+       ]
+      },
+      {
+       "rowLabel": "werden",
+       "cells": [
+        "werde",
+        "wirst",
+        "wird"
+       ]
+      },
+      {
+       "rowLabel": "waschen",
+       "cells": [
+        "wasche",
+        "wäschst",
+        "wäscht"
+       ]
+      },
+      {
+       "rowLabel": "gefallen",
+       "cells": [
+        "gefalle",
+        "gefällst",
+        "gefällt"
+       ]
+      },
+      {
+       "rowLabel": "einladen",
+       "cells": [
+        "lade ein",
+        "lädst ein",
+        "lädt ein"
+       ]
+      },
+      {
+       "rowLabel": "anfangen",
+       "cells": [
+        "fange an",
+        "fängst an",
+        "fängt an"
+       ]
       }
      ]
     },
@@ -7679,7 +8283,46 @@
     "ex-unregpr-6",
     "ex-unregpr-7",
     "ex-unregpr-8",
-    "ex-unregpr-9"
+    "ex-unregpr-9",
+    "ex-unregelmaessig-praesens-k1",
+    "ex-unregelmaessig-praesens-k2",
+    "ex-unregelmaessig-praesens-k3",
+    "ex-unregelmaessig-praesens-k4",
+    "ex-unregelmaessig-praesens-k5",
+    "ex-unregelmaessig-praesens-k6",
+    "ex-unregelmaessig-praesens-k7",
+    "ex-unregelmaessig-praesens-k8",
+    "ex-unregelmaessig-praesens-k9",
+    "ex-unregelmaessig-praesens-k10",
+    "ex-unregelmaessig-praesens-k11",
+    "ex-unregelmaessig-praesens-k12",
+    "ex-unregelmaessig-praesens-k13",
+    "ex-unregelmaessig-praesens-k14",
+    "ex-unregelmaessig-praesens-k15",
+    "ex-unregelmaessig-praesens-k16",
+    "ex-unregelmaessig-praesens-k17",
+    "ex-unregelmaessig-praesens-k18",
+    "ex-unregelmaessig-praesens-k19",
+    "ex-unregelmaessig-praesens-k20",
+    "ex-unregelmaessig-praesens-k21",
+    "ex-unregelmaessig-praesens-k22",
+    "ex-unregelmaessig-praesens-k23",
+    "ex-unregelmaessig-praesens-k24",
+    "ex-unregelmaessig-praesens-k25",
+    "ex-unregelmaessig-praesens-k26",
+    "ex-unregelmaessig-praesens-k27",
+    "ex-unregelmaessig-praesens-k28",
+    "ex-unregelmaessig-praesens-k29",
+    "ex-unregelmaessig-praesens-k30",
+    "ex-unregelmaessig-praesens-k31",
+    "ex-unregelmaessig-praesens-k32",
+    "ex-unregelmaessig-praesens-k33",
+    "ex-unregelmaessig-praesens-k34",
+    "ex-unregelmaessig-praesens-k35",
+    "ex-unregelmaessig-praesens-k36",
+    "ex-unregelmaessig-praesens-k37",
+    "ex-unregelmaessig-praesens-k38",
+    "ex-unregelmaessig-praesens-k39"
    ]
   },
   {
@@ -8685,6 +9328,88 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "möchten und mögen im Präsens",
+     "headingFA": "möchten و mögen در زمان حال",
+     "headingEN": "möchten and mögen in the present",
+     "bodyDE": "möchten braucht man für höfliche Wünsche, mögen für alles, was man gern hat. ich und er haben dieselbe Form.",
+     "teile": [
+      {
+       "fa": "این دو را هر روز لازم داری: möchten برای خواستن مؤدبانه و mögen برای دوست داشتن. شکل ich و er یکی است:",
+       "en": "You need these two every day: möchten for polite wishes and mögen for liking. ich and er share one form:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich möchte · er möchte",
+         "fa": "می‌خواهم · می‌خواهد",
+         "en": "I would like · he would like"
+        },
+        {
+         "de": "wir möchten · ihr möchtet",
+         "fa": "می‌خواهیم · می‌خواهید",
+         "en": "we would like · you would like"
+        },
+        {
+         "de": "ich mag · er mag",
+         "fa": "دوست دارم · دوست دارد",
+         "en": "I like · he likes"
+        },
+        {
+         "de": "wir mögen · ihr mögt",
+         "fa": "دوست داریم · دوست دارید",
+         "en": "we like · you like"
+        }
+       ]
+      },
+      {
+       "de": "Wir **möchten** bestellen, bitte.",
+       "fa": "می‌خواهیم سفارش بدهیم، لطفاً.",
+       "en": "We would like to order, please.",
+       "symbole": [
+        "möchten=v.wo"
+       ]
+      },
+      {
+       "de": "Er **mag** keinen Käse.",
+       "fa": "او پنیر دوست ندارد.",
+       "en": "He doesn't like cheese.",
+       "symbole": [
+        "mag=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "wehtun: Was tut dir weh?",
+     "headingFA": "wehtun: کجایت درد می‌کند؟",
+     "headingEN": "wehtun: What hurts?",
+     "bodyDE": "Bei wehtun ist der Körperteil das Subjekt. Ein Körperteil: tut weh. Mehrere: tun weh. Die Person steht im Dativ.",
+     "teile": [
+      {
+       "fa": "در wehtun فاعل همان عضو بدن است. یک عضو tut می‌گیرد، چند عضو tun:",
+       "en": "With wehtun the part of the body is the subject. One part takes tut, several take tun:"
+      },
+      {
+       "de": "Mein Bauch **tut weh**.",
+       "fa": "شکمم درد می‌کند.",
+       "en": "My stomach hurts.",
+       "symbole": [
+        "tut=v.w"
+       ]
+      },
+      {
+       "de": "Mir **tun** die Augen **weh**.",
+       "fa": "چشم‌هایم درد می‌کنند.",
+       "en": "My eyes hurt.",
+       "symbole": [
+        "tun=v.w"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -8741,6 +9466,33 @@
      "meaningEN": "My head hurt.",
      "symbole": [
       "tat … weh=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Weißt du, wie spät es ist?",
+     "meaningFA": "می‌دانی ساعت چند است؟",
+     "meaningEN": "Do you know what time it is?",
+     "symbole": [
+      "Weißt=v.w"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Möchten Sie die Karte auf Deutsch oder auf Englisch?",
+     "meaningFA": "منو را به آلمانی می‌خواهید یا انگلیسی؟",
+     "meaningEN": "Would you like the menu in German or in English?",
+     "symbole": [
+      "Möchten=v.wo"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Nach der Arbeit tun mir die Beine weh.",
+     "meaningFA": "بعد از کار پاهایم درد می‌کنند.",
+     "meaningEN": "My legs hurt after work.",
+     "symbole": [
+      "tun=v.w"
      ]
     }
    ],
@@ -9009,7 +9761,23 @@
     "ex-unregganz-6",
     "ex-unregganz-7",
     "ex-unregganz-8",
-    "ex-unregganz-9"
+    "ex-unregganz-9",
+    "ex-sein-haben-werden-wissen-k1",
+    "ex-sein-haben-werden-wissen-k2",
+    "ex-sein-haben-werden-wissen-k3",
+    "ex-sein-haben-werden-wissen-k4",
+    "ex-sein-haben-werden-wissen-k5",
+    "ex-sein-haben-werden-wissen-k6",
+    "ex-sein-haben-werden-wissen-k7",
+    "ex-sein-haben-werden-wissen-k8",
+    "ex-sein-haben-werden-wissen-k9",
+    "ex-sein-haben-werden-wissen-k10",
+    "ex-sein-haben-werden-wissen-k11",
+    "ex-sein-haben-werden-wissen-k12",
+    "ex-sein-haben-werden-wissen-k13",
+    "ex-sein-haben-werden-wissen-k14",
+    "ex-sein-haben-werden-wissen-k15",
+    "ex-sein-haben-werden-wissen-k16"
    ]
   },
   {
@@ -12307,7 +13075,10 @@
     "ex-modalv-2",
     "ex-mvmoe-7",
     "ex-mvmoe-8",
-    "ex-mvmoe-9"
+    "ex-mvmoe-9",
+    "ex-moechten-wollen-moegen-k1",
+    "ex-moechten-wollen-moegen-k2",
+    "ex-moechten-wollen-moegen-k3"
    ]
   },
   {
@@ -12483,6 +13254,151 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "können: drei Bedeutungen",
+     "headingFA": "سه معنی können",
+     "headingEN": "können: three meanings",
+     "bodyDE": "können heißt: Ich habe es gelernt. Oder: Es ist jetzt möglich. Oder: Es ist erlaubt.",
+     "teile": [
+      {
+       "fa": "یک فعل، سه معنی. از موقعیت می‌فهمیم کدام است:",
+       "en": "One verb, three meanings. The situation tells you which one:"
+      },
+      {
+       "de": "Mein Sohn **kann** schon lesen.",
+       "fa": "پسرم خواندن بلد است.",
+       "en": "My son can already read.",
+       "analyse": [
+        {
+         "de": "gelernt",
+         "fa": "بلد بودن",
+         "en": "having learnt it"
+        }
+       ],
+       "symbole": [
+        "kann=v.wo"
+       ]
+      },
+      {
+       "de": "Heute scheint die Sonne, wir **können** draußen essen.",
+       "fa": "امروز آفتابی است، می‌توانیم بیرون غذا بخوریم.",
+       "en": "It is sunny today; we can eat outside.",
+       "analyse": [
+        {
+         "de": "möglich",
+         "fa": "ممکن بودن",
+         "en": "being possible"
+        }
+       ],
+       "symbole": [
+        "können=v.wo"
+       ]
+      },
+      {
+       "de": "Du **kannst** mein Fahrrad nehmen.",
+       "fa": "می‌توانی دوچرخه‌ی مرا برداری.",
+       "en": "You can take my bike.",
+       "analyse": [
+        {
+         "de": "erlaubt",
+         "fa": "اجازه داشتن",
+         "en": "being allowed"
+        }
+       ],
+       "symbole": [
+        "kannst=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Vorschläge: Sollen wir …?",
+     "headingFA": "پیشنهاد دادن: Sollen wir …؟",
+     "headingEN": "Suggestions: Sollen wir …?",
+     "bodyDE": "Mit „Sollen wir …?“ schlägt man etwas gemeinsam vor, mit „Soll ich …?“ bietet man Hilfe an.",
+     "teile": [
+      {
+       "fa": "برای کار دونفره با Sollen wir پیشنهاد می‌دهیم و برای کمک کردن با Soll ich:",
+       "en": "For doing something together ask with Sollen wir; to offer help ask with Soll ich:"
+      },
+      {
+       "de": "**Sollen wir** heute grillen?",
+       "fa": "امروز کباب کنیم؟",
+       "en": "Shall we have a barbecue today?",
+       "symbole": [
+        "Sollen=v.wo"
+       ]
+      },
+      {
+       "de": "**Soll ich** Brot mitbringen?",
+       "fa": "نان بیاورم؟",
+       "en": "Shall I bring some bread?",
+       "symbole": [
+        "Soll=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Schilder: Was darf man, was muss man?",
+     "headingFA": "تابلوها: چه آزاد است و چه اجباری؟",
+     "headingEN": "Signs: what is allowed, what is compulsory?",
+     "bodyDE": "Verbotsschild: Hier darf man nicht … Gebotsschild: Hier muss man … Erlaubnis: Hier darf man …",
+     "teile": [
+      {
+       "fa": "معنی هر تابلو را می‌شود با یک فعل وجهی گفت. فاعلش معمولاً man است، یعنی همه‌ی مردم:",
+       "en": "Every sign can be put into words with a modal verb. The subject is usually man, meaning people in general:"
+      },
+      {
+       "de": "Hier **darf** man **nicht** schwimmen.",
+       "fa": "شنا کردن اینجا ممنوع است.",
+       "en": "Swimming is not allowed here.",
+       "analyse": [
+        {
+         "de": "nicht dürfen",
+         "fa": "ممنوع",
+         "en": "forbidden"
+        }
+       ],
+       "symbole": [
+        "darf=v.wo"
+       ]
+      },
+      {
+       "de": "Hier **muss** man einen Helm tragen.",
+       "fa": "اینجا باید کلاه ایمنی گذاشت.",
+       "en": "You have to wear a helmet here.",
+       "analyse": [
+        {
+         "de": "müssen",
+         "fa": "اجباری",
+         "en": "compulsory"
+        }
+       ],
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "de": "Hier **darf** man Rad fahren.",
+       "fa": "اینجا دوچرخه‌سواری آزاد است.",
+       "en": "Cycling is allowed here.",
+       "analyse": [
+        {
+         "de": "dürfen",
+         "fa": "آزاد",
+         "en": "allowed"
+        }
+       ],
+       "symbole": [
+        "darf=v.wo"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -12597,6 +13513,24 @@
      "symbole": [
       "sollst=v.wo"
      ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Sollen wir am Samstag wandern gehen?",
+     "meaningFA": "شنبه برویم کوه‌پیمایی؟",
+     "meaningEN": "Shall we go hiking on Saturday?",
+     "symbole": [
+      "Sollen=v.wo"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Hier muss man langsam fahren.",
+     "meaningFA": "اینجا باید آهسته رانندگی کرد.",
+     "meaningEN": "You have to drive slowly here.",
+     "symbole": [
+      "muss=v.wo"
+     ]
     }
    ],
    "tables": [
@@ -12685,7 +13619,20 @@
     "ex-mvbed-6",
     "ex-mvbed-7",
     "ex-mvbed-8",
-    "ex-mvbed-9"
+    "ex-mvbed-9",
+    "ex-modalverben-bedeutungen-k1",
+    "ex-modalverben-bedeutungen-k2",
+    "ex-modalverben-bedeutungen-k3",
+    "ex-modalverben-bedeutungen-k4",
+    "ex-modalverben-bedeutungen-k5",
+    "ex-modalverben-bedeutungen-k6",
+    "ex-modalverben-bedeutungen-k7",
+    "ex-modalverben-bedeutungen-k8",
+    "ex-modalverben-bedeutungen-k9",
+    "ex-modalverben-bedeutungen-k10",
+    "ex-modalverben-bedeutungen-k11",
+    "ex-modalverben-bedeutungen-k12",
+    "ex-modalverben-bedeutungen-k13"
    ]
   },
   {
@@ -13005,7 +13952,11 @@
     "ex-mvmus-1",
     "ex-mvmus-2",
     "ex-mvmus-3",
-    "ex-mvmus-4"
+    "ex-mvmus-4",
+    "ex-muessen-oder-sollen-k1",
+    "ex-muessen-oder-sollen-k2",
+    "ex-muessen-oder-sollen-k3",
+    "ex-muessen-oder-sollen-k4"
    ]
   },
   {
@@ -13286,7 +14237,12 @@
     "ex-mvneg-7",
     "ex-mvneg-8",
     "ex-mvneg-9",
-    "ex-mvneg-10"
+    "ex-mvneg-10",
+    "ex-nicht-muessen-nicht-duerfen-k1",
+    "ex-nicht-muessen-nicht-duerfen-k2",
+    "ex-nicht-muessen-nicht-duerfen-k3",
+    "ex-nicht-muessen-nicht-duerfen-k4",
+    "ex-nicht-muessen-nicht-duerfen-k5"
    ]
   },
   {
@@ -40718,6 +41674,5439 @@
    ],
    "symbole": [
     "eine Frage=fAun"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k1",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze die richtige Form von „möchten“.",
+   "promptFA": "در رستوران: شکل درست möchten را کامل کن.",
+   "promptEN": "At the restaurant: fill in the correct form of \"möchten\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Guten Abend! Was ___ Sie trinken?",
+    "correctAnswer": "möchten",
+    "alternatives": [
+     "möchte",
+     "möchtet"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Guten Abend! Was möchten Sie trinken?",
+     "fa": "شب بخیر! چه می‌نوشید؟",
+     "en": "Good evening! What would you like to drink?"
+    }
+   ],
+   "symbole": [
+    "möchten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k2",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze die richtige Form von „möchten“.",
+   "promptFA": "در رستوران: شکل درست möchten را کامل کن.",
+   "promptEN": "At the restaurant: fill in the correct form of \"möchten\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ eine Suppe, bitte.",
+    "correctAnswer": "möchte",
+    "alternatives": [
+     "möchten",
+     "möchtest"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Ich möchte eine Suppe, bitte.",
+     "fa": "من یک سوپ می‌خواهم، لطفاً.",
+     "en": "I'd like a soup, please."
+    }
+   ],
+   "symbole": [
+    "möchte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k3",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze die richtige Form von „möchten“.",
+   "promptFA": "در رستوران: شکل درست möchten را کامل کن.",
+   "promptEN": "At the restaurant: fill in the correct form of \"möchten\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und du, Ben? ___ du auch eine Suppe?",
+    "correctAnswer": "Möchtest",
+    "alternatives": [
+     "Möchte",
+     "Möchtet"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Und du, Ben? Möchtest du auch eine Suppe?",
+     "fa": "تو چی، بن؟ تو هم سوپ می‌خواهی؟",
+     "en": "And you, Ben? Would you like a soup too?"
+    }
+   ],
+   "symbole": [
+    "Möchtest=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k4",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze die richtige Form von „möchten“.",
+   "promptFA": "در رستوران: شکل درست möchten را کامل کن.",
+   "promptEN": "At the restaurant: fill in the correct form of \"möchten\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kinder, ___ ihr ein Eis?",
+    "correctAnswer": "möchtet",
+    "alternatives": [
+     "möchten",
+     "möchtest"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Kinder, möchtet ihr ein Eis?",
+     "fa": "بچه‌ها، بستنی می‌خواهید؟",
+     "en": "Children, would you like an ice cream?"
+    }
+   ],
+   "symbole": [
+    "möchtet=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k5",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „mögen“.",
+   "promptFA": "شکل درست mögen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"mögen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ Fisch, aber mein Mann mag nur Fleisch.",
+    "correctAnswer": "mag",
+    "alternatives": [
+     "mögen",
+     "magst"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er mag, du magst, wir/sie mögen, ihr mögt.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد صدا عوض می‌شود: mag و magst. در جمع mögen و mögt.",
+     "en": "The vowel changes in the singular: mag and magst. The plural has mögen and mögt."
+    },
+    {
+     "de": "Ich mag Fisch, aber mein Mann mag nur Fleisch.",
+     "fa": "من ماهی دوست دارم، ولی شوهرم فقط گوشت دوست دارد.",
+     "en": "I like fish, but my husband only likes meat."
+    }
+   ],
+   "symbole": [
+    "mag=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k6",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „mögen“.",
+   "promptFA": "شکل درست mögen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"mögen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du klassische Musik?",
+    "correctAnswer": "Magst",
+    "alternatives": [
+     "Mag",
+     "Mögt"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er mag, du magst, wir/sie mögen, ihr mögt.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد صدا عوض می‌شود: mag و magst. در جمع mögen و mögt.",
+     "en": "The vowel changes in the singular: mag and magst. The plural has mögen and mögt."
+    },
+    {
+     "de": "Magst du klassische Musik?",
+     "fa": "موسیقی کلاسیک دوست داری؟",
+     "en": "Do you like classical music?"
+    }
+   ],
+   "symbole": [
+    "Magst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k7",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „mögen“.",
+   "promptFA": "شکل درست mögen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"mögen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Kinder ___ kein Gemüse.",
+    "correctAnswer": "mögen",
+    "alternatives": [
+     "mögt",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er mag, du magst, wir/sie mögen, ihr mögt.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد صدا عوض می‌شود: mag و magst. در جمع mögen و mögt.",
+     "en": "The vowel changes in the singular: mag and magst. The plural has mögen and mögt."
+    },
+    {
+     "de": "Unsere Kinder mögen kein Gemüse.",
+     "fa": "بچه‌های ما سبزیجات دوست ندارند.",
+     "en": "Our children don't like vegetables."
+    }
+   ],
+   "symbole": [
+    "mögen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k8",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „mögen“.",
+   "promptFA": "شکل درست mögen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"mögen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr den Winter?",
+    "correctAnswer": "Mögt",
+    "alternatives": [
+     "Mögen",
+     "Magst"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er mag, du magst, wir/sie mögen, ihr mögt.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد صدا عوض می‌شود: mag و magst. در جمع mögen و mögt.",
+     "en": "The vowel changes in the singular: mag and magst. The plural has mögen and mögt."
+    },
+    {
+     "de": "Mögt ihr den Winter?",
+     "fa": "زمستان را دوست دارید؟",
+     "en": "Do you like winter?"
+    }
+   ],
+   "symbole": [
+    "Mögt=v.wo"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k9",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „wissen“.",
+   "promptFA": "شکل درست wissen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"wissen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist der Schlüssel? – Das ___ ich nicht.",
+    "correctAnswer": "weiß",
+    "alternatives": [
+     "weißt",
+     "wisse"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد weiß می‌آید و برای ich و er پایانه ندارد. در جمع wissen و wisst.",
+     "en": "The singular uses weiß, with no ending for ich and er. The plural has wissen and wisst."
+    },
+    {
+     "de": "Wo ist der Schlüssel? – Das weiß ich nicht.",
+     "fa": "کلید کجاست؟ نمی‌دانم.",
+     "en": "Where is the key? I don't know."
+    }
+   ],
+   "symbole": [
+    "weiß=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k10",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „wissen“.",
+   "promptFA": "شکل درست wissen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"wissen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du, wo Paula wohnt?",
+    "correctAnswer": "Weißt",
+    "alternatives": [
+     "Weiß",
+     "Wisst"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد weiß می‌آید و برای ich و er پایانه ندارد. در جمع wissen و wisst.",
+     "en": "The singular uses weiß, with no ending for ich and er. The plural has wissen and wisst."
+    },
+    {
+     "de": "Weißt du, wo Paula wohnt?",
+     "fa": "می‌دانی پاولا کجا زندگی می‌کند؟",
+     "en": "Do you know where Paula lives?"
+    }
+   ],
+   "symbole": [
+    "Weißt=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k11",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „wissen“.",
+   "promptFA": "شکل درست wissen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"wissen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ die Antwort.",
+    "correctAnswer": "wissen",
+    "alternatives": [
+     "wisst",
+     "weißen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد weiß می‌آید و برای ich و er پایانه ندارد. در جمع wissen و wisst.",
+     "en": "The singular uses weiß, with no ending for ich and er. The plural has wissen and wisst."
+    },
+    {
+     "de": "Wir wissen die Antwort.",
+     "fa": "ما جواب را می‌دانیم.",
+     "en": "We know the answer."
+    }
+   ],
+   "symbole": [
+    "wissen=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k12",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „wissen“.",
+   "promptFA": "شکل درست wissen را کامل کن.",
+   "promptEN": "Fill in the correct form of \"wissen\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr schon den Termin?",
+    "correctAnswer": "Wisst",
+    "alternatives": [
+     "Wissen",
+     "Weißt"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد weiß می‌آید و برای ich و er پایانه ندارد. در جمع wissen و wisst.",
+     "en": "The singular uses weiß, with no ending for ich and er. The plural has wissen and wisst."
+    },
+    {
+     "de": "Wisst ihr schon den Termin?",
+     "fa": "تاریخ قرار را می‌دانید؟",
+     "en": "Do you know the date yet?"
+    }
+   ],
+   "symbole": [
+    "Wisst=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k13",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „tun“.",
+   "promptFA": "شکل درست tun را کامل کن.",
+   "promptEN": "Fill in the correct form of \"tun\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Rücken ___ weh.",
+    "correctAnswer": "tut",
+    "alternatives": [
+     "tun",
+     "tue"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich tue, du tust, er tut, wir tun, ihr tut, sie tun.",
+   "erklaerung": [
+    {
+     "fa": "در tun برای wir و sie فقط -n می‌آید. وقتی چند جای بدن درد می‌کند، فعل جمع است.",
+     "en": "With tun, wir and sie take only -n. If several parts of the body hurt, the verb is plural."
+    },
+    {
+     "de": "Mein Rücken tut weh.",
+     "fa": "کمرم درد می‌کند.",
+     "en": "My back hurts."
+    }
+   ],
+   "symbole": [
+    "tut=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k14",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „tun“.",
+   "promptFA": "شکل درست tun را کامل کن.",
+   "promptEN": "Fill in the correct form of \"tun\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Füße ___ weh.",
+    "correctAnswer": "tun",
+    "alternatives": [
+     "tut",
+     "tuen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich tue, du tust, er tut, wir tun, ihr tut, sie tun.",
+   "erklaerung": [
+    {
+     "fa": "در tun برای wir و sie فقط -n می‌آید. وقتی چند جای بدن درد می‌کند، فعل جمع است.",
+     "en": "With tun, wir and sie take only -n. If several parts of the body hurt, the verb is plural."
+    },
+    {
+     "de": "Meine Füße tun weh.",
+     "fa": "پاهایم درد می‌کنند.",
+     "en": "My feet hurt."
+    }
+   ],
+   "symbole": [
+    "tun=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k15",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von „tun“.",
+   "promptFA": "شکل درست tun را کامل کن.",
+   "promptEN": "Fill in the correct form of \"tun\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ___ du für deine Gesundheit?",
+    "correctAnswer": "tust",
+    "alternatives": [
+     "tut",
+     "tue"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich tue, du tust, er tut, wir tun, ihr tut, sie tun.",
+   "erklaerung": [
+    {
+     "fa": "در tun برای wir و sie فقط -n می‌آید. وقتی چند جای بدن درد می‌کند، فعل جمع است.",
+     "en": "With tun, wir and sie take only -n. If several parts of the body hurt, the verb is plural."
+    },
+    {
+     "de": "Was tust du für deine Gesundheit?",
+     "fa": "برای سلامتی‌ات چه کار می‌کنی؟",
+     "en": "What do you do for your health?"
+    }
+   ],
+   "symbole": [
+    "tust=v.w"
+   ]
+  },
+  {
+   "id": "ex-sein-haben-werden-wissen-k16",
+   "lessonSlug": "sein-haben-werden-wissen",
+   "type": "matching",
+   "promptDE": "Verbinde Person und Form.",
+   "promptFA": "شخص را به شکل فعل وصل کن.",
+   "promptEN": "Match the person to the verb form.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "weiß"
+     },
+     {
+      "left": "du",
+      "right": "weißt"
+     },
+     {
+      "left": "ihr",
+      "right": "wisst"
+     },
+     {
+      "left": "die Eltern",
+      "right": "wissen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.",
+   "erklaerung": [
+    {
+     "fa": "در مفرد weiß می‌آید و برای ich و er پایانه ندارد. در جمع wissen و wisst.",
+     "en": "The singular uses weiß, with no ending for ich and er. The plural has wissen and wisst."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k1",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "matching",
+   "promptDE": "Wie heißt der Infinitiv? Verbinde.",
+   "promptFA": "مصدر فعل چیست؟ وصل کن.",
+   "promptEN": "What is the infinitive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "du gibst",
+      "right": "geben"
+     },
+     {
+      "left": "er vergisst",
+      "right": "vergessen"
+     },
+     {
+      "left": "sie empfiehlt",
+      "right": "empfehlen"
+     },
+     {
+      "left": "er nimmt",
+      "right": "nehmen"
+     },
+     {
+      "left": "du wirst",
+      "right": "werden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k2",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "matching",
+   "promptDE": "Wie heißt der Infinitiv? Verbinde.",
+   "promptFA": "مصدر فعل چیست؟ وصل کن.",
+   "promptEN": "What is the infinitive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "du trägst",
+      "right": "tragen"
+     },
+     {
+      "left": "er wäscht",
+      "right": "waschen"
+     },
+     {
+      "left": "es gefällt",
+      "right": "gefallen"
+     },
+     {
+      "left": "sie läuft",
+      "right": "laufen"
+     },
+     {
+      "left": "er lädt ein",
+      "right": "einladen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k3",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "matching",
+   "promptDE": "Welcher Vokal? Verbinde Verb und Form mit „er“.",
+   "promptFA": "کدام صدا؟ فعل را به شکل er وصل کن.",
+   "promptEN": "Which vowel? Match the verb to its er form.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sprechen",
+      "right": "er spricht"
+     },
+     {
+      "left": "lesen",
+      "right": "er liest"
+     },
+     {
+      "left": "helfen",
+      "right": "er hilft"
+     },
+     {
+      "left": "fernsehen",
+      "right": "er sieht fern"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k4",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "matching",
+   "promptDE": "Welcher Vokal? Verbinde Verb und Form mit „er“.",
+   "promptFA": "کدام صدا؟ فعل را به شکل er وصل کن.",
+   "promptEN": "Which vowel? Match the verb to its er form.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "lachen",
+      "right": "er lacht"
+     },
+     {
+      "left": "machen",
+      "right": "er macht"
+     },
+     {
+      "left": "gehen",
+      "right": "er geht"
+     },
+     {
+      "left": "kaufen",
+      "right": "er kauft"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb ändert den Vokal im Präsens nie.",
+   "erklaerung": [
+    {
+     "fa": "صدای این فعل در زمان حال هیچ‌وقت عوض نمی‌شود.",
+     "en": "This verb never changes its vowel in the present tense."
+    }
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k5",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ___ du da? – Ein Käsebrot. (essen)",
+    "correctAnswer": "isst",
+    "alternatives": [
+     "esst",
+     "esse"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Was isst du da? – Ein Käsebrot.",
+     "fa": "چه می‌خوری؟ یک نان و پنیر.",
+     "en": "What are you eating? A cheese sandwich."
+    }
+   ],
+   "symbole": [
+    "isst=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k6",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ heute Abend im Restaurant. (essen)",
+    "correctAnswer": "essen",
+    "alternatives": [
+     "isst",
+     "issen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Wir essen heute Abend im Restaurant.",
+     "fa": "امشب در رستوران غذا می‌خوریم.",
+     "en": "We are eating at a restaurant tonight."
+    }
+   ],
+   "symbole": [
+    "essen=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k7",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Vater ___ jeden Morgen die Zeitung. (lesen)",
+    "correctAnswer": "liest",
+    "alternatives": [
+     "lest",
+     "lese"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Mein Vater liest jeden Morgen die Zeitung.",
+     "fa": "پدرم هر صبح روزنامه می‌خواند.",
+     "en": "My father reads the newspaper every morning."
+    }
+   ],
+   "symbole": [
+    "liest=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k8",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welche Bücher ___ ihr gern? (lesen)",
+    "correctAnswer": "lest",
+    "alternatives": [
+     "liest",
+     "lesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Welche Bücher lest ihr gern?",
+     "fa": "چه کتاب‌هایی دوست دارید بخوانید؟",
+     "en": "What books do you like to read?"
+    }
+   ],
+   "symbole": [
+    "lest=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k9",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jana ___ den Bus um sieben. (nehmen)",
+    "correctAnswer": "nimmt",
+    "alternatives": [
+     "nehmt",
+     "nehme"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Jana nimmt den Bus um sieben.",
+     "fa": "یانا با اتوبوس ساعت هفت می‌رود.",
+     "en": "Jana takes the bus at seven."
+    }
+   ],
+   "symbole": [
+    "nimmt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k10",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ den Salat, bitte. (nehmen)",
+    "correctAnswer": "nehme",
+    "alternatives": [
+     "nimmt",
+     "nimme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Ich nehme den Salat, bitte.",
+     "fa": "من سالاد برمی‌دارم، لطفاً.",
+     "en": "I'll have the salad, please."
+    }
+   ],
+   "symbole": [
+    "nehme=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k11",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Baby ___ endlich. (schlafen)",
+    "correctAnswer": "schläft",
+    "alternatives": [
+     "schlaft",
+     "schlafe"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Das Baby schläft endlich.",
+     "fa": "بچه بالاخره خوابیده است.",
+     "en": "The baby is finally asleep."
+    }
+   ],
+   "symbole": [
+    "schläft=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k12",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag ___ wir bis zehn Uhr. (schlafen)",
+    "correctAnswer": "schlafen",
+    "alternatives": [
+     "schläfen",
+     "schläft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Am Sonntag schlafen wir bis zehn Uhr.",
+     "fa": "یکشنبه تا ساعت ده می‌خوابیم.",
+     "en": "On Sundays we sleep until ten."
+    }
+   ],
+   "symbole": [
+    "schlafen=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k13",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wohin ___ du im Sommer? (fahren)",
+    "correctAnswer": "fährst",
+    "alternatives": [
+     "fahrst",
+     "fahrt"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Wohin fährst du im Sommer?",
+     "fa": "تابستان کجا می‌روی؟",
+     "en": "Where are you going in the summer?"
+    }
+   ],
+   "symbole": [
+    "fährst=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k14",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr mit dem Auto? (fahren)",
+    "correctAnswer": "Fahrt",
+    "alternatives": [
+     "Fährt",
+     "Fahren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Fahrt ihr mit dem Auto?",
+     "fa": "با ماشین می‌روید؟",
+     "en": "Are you going by car?"
+    }
+   ],
+   "symbole": [
+    "Fahrt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k15",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt ___ viel Bewegung. (empfehlen)",
+    "correctAnswer": "empfiehlt",
+    "alternatives": [
+     "empfehlt",
+     "empfehle"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Der Arzt empfiehlt viel Bewegung.",
+     "fa": "دکتر تحرک زیاد را توصیه می‌کند.",
+     "en": "The doctor recommends plenty of exercise."
+    }
+   ],
+   "symbole": [
+    "empfiehlt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k16",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ immer deinen Schirm! (vergessen)",
+    "correctAnswer": "vergisst",
+    "alternatives": [
+     "vergesst",
+     "vergesse"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Du vergisst immer deinen Schirm!",
+     "fa": "همیشه چترت را فراموش می‌کنی!",
+     "en": "You always forget your umbrella!"
+    }
+   ],
+   "symbole": [
+    "vergisst=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k17",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier ___ es guten Kuchen. (geben)",
+    "correctAnswer": "gibt",
+    "alternatives": [
+     "gebt",
+     "geben"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Hier gibt es guten Kuchen.",
+     "fa": "اینجا کیک خوب هست.",
+     "en": "They have good cake here."
+    }
+   ],
+   "symbole": [
+    "gibt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k18",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ___ dir die Stadt? (gefallen)",
+    "correctAnswer": "gefällt",
+    "alternatives": [
+     "gefallt",
+     "gefallen"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Wie gefällt dir die Stadt?",
+     "fa": "از شهر خوشت می‌آید؟",
+     "en": "How do you like the city?"
+    }
+   ],
+   "symbole": [
+    "gefällt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k19",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lukas ___ heute eine rote Jacke. (tragen)",
+    "correctAnswer": "trägt",
+    "alternatives": [
+     "tragt",
+     "trage"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Lukas trägt heute eine rote Jacke.",
+     "fa": "لوکاس امروز یک ژاکت قرمز پوشیده است.",
+     "en": "Lukas is wearing a red jacket today."
+    }
+   ],
+   "symbole": [
+    "trägt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k20",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Mann ___ am Samstag das Auto. (waschen)",
+    "correctAnswer": "wäscht",
+    "alternatives": [
+     "wascht",
+     "wasche"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Mein Mann wäscht am Samstag das Auto.",
+     "fa": "شوهرم شنبه‌ها ماشین را می‌شوید.",
+     "en": "My husband washes the car on Saturdays."
+    }
+   ],
+   "symbole": [
+    "wäscht=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k21",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tochter ___ morgen acht Jahre alt. (werden)",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "werdet",
+     "werde"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden خاص است: du wirst، er wird.",
+     "en": "werden is special: du wirst, er wird."
+    },
+    {
+     "de": "Meine Tochter wird morgen acht Jahre alt.",
+     "fa": "دخترم فردا هشت ساله می‌شود.",
+     "en": "My daughter turns eight tomorrow."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k22",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ immer so laut! (lachen)",
+    "correctAnswer": "lachst",
+    "alternatives": [
+     "lächst",
+     "lacht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb ändert den Vokal im Präsens nie.",
+   "erklaerung": [
+    {
+     "fa": "صدای این فعل در زمان حال هیچ‌وقت عوض نمی‌شود.",
+     "en": "This verb never changes its vowel in the present tense."
+    },
+    {
+     "de": "Du lachst immer so laut!",
+     "fa": "همیشه چقدر بلند می‌خندی!",
+     "en": "You always laugh so loudly!"
+    }
+   ],
+   "symbole": [
+    "lachst=v.k"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k23",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Elias ___ zu Fuß zur Schule. (gehen)",
+    "correctAnswer": "geht",
+    "alternatives": [
+     "giht",
+     "gehe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb ändert den Vokal im Präsens nie.",
+   "erklaerung": [
+    {
+     "fa": "صدای این فعل در زمان حال هیچ‌وقت عوض نمی‌شود.",
+     "en": "This verb never changes its vowel in the present tense."
+    },
+    {
+     "de": "Elias geht zu Fuß zur Schule.",
+     "fa": "الیاس پیاده به مدرسه می‌رود.",
+     "en": "Elias walks to school."
+    }
+   ],
+   "symbole": [
+    "geht=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k24",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um sechs Uhr ___ die Kinder noch. (schlafen)",
+    "correctAnswer": "schlafen",
+    "alternatives": [
+     "schläft",
+     "schläfen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur bei du und er/sie/es ändert sich der Vokal.",
+   "erklaerung": [
+    {
+     "fa": "برای ich، wir، ihr و sie (جمع) صدا عوض نمی‌شود.",
+     "en": "For ich, wir, ihr and plural sie the vowel stays the same."
+    },
+    {
+     "de": "Um sechs Uhr schlafen die Kinder noch.",
+     "fa": "ساعت شش بچه‌ها هنوز خواب‌اند.",
+     "en": "At six the children are still asleep."
+    }
+   ],
+   "symbole": [
+    "schlafen=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k25",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Doris ___ zuerst eine Runde im Park. (laufen)",
+    "correctAnswer": "läuft",
+    "alternatives": [
+     "lauft",
+     "laufe"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Doris läuft zuerst eine Runde im Park.",
+     "fa": "دوریس اول یک دور در پارک می‌دود.",
+     "en": "First Doris runs a lap in the park."
+    }
+   ],
+   "symbole": [
+    "läuft=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k26",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach ___ sie ein Brötchen. (essen)",
+    "correctAnswer": "isst",
+    "alternatives": [
+     "esst",
+     "esse"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Danach isst sie ein Brötchen.",
+     "fa": "بعد یک نان کوچک می‌خورد.",
+     "en": "After that she eats a roll."
+    }
+   ],
+   "symbole": [
+    "isst=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k27",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um acht Uhr ___ sie mit dem Rad zur Arbeit. (fahren)",
+    "correctAnswer": "fährt",
+    "alternatives": [
+     "fahrt",
+     "fahre"
+    ]
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Um acht Uhr fährt sie mit dem Rad zur Arbeit.",
+     "fa": "ساعت هشت با دوچرخه به سر کار می‌رود.",
+     "en": "At eight she cycles to work."
+    }
+   ],
+   "symbole": [
+    "fährt=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k28",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Büro ___ sie mit vielen Kunden. (sprechen)",
+    "correctAnswer": "spricht",
+    "alternatives": [
+     "sprecht",
+     "spreche"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Im Büro spricht sie mit vielen Kunden.",
+     "fa": "در دفتر با مشتری‌های زیادی حرف می‌زند.",
+     "en": "At the office she talks to many customers."
+    }
+   ],
+   "symbole": [
+    "spricht=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k29",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Nachmittag ___ sie ihrem Sohn bei den Aufgaben. (helfen)",
+    "correctAnswer": "hilft",
+    "alternatives": [
+     "helft",
+     "helfe"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Am Nachmittag hilft sie ihrem Sohn bei den Aufgaben.",
+     "fa": "بعدازظهر در تکلیف‌ها به پسرش کمک می‌کند.",
+     "en": "In the afternoon she helps her son with his homework."
+    }
+   ],
+   "symbole": [
+    "hilft=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k30",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Doris und ihr Tag: Ergänze die richtige Form.",
+   "promptFA": "روز دوریس: شکل درست فعل را کامل کن.",
+   "promptEN": "Doris and her day: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend ___ sie ihre Freundin Ines. (sehen)",
+    "correctAnswer": "sieht",
+    "alternatives": [
+     "seht",
+     "sehe"
+    ]
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Am Abend sieht sie ihre Freundin Ines.",
+     "fa": "شب دوستش اینس را می‌بیند.",
+     "en": "In the evening she sees her friend Ines."
+    }
+   ],
+   "symbole": [
+    "sieht=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k31",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Eine Einladung: Ergänze die richtige Form.",
+   "promptFA": "یک دعوت: شکل درست فعل را کامل کن.",
+   "promptEN": "An invitation: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele ___ alle Kollegen zum Grillen ein. (einladen)",
+    "correctAnswer": "lädt",
+    "alternatives": [
+     "ladet",
+     "lade"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Nele lädt alle Kollegen zum Grillen ein.",
+     "fa": "نله همه‌ی همکارها را به کباب دعوت می‌کند.",
+     "en": "Nele is inviting all her colleagues to a barbecue."
+    }
+   ],
+   "symbole": [
+    "lädt … ein=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k32",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Eine Einladung: Ergänze die richtige Form.",
+   "promptFA": "یک دعوت: شکل درست فعل را کامل کن.",
+   "promptEN": "An invitation: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Fest ___ um fünf Uhr an. (anfangen)",
+    "correctAnswer": "fängt",
+    "alternatives": [
+     "fangt",
+     "fange"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Das Fest fängt um fünf Uhr an.",
+     "fa": "جشن ساعت پنج شروع می‌شود.",
+     "en": "The party starts at five."
+    }
+   ],
+   "symbole": [
+    "fängt … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k33",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Eine Einladung: Ergänze die richtige Form.",
+   "promptFA": "یک دعوت: شکل درست فعل را کامل کن.",
+   "promptEN": "An invitation: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du einen Salat mit? (mitnehmen)",
+    "correctAnswer": "Nimmst",
+    "alternatives": [
+     "Nehmst",
+     "Nimmt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Nimmst du einen Salat mit?",
+     "fa": "یک سالاد با خودت می‌آوری؟",
+     "en": "Are you taking a salad along?"
+    }
+   ],
+   "symbole": [
+    "Nimmst … mit=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k34",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "fillBlank",
+   "promptDE": "Eine Einladung: Ergänze die richtige Form.",
+   "promptFA": "یک دعوت: شکل درست فعل را کامل کن.",
+   "promptEN": "An invitation: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der letzte Bus ___ um elf Uhr ab. (abfahren)",
+    "correctAnswer": "fährt",
+    "alternatives": [
+     "fahrt",
+     "fahre"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Der letzte Bus fährt um elf Uhr ab.",
+     "fa": "آخرین اتوبوس ساعت یازده راه می‌افتد.",
+     "en": "The last bus leaves at eleven."
+    }
+   ],
+   "symbole": [
+    "fährt … ab=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k35",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sprechst du Türkisch?",
+     "Sprichst du Türkisch?",
+     "Spricht du Türkisch?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Sprichst du Türkisch?",
+     "fa": "ترکی حرف می‌زنی؟",
+     "en": "Do you speak Turkish?"
+    }
+   ],
+   "symbole": [
+    "Sprichst=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k36",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er sieht jeden Abend fern.",
+     "Er seht jeden Abend fern.",
+     "Er fernsieht jeden Abend."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Er sieht jeden Abend fern.",
+     "fa": "او هر شب تلویزیون تماشا می‌کند.",
+     "en": "He watches TV every evening."
+    }
+   ],
+   "symbole": [
+    "sieht … fern=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k37",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Im Zug schläft sie sofort ein.",
+     "Im Zug schlaft sie sofort ein.",
+     "Im Zug einschläft sie sofort."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Vokal ändert sich, das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "صدا عوض می‌شود و پیشوند آخر جمله می‌ماند.",
+     "en": "The vowel changes, and the prefix stays at the end."
+    },
+    {
+     "de": "Im Zug schläft sie sofort ein.",
+     "fa": "در قطار زود خوابش می‌برد.",
+     "en": "On the train she falls asleep at once."
+    }
+   ],
+   "symbole": [
+    "schläft … ein=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k38",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich helfe meiner Oma.",
+    "instructionDE": "Schreib den ganzen Satz mit „er“.",
+    "instructionFA": "کل جمله را با er بنویس.",
+    "instructionEN": "Write the whole sentence with \"er\".",
+    "correctAnswer": "Er hilft meiner Oma."
+   },
+   "explanationAfterAnswerDE": "e wird i oder ie, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای e فقط برای du و er/sie/es به i یا ie تبدیل می‌شود.",
+     "en": "The e becomes i or ie, but only for du and er/sie/es."
+    },
+    {
+     "de": "Er hilft meiner Oma.",
+     "fa": "او به مادربزرگم کمک می‌کند.",
+     "en": "He helps my grandma."
+    }
+   ],
+   "symbole": [
+    "hilft=v.w"
+   ]
+  },
+  {
+   "id": "ex-unregelmaessig-praesens-k39",
+   "lessonSlug": "unregelmaessig-praesens",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr tragt eine Brille.",
+    "instructionDE": "Schreib den ganzen Satz mit „du“.",
+    "instructionFA": "کل جمله را با du بنویس.",
+    "instructionEN": "Write the whole sentence with \"du\".",
+    "correctAnswer": "Du trägst eine Brille."
+   },
+   "explanationAfterAnswerDE": "a wird ä und au wird äu, aber nur bei du und er/sie/es.",
+   "erklaerung": [
+    {
+     "fa": "صدای a به ä و صدای au به äu تبدیل می‌شود، فقط برای du و er/sie/es.",
+     "en": "a becomes ä and au becomes äu, but only for du and er/sie/es."
+    },
+    {
+     "de": "Du trägst eine Brille.",
+     "fa": "تو عینک می‌زنی.",
+     "en": "You wear glasses."
+    }
+   ],
+   "symbole": [
+    "trägst=v.w"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k1",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Tim, ___ du mit uns essen? (möchten)",
+    "correctAnswer": "möchtest",
+    "alternatives": [
+     "möchtet",
+     "möchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Tim, möchtest du mit uns essen?",
+     "fa": "تیم، می‌خواهی با ما غذا بخوری؟",
+     "en": "Tim, would you like to eat with us?"
+    }
+   ],
+   "symbole": [
+    "möchtest=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k2",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Freunde ___ ins Theater gehen. (möchten)",
+    "correctAnswer": "möchten",
+    "alternatives": [
+     "möchtet",
+     "möchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich/er möchte, du möchtest, wir/sie möchten, ihr möchtet.",
+   "erklaerung": [
+    {
+     "fa": "برای ich و er یک شکل می‌آید: möchte.",
+     "en": "ich and er share one form: möchte."
+    },
+    {
+     "de": "Meine Freunde möchten ins Theater gehen.",
+     "fa": "دوستانم می‌خواهند به تئاتر بروند.",
+     "en": "My friends would like to go to the theatre."
+    }
+   ],
+   "symbole": [
+    "möchten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k3",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr morgen kommen? (können)",
+    "correctAnswer": "Könnt",
+    "alternatives": [
+     "Können",
+     "Kannst"
+    ]
+   },
+   "explanationAfterAnswerDE": "können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: kann و kannst. جمع: können و könnt.",
+     "en": "Singular: kann and kannst. Plural: können and könnt."
+    },
+    {
+     "de": "Könnt ihr morgen kommen?",
+     "fa": "فردا می‌توانید بیایید؟",
+     "en": "Can you come tomorrow?"
+    }
+   ],
+   "symbole": [
+    "Könnt=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k4",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nein, wir ___ leider nicht. (können)",
+    "correctAnswer": "können",
+    "alternatives": [
+     "könnt",
+     "kann"
+    ]
+   },
+   "explanationAfterAnswerDE": "können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: kann و kannst. جمع: können و könnt.",
+     "en": "Singular: kann and kannst. Plural: können and könnt."
+    },
+    {
+     "de": "Nein, wir können leider nicht.",
+     "fa": "نه، متأسفانه نمی‌توانیم.",
+     "en": "No, unfortunately we can't."
+    }
+   ],
+   "symbole": [
+    "können=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k5",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Opa ___ sehr gut singen. (können)",
+    "correctAnswer": "kann",
+    "alternatives": [
+     "kannt",
+     "können"
+    ]
+   },
+   "explanationAfterAnswerDE": "können: ich kann, du kannst, er kann, wir können, ihr könnt, sie können.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: kann و kannst. جمع: können و könnt.",
+     "en": "Singular: kann and kannst. Plural: können and könnt."
+    },
+    {
+     "de": "Mein Opa kann sehr gut singen.",
+     "fa": "پدربزرگم خیلی خوب آواز می‌خواند.",
+     "en": "My grandpa can sing very well."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k6",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warum ___ du schon gehen? (müssen)",
+    "correctAnswer": "musst",
+    "alternatives": [
+     "müsst",
+     "muss"
+    ]
+   },
+   "explanationAfterAnswerDE": "müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: muss و musst. جمع: müssen و müsst.",
+     "en": "Singular: muss and musst. Plural: müssen and müsst."
+    },
+    {
+     "de": "Warum musst du schon gehen?",
+     "fa": "چرا باید به این زودی بروی؟",
+     "en": "Why do you have to go already?"
+    }
+   ],
+   "symbole": [
+    "musst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k7",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ den Bus um zehn nehmen. (müssen)",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "müsse",
+     "musst"
+    ]
+   },
+   "explanationAfterAnswerDE": "müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: muss و musst. جمع: müssen و müsst.",
+     "en": "Singular: muss and musst. Plural: müssen and müsst."
+    },
+    {
+     "de": "Ich muss den Bus um zehn nehmen.",
+     "fa": "باید با اتوبوس ساعت ده بروم.",
+     "en": "I have to take the bus at ten."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k8",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr am Samstag arbeiten? (müssen)",
+    "correctAnswer": "Müsst",
+    "alternatives": [
+     "Musst",
+     "Müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "müssen: ich muss, du musst, er muss, wir müssen, ihr müsst, sie müssen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: muss و musst. جمع: müssen و müsst.",
+     "en": "Singular: muss and musst. Plural: müssen and müsst."
+    },
+    {
+     "de": "Müsst ihr am Samstag arbeiten?",
+     "fa": "شنبه باید کار کنید؟",
+     "en": "Do you have to work on Saturday?"
+    }
+   ],
+   "symbole": [
+    "Müsst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k9",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mia ___ Pilotin werden. (wollen)",
+    "correctAnswer": "will",
+    "alternatives": [
+     "willt",
+     "wollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: will و willst. جمع: wollen و wollt.",
+     "en": "Singular: will and willst. Plural: wollen and wollt."
+    },
+    {
+     "de": "Mia will Pilotin werden.",
+     "fa": "میا می‌خواهد خلبان شود.",
+     "en": "Mia wants to become a pilot."
+    }
+   ],
+   "symbole": [
+    "will=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k10",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ___ ihr am Abend machen? (wollen)",
+    "correctAnswer": "wollt",
+    "alternatives": [
+     "willt",
+     "wollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "wollen: ich will, du willst, er will, wir wollen, ihr wollt, sie wollen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: will و willst. جمع: wollen و wollt.",
+     "en": "Singular: will and willst. Plural: wollen and wollt."
+    },
+    {
+     "de": "Was wollt ihr am Abend machen?",
+     "fa": "شب می‌خواهید چه کار کنید؟",
+     "en": "What do you want to do in the evening?"
+    }
+   ],
+   "symbole": [
+    "wollt=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k11",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Papa, ___ ich noch spielen? (dürfen)",
+    "correctAnswer": "darf",
+    "alternatives": [
+     "darfst",
+     "dürfe"
+    ]
+   },
+   "explanationAfterAnswerDE": "dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: darf و darfst. جمع: dürfen و dürft.",
+     "en": "Singular: darf and darfst. Plural: dürfen and dürft."
+    },
+    {
+     "de": "Papa, darf ich noch spielen?",
+     "fa": "بابا، اجازه دارم هنوز بازی کنم؟",
+     "en": "Dad, may I play a bit longer?"
+    }
+   ],
+   "symbole": [
+    "darf=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k12",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ja, aber du ___ nicht laut sein. (dürfen)",
+    "correctAnswer": "darfst",
+    "alternatives": [
+     "darf",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: darf و darfst. جمع: dürfen و dürft.",
+     "en": "Singular: darf and darfst. Plural: dürfen and dürft."
+    },
+    {
+     "de": "Ja, aber du darfst nicht laut sein.",
+     "fa": "بله، ولی اجازه نداری سروصدا کنی.",
+     "en": "Yes, but you mustn't be loud."
+    }
+   ],
+   "symbole": [
+    "darfst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k13",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier ___ Sie nicht parken. (dürfen)",
+    "correctAnswer": "dürfen",
+    "alternatives": [
+     "darfen",
+     "dürft"
+    ]
+   },
+   "explanationAfterAnswerDE": "dürfen: ich darf, du darfst, er darf, wir dürfen, ihr dürft, sie dürfen.",
+   "erklaerung": [
+    {
+     "fa": "مفرد: darf و darfst. جمع: dürfen و dürft.",
+     "en": "Singular: darf and darfst. Plural: dürfen and dürft."
+    },
+    {
+     "de": "Hier dürfen Sie nicht parken.",
+     "fa": "اینجا اجازه ندارید پارک کنید.",
+     "en": "You are not allowed to park here."
+    }
+   ],
+   "symbole": [
+    "dürfen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k14",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann ___ wir da sein? (sollen)",
+    "correctAnswer": "sollen",
+    "alternatives": [
+     "sollt",
+     "soll"
+    ]
+   },
+   "explanationAfterAnswerDE": "sollen: ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen.",
+   "erklaerung": [
+    {
+     "fa": "صدای sollen عوض نمی‌شود؛ ich و er بدون پایانه: soll.",
+     "en": "The vowel of sollen never changes; ich and er have no ending: soll."
+    },
+    {
+     "de": "Wann sollen wir da sein?",
+     "fa": "کی باید آنجا باشیم؟",
+     "en": "When should we be there?"
+    }
+   ],
+   "symbole": [
+    "sollen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k15",
+   "lessonSlug": "modalverben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست فعل را کامل کن.",
+   "promptEN": "Fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ Frau Berger anrufen. (sollen)",
+    "correctAnswer": "sollst",
+    "alternatives": [
+     "soll",
+     "sollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sollen: ich soll, du sollst, er soll, wir sollen, ihr sollt, sie sollen.",
+   "erklaerung": [
+    {
+     "fa": "صدای sollen عوض نمی‌شود؛ ich و er بدون پایانه: soll.",
+     "en": "The vowel of sollen never changes; ich and er have no ending: soll."
+    },
+    {
+     "de": "Du sollst Frau Berger anrufen.",
+     "fa": "باید به خانم برگر زنگ بزنی.",
+     "en": "You are supposed to call Ms Berger."
+    }
+   ],
+   "symbole": [
+    "sollst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k16",
+   "lessonSlug": "modalverben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "darf"
+     },
+     {
+      "left": "du",
+      "right": "darfst"
+     },
+     {
+      "left": "ihr",
+      "right": "dürft"
+     },
+     {
+      "left": "die Kinder",
+      "right": "dürfen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei Modalverben sind ich und er/sie/es gleich.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های وجهی شکل ich و er/sie/es یکی است و پایانه‌ی -t ندارد.",
+     "en": "With modal verbs ich and er/sie/es share one form, without a -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalverben-k17",
+   "lessonSlug": "modalverben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "will"
+     },
+     {
+      "left": "du",
+      "right": "willst"
+     },
+     {
+      "left": "ihr",
+      "right": "wollt"
+     },
+     {
+      "left": "Sie",
+      "right": "wollen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei Modalverben sind ich und er/sie/es gleich.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های وجهی شکل ich و er/sie/es یکی است و پایانه‌ی -t ندارد.",
+     "en": "With modal verbs ich and er/sie/es share one form, without a -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalverben-k18",
+   "lessonSlug": "modalverben",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er",
+      "right": "muss"
+     },
+     {
+      "left": "du",
+      "right": "musst"
+     },
+     {
+      "left": "ihr",
+      "right": "müsst"
+     },
+     {
+      "left": "wir",
+      "right": "müssen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei Modalverben sind ich und er/sie/es gleich.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های وجهی شکل ich و er/sie/es یکی است و پایانه‌ی -t ندارد.",
+     "en": "With modal verbs ich and er/sie/es share one form, without a -t."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalverben-k19",
+   "lessonSlug": "modalverben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Am",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Am",
+   "promptEN": "Put the words in order. Start with: Am",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "lange",
+     "ich",
+     "Am",
+     "schlafen",
+     "möchte",
+     "Sonntag"
+    ],
+    "correctSentence": "Am Sonntag möchte ich lange schlafen."
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Am Sonntag möchte ich lange schlafen.",
+     "fa": "یکشنبه می‌خواهم زیاد بخوابم.",
+     "en": "On Sunday I'd like to sleep in."
+    }
+   ],
+   "symbole": [
+    "möchte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k20",
+   "lessonSlug": "modalverben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ein",
+     "essen",
+     "Eis",
+     "Kinder",
+     "Meine",
+     "wollen"
+    ],
+    "correctSentence": "Meine Kinder wollen ein Eis essen."
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Meine Kinder wollen ein Eis essen.",
+     "fa": "بچه‌هایم می‌خواهند بستنی بخورند.",
+     "en": "My children want to eat an ice cream."
+    }
+   ],
+   "symbole": [
+    "wollen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k21",
+   "lessonSlug": "modalverben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Können",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Können",
+   "promptEN": "Put the words in order. Start with: Können",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Können",
+     "schreiben",
+     "Brief",
+     "den",
+     "Sie"
+    ],
+    "correctSentence": "Können Sie den Brief schreiben?"
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Können Sie den Brief schreiben?",
+     "fa": "می‌توانید نامه را بنویسید؟",
+     "en": "Can you write the letter?"
+    }
+   ],
+   "symbole": [
+    "Können=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k22",
+   "lessonSlug": "modalverben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Heute",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Heute",
+   "promptEN": "Put the words in order. Start with: Heute",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "muss",
+     "die",
+     "fahren",
+     "Chefin",
+     "Bonn",
+     "Heute",
+     "nach"
+    ],
+    "correctSentence": "Heute muss die Chefin nach Bonn fahren."
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Heute muss die Chefin nach Bonn fahren.",
+     "fa": "امروز رئیس باید به بُن برود.",
+     "en": "Today the boss has to go to Bonn."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k23",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir müssen heute die E-Mails lesen.",
+     "Wir müssen lesen heute die E-Mails.",
+     "Wir heute müssen die E-Mails lesen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Wir müssen heute die E-Mails lesen.",
+     "fa": "باید امروز ایمیل‌ها را بخوانیم.",
+     "en": "We have to read the e-mails today."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k24",
+   "lessonSlug": "modalverben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er kann nicht kommen.",
+     "Er kannt nicht kommen.",
+     "Er kann nicht kommt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Bei Modalverben sind ich und er/sie/es gleich.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های وجهی شکل ich و er/sie/es یکی است و پایانه‌ی -t ندارد.",
+     "en": "With modal verbs ich and er/sie/es share one form, without a -t."
+    },
+    {
+     "de": "Er kann nicht kommen.",
+     "fa": "او نمی‌تواند بیاید.",
+     "en": "He can't come."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k25",
+   "lessonSlug": "modalverben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich koche am Abend.",
+    "instructionDE": "Benutze „wollen“. Schreib den ganzen Satz.",
+    "instructionFA": "از wollen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"wollen\". Write the whole sentence.",
+    "correctAnswer": "Ich will am Abend kochen."
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Ich will am Abend kochen.",
+     "fa": "می‌خواهم شب آشپزی کنم.",
+     "en": "I want to cook in the evening."
+    }
+   ],
+   "symbole": [
+    "will=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-k26",
+   "lessonSlug": "modalverben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du öffnest das Fenster.",
+    "instructionDE": "Benutze „dürfen“. Schreib den ganzen Satz.",
+    "instructionFA": "از dürfen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"dürfen\". Write the whole sentence.",
+    "correctAnswer": "Du darfst das Fenster öffnen."
+   },
+   "explanationAfterAnswerDE": "Das Modalverb steht auf Position 2, der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی جای دوم است و مصدر آخر جمله.",
+     "en": "The modal verb is in position 2 and the infinitive at the end."
+    },
+    {
+     "de": "Du darfst das Fenster öffnen.",
+     "fa": "اجازه داری پنجره را باز کنی.",
+     "en": "You may open the window."
+    }
+   ],
+   "symbole": [
+    "darfst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k1",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "multipleChoice",
+   "promptDE": "„Emma ist vier und kann schon Rad fahren.“ Was bedeutet „können“ hier?",
+   "promptFA": "اینجا können یعنی چه؟",
+   "promptEN": "What does \"können\" mean here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist erlaubt.",
+     "Ich habe es gelernt.",
+     "Es ist gerade möglich."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "können: 1. gelernt, 2. möglich, 3. erlaubt.",
+   "erklaerung": [
+    {
+     "fa": "سه معنی können: بلد بودن، ممکن بودن و اجازه داشتن.",
+     "en": "können has three meanings: having learnt it, being possible and being allowed."
+    },
+    {
+     "de": "Emma ist vier und kann schon Rad fahren.",
+     "fa": "اِما چهار سالش است و دوچرخه‌سواری بلد است.",
+     "en": "Emma is four and can already ride a bike."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k2",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "multipleChoice",
+   "promptDE": "„Sie können hier kostenlos parken.“ Was bedeutet „können“ hier?",
+   "promptFA": "اینجا können یعنی چه؟",
+   "promptEN": "What does \"können\" mean here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist erlaubt.",
+     "Man hat es gelernt.",
+     "Man muss es tun."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "können: 1. gelernt, 2. möglich, 3. erlaubt.",
+   "erklaerung": [
+    {
+     "fa": "سه معنی können: بلد بودن، ممکن بودن و اجازه داشتن.",
+     "en": "können has three meanings: having learnt it, being possible and being allowed."
+    },
+    {
+     "de": "Sie können hier kostenlos parken.",
+     "fa": "اینجا می‌توانید مجانی پارک کنید.",
+     "en": "You can park here for free."
+    }
+   ],
+   "symbole": [
+    "können=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k3",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "multipleChoice",
+   "promptDE": "„Wir können um drei Uhr kommen, da haben wir Zeit.“ Was bedeutet „können“ hier?",
+   "promptFA": "اینجا können یعنی چه؟",
+   "promptEN": "What does \"können\" mean here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist gerade möglich.",
+     "Man hat es gelernt.",
+     "Man muss es tun."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "können: 1. gelernt, 2. möglich, 3. erlaubt.",
+   "erklaerung": [
+    {
+     "fa": "سه معنی können: بلد بودن، ممکن بودن و اجازه داشتن.",
+     "en": "können has three meanings: having learnt it, being possible and being allowed."
+    },
+    {
+     "de": "Wir können um drei Uhr kommen, da haben wir Zeit.",
+     "fa": "می‌توانیم ساعت سه بیاییم، آن موقع وقت داریم.",
+     "en": "We can come at three; we have time then."
+    }
+   ],
+   "symbole": [
+    "können=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k4",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "multipleChoice",
+   "promptDE": "„Mario kann heute nicht spielen, sein Bein tut weh.“ Was bedeutet „können“ hier?",
+   "promptFA": "اینجا können یعنی چه؟",
+   "promptEN": "What does \"können\" mean here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist verboten.",
+     "Es ist nicht möglich.",
+     "Er hat es nicht gelernt."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "können: 1. gelernt, 2. möglich, 3. erlaubt.",
+   "erklaerung": [
+    {
+     "fa": "سه معنی können: بلد بودن، ممکن بودن و اجازه داشتن.",
+     "en": "können has three meanings: having learnt it, being possible and being allowed."
+    },
+    {
+     "de": "Mario kann heute nicht spielen, sein Bein tut weh.",
+     "fa": "ماریو امروز نمی‌تواند بازی کند، پایش درد می‌کند.",
+     "en": "Mario can't play today; his leg hurts."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k5",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "matching",
+   "promptDE": "Was sagt das Schild? Verbinde.",
+   "promptFA": "تابلو چه می‌گوید؟ وصل کن.",
+   "promptEN": "What does the sign say? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein Schild mit einer Zigarette und einem roten Strich",
+      "right": "Man darf nicht rauchen."
+     },
+     {
+      "left": "ein rotes Stoppschild",
+      "right": "Man muss anhalten."
+     },
+     {
+      "left": "ein Schild mit einem P",
+      "right": "Man darf hier parken."
+     },
+     {
+      "left": "ein Handy mit einem roten Strich",
+      "right": "Man darf nicht telefonieren."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "erlaubt: dürfen; verboten: nicht dürfen; Pflicht: müssen.",
+   "erklaerung": [
+    {
+     "fa": "آزاد: dürfen؛ ممنوع: nicht dürfen؛ اجباری: müssen.",
+     "en": "Allowed: dürfen; forbidden: nicht dürfen; compulsory: müssen."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k6",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Rot! Wir ___ noch nicht gehen.",
+    "correctAnswer": "dürfen",
+    "alternatives": [
+     "müssen",
+     "sollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "erlaubt: dürfen; verboten: nicht dürfen; Pflicht: müssen.",
+   "erklaerung": [
+    {
+     "fa": "آزاد: dürfen؛ ممنوع: nicht dürfen؛ اجباری: müssen.",
+     "en": "Allowed: dürfen; forbidden: nicht dürfen; compulsory: müssen."
+    },
+    {
+     "de": "Rot! Wir dürfen noch nicht gehen.",
+     "fa": "قرمز است! هنوز اجازه نداریم برویم.",
+     "en": "It's red! We are not allowed to go yet."
+    }
+   ],
+   "symbole": [
+    "dürfen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k7",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Ticket geht es nicht. Man ___ ein Ticket kaufen.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "darf",
+     "möchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "müssen: es geht nicht anders.",
+   "erklaerung": [
+    {
+     "fa": "چاره‌ی دیگری نیست، پس müssen.",
+     "en": "There is no other choice, so müssen."
+    },
+    {
+     "de": "Ohne Ticket geht es nicht. Man muss ein Ticket kaufen.",
+     "fa": "بدون بلیت نمی‌شود. باید بلیت خرید.",
+     "en": "You can't do it without a ticket. You have to buy one."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k8",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es regnet. ___ wir ein Taxi nehmen?",
+    "correctAnswer": "Sollen",
+    "alternatives": [
+     "Mögen",
+     "Sollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vorschlag: Sollen wir …? Soll ich …?",
+   "erklaerung": [
+    {
+     "fa": "برای پیشنهاد دادن سؤال را با sollen می‌سازیم.",
+     "en": "To make a suggestion we ask with sollen."
+    },
+    {
+     "de": "Es regnet. Sollen wir ein Taxi nehmen?",
+     "fa": "باران می‌آید. تاکسی بگیریم؟",
+     "en": "It's raining. Shall we take a taxi?"
+    }
+   ],
+   "symbole": [
+    "Sollen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k9",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du bist müde. ___ ich heute kochen?",
+    "correctAnswer": "Soll",
+    "alternatives": [
+     "Mag",
+     "Sollst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vorschlag: Sollen wir …? Soll ich …?",
+   "erklaerung": [
+    {
+     "fa": "برای پیشنهاد دادن سؤال را با sollen می‌سازیم.",
+     "en": "To make a suggestion we ask with sollen."
+    },
+    {
+     "de": "Du bist müde. Soll ich heute kochen?",
+     "fa": "خسته‌ای. امروز من آشپزی کنم؟",
+     "en": "You are tired. Shall I cook today?"
+    }
+   ],
+   "symbole": [
+    "Soll=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k10",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Leo spart Geld. Er ___ ein Motorrad kaufen.",
+    "correctAnswer": "will",
+    "alternatives": [
+     "mag",
+     "wollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "wollen: eigener Plan.",
+   "erklaerung": [
+    {
+     "fa": "قصد و برنامه‌ی خود آدم با wollen می‌آید.",
+     "en": "One's own plan takes wollen."
+    },
+    {
+     "de": "Leo spart Geld. Er will ein Motorrad kaufen.",
+     "fa": "لئو پول جمع می‌کند. می‌خواهد موتور بخرد.",
+     "en": "Leo is saving money. He wants to buy a motorbike."
+    }
+   ],
+   "symbole": [
+    "will=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k11",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir gehen ins Kino.",
+    "instructionDE": "Mach einen Vorschlag mit „Sollen wir …?“. Schreib die ganze Frage.",
+    "instructionFA": "با Sollen wir پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionEN": "Make a suggestion with \"Sollen wir …?\". Write the whole question.",
+    "correctAnswer": "Sollen wir ins Kino gehen?"
+   },
+   "explanationAfterAnswerDE": "Vorschlag: Sollen wir …? Soll ich …?",
+   "erklaerung": [
+    {
+     "fa": "برای پیشنهاد دادن سؤال را با sollen می‌سازیم.",
+     "en": "To make a suggestion we ask with sollen."
+    },
+    {
+     "de": "Sollen wir ins Kino gehen?",
+     "fa": "برویم سینما؟",
+     "en": "Shall we go to the cinema?"
+    }
+   ],
+   "symbole": [
+    "Sollen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k12",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir machen eine Pause.",
+    "instructionDE": "Mach einen Vorschlag mit „Sollen wir …?“. Schreib die ganze Frage.",
+    "instructionFA": "با Sollen wir پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionEN": "Make a suggestion with \"Sollen wir …?\". Write the whole question.",
+    "correctAnswer": "Sollen wir eine Pause machen?"
+   },
+   "explanationAfterAnswerDE": "Vorschlag: Sollen wir …? Soll ich …?",
+   "erklaerung": [
+    {
+     "fa": "برای پیشنهاد دادن سؤال را با sollen می‌سازیم.",
+     "en": "To make a suggestion we ask with sollen."
+    },
+    {
+     "de": "Sollen wir eine Pause machen?",
+     "fa": "یک استراحت بکنیم؟",
+     "en": "Shall we take a break?"
+    }
+   ],
+   "symbole": [
+    "Sollen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-bedeutungen-k13",
+   "lessonSlug": "modalverben-bedeutungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hole die Kinder ab.",
+    "instructionDE": "Biete deine Hilfe an: „Soll ich …?“. Schreib die ganze Frage.",
+    "instructionFA": "با Soll ich کمکت را پیشنهاد بده. کل سؤال را بنویس.",
+    "instructionEN": "Offer your help with \"Soll ich …?\". Write the whole question.",
+    "correctAnswer": "Soll ich die Kinder abholen?"
+   },
+   "explanationAfterAnswerDE": "Vorschlag: Sollen wir …? Soll ich …?",
+   "erklaerung": [
+    {
+     "fa": "برای پیشنهاد دادن سؤال را با sollen می‌سازیم.",
+     "en": "To make a suggestion we ask with sollen."
+    },
+    {
+     "de": "Soll ich die Kinder abholen?",
+     "fa": "من بروم دنبال بچه‌ها؟",
+     "en": "Shall I pick up the children?"
+    }
+   ],
+   "symbole": [
+    "Soll=v.wo"
+   ]
+  },
+  {
+   "id": "ex-moechten-wollen-moegen-k1",
+   "lessonSlug": "moechten-wollen-moegen",
+   "type": "fillBlank",
+   "promptDE": "Höflich oder direkt? Ergänze.",
+   "promptFA": "مؤدبانه یا مستقیم؟ کامل کن.",
+   "promptEN": "Polite or direct? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Hotel: Guten Tag, ich ___ bitte ein Zimmer für zwei Nächte.",
+    "correctAnswer": "möchte",
+    "alternatives": [
+     "will",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gegenüber Fremden ist möchten höflich.",
+   "erklaerung": [
+    {
+     "fa": "با غریبه‌ها möchten مؤدبانه است. در خواهش رسمی wollen تند به گوش می‌رسد.",
+     "en": "With strangers möchten is polite; wollen sounds blunt in a formal request."
+    },
+    {
+     "de": "Im Hotel: Guten Tag, ich möchte bitte ein Zimmer für zwei Nächte.",
+     "fa": "در هتل: روز بخیر، لطفاً یک اتاق برای دو شب می‌خواهم.",
+     "en": "At the hotel: Good afternoon, I'd like a room for two nights, please."
+    }
+   ],
+   "symbole": [
+    "möchte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-moechten-wollen-moegen-k2",
+   "lessonSlug": "moechten-wollen-moegen",
+   "type": "fillBlank",
+   "promptDE": "Höflich oder direkt? Ergänze.",
+   "promptFA": "مؤدبانه یا مستقیم؟ کامل کن.",
+   "promptEN": "Polite or direct? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Geschäft: ___ Sie die Hose anprobieren?",
+    "correctAnswer": "Möchten",
+    "alternatives": [
+     "Möchte",
+     "Mögen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gegenüber Fremden ist möchten höflich.",
+   "erklaerung": [
+    {
+     "fa": "با غریبه‌ها möchten مؤدبانه است. در خواهش رسمی wollen تند به گوش می‌رسد.",
+     "en": "With strangers möchten is polite; wollen sounds blunt in a formal request."
+    },
+    {
+     "de": "Im Geschäft: Möchten Sie die Hose anprobieren?",
+     "fa": "در مغازه: می‌خواهید شلوار را پرو کنید؟",
+     "en": "In the shop: Would you like to try on the trousers?"
+    }
+   ],
+   "symbole": [
+    "Möchten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-moechten-wollen-moegen-k3",
+   "lessonSlug": "moechten-wollen-moegen",
+   "type": "fillBlank",
+   "promptDE": "Höflich oder direkt? Ergänze.",
+   "promptFA": "مؤدبانه یا مستقیم؟ کامل کن.",
+   "promptEN": "Polite or direct? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nein, nein, nein! Ich ___ keine Suppe essen!",
+    "correctAnswer": "will",
+    "alternatives": [
+     "wollt",
+     "mag"
+    ]
+   },
+   "explanationAfterAnswerDE": "wollen: ein starker, direkter Wunsch.",
+   "erklaerung": [
+    {
+     "fa": "خواسته‌ی محکم و مستقیم با wollen می‌آید.",
+     "en": "A strong, direct wish takes wollen."
+    },
+    {
+     "de": "Nein, nein, nein! Ich will keine Suppe essen!",
+     "fa": "نه، نه، نه! نمی‌خواهم سوپ بخورم!",
+     "en": "No, no, no! I don't want to eat any soup!"
+    }
+   ],
+   "symbole": [
+    "will=v.wo"
+   ]
+  },
+  {
+   "id": "ex-muessen-oder-sollen-k1",
+   "lessonSlug": "muessen-oder-sollen",
+   "type": "fillBlank",
+   "promptDE": "müssen oder sollen? Ergänze.",
+   "promptFA": "müssen یا sollen؟ کامل کن.",
+   "promptEN": "müssen or sollen? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Anna ist krank. Der Arzt hat gesagt, sie ___ viel trinken.",
+    "correctAnswer": "soll",
+    "alternatives": [
+     "sollt",
+     "möchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person will das: sollen.",
+   "erklaerung": [
+    {
+     "fa": "یک نفر دیگر این را گفته یا خواسته است، پس sollen.",
+     "en": "Another person said or wanted this, so sollen."
+    },
+    {
+     "de": "Anna ist krank. Der Arzt hat gesagt, sie soll viel trinken.",
+     "fa": "آنا مریض است. دکتر گفته زیاد مایعات بخورد.",
+     "en": "Anna is ill. The doctor said she should drink a lot."
+    }
+   ],
+   "symbole": [
+    "soll=v.wo"
+   ]
+  },
+  {
+   "id": "ex-muessen-oder-sollen-k2",
+   "lessonSlug": "muessen-oder-sollen",
+   "type": "fillBlank",
+   "promptDE": "müssen oder sollen? Ergänze.",
+   "promptFA": "müssen یا sollen؟ کامل کن.",
+   "promptEN": "müssen or sollen? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihre Mutter kann heute nicht arbeiten. Sie ___ bei Anna bleiben, sonst ist niemand da.",
+    "correctAnswer": "muss",
+    "alternatives": [
+     "müsst",
+     "sollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Situation lässt keine Wahl: müssen.",
+   "erklaerung": [
+    {
+     "fa": "خود موقعیت چاره‌ای نمی‌گذارد، پس müssen.",
+     "en": "The situation leaves no choice, so müssen."
+    },
+    {
+     "de": "Ihre Mutter kann heute nicht arbeiten. Sie muss bei Anna bleiben, sonst ist niemand da.",
+     "fa": "مادرش امروز نمی‌تواند کار کند. باید پیش آنا بماند، چون کس دیگری نیست.",
+     "en": "Her mother can't work today. She has to stay with Anna; nobody else is there."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-muessen-oder-sollen-k3",
+   "lessonSlug": "muessen-oder-sollen",
+   "type": "fillBlank",
+   "promptDE": "müssen oder sollen? Ergänze.",
+   "promptFA": "müssen یا sollen؟ کامل کن.",
+   "promptEN": "müssen or sollen? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Papa hat angerufen. Du ___ den Müll rausbringen.",
+    "correctAnswer": "sollst",
+    "alternatives": [
+     "sollt",
+     "soll"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eine andere Person will das: sollen.",
+   "erklaerung": [
+    {
+     "fa": "یک نفر دیگر این را گفته یا خواسته است، پس sollen.",
+     "en": "Another person said or wanted this, so sollen."
+    },
+    {
+     "de": "Papa hat angerufen. Du sollst den Müll rausbringen.",
+     "fa": "بابا زنگ زد. گفت آشغال را بیرون ببری.",
+     "en": "Dad called. He wants you to take out the rubbish."
+    }
+   ],
+   "symbole": [
+    "sollst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-muessen-oder-sollen-k4",
+   "lessonSlug": "muessen-oder-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Meine Chefin sagt: Kommen Sie bitte früher!",
+    "instructionDE": "Beginne mit „Ich soll …“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich soll شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Ich soll …\". Write the whole sentence.",
+    "correctAnswer": "Ich soll früher kommen."
+   },
+   "explanationAfterAnswerDE": "Eine andere Person will das: sollen.",
+   "erklaerung": [
+    {
+     "fa": "یک نفر دیگر این را گفته یا خواسته است، پس sollen.",
+     "en": "Another person said or wanted this, so sollen."
+    },
+    {
+     "de": "Ich soll früher kommen.",
+     "fa": "باید زودتر بیایم.",
+     "en": "I'm supposed to come earlier."
+    }
+   ],
+   "symbole": [
+    "soll=v.wo"
+   ]
+  },
+  {
+   "id": "ex-nicht-muessen-nicht-duerfen-k1",
+   "lessonSlug": "nicht-muessen-nicht-duerfen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Bibliothek ___ man nicht laut sprechen.",
+    "correctAnswer": "darf",
+    "alternatives": [
+     "muss",
+     "möchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "verboten: nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوع است، پس nicht dürfen.",
+     "en": "It is forbidden, so nicht dürfen."
+    },
+    {
+     "de": "In der Bibliothek darf man nicht laut sprechen.",
+     "fa": "در کتابخانه نباید بلند حرف زد.",
+     "en": "You mustn't talk loudly in the library."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo"
+   ]
+  },
+  {
+   "id": "ex-nicht-muessen-nicht-duerfen-k2",
+   "lessonSlug": "nicht-muessen-nicht-duerfen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Eintritt ist frei. Sie ___ nicht bezahlen.",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "dürfen",
+     "müsst"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht nötig: nicht müssen.",
+   "erklaerung": [
+    {
+     "fa": "لازم نیست، پس nicht müssen.",
+     "en": "It is not necessary, so nicht müssen."
+    },
+    {
+     "de": "Der Eintritt ist frei. Sie müssen nicht bezahlen.",
+     "fa": "ورود مجانی است. لازم نیست پول بدهید.",
+     "en": "Admission is free. You don't have to pay."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-nicht-muessen-nicht-duerfen-k3",
+   "lessonSlug": "nicht-muessen-nicht-duerfen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Museum ___ ihr die Bilder nicht berühren.",
+    "correctAnswer": "dürft",
+    "alternatives": [
+     "müsst",
+     "dürfen"
+    ]
+   },
+   "explanationAfterAnswerDE": "verboten: nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوع است، پس nicht dürfen.",
+     "en": "It is forbidden, so nicht dürfen."
+    },
+    {
+     "de": "Im Museum dürft ihr die Bilder nicht berühren.",
+     "fa": "در موزه اجازه ندارید به تابلوها دست بزنید.",
+     "en": "You are not allowed to touch the pictures in the museum."
+    }
+   ],
+   "symbole": [
+    "dürft=v.wo"
+   ]
+  },
+  {
+   "id": "ex-nicht-muessen-nicht-duerfen-k4",
+   "lessonSlug": "nicht-muessen-nicht-duerfen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast drei Bier getrunken. Du ___ jetzt nicht Auto fahren.",
+    "correctAnswer": "darfst",
+    "alternatives": [
+     "musst",
+     "darf"
+    ]
+   },
+   "explanationAfterAnswerDE": "verboten: nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوع است، پس nicht dürfen.",
+     "en": "It is forbidden, so nicht dürfen."
+    },
+    {
+     "de": "Du hast drei Bier getrunken. Du darfst jetzt nicht Auto fahren.",
+     "fa": "سه تا آبجو خورده‌ای. حالا اجازه نداری رانندگی کنی.",
+     "en": "You have had three beers. You mustn't drive now."
+    }
+   ],
+   "symbole": [
+    "darfst=v.wo"
+   ]
+  },
+  {
+   "id": "ex-nicht-muessen-nicht-duerfen-k5",
+   "lessonSlug": "nicht-muessen-nicht-duerfen",
+   "type": "fillBlank",
+   "promptDE": "Welches Modalverb passt?",
+   "promptFA": "کدام فعل وجهی می‌خورد؟",
+   "promptEN": "Which modal verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen ist Feiertag. Wir ___ nicht früh aufstehen.",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "dürfen",
+     "müsst"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht nötig: nicht müssen.",
+   "erklaerung": [
+    {
+     "fa": "لازم نیست، پس nicht müssen.",
+     "en": "It is not necessary, so nicht müssen."
+    },
+    {
+     "de": "Morgen ist Feiertag. Wir müssen nicht früh aufstehen.",
+     "fa": "فردا تعطیل است. لازم نیست زود بیدار شویم.",
+     "en": "Tomorrow is a holiday. We don't have to get up early."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k1",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bus hält. Alle Leute steigen ___, der Bus ist leer.",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "ein",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix ändert die Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند معنی فعل را عوض می‌کند.",
+     "en": "The prefix changes the meaning of the verb."
+    },
+    {
+     "de": "Der Bus hält. Alle Leute steigen aus, der Bus ist leer.",
+     "fa": "اتوبوس می‌ایستد. همه پیاده می‌شوند، اتوبوس خالی است.",
+     "en": "The bus stops. Everybody gets off; the bus is empty."
+    }
+   ],
+   "symbole": [
+    "steigen … aus=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k2",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In Linz steigen wir ___, dort wartet der Zug nach Graz.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "ab",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix ändert die Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند معنی فعل را عوض می‌کند.",
+     "en": "The prefix changes the meaning of the verb."
+    },
+    {
+     "de": "In Linz steigen wir um, dort wartet der Zug nach Graz.",
+     "fa": "در لینتس عوض می‌کنیم، آنجا قطار گراتس منتظر است.",
+     "en": "We change in Linz; the train to Graz is waiting there."
+    }
+   ],
+   "symbole": [
+    "steigen … um=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k3",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist kalt. Mach bitte die Tür ___!",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "aus",
+     "ab"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix ändert die Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند معنی فعل را عوض می‌کند.",
+     "en": "The prefix changes the meaning of the verb."
+    },
+    {
+     "de": "Es ist kalt. Mach bitte die Tür zu!",
+     "fa": "سرد است. لطفاً در را ببند!",
+     "en": "It's cold. Please close the door!"
+    }
+   ],
+   "symbole": [
+    "Mach … zu=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k4",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe jetzt und komme um sechs Uhr ___.",
+    "correctAnswer": "zurück",
+    "alternatives": [
+     "weg",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Ich gehe jetzt und komme um sechs Uhr zurück.",
+     "fa": "الان می‌روم و ساعت شش برمی‌گردم.",
+     "en": "I'm leaving now and will be back at six."
+    }
+   ],
+   "symbole": [
+    "komme … zurück=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k5",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lies bitte ___, die Geschichte ist noch nicht zu Ende!",
+    "correctAnswer": "weiter",
+    "alternatives": [
+     "ein",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Lies bitte weiter, die Geschichte ist noch nicht zu Ende!",
+     "fa": "لطفاً ادامه بده، داستان هنوز تمام نشده!",
+     "en": "Please read on; the story isn't over yet!"
+    }
+   ],
+   "symbole": [
+    "Lies … weiter=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k6",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Kurs nehmen zwölf Personen ___.",
+    "correctAnswer": "teil",
+    "alternatives": [
+     "mit",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Am Kurs nehmen zwölf Personen teil.",
+     "fa": "دوازده نفر در کلاس شرکت می‌کنند.",
+     "en": "Twelve people take part in the course."
+    }
+   ],
+   "symbole": [
+    "nehmen … teil=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k7",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Konzert findet im Stadtpark ___.",
+    "correctAnswer": "statt",
+    "alternatives": [
+     "teil",
+     "her"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Das Konzert findet im Stadtpark statt.",
+     "fa": "کنسرت در پارک شهر برگزار می‌شود.",
+     "en": "The concert takes place in the city park."
+    }
+   ],
+   "symbole": [
+    "findet … statt=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k8",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Vogt ___ um halb sieben auf. (aufstehen)",
+    "correctAnswer": "steht",
+    "alternatives": [
+     "aufsteht",
+     "stehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Frau Vogt steht um halb sieben auf.",
+     "fa": "خانم فوگت ساعت شش و نیم بیدار می‌شود.",
+     "en": "Ms Vogt gets up at half past six."
+    }
+   ],
+   "symbole": [
+    "steht … auf=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k9",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ in die Straßenbahn ein. (einsteigen)",
+    "correctAnswer": "steigt",
+    "alternatives": [
+     "einsteigt",
+     "steigst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Sie steigt in die Straßenbahn ein.",
+     "fa": "سوار تراموا می‌شود.",
+     "en": "She gets on the tram."
+    }
+   ],
+   "symbole": [
+    "steigt … ein=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k10",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Um acht Uhr ___ sie im Büro an. (ankommen)",
+    "correctAnswer": "kommt",
+    "alternatives": [
+     "ankommt",
+     "kommst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Um acht Uhr kommt sie im Büro an.",
+     "fa": "ساعت هشت به دفتر می‌رسد.",
+     "en": "She arrives at the office at eight."
+    }
+   ],
+   "symbole": [
+    "kommt … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k11",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort ___ sie zuerst den Computer an. (anmachen)",
+    "correctAnswer": "macht",
+    "alternatives": [
+     "anmacht",
+     "machst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Dort macht sie zuerst den Computer an.",
+     "fa": "آنجا اول کامپیوتر را روشن می‌کند.",
+     "en": "There she first turns on the computer."
+    }
+   ],
+   "symbole": [
+    "macht … an=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k12",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Besprechung ___ um neun an. (anfangen)",
+    "correctAnswer": "fängt",
+    "alternatives": [
+     "fangt",
+     "anfängt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Die Besprechung fängt um neun an.",
+     "fa": "جلسه ساعت نه شروع می‌شود.",
+     "en": "The meeting starts at nine."
+    }
+   ],
+   "symbole": [
+    "fängt … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k13",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Nachmittag ___ sie drei Kunden an. (anrufen)",
+    "correctAnswer": "ruft",
+    "alternatives": [
+     "anruft",
+     "rufst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Am Nachmittag ruft sie drei Kunden an.",
+     "fa": "بعدازظهر به سه مشتری زنگ می‌زند.",
+     "en": "In the afternoon she calls three customers."
+    }
+   ],
+   "symbole": [
+    "ruft … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k14",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach der Arbeit ___ sie noch schnell ein. (einkaufen)",
+    "correctAnswer": "kauft",
+    "alternatives": [
+     "einkauft",
+     "kaufst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Nach der Arbeit kauft sie noch schnell ein.",
+     "fa": "بعد از کار سریع خرید می‌کند.",
+     "en": "After work she quickly does some shopping."
+    }
+   ],
+   "symbole": [
+    "kauft … ein=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k15",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Abends ___ sie mit ihrem Mann fern. (fernsehen)",
+    "correctAnswer": "sieht",
+    "alternatives": [
+     "seht",
+     "fernsieht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Abends sieht sie mit ihrem Mann fern.",
+     "fa": "شب‌ها با شوهرش تلویزیون تماشا می‌کند.",
+     "en": "In the evening she watches TV with her husband."
+    }
+   ],
+   "symbole": [
+    "sieht … fern=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k16",
+   "lessonSlug": "trennbare-verben",
+   "type": "matching",
+   "promptDE": "Wie heißt der Infinitiv? Verbinde.",
+   "promptFA": "مصدر فعل چیست؟ وصل کن.",
+   "promptEN": "What is the infinitive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er hängt die Wäsche auf.",
+      "right": "aufhängen"
+     },
+     {
+      "left": "Er wäscht die Teller ab.",
+      "right": "abwaschen"
+     },
+     {
+      "left": "Er räumt den Schrank ein.",
+      "right": "einräumen"
+     },
+     {
+      "left": "Er bringt den Müll weg.",
+      "right": "wegbringen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k17",
+   "lessonSlug": "trennbare-verben",
+   "type": "matching",
+   "promptDE": "Verbinde die Gegenteile.",
+   "promptFA": "متضادها را به هم وصل کن.",
+   "promptEN": "Match the opposites.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "aufmachen",
+      "right": "zumachen"
+     },
+     {
+      "left": "einsteigen",
+      "right": "aussteigen"
+     },
+     {
+      "left": "anmachen",
+      "right": "ausmachen"
+     },
+     {
+      "left": "abfahren",
+      "right": "ankommen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix ändert die Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند معنی فعل را عوض می‌کند.",
+     "en": "The prefix changes the meaning of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k18",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Ich gehe heute einkaufen.“ Welche Silbe betont man?",
+   "promptFA": "تکیه روی کدام بخش است؟",
+   "promptEN": "Which part is stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "EIN",
+     "kau",
+     "fen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Trennbare Präfixe sind betont.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جداشدنی همیشه تکیه دارد.",
+     "en": "Separable prefixes are always stressed."
+    },
+    {
+     "de": "Ich gehe heute einkaufen.",
+     "fa": "امروز می‌روم خرید.",
+     "en": "I'm going shopping today."
+    }
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k19",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Du kannst den Hund mitnehmen.“ Welche Silbe betont man?",
+   "promptFA": "تکیه روی کدام بخش است؟",
+   "promptEN": "Which part is stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "MIT",
+     "neh",
+     "men"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Trennbare Präfixe sind betont.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند جداشدنی همیشه تکیه دارد.",
+     "en": "Separable prefixes are always stressed."
+    },
+    {
+     "de": "Du kannst den Hund mitnehmen.",
+     "fa": "می‌توانی سگ را با خودت ببری.",
+     "en": "You can take the dog along."
+    }
+   ],
+   "symbole": [
+    "mitnehmen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k20",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir müssen das Zimmer ___. (aufräumen)",
+    "correctAnswer": "aufräumen",
+    "alternatives": [
+     "räumen auf",
+     "auf räumen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Wir müssen das Zimmer aufräumen.",
+     "fa": "باید اتاق را مرتب کنیم.",
+     "en": "We have to tidy the room."
+    }
+   ],
+   "symbole": [
+    "aufräumen=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k21",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Möchtest du heute ___? (mitkommen)",
+    "correctAnswer": "mitkommen",
+    "alternatives": [
+     "kommen mit",
+     "kommst mit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Möchtest du heute mitkommen?",
+     "fa": "می‌خواهی امروز همراه ما بیایی؟",
+     "en": "Would you like to come along today?"
+    }
+   ],
+   "symbole": [
+    "mitkommen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k22",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin müde, weil ich immer früh ___. (aufstehen)",
+    "correctAnswer": "aufstehe",
+    "alternatives": [
+     "stehe auf",
+     "aufstehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از weil، wenn و dass فعل سر هم، آخر جمله می‌آید.",
+     "en": "After weil, wenn and dass the verb goes to the end in one piece."
+    },
+    {
+     "de": "Ich bin müde, weil ich immer früh aufstehe.",
+     "fa": "خسته‌ام، چون همیشه زود بیدار می‌شوم.",
+     "en": "I'm tired because I always get up early."
+    }
+   ],
+   "symbole": [
+    "aufstehe=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k23",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ruf mich an, wenn du in Bern ___! (ankommen)",
+    "correctAnswer": "ankommst",
+    "alternatives": [
+     "kommst an",
+     "ankommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از weil، wenn و dass فعل سر هم، آخر جمله می‌آید.",
+     "en": "After weil, wenn and dass the verb goes to the end in one piece."
+    },
+    {
+     "de": "Ruf mich an, wenn du in Bern ankommst!",
+     "fa": "وقتی به برن رسیدی به من زنگ بزن!",
+     "en": "Call me when you arrive in Bern!"
+    }
+   ],
+   "symbole": [
+    "ankommst=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k24",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist froh, dass die Ferien ___. (anfangen)",
+    "correctAnswer": "anfangen",
+    "alternatives": [
+     "fangen an",
+     "anfängt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از weil، wenn و dass فعل سر هم، آخر جمله می‌آید.",
+     "en": "After weil, wenn and dass the verb goes to the end in one piece."
+    },
+    {
+     "de": "Sie ist froh, dass die Ferien anfangen.",
+     "fa": "خوشحال است که تعطیلات شروع می‌شود.",
+     "en": "She is glad that the holidays are starting."
+    }
+   ],
+   "symbole": [
+    "anfangen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k25",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er bleibt hier, weil der Kurs gleich anfängt.",
+     "Er bleibt hier, weil der Kurs fängt gleich an.",
+     "Er bleibt hier, weil der Kurs gleich fängt an."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از weil، wenn و dass فعل سر هم، آخر جمله می‌آید.",
+     "en": "After weil, wenn and dass the verb goes to the end in one piece."
+    },
+    {
+     "de": "Er bleibt hier, weil der Kurs gleich anfängt.",
+     "fa": "اینجا می‌ماند، چون کلاس الان شروع می‌شود.",
+     "en": "He's staying here because the class is about to start."
+    }
+   ],
+   "symbole": [
+    "anfängt=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k26",
+   "lessonSlug": "trennbare-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kannst du mich morgen ab holen?",
+     "Kannst du mich morgen holst ab?",
+     "Kannst du mich morgen abholen?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Kannst du mich morgen abholen?",
+     "fa": "فردا می‌توانی بیایی دنبالم؟",
+     "en": "Can you pick me up tomorrow?"
+    }
+   ],
+   "symbole": [
+    "abholen=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k27",
+   "lessonSlug": "trennbare-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Heute",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Heute",
+   "promptEN": "Put the words in order. Start with: Heute",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "rufe",
+     "Abend",
+     "an",
+     "Heute",
+     "ich",
+     "Oma"
+    ],
+    "correctSentence": "Heute Abend rufe ich Oma an."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Heute Abend rufe ich Oma an.",
+     "fa": "امشب به مادربزرگ زنگ می‌زنم.",
+     "en": "I'll call Grandma this evening."
+    }
+   ],
+   "symbole": [
+    "rufe … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k28",
+   "lessonSlug": "trennbare-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Ich",
+     "möchte",
+     "mitnehmen",
+     "die",
+     "Blumen"
+    ],
+    "correctSentence": "Ich möchte die Blumen mitnehmen."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Ich möchte die Blumen mitnehmen.",
+     "fa": "می‌خواهم گل‌ها را با خودم ببرم.",
+     "en": "I'd like to take the flowers with me."
+    }
+   ],
+   "symbole": [
+    "mitnehmen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k29",
+   "lessonSlug": "trennbare-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wann",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wann",
+   "promptEN": "Put the words in order. Start with: Wann",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "fährt",
+     "der",
+     "Zug",
+     "Wann",
+     "ab"
+    ],
+    "correctSentence": "Wann fährt der Zug ab?"
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Wann fährt der Zug ab?",
+     "fa": "قطار کی راه می‌افتد؟",
+     "en": "When does the train leave?"
+    }
+   ],
+   "symbole": [
+    "fährt … ab=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k30",
+   "lessonSlug": "trennbare-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bereite das Essen vor.",
+    "instructionDE": "Benutze „müssen“. Schreib den ganzen Satz.",
+    "instructionFA": "از müssen استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"müssen\". Write the whole sentence.",
+    "correctAnswer": "Ich muss das Essen vorbereiten."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Ich muss das Essen vorbereiten.",
+     "fa": "باید غذا را آماده کنم.",
+     "en": "I have to prepare the meal."
+    }
+   ],
+   "symbole": [
+    "vorbereiten=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k31",
+   "lessonSlug": "trennbare-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du musst das Licht ausmachen.",
+    "instructionDE": "Schreib den Satz ohne „müssen“.",
+    "instructionFA": "کل جمله را بدون müssen بنویس.",
+    "instructionEN": "Write the whole sentence without \"müssen\".",
+    "correctAnswer": "Du machst das Licht aus."
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Du machst das Licht aus.",
+     "fa": "تو چراغ را خاموش می‌کنی.",
+     "en": "You turn off the light."
+    }
+   ],
+   "symbole": [
+    "machst … aus=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k32",
+   "lessonSlug": "trennbare-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Film fängt an.",
+    "instructionDE": "Beginne mit „Ich warte, bis …“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich warte, bis شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Ich warte, bis …\". Write the whole sentence.",
+    "correctAnswer": "Ich warte, bis der Film anfängt."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از weil، wenn و dass فعل سر هم، آخر جمله می‌آید.",
+     "en": "After weil, wenn and dass the verb goes to the end in one piece."
+    },
+    {
+     "de": "Ich warte, bis der Film anfängt.",
+     "fa": "صبر می‌کنم تا فیلم شروع شود.",
+     "en": "I'm waiting until the film starts."
+    }
+   ],
+   "symbole": [
+    "anfängt=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k1",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „du“.",
+   "promptFA": "فعل امر را برای du کامل کن.",
+   "promptEN": "Fill in the imperative for \"du\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Leo, ___ bitte langsamer! (sprechen)",
+    "correctAnswer": "sprich",
+    "alternatives": [
+     "sprichst",
+     "sprech"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st; der Wechsel e zu i bleibt.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار. تغییر e به i می‌ماند.",
+     "en": "Take the du form and remove du and -st. The change from e to i stays."
+    },
+    {
+     "de": "Leo, sprich bitte langsamer!",
+     "fa": "لئو، لطفاً آهسته‌تر حرف بزن!",
+     "en": "Leo, please speak more slowly!"
+    }
+   ],
+   "symbole": [
+    "sprich=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k2",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „du“.",
+   "promptFA": "فعل امر را برای du کامل کن.",
+   "promptEN": "Fill in the imperative for \"du\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ mir bitte das Salz! (geben)",
+    "correctAnswer": "Gib",
+    "alternatives": [
+     "Gibst",
+     "Geb"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st; der Wechsel e zu i bleibt.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار. تغییر e به i می‌ماند.",
+     "en": "Take the du form and remove du and -st. The change from e to i stays."
+    },
+    {
+     "de": "Gib mir bitte das Salz!",
+     "fa": "لطفاً نمک را بده!",
+     "en": "Please give me the salt!"
+    }
+   ],
+   "symbole": [
+    "Gib=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k3",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „du“.",
+   "promptFA": "فعل امر را برای du کامل کن.",
+   "promptEN": "Fill in the imperative for \"du\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ den Text noch einmal! (lesen)",
+    "correctAnswer": "Lies",
+    "alternatives": [
+     "Liest",
+     "Les"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st; der Wechsel e zu i bleibt.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار. تغییر e به i می‌ماند.",
+     "en": "Take the du form and remove du and -st. The change from e to i stays."
+    },
+    {
+     "de": "Lies den Text noch einmal!",
+     "fa": "متن را یک بار دیگر بخوان!",
+     "en": "Read the text once more!"
+    }
+   ],
+   "symbole": [
+    "Lies=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k4",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „du“.",
+   "promptFA": "فعل امر را برای du کامل کن.",
+   "promptEN": "Fill in the imperative for \"du\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ mehr Wasser! (trinken)",
+    "correctAnswer": "Trink",
+    "alternatives": [
+     "Trinkst",
+     "Trinkt"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st; der Wechsel e zu i bleibt.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار. تغییر e به i می‌ماند.",
+     "en": "Take the du form and remove du and -st. The change from e to i stays."
+    },
+    {
+     "de": "Trink mehr Wasser!",
+     "fa": "بیشتر آب بنوش!",
+     "en": "Drink more water!"
+    }
+   ],
+   "symbole": [
+    "Trink=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k5",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „ihr“.",
+   "promptFA": "فعل امر را برای ihr کامل کن.",
+   "promptEN": "Fill in the imperative for \"ihr\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kinder, ___ eure Bücher! (nehmen)",
+    "correctAnswer": "nehmt",
+    "alternatives": [
+     "nimmt",
+     "nehmen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr-Form ohne ihr.",
+   "erklaerung": [
+    {
+     "fa": "همان شکل ihr بدون ضمیر.",
+     "en": "The ihr form without the pronoun."
+    },
+    {
+     "de": "Kinder, nehmt eure Bücher!",
+     "fa": "بچه‌ها، کتاب‌هایتان را بردارید!",
+     "en": "Children, take your books!"
+    }
+   ],
+   "symbole": [
+    "nehmt=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k6",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „ihr“.",
+   "promptFA": "فعل امر را برای ihr کامل کن.",
+   "promptEN": "Fill in the imperative for \"ihr\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ den Dialog zu zweit! (spielen)",
+    "correctAnswer": "Spielt",
+    "alternatives": [
+     "Spielst",
+     "Spielen"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr-Form ohne ihr.",
+   "erklaerung": [
+    {
+     "fa": "همان شکل ihr بدون ضمیر.",
+     "en": "The ihr form without the pronoun."
+    },
+    {
+     "de": "Spielt den Dialog zu zweit!",
+     "fa": "گفت‌وگو را دونفره اجرا کنید!",
+     "en": "Act out the dialogue in pairs!"
+    }
+   ],
+   "symbole": [
+    "Spielt=v.k.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k7",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „Sie“.",
+   "promptFA": "فعل امر را برای Sie کامل کن.",
+   "promptEN": "Fill in the imperative for \"Sie\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie das bitte an die Tafel! (schreiben)",
+    "correctAnswer": "Schreiben",
+    "alternatives": [
+     "Schreibt",
+     "Schreib"
+    ]
+   },
+   "explanationAfterAnswerDE": "Infinitiv + Sie.",
+   "erklaerung": [
+    {
+     "fa": "شکل مصدر می‌آید و بعدش Sie.",
+     "en": "The infinitive form followed by Sie."
+    },
+    {
+     "de": "Schreiben Sie das bitte an die Tafel!",
+     "fa": "لطفاً این را روی تخته بنویسید!",
+     "en": "Please write that on the board!"
+    }
+   ],
+   "symbole": [
+    "Schreiben=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k8",
+   "lessonSlug": "imperativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ mit „Sie“.",
+   "promptFA": "فعل امر را برای Sie کامل کن.",
+   "promptEN": "Fill in the imperative for \"Sie\".",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie das Wort, bitte! (wiederholen)",
+    "correctAnswer": "Wiederholen",
+    "alternatives": [
+     "Wiederholt",
+     "Wiederhol"
+    ]
+   },
+   "explanationAfterAnswerDE": "Infinitiv + Sie.",
+   "erklaerung": [
+    {
+     "fa": "شکل مصدر می‌آید و بعدش Sie.",
+     "en": "The infinitive form followed by Sie."
+    },
+    {
+     "de": "Wiederholen Sie das Wort, bitte!",
+     "fa": "لطفاً کلمه را تکرار کنید!",
+     "en": "Please repeat the word!"
+    }
+   ],
+   "symbole": [
+    "Wiederholen=v.k.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k9",
+   "lessonSlug": "imperativ",
+   "type": "matching",
+   "promptDE": "Zu wem sagt man das? Verbinde.",
+   "promptFA": "این را به چه کسی می‌گوییم؟ وصل کن.",
+   "promptEN": "Who do you say this to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Hört bitte zu!",
+      "right": "zu den Kindern"
+     },
+     {
+      "left": "Hören Sie bitte zu!",
+      "right": "zu einem Kunden"
+     },
+     {
+      "left": "Hör bitte zu!",
+      "right": "zu einem Freund"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "du: Komm! ihr: Kommt! Sie: Kommen Sie!",
+   "erklaerung": [
+    {
+     "fa": "به آخر فعل نگاه کن: با -t برای ihr، با Sie رسمی، بقیه برای du.",
+     "en": "Look at the ending: -t is for ihr, Sie is formal, the rest is for du."
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-k10",
+   "lessonSlug": "imperativ",
+   "type": "matching",
+   "promptDE": "Zu wem sagt man das? Verbinde.",
+   "promptFA": "این را به چه کسی می‌گوییم؟ وصل کن.",
+   "promptEN": "Who do you say this to? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Iss nicht so schnell!",
+      "right": "zu deinem Sohn"
+     },
+     {
+      "left": "Esst nicht so schnell!",
+      "right": "zu deinen zwei Söhnen"
+     },
+     {
+      "left": "Essen Sie nicht so schnell!",
+      "right": "zu einem Gast"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "du: Komm! ihr: Kommt! Sie: Kommen Sie!",
+   "erklaerung": [
+    {
+     "fa": "به آخر فعل نگاه کن: با -t برای ihr، با Sie رسمی، بقیه برای du.",
+     "en": "Look at the ending: -t is for ihr, Sie is formal, the rest is for du."
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-k11",
+   "lessonSlug": "imperativ",
+   "type": "matching",
+   "promptDE": "Welcher Rat passt? Verbinde.",
+   "promptFA": "کدام توصیه می‌خورد؟ وصل کن.",
+   "promptEN": "Which advice fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich habe Kopfschmerzen.",
+      "right": "Nimm eine Tablette!"
+     },
+     {
+      "left": "Ich finde meine Brille nicht.",
+      "right": "Such im Bad!"
+     },
+     {
+      "left": "Mir ist kalt.",
+      "right": "Trink einen heißen Tee!"
+     },
+     {
+      "left": "Ich habe kein Geld.",
+      "right": "Geh zur Bank!"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "du: Komm! ihr: Kommt! Sie: Kommen Sie!",
+   "erklaerung": [
+    {
+     "fa": "به آخر فعل نگاه کن: با -t برای ihr، با Sie رسمی، بقیه برای du.",
+     "en": "Look at the ending: -t is for ihr, Sie is formal, the rest is for du."
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-k12",
+   "lessonSlug": "imperativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Komm bitte morgen!",
+    "instructionDE": "Sag das zu einer Kundin (Sie). Schreib den ganzen Satz.",
+    "instructionFA": "این را به یک مشتری بگو (با Sie). کل جمله را بنویس.",
+    "instructionEN": "Say this to a customer (Sie). Write the whole sentence.",
+    "correctAnswer": "Kommen Sie bitte morgen!"
+   },
+   "explanationAfterAnswerDE": "Infinitiv + Sie.",
+   "erklaerung": [
+    {
+     "fa": "شکل مصدر می‌آید و بعدش Sie.",
+     "en": "The infinitive form followed by Sie."
+    },
+    {
+     "de": "Kommen Sie bitte morgen!",
+     "fa": "لطفاً فردا بیایید!",
+     "en": "Please come tomorrow!"
+    }
+   ],
+   "symbole": [
+    "Kommen=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-k13",
+   "lessonSlug": "imperativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du hilfst deinem Bruder.",
+    "instructionDE": "Schreib den Imperativ mit „du“. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به شکل امر برای du بنویس. کل جمله را بنویس.",
+    "instructionEN": "Turn it into the du imperative. Write the whole sentence.",
+    "correctAnswer": "Hilf deinem Bruder!"
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st; der Wechsel e zu i bleibt.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار. تغییر e به i می‌ماند.",
+     "en": "Take the du form and remove du and -st. The change from e to i stays."
+    },
+    {
+     "de": "Hilf deinem Bruder!",
+     "fa": "به برادرت کمک کن!",
+     "en": "Help your brother!"
+    }
+   ],
+   "symbole": [
+    "Hilf=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k1",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ keine Angst, der Hund ist lieb! (haben, du)",
+    "correctAnswer": "Hab",
+    "alternatives": [
+     "Hast",
+     "Habt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: sei, seid, seien Sie. haben: hab, habt, haben Sie.",
+   "erklaerung": [
+    {
+     "fa": "امر sein: sei، seid، seien Sie. امر haben: hab، habt، haben Sie.",
+     "en": "Imperative of sein: sei, seid, seien Sie. Imperative of haben: hab, habt, haben Sie."
+    },
+    {
+     "de": "Hab keine Angst, der Hund ist lieb!",
+     "fa": "نترس، سگ مهربان است!",
+     "en": "Don't be afraid, the dog is friendly!"
+    }
+   ],
+   "symbole": [
+    "Hab=v.wl"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k2",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jungs, ___ bitte vorsichtig! (sein, ihr)",
+    "correctAnswer": "seid",
+    "alternatives": [
+     "sei",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: sei, seid, seien Sie. haben: hab, habt, haben Sie.",
+   "erklaerung": [
+    {
+     "fa": "امر sein: sei، seid، seien Sie. امر haben: hab، habt، haben Sie.",
+     "en": "Imperative of sein: sei, seid, seien Sie. Imperative of haben: hab, habt, haben Sie."
+    },
+    {
+     "de": "Jungs, seid bitte vorsichtig!",
+     "fa": "پسرها، لطفاً مراقب باشید!",
+     "en": "Boys, please be careful!"
+    }
+   ],
+   "symbole": [
+    "seid=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k3",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie bitte pünktlich! (sein)",
+    "correctAnswer": "Seien",
+    "alternatives": [
+     "Sind",
+     "Seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: sei, seid, seien Sie. haben: hab, habt, haben Sie.",
+   "erklaerung": [
+    {
+     "fa": "امر sein: sei، seid، seien Sie. امر haben: hab، habt، haben Sie.",
+     "en": "Imperative of sein: sei, seid, seien Sie. Imperative of haben: hab, habt, haben Sie."
+    },
+    {
+     "de": "Seien Sie bitte pünktlich!",
+     "fa": "لطفاً سر وقت باشید!",
+     "en": "Please be on time!"
+    }
+   ],
+   "symbole": [
+    "Seien=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k4",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ vorsichtig, es ist glatt! (fahren, du)",
+    "correctAnswer": "Fahr",
+    "alternatives": [
+     "Fähr",
+     "Fährst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Imperativ mit du wird a nicht zu ä.",
+   "erklaerung": [
+    {
+     "fa": "در امر برای du نقطه‌های ä نمی‌آید.",
+     "en": "In the du imperative there is no ä."
+    },
+    {
+     "de": "Fahr vorsichtig, es ist glatt!",
+     "fa": "با احتیاط برو، لیز است!",
+     "en": "Drive carefully, it's slippery!"
+    }
+   ],
+   "symbole": [
+    "Fahr=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k5",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ schnell, der Bus kommt! (laufen, du)",
+    "correctAnswer": "Lauf",
+    "alternatives": [
+     "Läuf",
+     "Läufst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Imperativ mit du wird a nicht zu ä.",
+   "erklaerung": [
+    {
+     "fa": "در امر برای du نقطه‌های ä نمی‌آید.",
+     "en": "In the du imperative there is no ä."
+    },
+    {
+     "de": "Lauf schnell, der Bus kommt!",
+     "fa": "بدو، اتوبوس دارد می‌آید!",
+     "en": "Run, the bus is coming!"
+    }
+   ],
+   "symbole": [
+    "Lauf=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k6",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mach bitte das Radio ___! Es ist zu laut.",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "an",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند آخر جمله می‌رود.",
+     "en": "The prefix goes to the end."
+    },
+    {
+     "de": "Mach bitte das Radio aus! Es ist zu laut.",
+     "fa": "لطفاً رادیو را خاموش کن! صدایش زیاد است.",
+     "en": "Please turn off the radio! It's too loud."
+    }
+   ],
+   "symbole": [
+    "Mach … aus=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k7",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Imperativ.",
+   "promptFA": "شکل امر را کامل کن.",
+   "promptEN": "Fill in the imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ mir bitte bis morgen! (antworten, du)",
+    "correctAnswer": "Antworte",
+    "alternatives": [
+     "Antwortest",
+     "Antwortet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t, -d oder -n: Imperativ mit -e.",
+   "erklaerung": [
+    {
+     "fa": "اگر ریشه به -t یا -d ختم شود یا مثل öffnen باشد، امر du با -e می‌آید.",
+     "en": "If the stem ends in -t or -d, or is like öffnen, the du imperative takes -e."
+    },
+    {
+     "de": "Antworte mir bitte bis morgen!",
+     "fa": "لطفاً تا فردا به من جواب بده!",
+     "en": "Please answer me by tomorrow!"
+    }
+   ],
+   "symbole": [
+    "Antworte=v.k.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k8",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Tipps zum Wörterlernen: Ergänze den Imperativ mit „du“.",
+   "promptFA": "توصیه برای یاد گرفتن کلمه: فعل امر را برای du کامل کن.",
+   "promptEN": "Tips for learning words: fill in the \"du\" imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ neue Wörter in ein Heft! (schreiben)",
+    "correctAnswer": "Schreib",
+    "alternatives": [
+     "Schreibst",
+     "Schreiben"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار.",
+     "en": "Take the du form and remove du and -st."
+    },
+    {
+     "de": "Schreib neue Wörter in ein Heft!",
+     "fa": "کلمه‌های تازه را در یک دفتر بنویس!",
+     "en": "Write new words in a notebook!"
+    }
+   ],
+   "symbole": [
+    "Schreib=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k9",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Tipps zum Wörterlernen: Ergänze den Imperativ mit „du“.",
+   "promptFA": "توصیه برای یاد گرفتن کلمه: فعل امر را برای du کامل کن.",
+   "promptEN": "Tips for learning words: fill in the \"du\" imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ jeden Tag zehn Minuten! (lernen)",
+    "correctAnswer": "Lern",
+    "alternatives": [
+     "Lernst",
+     "Lernt"
+    ]
+   },
+   "explanationAfterAnswerDE": "du-Form ohne du und ohne -st.",
+   "erklaerung": [
+    {
+     "fa": "از شکل du، ضمیر و -st را بردار.",
+     "en": "Take the du form and remove du and -st."
+    },
+    {
+     "de": "Lern jeden Tag zehn Minuten!",
+     "fa": "هر روز ده دقیقه یاد بگیر!",
+     "en": "Study for ten minutes every day!"
+    }
+   ],
+   "symbole": [
+    "Lern=v.k.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k10",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "fillBlank",
+   "promptDE": "Tipps zum Wörterlernen: Ergänze den Imperativ mit „du“.",
+   "promptFA": "توصیه برای یاد گرفتن کلمه: فعل امر را برای du کامل کن.",
+   "promptEN": "Tips for learning words: fill in the \"du\" imperative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ das Heft immer bei dir! (tragen)",
+    "correctAnswer": "Trag",
+    "alternatives": [
+     "Träg",
+     "Trägst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Imperativ mit du wird a nicht zu ä.",
+   "erklaerung": [
+    {
+     "fa": "در امر برای du نقطه‌های ä نمی‌آید.",
+     "en": "In the du imperative there is no ä."
+    },
+    {
+     "de": "Trag das Heft immer bei dir!",
+     "fa": "دفتر را همیشه همراه داشته باش!",
+     "en": "Always carry the notebook with you!"
+    }
+   ],
+   "symbole": [
+    "Trag=v.w.im"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k11",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "matching",
+   "promptDE": "Verbinde Person und Form.",
+   "promptFA": "شخص را به شکل فعل وصل کن.",
+   "promptEN": "Match the person to the form.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "du",
+      "right": "sei"
+     },
+     {
+      "left": "ihr",
+      "right": "seid"
+     },
+     {
+      "left": "Sie",
+      "right": "seien Sie"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: sei, seid, seien Sie. haben: hab, habt, haben Sie.",
+   "erklaerung": [
+    {
+     "fa": "امر sein: sei، seid، seien Sie. امر haben: hab، habt، haben Sie.",
+     "en": "Imperative of sein: sei, seid, seien Sie. Imperative of haben: hab, habt, haben Sie."
+    }
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k12",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du stehst auf.",
+    "instructionDE": "Schreib den Imperativ mit „du“. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به شکل امر برای du بنویس. کل جمله را بنویس.",
+    "instructionEN": "Turn it into the du imperative. Write the whole sentence.",
+    "correctAnswer": "Steh auf!"
+   },
+   "explanationAfterAnswerDE": "Das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند آخر جمله می‌رود.",
+     "en": "The prefix goes to the end."
+    },
+    {
+     "de": "Steh auf!",
+     "fa": "بلند شو!",
+     "en": "Get up!"
+    }
+   ],
+   "symbole": [
+    "Steh … auf=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k13",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr macht die Fenster zu.",
+    "instructionDE": "Schreib den Imperativ mit „ihr“. Schreib den ganzen Satz.",
+    "instructionFA": "آن را به شکل امر برای ihr بنویس. کل جمله را بنویس.",
+    "instructionEN": "Turn it into the ihr imperative. Write the whole sentence.",
+    "correctAnswer": "Macht die Fenster zu!"
+   },
+   "explanationAfterAnswerDE": "Das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند آخر جمله می‌رود.",
+     "en": "The prefix goes to the end."
+    },
+    {
+     "de": "Macht die Fenster zu!",
+     "fa": "پنجره‌ها را ببندید!",
+     "en": "Close the windows!"
+    }
+   ],
+   "symbole": [
+    "Macht … zu=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-imperativ-besonderheiten-k14",
+   "lessonSlug": "imperativ-besonderheiten",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Fangen Sie bitte an!",
+     "Anfangen Sie bitte!",
+     "Fangen an Sie bitte!"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Präfix steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند آخر جمله می‌رود.",
+     "en": "The prefix goes to the end."
+    },
+    {
+     "de": "Fangen Sie bitte an!",
+     "fa": "لطفاً شروع کنید!",
+     "en": "Please begin!"
+    }
+   ],
+   "symbole": [
+    "Fangen … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k33",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Präfix.",
+   "promptFA": "پیشوند را کامل کن.",
+   "promptEN": "Fill in the prefix.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor dem Schlafen mache ich das Licht ___.",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "auf",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Präfix ändert die Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "پیشوند معنی فعل را عوض می‌کند.",
+     "en": "The prefix changes the meaning of the verb."
+    },
+    {
+     "de": "Vor dem Schlafen mache ich das Licht aus.",
+     "fa": "قبل از خواب چراغ را خاموش می‌کنم.",
+     "en": "I turn off the light before I go to sleep."
+    }
+   ],
+   "symbole": [
+    "mache … aus=v.k.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k34",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Im Alltag: Ergänze die richtige Verbform.",
+   "promptFA": "زندگی روزمره: شکل درست فعل را کامل کن.",
+   "promptEN": "Everyday life: fill in the correct verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag ___ Eva ihre Freundin mit. (mitbringen)",
+    "correctAnswer": "bringt",
+    "alternatives": [
+     "mitbringt",
+     "bringst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb auf Position 2, Präfix am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جای دوم می‌آید و پیشوند آخر جمله.",
+     "en": "The verb goes in position 2 and the prefix at the end."
+    },
+    {
+     "de": "Am Samstag bringt Eva ihre Freundin mit.",
+     "fa": "شنبه اوا دوستش را با خودش می‌آورد.",
+     "en": "Eva is bringing her friend along on Saturday."
+    }
+   ],
+   "symbole": [
+    "bringt … mit=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-trennbare-verben-k35",
+   "lessonSlug": "trennbare-verben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wort oder getrennt? Ergänze.",
+   "promptFA": "سر هم یا جدا؟ کامل کن.",
+   "promptEN": "One word or split? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann soll ich dich ___? (anrufen)",
+    "correctAnswer": "anrufen",
+    "alternatives": [
+     "rufe an",
+     "ruf an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb bleibt das Verb zusammen am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی، فعل سر هم می‌ماند و آخر جمله می‌آید.",
+     "en": "With a modal verb the separable verb stays in one piece at the end."
+    },
+    {
+     "de": "Wann soll ich dich anrufen?",
+     "fa": "کی به تو زنگ بزنم؟",
+     "en": "When shall I call you?"
+    }
+   ],
+   "symbole": [
+    "anrufen=v.w.t"
    ]
   }
  ]

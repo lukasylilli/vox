@@ -14,9 +14,9 @@
   {
    "id": "personalpronomen",
    "slug": "personalpronomen",
-   "titleDE": "Personalpronomen",
-   "titleFA": "ضمیر شخصی",
-   "titleEN": "Personal Pronouns",
+   "titleDE": "Personalpronomen: ich, du, er, sie …",
+   "titleFA": "ضمیر شخصی: ich، du، er، sie …",
+   "titleEN": "Personal pronouns: ich, du, er, sie …",
    "levels": [
     "A1"
    ],
@@ -25,61 +25,48 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
+     "headingDE": "Ein kleines Wort für einen Namen",
      "headingFA": "ضمیر شخصی چیست؟",
      "headingEN": "What is a personal pronoun?",
-     "bodyDE": "Personalpronomen (ich, du, er, sie, es, wir, ihr, sie/Sie) stehen anstelle eines Nomens und werden je nach Kasus (Nominativ, Akkusativ, Dativ) dekliniert.",
+     "bodyDE": "Personalpronomen stehen für Personen und Sachen. So muss man einen Namen oder ein Nomen nicht immer wiederholen. In dieser Lektion geht es um das Subjekt: Wer macht etwas? Wer ist etwas?",
      "teile": [
       {
-       "fa": "ضمیر شخصی به‌جای یک اسم می‌آید و شکلش به حالت بستگی دارد:",
-       "en": "A personal pronoun stands in place of a noun, and its form depends on the case:"
+       "fa": "ضمیر شخصی به‌جای یک اسم می‌آید تا مجبور نباشیم اسم را مدام تکرار کنیم:",
+       "en": "A personal pronoun replaces a noun so that we do not have to repeat it:"
       },
       {
-       "de": "**Er** kommt aus Wien.",
-       "fa": "او اهل وین است.",
-       "en": "He comes from Vienna.",
-       "analyse": [
-        {
-         "de": "er",
-         "fa": "Nominativ",
-         "en": "nominative"
-        }
-       ],
+       "de": "Das ist **Amir**. **Er** lernt Deutsch.",
+       "fa": "این امیر است. او آلمانی یاد می‌گیرد.",
+       "en": "This is Amir. He is learning German.",
        "symbole": [
         "Er=mNp"
        ]
       },
       {
-       "de": "Ich kenne **ihn**.",
-       "fa": "او را می‌شناسم.",
-       "en": "I know him.",
-       "analyse": [
-        {
-         "de": "ihn",
-         "fa": "Akkusativ",
-         "en": "accusative"
-        }
-       ],
+       "de": "Das ist **Sara**. **Sie** kommt aus Shiraz.",
+       "fa": "این سارا است. او اهل شیراز است.",
+       "en": "This is Sara. She comes from Shiraz.",
        "symbole": [
-        "Ich=-No",
-        "ihn=mAp"
+        "Sie=fNp"
        ]
       },
       {
-       "de": "Ich helfe **ihm**.",
-       "fa": "به او کمک می‌کنم.",
-       "en": "I help him.",
-       "analyse": [
-        {
-         "de": "ihm",
-         "fa": "Dativ",
-         "en": "dative"
-        }
-       ],
+       "fa": "در فارسی می‌شود ضمیر را نگفت، ولی در آلمانی فاعل همیشه باید در جمله باشد:",
+       "en": "Persian can leave the pronoun out, but in German the subject must always be there:"
+      },
+      {
+       "de": "**Ich** wohne in Dornbirn.",
+       "fa": "در دورنبیرن زندگی می‌کنم.",
+       "en": "I live in Dornbirn.",
        "symbole": [
-        "Ich=-No",
-        "ihm=mDp"
+        "Ich=-No"
        ]
+      },
+      {
+       "de": "Wohne in Dornbirn.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     },
@@ -176,79 +163,175 @@
        "en": "In the plural it is always sie."
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mehrere Personen: wir, ihr oder sie?",
+     "headingFA": "چند نفر: wir، ihr یا sie؟",
+     "headingEN": "Several people: wir, ihr or sie?",
+     "bodyDE": "Bin ich dabei, sage ich wir. Spreche ich mit der Gruppe und bin nicht dabei, sage ich ihr oder höflich Sie. Spreche ich über die Gruppe, sage ich sie.",
+     "teile": [
+      {
+       "fa": "از خودت بپرس: من هم جزو این گروه هستم؟ دارم با آن‌ها حرف می‌زنم یا درباره‌ی آن‌ها؟",
+       "en": "Ask yourself: am I part of the group? Am I talking to them or about them?"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du und ich",
+         "fa": "می‌شود wir",
+         "en": "becomes wir"
+        },
+        {
+         "de": "du und Lina",
+         "fa": "می‌شود ihr",
+         "en": "becomes ihr"
+        },
+        {
+         "de": "Ali und Lina",
+         "fa": "می‌شود sie",
+         "en": "becomes sie"
+        }
+       ]
+      },
+      {
+       "de": "Lina und ich sind müde. **Wir** gehen nach Hause.",
+       "fa": "من و لینا خسته‌ایم. می‌رویم خانه.",
+       "en": "Lina and I are tired. We are going home.",
+       "symbole": [
+        "Wir=-No"
+       ]
+      },
+      {
+       "de": "Du und Lina, habt **ihr** Hunger?",
+       "fa": "تو و لینا، گرسنه‌اید؟",
+       "en": "You and Lina, are you hungry?",
+       "symbole": [
+        "ihr=-No"
+       ]
+      },
+      {
+       "de": "Ali und Lina sind da. **Sie** warten draußen.",
+       "fa": "علی و لینا آمده‌اند. بیرون منتظرند.",
+       "en": "Ali and Lina are here. They are waiting outside.",
+       "symbole": [
+        "Sie=pNp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "sie, sie oder Sie?",
+     "headingFA": "کدام sie؟",
+     "headingEN": "Which sie?",
+     "bodyDE": "Das Wort sie hat drei Bedeutungen. Das Verb hilft: sie kommt = eine Frau, sie kommen = mehrere Personen. Sie mit großem S ist die höfliche Anrede; das Verb hat dieselbe Form wie im Plural.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی sie سه معنی دارد. به فعل و به بزرگی S نگاه کن:",
+       "en": "The word sie has three meanings. Look at the verb and at the capital S:"
+      },
+      {
+       "de": "**Sie** kommt heute.",
+       "fa": "او (یک زن) امروز می‌آید.",
+       "en": "She is coming today.",
+       "analyse": [
+        {
+         "de": "kommt",
+         "fa": "یک نفر",
+         "en": "one person"
+        }
+       ],
+       "symbole": [
+        "Sie=fNp"
+       ]
+      },
+      {
+       "de": "Meine Eltern rufen an. **Sie** kommen heute.",
+       "fa": "پدر و مادرم زنگ می‌زنند. امروز می‌آیند.",
+       "en": "My parents are calling. They are coming today.",
+       "analyse": [
+        {
+         "de": "kommen",
+         "fa": "چند نفر",
+         "en": "several people"
+        }
+       ],
+       "symbole": [
+        "Sie=pNp"
+       ]
+      },
+      {
+       "de": "Kommen **Sie** heute, Frau Weiß?",
+       "fa": "امروز می‌آیید، خانم وایس؟",
+       "en": "Are you coming today, Ms Weiß?",
+       "analyse": [
+        {
+         "de": "Sie",
+         "fa": "خطاب مؤدبانه، همیشه با S بزرگ",
+         "en": "polite address, always with a capital S"
+        }
+       ],
+       "symbole": [
+        "Sie=-No"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
     {
      "id": "ex-1",
-     "german": "Ich sehe ihn jeden Tag.",
-     "meaningFA": "من هر روز او را می‌بینم.",
-     "meaningEN": "I see him every day.",
-     "noteDE": "'ihn' = Akkusativ von 'er'.",
-     "note": [
-      {
-       "analyse": [
-        {
-         "de": "ihn",
-         "fa": "Akkusativ از er",
-         "en": "accusative of er"
-        }
-       ]
-      }
-     ],
+     "german": "Ich komme aus dem Iran und wohne in Bregenz.",
+     "meaningFA": "من اهل ایرانم و در برگنتس زندگی می‌کنم.",
+     "meaningEN": "I come from Iran and live in Bregenz.",
      "symbole": [
-      "Ich=-No",
-      "ihn=mAp"
+      "Ich=-No"
      ]
     },
     {
      "id": "ex-2",
-     "german": "Kannst du mir helfen?",
-     "meaningFA": "می‌توانی به من کمک کنی؟",
-     "meaningEN": "Can you help me?",
+     "german": "Lernst du auch Deutsch?",
+     "meaningFA": "تو هم آلمانی یاد می‌گیری؟",
+     "meaningEN": "Are you learning German too?",
      "symbole": [
-      "du=-No",
-      "mir=-Do"
+      "du=-No"
      ]
     },
     {
      "id": "ex-3",
-     "german": "Wir besuchen sie am Wochenende.",
-     "meaningFA": "ما آخر هفته به او سر می‌زنیم.",
-     "meaningEN": "We are visiting her this weekend.",
+     "german": "Maria hat heute frei. Sie schläft noch.",
+     "meaningFA": "ماریا امروز تعطیل است. هنوز خواب است.",
+     "meaningEN": "Maria has the day off. She is still asleep.",
+     "symbole": [
+      "Sie=fNp"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir kaufen am Samstag ein Sofa.",
+     "meaningFA": "ما شنبه یک مبل می‌خریم.",
+     "meaningEN": "We are buying a sofa on Saturday.",
      "symbole": [
       "Wir=-No"
      ]
     },
     {
-     "id": "ex-4",
-     "german": "Gehört das Buch euch?",
-     "meaningFA": "این کتاب مال شماست؟",
-     "meaningEN": "Does this book belong to you (pl.)?",
-     "symbole": [
-      "euch=-Do"
-     ]
-    },
-    {
      "id": "ex-5",
-     "german": "Ich gebe es ihm morgen.",
-     "meaningFA": "من فردا آن را به او می‌دهم.",
-     "meaningEN": "I'll give it to him tomorrow.",
+     "german": "Das Handy ist alt, aber es funktioniert.",
+     "meaningFA": "گوشی قدیمی است، ولی کار می‌کند.",
+     "meaningEN": "The phone is old, but it works.",
      "symbole": [
-      "Ich=-No",
-      "es=nAp",
-      "ihm=mDp"
+      "es=nNp"
      ]
     },
     {
      "id": "ex-6",
-     "german": "Sie kennen uns schon lange.",
-     "meaningFA": "آن‌ها ما را خیلی وقت است می‌شناسند.",
-     "meaningFAFluessig": "آن‌ها خیلی وقت است ما را می‌شناسند.",
-     "meaningEN": "They have known us for a long time.",
+     "german": "Wo sind meine Schuhe? Sie stehen vor der Tür.",
+     "meaningFA": "کفش‌هایم کجا هستند؟ جلوی در هستند.",
+     "meaningEN": "Where are my shoes? They are outside the door.",
      "symbole": [
-      "Sie=pNp",
-      "uns=-Ao"
+      "Sie=pNp"
      ]
     },
     {
@@ -334,7 +417,556 @@
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "Personalpronomen dekliniert",
+     "titleDE": "Nominativ: Person und Zahl",
+     "titleFA": "Nominativ: شخص و شمار",
+     "titleEN": "Nominative: Person and Number",
+     "style": "simple",
+     "columns": [
+      "Person",
+      "Singular",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "1.",
+       "cells": [
+        "ich",
+        "wir"
+       ]
+      },
+      {
+       "rowLabel": "2. (vertraut)",
+       "cells": [
+        "du",
+        "ihr"
+       ]
+      },
+      {
+       "rowLabel": "2. (förmlich)",
+       "cells": [
+        "Sie",
+        "Sie"
+       ]
+      },
+      {
+       "rowLabel": "3.",
+       "cells": [
+        "er / sie / es",
+        "sie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Welches Pronomen für welches Nomen?",
+     "titleFA": "برای هر اسم کدام ضمیر؟",
+     "titleEN": "Which Pronoun for Which Noun?",
+     "style": "simple",
+     "columns": [
+      "Artikel",
+      "Beispiel",
+      "Pronomen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "der",
+       "cells": [
+        "der Teppich",
+        "er"
+       ]
+      },
+      {
+       "rowLabel": "die",
+       "cells": [
+        "die Wohnung",
+        "sie"
+       ]
+      },
+      {
+       "rowLabel": "das",
+       "cells": [
+        "das Fenster",
+        "es"
+       ]
+      },
+      {
+       "rowLabel": "die (Plural)",
+       "cells": [
+        "die Bücher",
+        "sie"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "personalpronomen-akkusativ-dativ"
+   ],
+   "exerciseSlugs": [
+    "ex-pers-5",
+    "ex-pers-6",
+    "ex-pers-7",
+    "ex-pers-8",
+    "ex-pers-9",
+    "ex-pers-10",
+    "ex-personalpronomen-k1",
+    "ex-personalpronomen-k2",
+    "ex-personalpronomen-k3",
+    "ex-personalpronomen-k4",
+    "ex-personalpronomen-k5",
+    "ex-personalpronomen-k6",
+    "ex-personalpronomen-k7",
+    "ex-personalpronomen-k8",
+    "ex-personalpronomen-k9",
+    "ex-personalpronomen-k10",
+    "ex-personalpronomen-k11",
+    "ex-personalpronomen-k12",
+    "ex-personalpronomen-k13",
+    "ex-personalpronomen-k14",
+    "ex-personalpronomen-k15",
+    "ex-personalpronomen-k16",
+    "ex-personalpronomen-k17",
+    "ex-personalpronomen-k18",
+    "ex-personalpronomen-k19",
+    "ex-personalpronomen-k20",
+    "ex-personalpronomen-k21",
+    "ex-personalpronomen-k22",
+    "ex-personalpronomen-k23",
+    "ex-personalpronomen-k24",
+    "ex-personalpronomen-k25",
+    "ex-personalpronomen-k26",
+    "ex-personalpronomen-k27",
+    "ex-personalpronomen-k28",
+    "ex-personalpronomen-k29",
+    "ex-personalpronomen-k30",
+    "ex-personalpronomen-k31",
+    "ex-personalpronomen-k32",
+    "ex-personalpronomen-k33",
+    "ex-personalpronomen-k34",
+    "ex-personalpronomen-k35"
+   ]
+  },
+  {
+   "id": "personalpronomen-akkusativ-dativ",
+   "slug": "personalpronomen-akkusativ-dativ",
+   "titleDE": "Personalpronomen: mich und mir",
+   "titleFA": "ضمیر شخصی: mich و mir",
+   "titleEN": "Personal pronouns: mich and mir",
+   "levels": [
+    "A1"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Drei Formen",
+     "headingFA": "سه شکل: er، ihn، ihm",
+     "headingEN": "Three forms: er, ihn, ihm",
+     "bodyDE": "Personalpronomen (ich, du, er, sie, es, wir, ihr, sie/Sie) stehen anstelle eines Nomens und werden je nach Kasus (Nominativ, Akkusativ, Dativ) dekliniert.",
+     "teile": [
+      {
+       "fa": "ضمیر شخصی به‌جای یک اسم می‌آید و شکلش به حالت بستگی دارد:",
+       "en": "A personal pronoun stands in place of a noun, and its form depends on the case:"
+      },
+      {
+       "de": "**Er** kommt aus Wien.",
+       "fa": "او اهل وین است.",
+       "en": "He comes from Vienna.",
+       "analyse": [
+        {
+         "de": "er",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ],
+       "symbole": [
+        "Er=mNp"
+       ]
+      },
+      {
+       "de": "Ich kenne **ihn**.",
+       "fa": "او را می‌شناسم.",
+       "en": "I know him.",
+       "analyse": [
+        {
+         "de": "ihn",
+         "fa": "Akkusativ",
+         "en": "accusative"
+        }
+       ],
+       "symbole": [
+        "Ich=-No",
+        "ihn=mAp"
+       ]
+      },
+      {
+       "de": "Ich helfe **ihm**.",
+       "fa": "به او کمک می‌کنم.",
+       "en": "I help him.",
+       "analyse": [
+        {
+         "de": "ihm",
+         "fa": "Dativ",
+         "en": "dative"
+        }
+       ],
+       "symbole": [
+        "Ich=-No",
+        "ihm=mDp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wer oder was? Wen? Wem?",
+     "headingFA": "کدام شکل را بگذارم؟",
+     "headingEN": "Which form do I need?",
+     "bodyDE": "Die Form hängt vom Verb ab. Subjekt: Nominativ. Verben wie sehen, kennen, mögen, kaufen haben ein Akkusativobjekt. Verben wie helfen, danken, antworten, gefallen, passen haben den Dativ. Bei geben, schenken, bringen steht die Person im Dativ.",
+     "teile": [
+      {
+       "fa": "شکل ضمیر را فعل تعیین می‌کند. بعد از فعل‌هایی مثل sehen و kennen شکل Akkusativ می‌آید:",
+       "en": "The verb decides the form. After verbs like sehen and kennen comes the accusative:"
+      },
+      {
+       "de": "Du fragst **mich**.",
+       "fa": "از من می‌پرسی.",
+       "en": "You ask me.",
+       "symbole": [
+        "mich=-Ao"
+       ]
+      },
+      {
+       "de": "Ich mag **dich**.",
+       "fa": "دوستت دارم.",
+       "en": "I like you.",
+       "symbole": [
+        "dich=-Ao"
+       ]
+      },
+      {
+       "fa": "چند فعل پرکاربرد همیشه Dativ می‌خواهند. این‌ها را حفظ کن:",
+       "en": "A few very common verbs always take the dative. Learn these by heart:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "helfen",
+         "fa": "کمک کردن",
+         "en": "to help"
+        },
+        {
+         "de": "danken",
+         "fa": "تشکر کردن",
+         "en": "to thank"
+        },
+        {
+         "de": "antworten",
+         "fa": "جواب دادن",
+         "en": "to answer"
+        },
+        {
+         "de": "gefallen",
+         "fa": "خوش آمدن از چیزی",
+         "en": "to please"
+        },
+        {
+         "de": "passen",
+         "fa": "اندازه یا مناسب بودن",
+         "en": "to fit, to suit"
+        }
+       ]
+      },
+      {
+       "de": "Ich antworte **dir**.",
+       "fa": "به تو جواب می‌دهم.",
+       "en": "I answer you.",
+       "symbole": [
+        "dir=-Do"
+       ]
+      },
+      {
+       "de": "Die Farbe gefällt **mir**.",
+       "fa": "از این رنگ خوشم می‌آید.",
+       "en": "I like the colour.",
+       "symbole": [
+        "mir=-Do"
+       ]
+      },
+      {
+       "fa": "در فعل‌هایی مثل geben و schenken، کسی که چیزی به او می‌رسد Dativ است:",
+       "en": "With verbs like geben and schenken, the person who receives something is in the dative:"
+      },
+      {
+       "de": "Ich schenke **ihr** ein Buch.",
+       "fa": "به او یک کتاب هدیه می‌دهم.",
+       "en": "I am giving her a book.",
+       "symbole": [
+        "ihr=fDp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nach Präpositionen",
+     "headingFA": "بعد از حرف اضافه",
+     "headingEN": "After prepositions",
+     "bodyDE": "Nach mit, zu, von, bei steht der Dativ: mit mir, zu ihr. Nach für, ohne, gegen steht der Akkusativ: für dich, ohne ihn.",
+     "teile": [
+      {
+       "fa": "بعضی حرف‌های اضافه همیشه Dativ می‌خواهند، بعضی همیشه Akkusativ:",
+       "en": "Some prepositions always take the dative, others always the accusative:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "mit mir",
+         "fa": "با من؛ Dativ",
+         "en": "with me; dative"
+        },
+        {
+         "de": "zu ihr",
+         "fa": "پیش او؛ Dativ",
+         "en": "to her; dative"
+        },
+        {
+         "de": "für dich",
+         "fa": "برای تو؛ Akkusativ",
+         "en": "for you; accusative"
+        },
+        {
+         "de": "ohne ihn",
+         "fa": "بدون او؛ Akkusativ",
+         "en": "without him; accusative"
+        }
+       ]
+      },
+      {
+       "de": "Kommst du **mit mir**?",
+       "fa": "با من می‌آیی؟",
+       "en": "Are you coming with me?",
+       "symbole": [
+        "mir=-Do"
+       ]
+      },
+      {
+       "de": "**Ohne dich** gehe ich nicht.",
+       "fa": "بدون تو نمی‌روم.",
+       "en": "I am not going without you.",
+       "symbole": [
+        "dich=-Ao"
+       ]
+      },
+      {
+       "de": "Ohne dir gehe ich nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wie geht es dir?",
+     "headingFA": "احوال‌پرسی: Wie geht es dir؟",
+     "headingEN": "Asking how someone is",
+     "bodyDE": "Bei „es geht“ steht die Person im Dativ: Wie geht es dir? Es geht mir gut. Höflich: Wie geht es Ihnen?",
+     "teile": [
+      {
+       "fa": "در احوال‌پرسی شخص همیشه در Dativ می‌آید، چه در سؤال چه در جواب:",
+       "en": "When you ask how someone is, the person is always in the dative, in the question and in the answer:"
+      },
+      {
+       "de": "Wie geht es **Ihnen**, Herr Adler?",
+       "fa": "حالتان چطور است، آقای آدلر؟",
+       "en": "How are you, Mr Adler?",
+       "symbole": [
+        "Ihnen=-Do"
+       ]
+      },
+      {
+       "de": "Danke, es geht **mir** gut.",
+       "fa": "ممنون، خوبم.",
+       "en": "Thank you, I am fine.",
+       "symbole": [
+        "mir=-Do"
+       ]
+      },
+      {
+       "de": "Und deiner Frau? Geht es **ihr** besser?",
+       "fa": "و همسرت؟ حالش بهتر است؟",
+       "en": "And your wife? Is she better?",
+       "symbole": [
+        "ihr=fDp"
+       ]
+      },
+      {
+       "de": "Es geht mich gut.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Gleiche Formen",
+     "headingFA": "شکل‌های یکسان",
+     "headingEN": "Identical forms",
+     "bodyDE": "Im Akkusativ ändert sich bei sie, es und Sie nichts. uns und euch sind im Akkusativ und Dativ gleich. Das Wort ihr kann „wem? der Frau“ oder „ihr alle“ bedeuten.",
+     "teile": [
+      {
+       "fa": "همه‌ی شکل‌ها با هم فرق ندارند: sie، es و Sie در Akkusativ عوض نمی‌شوند، و uns و euch برای هر دو حالت یکی‌اند:",
+       "en": "Not all forms differ: sie, es and Sie stay the same in the accusative, and uns and euch serve for both cases:"
+      },
+      {
+       "de": "Er sieht **uns** und hilft **uns**.",
+       "fa": "ما را می‌بیند و کمکمان می‌کند.",
+       "en": "He sees us and helps us.",
+       "symbole": [
+        "sieht=v.w"
+       ]
+      },
+      {
+       "fa": "مواظب ihr باش. می‌تواند «شما» باشد یا «به او» (یک زن):",
+       "en": "Watch out for ihr. It can mean \"you all\" or \"to her\":"
+      },
+      {
+       "de": "**Ihr** seid nett.",
+       "fa": "شما مهربانید.",
+       "en": "You are nice.",
+       "symbole": [
+        "Ihr=-No"
+       ]
+      },
+      {
+       "de": "Ich helfe **ihr**.",
+       "fa": "به او کمک می‌کنم.",
+       "en": "I am helping her.",
+       "symbole": [
+        "ihr=fDp"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Ich sehe ihn jeden Tag.",
+     "meaningFA": "من هر روز او را می‌بینم.",
+     "meaningEN": "I see him every day.",
+     "noteDE": "'ihn' = Akkusativ von 'er'.",
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "ihn",
+         "fa": "Akkusativ از er",
+         "en": "accusative of er"
+        }
+       ]
+      }
+     ],
+     "symbole": [
+      "Ich=-No",
+      "ihn=mAp"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Kannst du mir helfen?",
+     "meaningFA": "می‌توانی به من کمک کنی؟",
+     "meaningEN": "Can you help me?",
+     "symbole": [
+      "du=-No",
+      "mir=-Do"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir besuchen sie am Wochenende.",
+     "meaningFA": "ما آخر هفته به او سر می‌زنیم.",
+     "meaningEN": "We are visiting her this weekend.",
+     "symbole": [
+      "Wir=-No"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Gehört das Buch euch?",
+     "meaningFA": "این کتاب مال شماست؟",
+     "meaningEN": "Does this book belong to you (pl.)?",
+     "symbole": [
+      "euch=-Do"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich gebe es ihm morgen.",
+     "meaningFA": "من فردا آن را به او می‌دهم.",
+     "meaningEN": "I'll give it to him tomorrow.",
+     "symbole": [
+      "Ich=-No",
+      "es=nAp",
+      "ihm=mDp"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie kennen uns schon lange.",
+     "meaningFA": "آن‌ها ما را خیلی وقت است می‌شناسند.",
+     "meaningFAFluessig": "آن‌ها خیلی وقت است ما را می‌شناسند.",
+     "meaningEN": "They have known us for a long time.",
+     "symbole": [
+      "Sie=pNp",
+      "uns=-Ao"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Meine Schuhe sind weg. Hast du sie gesehen?",
+     "meaningFA": "کفش‌هایم نیستند. آن‌ها را دیده‌ای؟",
+     "meaningEN": "My shoes are gone. Have you seen them?",
+     "symbole": [
+      "sie=pAp"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wie geht es Ihnen heute, Frau Sander?",
+     "meaningFA": "امروز حالتان چطور است، خانم زاندر؟",
+     "meaningEN": "How are you today, Ms Sander?",
+     "symbole": [
+      "Ihnen=-Do"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Die Jacke passt dir sehr gut.",
+     "meaningFA": "این ژاکت خیلی به تو می‌آید.",
+     "meaningEN": "The jacket suits you very well.",
+     "symbole": [
+      "dir=-Do"
+     ]
+    },
+    {
+     "id": "ex-10",
+     "german": "Wir fahren ohne euch nach Zürich.",
+     "meaningFA": "بدون شما به زوریخ می‌رویم.",
+     "meaningEN": "We are going to Zurich without you.",
+     "symbole": [
+      "euch=-Ao"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Personalpronomen in drei Fällen",
      "titleFA": "صرف ضمیر شخصی",
      "titleEN": "Declined Personal Pronouns",
      "style": "simple",
@@ -394,100 +1026,24 @@
        ]
       },
       {
-       "rowLabel": "sie/Sie (Pl.)",
+       "rowLabel": "sie (Pl.)",
        "cells": [
-        "sie/Sie",
-        "ihnen/Ihnen"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "table-2",
-     "titleDE": "Nominativ: Person und Zahl",
-     "titleFA": "Nominativ: شخص و شمار",
-     "titleEN": "Nominative: Person and Number",
-     "style": "simple",
-     "columns": [
-      "Person",
-      "Singular",
-      "Plural"
-     ],
-     "rows": [
-      {
-       "rowLabel": "1.",
-       "cells": [
-        "ich",
-        "wir"
+        "sie",
+        "ihnen"
        ]
       },
       {
-       "rowLabel": "2. (vertraut)",
-       "cells": [
-        "du",
-        "ihr"
-       ]
-      },
-      {
-       "rowLabel": "2. (förmlich)",
+       "rowLabel": "Sie (höflich)",
        "cells": [
         "Sie",
-        "Sie"
-       ]
-      },
-      {
-       "rowLabel": "3.",
-       "cells": [
-        "er / sie / es",
-        "sie"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "table-3",
-     "titleDE": "Welches Pronomen für welches Nomen?",
-     "titleFA": "برای هر اسم کدام ضمیر؟",
-     "titleEN": "Which Pronoun for Which Noun?",
-     "style": "simple",
-     "columns": [
-      "Artikel",
-      "Beispiel",
-      "Pronomen"
-     ],
-     "rows": [
-      {
-       "rowLabel": "der",
-       "cells": [
-        "der Teppich",
-        "er"
-       ]
-      },
-      {
-       "rowLabel": "die",
-       "cells": [
-        "die Wohnung",
-        "sie"
-       ]
-      },
-      {
-       "rowLabel": "das",
-       "cells": [
-        "das Fenster",
-        "es"
-       ]
-      },
-      {
-       "rowLabel": "die (Plural)",
-       "cells": [
-        "die Bücher",
-        "sie"
+        "Ihnen"
        ]
       }
      ]
     }
    ],
    "relatedSlugs": [
+    "personalpronomen",
     "dativ-akkusativ-ergaenzung"
    ],
    "exerciseSlugs": [
@@ -495,12 +1051,47 @@
     "ex-pers-2",
     "ex-pers-3",
     "ex-pers-4",
-    "ex-pers-5",
-    "ex-pers-6",
-    "ex-pers-7",
-    "ex-pers-8",
-    "ex-pers-9",
-    "ex-pers-10"
+    "ex-personalpronomen-akkusativ-dativ-k1",
+    "ex-personalpronomen-akkusativ-dativ-k2",
+    "ex-personalpronomen-akkusativ-dativ-k3",
+    "ex-personalpronomen-akkusativ-dativ-k4",
+    "ex-personalpronomen-akkusativ-dativ-k5",
+    "ex-personalpronomen-akkusativ-dativ-k6",
+    "ex-personalpronomen-akkusativ-dativ-k7",
+    "ex-personalpronomen-akkusativ-dativ-k8",
+    "ex-personalpronomen-akkusativ-dativ-k9",
+    "ex-personalpronomen-akkusativ-dativ-k10",
+    "ex-personalpronomen-akkusativ-dativ-k11",
+    "ex-personalpronomen-akkusativ-dativ-k12",
+    "ex-personalpronomen-akkusativ-dativ-k13",
+    "ex-personalpronomen-akkusativ-dativ-k14",
+    "ex-personalpronomen-akkusativ-dativ-k15",
+    "ex-personalpronomen-akkusativ-dativ-k16",
+    "ex-personalpronomen-akkusativ-dativ-k17",
+    "ex-personalpronomen-akkusativ-dativ-k18",
+    "ex-personalpronomen-akkusativ-dativ-k19",
+    "ex-personalpronomen-akkusativ-dativ-k20",
+    "ex-personalpronomen-akkusativ-dativ-k21",
+    "ex-personalpronomen-akkusativ-dativ-k22",
+    "ex-personalpronomen-akkusativ-dativ-k23",
+    "ex-personalpronomen-akkusativ-dativ-k24",
+    "ex-personalpronomen-akkusativ-dativ-k25",
+    "ex-personalpronomen-akkusativ-dativ-k26",
+    "ex-personalpronomen-akkusativ-dativ-k27",
+    "ex-personalpronomen-akkusativ-dativ-k28",
+    "ex-personalpronomen-akkusativ-dativ-k29",
+    "ex-personalpronomen-akkusativ-dativ-k30",
+    "ex-personalpronomen-akkusativ-dativ-k31",
+    "ex-personalpronomen-akkusativ-dativ-k32",
+    "ex-personalpronomen-akkusativ-dativ-k33",
+    "ex-personalpronomen-akkusativ-dativ-k34",
+    "ex-personalpronomen-akkusativ-dativ-k35",
+    "ex-personalpronomen-akkusativ-dativ-k36",
+    "ex-personalpronomen-akkusativ-dativ-k37",
+    "ex-personalpronomen-akkusativ-dativ-k38",
+    "ex-personalpronomen-akkusativ-dativ-k39",
+    "ex-personalpronomen-akkusativ-dativ-k40",
+    "ex-personalpronomen-akkusativ-dativ-k41"
    ]
   },
   {
@@ -2870,126 +3461,6 @@
  ],
  "exercises": [
   {
-   "id": "ex-pers-1",
-   "lessonSlug": "personalpronomen",
-   "type": "multipleChoice",
-   "promptDE": "Ich sehe ___ jeden Tag. (er)",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "er",
-     "ihn",
-     "ihm",
-     "sein"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Akkusativ von 'er' ist 'ihn'.",
-   "erklaerung": [
-    {
-     "fa": "Akkusativ فعل «er»، «ihn» است.",
-     "en": "The accusative of 'er' is 'ihn'."
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-2",
-   "lessonSlug": "personalpronomen",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن.",
-   "promptEN": "Complete with the correct form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Kannst du ___ helfen? (ich)",
-    "correctAnswer": "mir",
-    "alternatives": [
-     "mich",
-     "ich"
-    ]
-   },
-   "explanationAfterAnswerDE": "'helfen' verlangt Dativ: 'mir'.",
-   "erklaerung": [
-    {
-     "fa": "«helfen» به Dativ نیاز دارد: «mir».",
-     "en": "'helfen' requires the dative: 'mir'."
-    }
-   ],
-   "symbole": [
-    "du=-No",
-    "mir=-Do"
-   ]
-  },
-  {
-   "id": "ex-pers-3",
-   "lessonSlug": "personalpronomen",
-   "type": "matching",
-   "promptDE": "Verbinde Nominativ und Akkusativ.",
-   "promptFA": "Nominativ را به Akkusativ وصل کن.",
-   "promptEN": "Match nominative to accusative.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "ich",
-      "right": "mich"
-     },
-     {
-      "left": "du",
-      "right": "dich"
-     },
-     {
-      "left": "er",
-      "right": "ihn"
-     },
-     {
-      "left": "wir",
-      "right": "uns"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "Jedes Pronomen hat eine eigene Akkusativform.",
-   "erklaerung": [
-    {
-     "fa": "هر ضمیر شکل Akkusativ مخصوص خودش را دارد.",
-     "en": "Each pronoun has its own accusative form."
-    }
-   ]
-  },
-  {
-   "id": "ex-pers-4",
-   "lessonSlug": "personalpronomen",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz.",
-   "promptFA": "جمله را به‌درستی بچین.",
-   "promptEN": "Form a correct sentence.",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "morgen",
-     "es",
-     "ihm",
-     "Ich",
-     "gebe"
-    ],
-    "correctSentence": "Ich gebe es ihm morgen."
-   },
-   "explanationAfterAnswerDE": "Bei zwei Pronomen steht Akkusativ vor Dativ.",
-   "erklaerung": [
-    {
-     "fa": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
-     "en": "With two pronouns, accusative comes before dative."
-    }
-   ],
-   "symbole": [
-    "Ich=-No",
-    "es=nAp",
-    "ihm=mDp"
-   ]
-  },
-  {
    "id": "ex-pers-5",
    "lessonSlug": "personalpronomen",
    "type": "multipleChoice",
@@ -3185,6 +3656,130 @@
    "symbole": [
     "Sie=-No"
    ]
+  },
+  {
+   "id": "ex-pers-1",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Ich sehe ___ jeden Tag. (er)",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "er",
+     "ihn",
+     "ihm",
+     "sein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Akkusativ von 'er' ist 'ihn'.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ فعل «er»، «ihn» است.",
+     "en": "The accusative of 'er' is 'ihn'."
+    }
+   ],
+   "key": "personalpronomen/ex-pers-1"
+  },
+  {
+   "id": "ex-pers-2",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kannst du ___ helfen? (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "'helfen' verlangt Dativ: 'mir'.",
+   "erklaerung": [
+    {
+     "fa": "«helfen» به Dativ نیاز دارد: «mir».",
+     "en": "'helfen' requires the dative: 'mir'."
+    }
+   ],
+   "symbole": [
+    "du=-No",
+    "mir=-Do"
+   ],
+   "key": "personalpronomen/ex-pers-2"
+  },
+  {
+   "id": "ex-pers-3",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "matching",
+   "promptDE": "Verbinde Nominativ und Akkusativ.",
+   "promptFA": "Nominativ را به Akkusativ وصل کن.",
+   "promptEN": "Match nominative to accusative.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "mich"
+     },
+     {
+      "left": "du",
+      "right": "dich"
+     },
+     {
+      "left": "er",
+      "right": "ihn"
+     },
+     {
+      "left": "wir",
+      "right": "uns"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Jedes Pronomen hat eine eigene Akkusativform.",
+   "erklaerung": [
+    {
+     "fa": "هر ضمیر شکل Akkusativ مخصوص خودش را دارد.",
+     "en": "Each pronoun has its own accusative form."
+    }
+   ],
+   "key": "personalpronomen/ex-pers-3"
+  },
+  {
+   "id": "ex-pers-4",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین.",
+   "promptEN": "Form a correct sentence.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "morgen",
+     "es",
+     "ihm",
+     "Ich",
+     "gebe"
+    ],
+    "correctSentence": "Ich gebe es ihm morgen."
+   },
+   "explanationAfterAnswerDE": "Bei zwei Pronomen steht Akkusativ vor Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در دو ضمیر، Akkusativ قبل از Dativ می‌آید.",
+     "en": "With two pronouns, accusative comes before dative."
+    }
+   ],
+   "symbole": [
+    "Ich=-No",
+    "es=nAp",
+    "ihm=mDp"
+   ],
+   "key": "personalpronomen/ex-pers-4"
   },
   {
    "id": "ex-demopron-1",
@@ -5270,6 +5865,2455 @@
      "fa": "به نظرم اشتباه است که الان تسلیم شویم.",
      "en": "I think it is wrong to give up now."
     }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k1",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hallo, ___ bin Mina. Und wie heißt du?",
+    "correctAnswer": "ich",
+    "alternatives": [
+     "du",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Hallo, ich bin Mina. Und wie heißt du?",
+     "fa": "سلام، من مینا هستم. اسم تو چیست؟",
+     "en": "Hello, I'm Mina. And what's your name?"
+    }
+   ],
+   "symbole": [
+    "ich=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k2",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Woher kommst ___, Elif?",
+    "correctAnswer": "du",
+    "alternatives": [
+     "ihr",
+     "Sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Woher kommst du, Elif?",
+     "fa": "الیف، اهل کجایی؟",
+     "en": "Where are you from, Elif?"
+    }
+   ],
+   "symbole": [
+    "du=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k3",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Pavel. ___ kommt aus Tschechien.",
+    "correctAnswer": "Er",
+    "alternatives": [
+     "Sie",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Das ist Pavel. Er kommt aus Tschechien.",
+     "fa": "این پاول است. او اهل چک است.",
+     "en": "This is Pavel. He comes from the Czech Republic."
+    }
+   ],
+   "symbole": [
+    "Er=mNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k4",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Frau Costa. ___ kommt aus Portugal.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Das ist Frau Costa. Sie kommt aus Portugal.",
+     "fa": "این خانم کوستا است. او اهل پرتغال است.",
+     "en": "This is Ms Costa. She comes from Portugal."
+    }
+   ],
+   "symbole": [
+    "Sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k5",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das sind Omar und Leila. ___ kommen aus Marokko.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Das sind Omar und Leila. Sie kommen aus Marokko.",
+     "fa": "این‌ها عمر و لیلا هستند. آن‌ها اهل مراکش‌اند.",
+     "en": "These are Omar and Leila. They come from Morocco."
+    }
+   ],
+   "symbole": [
+    "Sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k6",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Tom und Eva, wohnt ___ auch in Graz?",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "du",
+     "Sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Tom und Eva, wohnt ihr auch in Graz?",
+     "fa": "تام و اوا، شما هم در گراتس زندگی می‌کنید؟",
+     "en": "Tom and Eva, do you live in Graz too?"
+    }
+   ],
+   "symbole": [
+    "ihr=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k7",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Mann und ich lernen Deutsch. ___ haben am Montag Kurs.",
+    "correctAnswer": "Wir",
+    "alternatives": [
+     "Ihr",
+     "Er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Mein Mann und ich lernen Deutsch. Wir haben am Montag Kurs.",
+     "fa": "من و شوهرم آلمانی یاد می‌گیریم. دوشنبه‌ها کلاس داریم.",
+     "en": "My husband and I are learning German. We have class on Mondays."
+    }
+   ],
+   "symbole": [
+    "Wir=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k8",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Guten Tag, Herr Novak. Kommen ___ aus Prag?",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "du",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Guten Tag, Herr Novak. Kommen Sie aus Prag?",
+     "fa": "روز بخیر آقای نواک. شما اهل پراگ هستید؟",
+     "en": "Good afternoon, Mr Novak. Are you from Prague?"
+    }
+   ],
+   "symbole": [
+    "Sie=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k9",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Schrank ist alt, aber ___ ist schön.",
+    "correctAnswer": "er",
+    "alternatives": [
+     "sie",
+     "es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Der Schrank ist alt, aber er ist schön.",
+     "fa": "کمد قدیمی است، ولی قشنگ است.",
+     "en": "The wardrobe is old, but it is beautiful."
+    }
+   ],
+   "symbole": [
+    "er=mNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k10",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lampe ist kaputt. ___ war billig.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Die Lampe ist kaputt. Sie war billig.",
+     "fa": "چراغ خراب است. ارزان بود.",
+     "en": "The lamp is broken. It was cheap."
+    }
+   ],
+   "symbole": [
+    "Sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k11",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Sofa ist groß und ___ ist bequem.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "er",
+     "sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Das Sofa ist groß und es ist bequem.",
+     "fa": "مبل بزرگ است و راحت است.",
+     "en": "The sofa is big and it is comfortable."
+    }
+   ],
+   "symbole": [
+    "es=nNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k12",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Stühle sind neu. ___ kosten achtzig Euro.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Die Stühle sind neu. Sie kosten achtzig Euro.",
+     "fa": "صندلی‌ها نو هستند. قیمتشان هشتاد یورو است.",
+     "en": "The chairs are new. They cost eighty euros."
+    }
+   ],
+   "symbole": [
+    "Sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k13",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ist der Kaffee? – ___ ist zu heiß.",
+    "correctAnswer": "Er",
+    "alternatives": [
+     "Sie",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Wie ist der Kaffee? – Er ist zu heiß.",
+     "fa": "قهوه چطور است؟ خیلی داغ است.",
+     "en": "How is the coffee? It is too hot."
+    }
+   ],
+   "symbole": [
+    "Er=mNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k14",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ist die Rechnung? – ___ liegt auf dem Tisch.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Wo ist die Rechnung? – Sie liegt auf dem Tisch.",
+     "fa": "صورت‌حساب کجاست؟ روی میز است.",
+     "en": "Where is the bill? It is on the table."
+    }
+   ],
+   "symbole": [
+    "Sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k15",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Schmeckt das Brot? – Ja, ___ ist ganz frisch.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "er",
+     "sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Schmeckt das Brot? – Ja, es ist ganz frisch.",
+     "fa": "نان خوشمزه است؟ بله، کاملاً تازه است.",
+     "en": "Does the bread taste good? Yes, it is very fresh."
+    }
+   ],
+   "symbole": [
+    "es=nNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k16",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo sind die Schlüssel? – ___ sind in der Tasche.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Er",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Wo sind die Schlüssel? – Sie sind in der Tasche.",
+     "fa": "کلیدها کجا هستند؟ در کیف هستند.",
+     "en": "Where are the keys? They are in the bag."
+    }
+   ],
+   "symbole": [
+    "Sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k17",
+   "lessonSlug": "personalpronomen",
+   "type": "matching",
+   "promptDE": "Welches Pronomen fasst die Personen zusammen?",
+   "promptFA": "کدام ضمیر جای همه‌ی این آدم‌ها را می‌گیرد؟",
+   "promptEN": "Which pronoun stands for all these people?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "du und ich",
+      "right": "wir"
+     },
+     {
+      "left": "du und Karin",
+      "right": "ihr"
+     },
+     {
+      "left": "Jan und Karin",
+      "right": "sie"
+     },
+     {
+      "left": "Herr Weber und Sie",
+      "right": "Sie"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bin ich dabei: wir. Bist du dabei: ihr. Sonst: sie.",
+   "erklaerung": [
+    {
+     "fa": "اگر خودم هم هستم wir، اگر تو هستی و من نیستم ihr، و اگر هیچ‌کدام نیستیم sie.",
+     "en": "If I am included: wir. If you are included but not me: ihr. If neither: sie."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k18",
+   "lessonSlug": "personalpronomen",
+   "type": "matching",
+   "promptDE": "Wie spricht man diese Personen an?",
+   "promptFA": "این آدم‌ها را چطور خطاب می‌کنیم؟",
+   "promptEN": "How do you address these people?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "dein Bruder",
+      "right": "du"
+     },
+     {
+      "left": "deine zwei Freunde",
+      "right": "ihr"
+     },
+     {
+      "left": "ein Polizist",
+      "right": "Sie"
+     },
+     {
+      "left": "eine Kundin im Geschäft",
+      "right": "Sie"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "vertraut: du, ihr; höflich: Sie für eine und für mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "با آشنا du و با چند آشنا ihr. رسمی همیشه Sie، چه یک نفر چه چند نفر.",
+     "en": "Familiar: du for one, ihr for several. Formal: always Sie, for one or several people."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k19",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Du triffst deine Nachbarin Lisa, sie ist zehn Jahre alt.“ Wie spricht man diese Personen an?",
+   "promptFA": "این آدم‌ها را چطور خطاب می‌کنیم؟",
+   "promptEN": "How do you address these people?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ihr",
+     "du",
+     "Sie"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "vertraut: du, ihr; höflich: Sie für eine und für mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "با آشنا du و با چند آشنا ihr. رسمی همیشه Sie، چه یک نفر چه چند نفر.",
+     "en": "Familiar: du for one, ihr for several. Formal: always Sie, for one or several people."
+    },
+    {
+     "de": "Du triffst deine Nachbarin Lisa, sie ist zehn Jahre alt.",
+     "fa": "همسایه‌ات لیزا را می‌بینی، او ده ساله است.",
+     "en": "You meet your neighbour Lisa; she is ten years old."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k20",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Du bist beim Arzt und sprichst mit Doktor Brandt.“ Wie spricht man diese Personen an?",
+   "promptFA": "این آدم‌ها را چطور خطاب می‌کنیم؟",
+   "promptEN": "How do you address these people?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "du",
+     "Sie",
+     "ihr"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "vertraut: du, ihr; höflich: Sie für eine und für mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "با آشنا du و با چند آشنا ihr. رسمی همیشه Sie، چه یک نفر چه چند نفر.",
+     "en": "Familiar: du for one, ihr for several. Formal: always Sie, for one or several people."
+    },
+    {
+     "de": "Du bist beim Arzt und sprichst mit Doktor Brandt.",
+     "fa": "پیش پزشک هستی و با دکتر برانت حرف می‌زنی.",
+     "en": "You are at the doctor's, talking to Dr Brandt."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k21",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Heute arbeitet sie im Garten.“ Wer ist gemeint?",
+   "promptFA": "منظور چه کسی است؟",
+   "promptEN": "Who is meant?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mehrere Personen",
+     "eine Frau",
+     "die höfliche Anrede"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sie + -t = eine Frau; sie + -en = mehrere Personen; Sie (groß) = höflich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل -t دارد، sie یک زن است. اگر -en دارد، sie چند نفر است. با S بزرگ خطاب مؤدبانه است.",
+     "en": "If the verb ends in -t, sie is one woman. If it ends in -en, sie is several people. With a capital S it is the polite form."
+    },
+    {
+     "de": "Heute arbeitet sie im Garten.",
+     "fa": "او امروز در باغ کار می‌کند.",
+     "en": "Today she is working in the garden."
+    }
+   ],
+   "symbole": [
+    "sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k22",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Heute arbeiten sie im Garten.“ Wer ist gemeint?",
+   "promptFA": "منظور چه کسی است؟",
+   "promptEN": "Who is meant?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eine Frau",
+     "die höfliche Anrede",
+     "mehrere Personen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sie + -t = eine Frau; sie + -en = mehrere Personen; Sie (groß) = höflich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل -t دارد، sie یک زن است. اگر -en دارد، sie چند نفر است. با S بزرگ خطاب مؤدبانه است.",
+     "en": "If the verb ends in -t, sie is one woman. If it ends in -en, sie is several people. With a capital S it is the polite form."
+    },
+    {
+     "de": "Heute arbeiten sie im Garten.",
+     "fa": "آن‌ها امروز در باغ کار می‌کنند.",
+     "en": "Today they are working in the garden."
+    }
+   ],
+   "symbole": [
+    "sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k23",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Wo arbeiten Sie, Frau Lang?“ Wer ist gemeint?",
+   "promptFA": "منظور چه کسی است؟",
+   "promptEN": "Who is meant?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eine Frau",
+     "die höfliche Anrede",
+     "mehrere Personen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "sie + -t = eine Frau; sie + -en = mehrere Personen; Sie (groß) = höflich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل -t دارد، sie یک زن است. اگر -en دارد، sie چند نفر است. با S بزرگ خطاب مؤدبانه است.",
+     "en": "If the verb ends in -t, sie is one woman. If it ends in -en, sie is several people. With a capital S it is the polite form."
+    },
+    {
+     "de": "Wo arbeiten Sie, Frau Lang?",
+     "fa": "شما کجا کار می‌کنید، خانم لانگ؟",
+     "en": "Where do you work, Ms Lang?"
+    }
+   ],
+   "symbole": [
+    "Sie=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k24",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Sie ist schwarz und kostet dreißig Euro.“ Wer ist gemeint?",
+   "promptFA": "منظور چه کسی است؟",
+   "promptEN": "Who is meant?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Tasche",
+     "der Tisch",
+     "das Buch"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Sie ist schwarz und kostet dreißig Euro.",
+     "fa": "مشکی است و سی یورو قیمت دارد.",
+     "en": "It is black and costs thirty euros."
+    }
+   ],
+   "symbole": [
+    "Sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k25",
+   "lessonSlug": "personalpronomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Computer ist neu.",
+    "instructionDE": "Ersetze das Nomen durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم، ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Er ist neu."
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Er ist neu.",
+     "fa": "نو است.",
+     "en": "It is new."
+    }
+   ],
+   "symbole": [
+    "Er=mNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k26",
+   "lessonSlug": "personalpronomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Paul und Rita tanzen gern.",
+    "instructionDE": "Ersetze die Namen durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم‌ها، ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the names with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Sie tanzen gern."
+   },
+   "explanationAfterAnswerDE": "Bin ich dabei: wir. Bist du dabei: ihr. Sonst: sie.",
+   "erklaerung": [
+    {
+     "fa": "اگر خودم هم هستم wir، اگر تو هستی و من نیستم ihr، و اگر هیچ‌کدام نیستیم sie.",
+     "en": "If I am included: wir. If you are included but not me: ihr. If neither: sie."
+    },
+    {
+     "de": "Sie tanzen gern.",
+     "fa": "آن‌ها رقصیدن را دوست دارند.",
+     "en": "They like dancing."
+    }
+   ],
+   "symbole": [
+    "Sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k27",
+   "lessonSlug": "personalpronomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wohnen Sie hier?",
+    "instructionDE": "Frag jetzt eine Freundin. Schreib den ganzen Satz mit „du“.",
+    "instructionFA": "حالا از یک دوست بپرس. کل جمله را با du بنویس.",
+    "instructionEN": "Now ask a friend. Write the whole sentence with \"du\".",
+    "correctAnswer": "Wohnst du hier?"
+   },
+   "explanationAfterAnswerDE": "vertraut: du, ihr; höflich: Sie für eine und für mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "با آشنا du و با چند آشنا ihr. رسمی همیشه Sie، چه یک نفر چه چند نفر.",
+     "en": "Familiar: du for one, ihr for several. Formal: always Sie, for one or several people."
+    },
+    {
+     "de": "Wohnst du hier?",
+     "fa": "تو اینجا زندگی می‌کنی؟",
+     "en": "Do you live here?"
+    }
+   ],
+   "symbole": [
+    "du=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k28",
+   "lessonSlug": "personalpronomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Trinkst du Tee?",
+    "instructionDE": "Frag jetzt zwei Freunde. Schreib den ganzen Satz mit „ihr“.",
+    "instructionFA": "حالا از دو دوست بپرس. کل جمله را با ihr بنویس.",
+    "instructionEN": "Now ask two friends. Write the whole sentence with \"ihr\".",
+    "correctAnswer": "Trinkt ihr Tee?"
+   },
+   "explanationAfterAnswerDE": "vertraut: du, ihr; höflich: Sie für eine und für mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "با آشنا du و با چند آشنا ihr. رسمی همیشه Sie، چه یک نفر چه چند نفر.",
+     "en": "Familiar: du for one, ihr for several. Formal: always Sie, for one or several people."
+    },
+    {
+     "de": "Trinkt ihr Tee?",
+     "fa": "شما چای می‌نوشید؟",
+     "en": "Do you drink tea?"
+    }
+   ],
+   "symbole": [
+    "ihr=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k29",
+   "lessonSlug": "personalpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Heute",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Heute",
+   "promptEN": "Put the words in order. Start with: Heute",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Heute",
+     "wir",
+     "zusammen",
+     "lernen"
+    ],
+    "correctSentence": "Heute lernen wir zusammen."
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Heute lernen wir zusammen.",
+     "fa": "امروز با هم درس می‌خوانیم.",
+     "en": "Today we are studying together."
+    }
+   ],
+   "symbole": [
+    "wir=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k30",
+   "lessonSlug": "personalpronomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Kommt",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Kommt",
+   "promptEN": "Put the words in order. Start with: Kommt",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihr",
+     "Kommt",
+     "Italien",
+     "aus"
+    ],
+    "correctSentence": "Kommt ihr aus Italien?"
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Kommt ihr aus Italien?",
+     "fa": "شما اهل ایتالیا هستید؟",
+     "en": "Are you from Italy?"
+    }
+   ],
+   "symbole": [
+    "ihr=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k31",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Suppe ist gut. Es ist heiß.",
+     "Die Suppe ist gut. Sie ist heiß.",
+     "Die Suppe ist gut. Er ist heiß."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Die Suppe ist gut. Sie ist heiß.",
+     "fa": "سوپ خوب است. داغ است.",
+     "en": "The soup is good. It is hot."
+    }
+   ],
+   "symbole": [
+    "Sie=fNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k1",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Kennst du den Film?",
+      "right": "Nein, ich kenne ihn nicht."
+     },
+     {
+      "left": "Magst du die Musik?",
+      "right": "Ja, ich mag sie."
+     },
+     {
+      "left": "Liest du das Buch?",
+      "right": "Ja, ich lese es."
+     },
+     {
+      "left": "Hörst du mich?",
+      "right": "Ja, ich höre dich."
+     },
+     {
+      "left": "Besucht ihr uns?",
+      "right": "Ja, wir besuchen euch."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k2",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "matching",
+   "promptDE": "Verbinde Nominativ und Dativ.",
+   "promptFA": "Nominativ را به Dativ وصل کن.",
+   "promptEN": "Match the nominative to the dative.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich",
+      "right": "mir"
+     },
+     {
+      "left": "du",
+      "right": "dir"
+     },
+     {
+      "left": "er",
+      "right": "ihm"
+     },
+     {
+      "left": "wir",
+      "right": "uns"
+     },
+     {
+      "left": "sie (Plural)",
+      "right": "ihnen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    }
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k3",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder wohnt in Linz. Ich besuche ___ oft. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Mein Bruder wohnt in Linz. Ich besuche ihn oft.",
+     "fa": "برادرم در لینتس زندگی می‌کند. زیاد به او سر می‌زنم.",
+     "en": "My brother lives in Linz. I often visit him."
+    }
+   ],
+   "symbole": [
+    "ihn=mAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k4",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Katze ist klein. Wir lieben ___ sehr. (die Katze)",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "es"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Unsere Katze ist klein. Wir lieben sie sehr.",
+     "fa": "گربه‌ی ما کوچک است. خیلی دوستش داریم.",
+     "en": "Our cat is small. We love her very much."
+    }
+   ],
+   "symbole": [
+    "sie=fAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k5",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Fahrrad ist teuer, aber ich kaufe ___. (das Fahrrad)",
+    "correctAnswer": "es",
+    "alternatives": [
+     "ihn",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Das Fahrrad ist teuer, aber ich kaufe es.",
+     "fa": "دوچرخه گران است، ولی آن را می‌خرم.",
+     "en": "The bicycle is expensive, but I'm buying it."
+    }
+   ],
+   "symbole": [
+    "es=nAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k6",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo sind die Tickets? – Ich habe ___. (die Tickets)",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihnen",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Wo sind die Tickets? – Ich habe sie.",
+     "fa": "بلیت‌ها کجا هستند؟ پیش من‌اند.",
+     "en": "Where are the tickets? I have them."
+    }
+   ],
+   "symbole": [
+    "sie=pAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k7",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind am Bahnhof. Holst du ___ ab? (wir)",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "wir",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Wir sind am Bahnhof. Holst du uns ab?",
+     "fa": "ما در ایستگاه هستیم. می‌آیی دنبالمان؟",
+     "en": "We are at the station. Will you pick us up?"
+    }
+   ],
+   "symbole": [
+    "uns=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k8",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich rufe ___ morgen an, Herr Klein. (Sie)",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Ihnen",
+     "dich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Ich rufe Sie morgen an, Herr Klein.",
+     "fa": "فردا به شما زنگ می‌زنم، آقای کلاین.",
+     "en": "I'll call you tomorrow, Mr Klein."
+    }
+   ],
+   "symbole": [
+    "Sie=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k9",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder haben Durst. Ich gebe ___ Wasser. (die Kinder)",
+    "correctAnswer": "ihnen",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Die Kinder haben Durst. Ich gebe ihnen Wasser.",
+     "fa": "بچه‌ها تشنه‌اند. به آن‌ها آب می‌دهم.",
+     "en": "The children are thirsty. I'm giving them water."
+    }
+   ],
+   "symbole": [
+    "ihnen=pDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k10",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma hat Geburtstag. Ich schenke ___ Blumen. (meine Oma)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Meine Oma hat Geburtstag. Ich schenke ihr Blumen.",
+     "fa": "تولد مادربزرگم است. به او گل هدیه می‌دهم.",
+     "en": "It's my grandma's birthday. I'm giving her flowers."
+    }
+   ],
+   "symbole": [
+    "ihr=fDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k11",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Gast wartet. Bringst du ___ die Karte? (der Gast)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Der Gast wartet. Bringst du ihm die Karte?",
+     "fa": "مهمان منتظر است. منو را برایش می‌بری؟",
+     "en": "The guest is waiting. Will you bring him the menu?"
+    }
+   ],
+   "symbole": [
+    "ihm=mDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k12",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seid ihr müde? Ich mache ___ einen Kaffee. (ihr)",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Seid ihr müde? Ich mache euch einen Kaffee.",
+     "fa": "خسته‌اید؟ برایتان قهوه درست می‌کنم.",
+     "en": "Are you tired? I'll make you a coffee."
+    }
+   ],
+   "symbole": [
+    "euch=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k13",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gefällt ___ die Stadt, Frau Roth? (Sie)",
+    "correctAnswer": "Ihnen",
+    "alternatives": [
+     "Sie",
+     "dir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Gefällt Ihnen die Stadt, Frau Roth?",
+     "fa": "از شهر خوشتان می‌آید، خانم روت؟",
+     "en": "Do you like the city, Ms Roth?"
+    }
+   ],
+   "symbole": [
+    "Ihnen=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k14",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir sind neu hier. Die Nachbarin hilft ___. (wir)",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "wir",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Wir sind neu hier. Die Nachbarin hilft uns.",
+     "fa": "ما اینجا تازه‌واردیم. خانم همسایه به ما کمک می‌کند.",
+     "en": "We are new here. The neighbour helps us."
+    }
+   ],
+   "symbole": [
+    "uns=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k15",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie geht es deinem Vater? – Es geht ___ gut.",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "es geht + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "در احوال‌پرسی با es geht شخص در Dativ می‌آید.",
+     "en": "With es geht the person is in the dative."
+    },
+    {
+     "de": "Wie geht es deinem Vater? – Es geht ihm gut.",
+     "fa": "حال پدرت چطور است؟ خوب است.",
+     "en": "How is your father? He is fine."
+    }
+   ],
+   "symbole": [
+    "ihm=mDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k16",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie geht es deiner Schwester? – Es geht ___ besser.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "es geht + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "در احوال‌پرسی با es geht شخص در Dativ می‌آید.",
+     "en": "With es geht the person is in the dative."
+    },
+    {
+     "de": "Wie geht es deiner Schwester? – Es geht ihr besser.",
+     "fa": "حال خواهرت چطور است؟ بهتر است.",
+     "en": "How is your sister? She is better."
+    }
+   ],
+   "symbole": [
+    "ihr=fDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k17",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie geht es euch? – Danke, es geht ___ gut.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "euch",
+     "wir"
+    ]
+   },
+   "explanationAfterAnswerDE": "es geht + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "در احوال‌پرسی با es geht شخص در Dativ می‌آید.",
+     "en": "With es geht the person is in the dative."
+    },
+    {
+     "de": "Wie geht es euch? – Danke, es geht uns gut.",
+     "fa": "حالتان چطور است؟ ممنون، خوبیم.",
+     "en": "How are you? Thanks, we are fine."
+    }
+   ],
+   "symbole": [
+    "uns=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k18",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie geht es deinen Eltern? – Es geht ___ sehr gut.",
+    "correctAnswer": "ihnen",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "es geht + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "در احوال‌پرسی با es geht شخص در Dativ می‌آید.",
+     "en": "With es geht the person is in the dative."
+    },
+    {
+     "de": "Wie geht es deinen Eltern? – Es geht ihnen sehr gut.",
+     "fa": "حال پدر و مادرت چطور است؟ خیلی خوب‌اند.",
+     "en": "How are your parents? They are very well."
+    }
+   ],
+   "symbole": [
+    "ihnen=pDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k19",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Maier ist da. Ich möchte mit ___ sprechen. (Herr Maier)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Herr Maier ist da. Ich möchte mit ihm sprechen.",
+     "fa": "آقای مایر اینجاست. می‌خواهم با او صحبت کنم.",
+     "en": "Mr Maier is here. I would like to talk to him."
+    }
+   ],
+   "symbole": [
+    "ihm=mDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k20",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich gehe ins Museum. Kommst du mit ___? (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Ich gehe ins Museum. Kommst du mit mir?",
+     "fa": "می‌روم موزه. با من می‌آیی؟",
+     "en": "I'm going to the museum. Are you coming with me?"
+    }
+   ],
+   "symbole": [
+    "mir=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k21",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Dativ.",
+   "promptFA": "ضمیر را در Dativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Freunde kochen heute. Wir gehen zu ___. (unsere Freunde)",
+    "correctAnswer": "ihnen",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Unsere Freunde kochen heute. Wir gehen zu ihnen.",
+     "fa": "دوستانمان امروز آشپزی می‌کنند. می‌رویم پیششان.",
+     "en": "Our friends are cooking today. We are going to their place."
+    }
+   ],
+   "symbole": [
+    "ihnen=pDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k22",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lena ist krank. Wir fahren ohne ___. (Lena)",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ohne und für steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ohne و für همیشه Akkusativ می‌آید.",
+     "en": "After ohne and für the accusative always follows."
+    },
+    {
+     "de": "Lena ist krank. Wir fahren ohne sie.",
+     "fa": "لنا مریض است. بدون او می‌رویم.",
+     "en": "Lena is ill. We are going without her."
+    }
+   ],
+   "symbole": [
+    "sie=fAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k23",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen im Akkusativ.",
+   "promptFA": "ضمیر را در Akkusativ کامل کن.",
+   "promptEN": "Fill in the pronoun in the accusative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Geschenk ist für ___. (du)",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ohne und für steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ohne و für همیشه Akkusativ می‌آید.",
+     "en": "After ohne and für the accusative always follows."
+    },
+    {
+     "de": "Das Geschenk ist für dich.",
+     "fa": "هدیه برای توست.",
+     "en": "The present is for you."
+    }
+   ],
+   "symbole": [
+    "dich=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k24",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich verstehe ___ nicht. Sprich bitte lauter! (du)",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Ich verstehe dich nicht. Sprich bitte lauter!",
+     "fa": "حرفت را نمی‌فهمم. لطفاً بلندتر حرف بزن!",
+     "en": "I don't understand you. Please speak up!"
+    }
+   ],
+   "symbole": [
+    "dich=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k25",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schuhe passen ___ nicht. (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Die Schuhe passen mir nicht.",
+     "fa": "کفش‌ها اندازه‌ام نیستند.",
+     "en": "The shoes don't fit me."
+    }
+   ],
+   "symbole": [
+    "mir=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k26",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lehrerin fragt und ich antworte ___. (die Lehrerin)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Die Lehrerin fragt und ich antworte ihr.",
+     "fa": "معلم می‌پرسد و من به او جواب می‌دهم.",
+     "en": "The teacher asks and I answer her."
+    }
+   ],
+   "symbole": [
+    "ihr=fDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k27",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der neue Kollege ist nett. Kennst du ___ schon? (der Kollege)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Der neue Kollege ist nett. Kennst du ihn schon?",
+     "fa": "همکار تازه مهربان است. می‌شناسی‌اش؟",
+     "en": "The new colleague is nice. Do you know him yet?"
+    }
+   ],
+   "symbole": [
+    "ihn=mAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k28",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der neue Kollege ist nett. Ich esse oft mit ___. (der Kollege)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Der neue Kollege ist nett. Ich esse oft mit ihm.",
+     "fa": "همکار تازه مهربان است. زیاد با او غذا می‌خورم.",
+     "en": "The new colleague is nice. I often eat with him."
+    }
+   ],
+   "symbole": [
+    "ihm=mDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k29",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr seid so lustig. Ich mag ___. (ihr)",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Ihr seid so lustig. Ich mag euch.",
+     "fa": "شما خیلی بامزه‌اید. دوستتان دارم.",
+     "en": "You are so funny. I like you."
+    }
+   ],
+   "symbole": [
+    "euch=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k30",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich helfe dich gern.",
+     "Ich helfe du gern.",
+     "Ich helfe dir gern."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Ich helfe dir gern.",
+     "fa": "با کمال میل کمکت می‌کنم.",
+     "en": "I'm happy to help you."
+    }
+   ],
+   "symbole": [
+    "dir=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k31",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Siehst du ihn dort?",
+     "Siehst du ihm dort?",
+     "Siehst du er dort?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Siehst du ihn dort?",
+     "fa": "او را آنجا می‌بینی؟",
+     "en": "Do you see him there?"
+    }
+   ],
+   "symbole": [
+    "ihn=mAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k32",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Fährst du mit uns nach Rom?",
+     "Fährst du mit wir nach Rom?",
+     "Fährst du mit ihn nach Rom?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Fährst du mit uns nach Rom?",
+     "fa": "با ما به رم می‌آیی؟",
+     "en": "Are you going to Rome with us?"
+    }
+   ],
+   "symbole": [
+    "uns=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k33",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich suche den Schlüssel.",
+    "instructionDE": "Ersetze das Nomen durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم، ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich suche ihn."
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Ich suche ihn.",
+     "fa": "دنبالش می‌گردم.",
+     "en": "I'm looking for it."
+    }
+   ],
+   "symbole": [
+    "ihn=mAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k34",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir danken den Ärzten.",
+    "instructionDE": "Ersetze das Nomen durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم، ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Wir danken ihnen."
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Wir danken ihnen.",
+     "fa": "از آن‌ها تشکر می‌کنیم.",
+     "en": "We thank them."
+    }
+   ],
+   "symbole": [
+    "ihnen=pDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k35",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er tanzt mit der Lehrerin.",
+    "instructionDE": "Ersetze das Nomen durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم، ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Er tanzt mit ihr."
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Er tanzt mit ihr.",
+     "fa": "با او می‌رقصد.",
+     "en": "He is dancing with her."
+    }
+   ],
+   "symbole": [
+    "ihr=fDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k36",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dir",
+     "Ich",
+     "mit",
+     "gehe",
+     "nur"
+    ],
+    "correctSentence": "Ich gehe nur mit dir."
+   },
+   "explanationAfterAnswerDE": "Nach mit und zu steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit و zu همیشه Dativ می‌آید.",
+     "en": "After mit and zu the dative always follows."
+    },
+    {
+     "de": "Ich gehe nur mit dir.",
+     "fa": "فقط با تو می‌روم.",
+     "en": "I'll only go with you."
+    }
+   ],
+   "symbole": [
+    "dir=-Do"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k37",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "besucht",
+     "Meine",
+     "uns",
+     "morgen",
+     "Tante"
+    ],
+    "correctSentence": "Meine Tante besucht uns morgen."
+   },
+   "explanationAfterAnswerDE": "Akkusativ: mich, dich, ihn, sie, es, uns, euch, sie, Sie.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ می‌گیرد. مذکر er می‌شود ihn؛ شکل sie و es عوض نمی‌شود.",
+     "en": "This verb takes an accusative object. Masculine er becomes ihn; sie and es do not change."
+    },
+    {
+     "de": "Meine Tante besucht uns morgen.",
+     "fa": "عمه‌ام فردا به ما سر می‌زند.",
+     "en": "My aunt is visiting us tomorrow."
+    }
+   ],
+   "symbole": [
+    "uns=-Ao"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k32",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Welches Pronomen passt?",
+   "promptFA": "کدام ضمیر می‌خورد؟",
+   "promptEN": "Which pronoun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich heiße Nora und das ist Felix. ___ sind Nachbarn.",
+    "correctAnswer": "Wir",
+    "alternatives": [
+     "Ihr",
+     "Er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Verbform zeigt die Person.",
+   "erklaerung": [
+    {
+     "fa": "شکل فعل نشان می‌دهد شخص کدام است.",
+     "en": "The verb form shows which person it is."
+    },
+    {
+     "de": "Ich heiße Nora und das ist Felix. Wir sind Nachbarn.",
+     "fa": "من نورا هستم و این فلیکس است. ما همسایه‌ایم.",
+     "en": "I'm Nora and this is Felix. We are neighbours."
+    }
+   ],
+   "symbole": [
+    "Wir=-No"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k33",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Zimmer ist hell und ___ hat einen Balkon.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "er",
+     "sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Das Zimmer ist hell und es hat einen Balkon.",
+     "fa": "اتاق روشن است و بالکن دارد.",
+     "en": "The room is bright and has a balcony."
+    }
+   ],
+   "symbole": [
+    "es=nNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k34",
+   "lessonSlug": "personalpronomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Pronomen für das Nomen im ersten Satz.",
+   "promptFA": "ضمیری را بگذار که به اسم جمله‌ی اول برمی‌گردد.",
+   "promptEN": "Fill in the pronoun for the noun in the first sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug ist voll. ___ fährt um neun Uhr.",
+    "correctAnswer": "Er",
+    "alternatives": [
+     "Sie",
+     "Es"
+    ]
+   },
+   "explanationAfterAnswerDE": "der wird er, die wird sie, das wird es; Plural: sie.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل اسم را نگاه کن: برای der ضمیر er، برای die ضمیر sie و برای das ضمیر es می‌آید. در جمع همیشه sie.",
+     "en": "Look at the article: er for der, sie for die, es for das. In the plural it is always sie."
+    },
+    {
+     "de": "Der Zug ist voll. Er fährt um neun Uhr.",
+     "fa": "قطار پر است. ساعت نه راه می‌افتد.",
+     "en": "The train is full. It leaves at nine."
+    }
+   ],
+   "symbole": [
+    "Er=mNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-k35",
+   "lessonSlug": "personalpronomen",
+   "type": "multipleChoice",
+   "promptDE": "„Oft kochen sie zusammen.“ Wer ist gemeint?",
+   "promptFA": "منظور چه کسی است؟",
+   "promptEN": "Who is meant?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mehrere Personen",
+     "eine Frau",
+     "die höfliche Anrede"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "sie + -t = eine Frau; sie + -en = mehrere Personen; Sie (groß) = höflich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فعل -t دارد، sie یک زن است. اگر -en دارد، sie چند نفر است. با S بزرگ خطاب مؤدبانه است.",
+     "en": "If the verb ends in -t, sie is one woman. If it ends in -en, sie is several people. With a capital S it is the polite form."
+    },
+    {
+     "de": "Oft kochen sie zusammen.",
+     "fa": "آن‌ها زیاد با هم آشپزی می‌کنند.",
+     "en": "They often cook together."
+    }
+   ],
+   "symbole": [
+    "sie=pNp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k38",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Hund. Der Ball gehört ___. (der Hund)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی است که چیزی به او می‌رسد، یا فعل خودش Dativ می‌خواهد.",
+     "en": "This is the person who receives something, or the verb itself requires the dative."
+    },
+    {
+     "de": "Das ist mein Hund. Der Ball gehört ihm.",
+     "fa": "این سگ من است. توپ مال اوست.",
+     "en": "This is my dog. The ball belongs to him."
+    }
+   ],
+   "symbole": [
+    "ihm=mDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k39",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Herr Koch. Diese Post ist für ___. (Herr Koch)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ohne und für steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ohne و für همیشه Akkusativ می‌آید.",
+     "en": "After ohne and für the accusative always follows."
+    },
+    {
+     "de": "Das ist Herr Koch. Diese Post ist für ihn.",
+     "fa": "این آقای کخ است. این نامه‌ها برای اوست.",
+     "en": "This is Mr Koch. This post is for him."
+    }
+   ],
+   "symbole": [
+    "ihn=mAp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k40",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze das Pronomen.",
+   "promptFA": "Akkusativ یا Dativ؟ ضمیر را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich fahre morgen zu meiner Tante. Ich bleibe zwei Tage bei ___. (die Tante)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach mit, zu und bei steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از mit، zu و bei همیشه Dativ می‌آید.",
+     "en": "After mit, zu and bei the dative always follows."
+    },
+    {
+     "de": "Ich fahre morgen zu meiner Tante. Ich bleibe zwei Tage bei ihr.",
+     "fa": "فردا می‌روم پیش خاله‌ام. دو روز پیشش می‌مانم.",
+     "en": "I'm going to my aunt's tomorrow. I'm staying with her for two days."
+    }
+   ],
+   "symbole": [
+    "ihr=fDp"
+   ]
+  },
+  {
+   "id": "ex-personalpronomen-akkusativ-dativ-k41",
+   "lessonSlug": "personalpronomen-akkusativ-dativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wie geht es Sie?",
+     "Wie gehen es Ihnen?",
+     "Wie geht es Ihnen?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "es geht + Dativ: mir, dir, ihm, ihr, uns, euch, ihnen, Ihnen.",
+   "erklaerung": [
+    {
+     "fa": "در احوال‌پرسی با es geht شخص در Dativ می‌آید.",
+     "en": "With es geht the person is in the dative."
+    },
+    {
+     "de": "Wie geht es Ihnen?",
+     "fa": "حالتان چطور است؟",
+     "en": "How are you?"
+    }
+   ],
+   "symbole": [
+    "Ihnen=-Do"
    ]
   }
  ]
