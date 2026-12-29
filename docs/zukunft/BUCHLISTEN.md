@@ -1,6 +1,6 @@
 # BUCHLISTEN — مقایسه‌ی فهرست‌های آخر دو کتاب با دک‌ها
 
-> **دستور Lukas (2026-12-29):** مقایسه‌ی دقیق (A ص ۲۱۲ تا ۲۱۷، B ص ۲۴۵ تا ۲۶۴)، **فقط گزارش**. هیچ کارتی ساخته نشد. ⛔ اضافه کردن فقط با تصمیم Lukas.
+> **دستور Lukas (2026-12-29):** مقایسه‌ی دقیق (A ص ۲۱۲ تا ۲۱۷، B ص ۲۴۵ تا ۲۶۴)، **فقط گزارش**. جدول‌های بند ۱ و ۲ وضعیت روز مقایسه‌اند. **✅ تصمیم Lukas (همان روز): اضافه شوند، اول فعل‌های بی‌قاعده** ⇒ پیشرفت: بند ۴.
 > ⚠️ = این کلمه (فعل ساده) در Wortschatz هم هنوز کارت ندارد.
 
 ## ۱. خلاصه
@@ -64,3 +64,16 @@
 - `sitzen` و `stehen` در کتاب A با hat/ist آمده؛ در اپ فقط hat (Hochdeutsch، REGELN ۵.۸).
 - در کتاب A `sich bewerben um` و `sich gewöhnen an` زیر Dativ آمده؛ درست Akkusativ است و دک همین را دارد.
 - روش: فهرست‌های کتاب با `assets/data/*_data.json` و کارت‌های دک در `assets/buecher/buecher.json` مقایسه شد، نه با حدس.
+
+## ۴. پیشرفت اضافه کردن
+
+| دک | انجام شد | مانده |
+|---|---|---|
+| Unregelmäßige Verben | 57 فعل (2026-12-29)؛ دک حالا 227 فعل | 25 فعل بی‌کارت |
+| Dativ und Akkusativ Verben | 0 | همه |
+| Verben mit Präpositionen / Nomen · Verb · Adjektiv + Präposition | 0 | همه |
+
+- **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
+- **25 فعل مانده (کارت کامل با Duden لازم است):** aussteigen, bergen, besinnen, betrügen, binden, brennen, dringen, erschrecken, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, schleifen, schwellen, spazieren gehen, übertragen, überwinden, verderben, wegwerfen, weichen, weisen.
+- معنی دک = همان معنی روزمره‌ی فهرست؛ در فعل‌های چندمعنایی فیلد `karte` به همان معنی وصل است (anfangen ⇒ «شروع شدن»، einziehen ⇒ «به خانه‌ی تازه رفتن»، wenden ⇒ sich wenden an، bewegen ⇒ bewog / bewogen).
+- اگر بازبینی Duden بعداً معنی دک را به کارت دیگری ببرد، فقط فیلد `karte` و کلید همان کارت در `unregelm_uebungen.json`، `buecher.json` و کارت‌های جمله عوض می‌شود.
