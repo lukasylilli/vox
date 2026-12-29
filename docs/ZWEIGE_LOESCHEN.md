@@ -6,7 +6,7 @@
 
 **از 2026-12-09:** شاخه‌های موقتی که Claude می‌سازد با پیشوند `temp/` نام‌گذاری می‌شوند (مثلاً `temp/deck6-code`) ⇒ هر شاخه‌ی `temp/…` بعد از نشستن روی main برای پاک کردن است. Claude بعد از هر ادغام شاخه را به این فهرست اضافه می‌کند. وقتی Lukas شاخه‌ها را پاک کرد، فهرست خالی می‌شود.
 
-## فهرست (118 شاخه)
+## فهرست (119 شاخه)
 
 - `audit/paket-8-v5`
 - `buchdeck-mutter`
@@ -181,3 +181,4 @@
 - `temp/sprechtraining-a` (2026-12-29 gemergt: Sprechtraining Buch A)
 - `temp/auftraege-2-bis-7` (2026-12-29 gemergt: Sprechtraining B, häufige Fragen, Decks, Bilder, A36–A39)
 - `temp/deck6-erweiterung`
+- `temp/deck6-teil2`

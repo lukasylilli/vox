@@ -1,0 +1,211 @@
+{
+  "schema": "3.0",
+  "id": "verb_heben",
+  "wort": "heben",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "بلند کردن، بالا بردن",
+      "(از جایی به جای دیگر) گذاشتن"
+    ],
+    "en": [
+      "to lift",
+      "to raise"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Alltag",
+    "Bewegung"
+  ],
+  "ipa": "ˈheːbn̩",
+  "anmerkung": "einen heben (umgangssprachlich) = etwas Alkoholisches trinken",
+  "berufe": [
+    "pflege_medizin",
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich kann die Kiste nicht heben.",
+      "uebersetzung": {
+        "fa": "نمی‌توانم جعبه را بلند کنم.",
+        "en": "I cannot lift the box."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Kiste"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wer schwere Patienten hebt, sollte immer auf seinen Rücken achten.",
+      "uebersetzung": {
+        "fa": "کسی که بیماران سنگین را بلند می‌کند، باید همیشه مراقب کمرش باشد.",
+        "en": "Anyone who lifts heavy patients should always look after their back."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "schwere Patienten"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Hebt bitte die Hand, wenn ihr eine Frage habt.",
+      "uebersetzung": {
+        "fa": "اگر سؤالی دارید، لطفاً دستتان را بالا ببرید.",
+        "en": "Please raise your hand if you have a question."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "hochheben",
+      "uebersetzung": {
+        "fa": "بلند کردن",
+        "en": "to lift up"
+      }
+    },
+    {
+      "wort": "aufheben",
+      "uebersetzung": {
+        "fa": "از زمین برداشتن",
+        "en": "to pick up"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "senken",
+      "uebersetzung": {
+        "fa": "پایین آوردن",
+        "en": "to lower"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "heben",
+      "praeteritum": "hob",
+      "partizip2": "gehoben"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "hebe",
+        "du": "hebst",
+        "er_sie_es": "hebt",
+        "wir": "heben",
+        "ihr": "hebt",
+        "sie_Sie": "heben"
+      },
+      "praeteritum": {
+        "ich": "hob",
+        "du": "hobst",
+        "er_sie_es": "hob",
+        "wir": "hoben",
+        "ihr": "hobt",
+        "sie_Sie": "hoben"
+      },
+      "konjunktiv1": {
+        "ich": "hebe",
+        "du": "hebest",
+        "er_sie_es": "hebe",
+        "wir": "heben",
+        "ihr": "hebet",
+        "sie_Sie": "heben"
+      },
+      "konjunktiv2": {
+        "ich": "höbe",
+        "du": "höbest",
+        "er_sie_es": "höbe",
+        "wir": "höben",
+        "ihr": "höbet",
+        "sie_Sie": "höben"
+      },
+      "imperativ": {
+        "du": "Heb!",
+        "ihr": "Hebt!",
+        "Sie": "Heben Sie!"
+      }
+    },
+    "partizip1": "hebend",
+    "nominalisierung": null,
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "e-o-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "schwer",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سنگین",
+          "en": "heavy"
+        },
+        "id_ref": "adjektiv_schwer"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "der Muskel",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ماهیچه",
+          "en": "muscle"
+        },
+        "id_ref": "nomen_muskel"
+      },
+      {
+        "wort": "tragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "حمل کردن، (با خود) بردن",
+          "en": "to carry"
+        },
+        "id_ref": "verb_tragen"
+      },
+      {
+        "wort": "das Gewicht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "وزن",
+          "en": "weight"
+        },
+        "id_ref": "nomen_gewicht"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -1,0 +1,202 @@
+{
+  "schema": "3.0",
+  "id": "verb_ueberwinden_3",
+  "wort": "überwinden",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(sich überwinden) خود را راضی یا وادار کردن (به کاری ناخوشایند)"
+    ],
+    "en": [
+      "(sich überwinden) to bring oneself (to do something)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gefühle",
+    "Verhalten"
+  ],
+  "ipa": "yːbɐˈvɪndn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich muss mich jeden Morgen überwinden.",
+      "uebersetzung": {
+        "fa": "هر روز صبح باید خودم را وادار کنم.",
+        "en": "I have to force myself every morning."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "mich",
+          "jeden Morgen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Er konnte sich nicht überwinden, seinen Vater um Geld zu bitten.",
+      "uebersetzung": {
+        "fa": "نتوانست خودش را راضی کند که از پدرش پول بخواهد.",
+        "en": "He could not bring himself to ask his father for money."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich zwingen",
+      "uebersetzung": {
+        "fa": "خود را مجبور کردن",
+        "en": "to force oneself"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (پیشوند: از روی، فراتر) + winden (پیچیدن)",
+    "en": "über- (prefix: over) + winden (to wind)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich zu + Dat überwinden",
+        "bedeutung": "etwas Unangenehmes doch tun",
+        "beispiel": "Sie überwindet sich zu einer Entschuldigung.",
+        "uebersetzung": {
+          "fa": "او خودش را راضی به عذرخواهی می‌کند.",
+          "en": "She brings herself to apologise."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "überwinden",
+      "praeteritum": "überwand",
+      "partizip2": "überwunden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "überwinde",
+        "du": "überwindest",
+        "er_sie_es": "überwindet",
+        "wir": "überwinden",
+        "ihr": "überwindet",
+        "sie_Sie": "überwinden"
+      },
+      "praeteritum": {
+        "ich": "überwand",
+        "du": "überwandest",
+        "er_sie_es": "überwand",
+        "wir": "überwanden",
+        "ihr": "überwandet",
+        "sie_Sie": "überwanden"
+      },
+      "konjunktiv1": {
+        "ich": "überwinde",
+        "du": "überwindest",
+        "er_sie_es": "überwinde",
+        "wir": "überwinden",
+        "ihr": "überwindet",
+        "sie_Sie": "überwinden"
+      },
+      "konjunktiv2": {
+        "ich": "überwände",
+        "du": "überwändest",
+        "er_sie_es": "überwände",
+        "wir": "überwänden",
+        "ihr": "überwändet",
+        "sie_Sie": "überwänden"
+      },
+      "imperativ": {
+        "du": "Überwinde!",
+        "ihr": "Überwindet!",
+        "Sie": "Überwinden Sie!"
+      }
+    },
+    "partizip1": "überwindend",
+    "nominalisierung": "die Überwindung",
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "winden",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Wille",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اراده",
+          "en": "will"
+        },
+        "id_ref": "nomen_wille"
+      },
+      {
+        "wort": "der Mut",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شجاعت",
+          "en": "courage"
+        },
+        "id_ref": "nomen_mut"
+      },
+      {
+        "wort": "zwingen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجبور کردن",
+          "en": "to force"
+        },
+        "id_ref": "verb_zwingen"
+      },
+      {
+        "wort": "die Angst",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ترس",
+          "en": "fear"
+        },
+        "id_ref": "nomen_angst"
+      },
+      {
+        "wort": "faul",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تنبل",
+          "en": "lazy"
+        },
+        "id_ref": "adjektiv_faul"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

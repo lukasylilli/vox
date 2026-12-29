@@ -69,11 +69,12 @@
 
 | دک | انجام شد | مانده |
 |---|---|---|
-| Unregelmäßige Verben | 57 فعل (2026-12-29)؛ دک حالا 227 فعل | 25 فعل بی‌کارت |
+| Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30)؛ دک حالا 244 فعل | 8 فعل بی‌کارت |
 | Dativ und Akkusativ Verben | 0 | همه |
 | Verben mit Präpositionen / Nomen · Verb · Adjektiv + Präposition | 0 | همه |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
-- **25 فعل مانده (کارت کامل با Duden لازم است):** aussteigen, bergen, besinnen, betrügen, binden, brennen, dringen, erschrecken, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, schleifen, schwellen, spazieren gehen, übertragen, überwinden, verderben, wegwerfen, weichen, weisen.
+- **17 فعل با کارت تازه (68 کارت، هر معنی Duden یک کارت، 2026-12-30):** aussteigen, betrügen, binden, brennen, dringen, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, überwinden, verderben, wegwerfen, weisen.
+- **8 فعل مانده (کارت کامل با Duden لازم است):** bergen, besinnen, erschrecken, schleifen, schwellen, spazieren gehen, übertragen, weichen.
 - معنی دک = همان معنی روزمره‌ی فهرست؛ در فعل‌های چندمعنایی فیلد `karte` به همان معنی وصل است (anfangen ⇒ «شروع شدن»، einziehen ⇒ «به خانه‌ی تازه رفتن»، wenden ⇒ sich wenden an، bewegen ⇒ bewog / bewogen).
 - اگر بازبینی Duden بعداً معنی دک را به کارت دیگری ببرد، فقط فیلد `karte` و کلید همان کارت در `unregelm_uebungen.json`، `buecher.json` و کارت‌های جمله عوض می‌شود.

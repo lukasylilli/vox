@@ -410,6 +410,10 @@ const _nurDrittePerson = {
   'verb_einfallen',
   'verb_gelten',
   'verb_schmelzen',
+  'verb_brennen',
+  'verb_dringen',
+  'verb_fliessen',
+  'verb_verderben',
 };
 
 /// Verben dieser Bedeutung ohne sinnvollen Imperativ (Dinge, Vorgänge,
@@ -426,6 +430,8 @@ const _keinImperativ = {
   'verb_geschehen', 'verb_einfallen', 'verb_gelten', 'verb_schmelzen',
   'verb_sinken', 'verb_aussehen', 'verb_klingen_2', 'verb_anfangen_3',
   'verb_abfliegen', 'verb_zurechtkommen', 'verb_bewegen_3',
+  'verb_brennen', 'verb_dringen', 'verb_fliessen', 'verb_verderben',
+  'verb_frieren', 'verb_gleichen',
 };
 
 /// Personen von unr2_person: Form ≠ Infinitiv (sonst stünde die Antwort in

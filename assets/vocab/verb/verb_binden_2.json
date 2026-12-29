@@ -1,0 +1,215 @@
+{
+  "schema": "3.0",
+  "id": "verb_binden_2",
+  "wort": "binden",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(دست و پای کسی را) بستن",
+      "متعهد کردن، پایبند کردن"
+    ],
+    "en": [
+      "to tie up",
+      "to bind",
+      "to commit"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Beziehungen"
+  ],
+  "ipa": "ˈbɪndn̩",
+  "anmerkung": "sich binden = eine feste Beziehung oder Verpflichtung eingehen",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Diebe binden dem Mann die Hände.",
+      "uebersetzung": {
+        "fa": "دزدها دست‌های مرد را می‌بندند.",
+        "en": "The thieves tie the man's hands."
+      },
+      "kasus_rollen": {
+        "dativ": [
+          "dem Mann"
+        ],
+        "akkusativ": [
+          "die Hände"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Sie will sich noch nicht binden, weil sie zuerst die Welt sehen möchte.",
+      "uebersetzung": {
+        "fa": "او هنوز نمی‌خواهد متعهد شود، چون می‌خواهد اول دنیا را ببیند.",
+        "en": "She does not want to commit yet because she wants to see the world first."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "fesseln",
+      "uebersetzung": {
+        "fa": "دست و پا بستن",
+        "en": "to tie up"
+      }
+    },
+    {
+      "wort": "verpflichten",
+      "uebersetzung": {
+        "fa": "متعهد کردن",
+        "en": "to oblige"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "befreien",
+      "uebersetzung": {
+        "fa": "آزاد کردن",
+        "en": "to free"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [
+      {
+        "muster": "jemanden an + Akk binden",
+        "bedeutung": "verpflichten",
+        "beispiel": "Der Vertrag bindet uns an diesen Preis.",
+        "uebersetzung": {
+          "fa": "قرارداد ما را به این قیمت پایبند می‌کند.",
+          "en": "The contract binds us to this price."
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "binden",
+      "praeteritum": "band",
+      "partizip2": "gebunden"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "binde",
+        "du": "bindest",
+        "er_sie_es": "bindet",
+        "wir": "binden",
+        "ihr": "bindet",
+        "sie_Sie": "binden"
+      },
+      "praeteritum": {
+        "ich": "band",
+        "du": "bandest",
+        "er_sie_es": "band",
+        "wir": "banden",
+        "ihr": "bandet",
+        "sie_Sie": "banden"
+      },
+      "konjunktiv1": {
+        "ich": "binde",
+        "du": "bindest",
+        "er_sie_es": "binde",
+        "wir": "binden",
+        "ihr": "bindet",
+        "sie_Sie": "binden"
+      },
+      "konjunktiv2": {
+        "ich": "bände",
+        "du": "bändest",
+        "er_sie_es": "bände",
+        "wir": "bänden",
+        "ihr": "bändet",
+        "sie_Sie": "bänden"
+      },
+      "imperativ": {
+        "du": "Binde!",
+        "ihr": "Bindet!",
+        "Sie": "Binden Sie!"
+      }
+    },
+    "partizip1": "bindend",
+    "nominalisierung": "die Bindung",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "i-a-u",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Vertrag",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "قرارداد",
+          "en": "contract"
+        },
+        "id_ref": "nomen_vertrag"
+      },
+      {
+        "wort": "das Versprechen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قول",
+          "en": "promise"
+        },
+        "id_ref": "nomen_versprechen"
+      },
+      {
+        "wort": "die Ehe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ازدواج",
+          "en": "marriage"
+        },
+        "id_ref": "nomen_ehe"
+      },
+      {
+        "wort": "die Pflicht",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وظیفه",
+          "en": "duty"
+        },
+        "id_ref": "nomen_pflicht"
+      },
+      {
+        "wort": "die Freiheit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "آزادی",
+          "en": "freedom"
+        },
+        "id_ref": "nomen_freiheit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

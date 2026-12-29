@@ -145,9 +145,9 @@ void main() {
   group('Übungen', () {
     final ausnahmen = {
       // Keine Präteritum-Tabelle: Verben nur in der 3. Person.
-      uebungUnr2Tabelle: 10,
+      uebungUnr2Tabelle: 14,
       // Kein Imperativ: Modalverben und Verben ohne sinnvollen Imperativ.
-      uebungUnr2Imperativ: 52,
+      uebungUnr2Imperativ: 58,
       // Zu wenige sichere falsche Formen.
       uebungUnr2Falle: 4,
     };

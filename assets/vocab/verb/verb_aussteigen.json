@@ -1,0 +1,204 @@
+{
+  "schema": "3.0",
+  "id": "verb_aussteigen",
+  "wort": "aussteigen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "پیاده شدن"
+    ],
+    "en": [
+      "to get off",
+      "to get out"
+    ]
+  },
+  "niveau": "A1",
+  "themen": [
+    "Verkehr",
+    "Reisen"
+  ],
+  "ipa": "ˈaʊ̯sˌʃtaɪ̯ɡn̩",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A1",
+      "satz": "Ich steige am Bahnhof aus.",
+      "uebersetzung": {
+        "fa": "من در ایستگاه قطار پیاده می‌شوم.",
+        "en": "I get off at the station."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bitte warten Sie, bis alle Fahrgäste ausgestiegen sind.",
+      "uebersetzung": {
+        "fa": "لطفاً صبر کنید تا همه‌ی مسافران پیاده شوند.",
+        "en": "Please wait until all passengers have got off."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "An der nächsten Haltestelle müssen wir aussteigen.",
+      "uebersetzung": {
+        "fa": "در ایستگاه بعدی باید پیاده شویم.",
+        "en": "We have to get off at the next stop."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "einsteigen",
+      "uebersetzung": {
+        "fa": "سوار شدن",
+        "en": "to get on"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "aus- (بیرون) + steigen (بالا رفتن، سوار یا پیاده شدن)",
+    "en": "aus- (out) + steigen (to climb)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "aus + Dat aussteigen",
+        "bedeutung": "ein Fahrzeug verlassen",
+        "beispiel": "Sie steigt aus dem Bus aus.",
+        "uebersetzung": {
+          "fa": "او از اتوبوس پیاده می‌شود.",
+          "en": "She gets off the bus."
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "aussteigen",
+      "praeteritum": "stieg aus",
+      "partizip2": "ausgestiegen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "steige aus",
+        "du": "steigst aus",
+        "er_sie_es": "steigt aus",
+        "wir": "steigen aus",
+        "ihr": "steigt aus",
+        "sie_Sie": "steigen aus"
+      },
+      "praeteritum": {
+        "ich": "stieg aus",
+        "du": "stiegst aus",
+        "er_sie_es": "stieg aus",
+        "wir": "stiegen aus",
+        "ihr": "stiegt aus",
+        "sie_Sie": "stiegen aus"
+      },
+      "konjunktiv1": {
+        "ich": "steige aus",
+        "du": "steigest aus",
+        "er_sie_es": "steige aus",
+        "wir": "steigen aus",
+        "ihr": "steiget aus",
+        "sie_Sie": "steigen aus"
+      },
+      "konjunktiv2": {
+        "ich": "stiege aus",
+        "du": "stiegest aus",
+        "er_sie_es": "stiege aus",
+        "wir": "stiegen aus",
+        "ihr": "stieget aus",
+        "sie_Sie": "stiegen aus"
+      },
+      "imperativ": {
+        "du": "Steig aus!",
+        "ihr": "Steigt aus!",
+        "Sie": "Steigen Sie aus!"
+      }
+    },
+    "partizip1": "aussteigend",
+    "nominalisierung": "der Ausstieg",
+    "praefix": {
+      "praefix": "aus",
+      "grundverb": "steigen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "ei-ie-ie",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Zug",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "قطار",
+          "en": "train"
+        },
+        "id_ref": "nomen_zug"
+      },
+      {
+        "wort": "der Bus",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اتوبوس",
+          "en": "bus"
+        },
+        "id_ref": "nomen_bus"
+      },
+      {
+        "wort": "einsteigen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سوار شدن (ماشین، قطار، اتوبوس)",
+          "en": "to get in"
+        },
+        "id_ref": "verb_einsteigen"
+      },
+      {
+        "wort": "der Bahnhof",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه قطار",
+          "en": "railway station"
+        },
+        "id_ref": "nomen_bahnhof"
+      },
+      {
+        "wort": "die Haltestelle",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه (اتوبوس، تراموا)",
+          "en": "stop"
+        },
+        "id_ref": "nomen_haltestelle"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
