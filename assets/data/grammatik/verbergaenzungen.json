@@ -1506,7 +1506,7 @@
    "relatedSlugs": [
     "dativ-artikel",
     "possessivartikel-endungen",
-    "negation",
+    "negation-verneinung",
     "praepositionen-dativ"
    ],
    "exerciseSlugs": [
@@ -1707,6 +1707,47 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "stehen, passen, wehtun",
+     "headingFA": "سه فعل برای لباس و بدن",
+     "headingEN": "Three verbs for clothes and the body",
+     "bodyDE": "stehen: Farbe und Stil sehen gut aus. passen: Die Größe oder der Termin ist richtig. wehtun: Etwas schmerzt; weh steht am Ende.",
+     "teile": [
+      {
+       "fa": "فعل stehen درباره‌ی رنگ و مدل است و passen درباره‌ی اندازه یا زمان:",
+       "en": "stehen is about colour and style, passen about size or time:"
+      },
+      {
+       "de": "Der Hut **steht dir** gut.",
+       "fa": "کلاه به تو می‌آید.",
+       "en": "The hat suits you.",
+       "symbole": [
+        "Der Hut=mNan"
+       ]
+      },
+      {
+       "de": "Der Hut **passt mir** nicht, er ist zu klein.",
+       "fa": "کلاه اندازه‌ام نیست، کوچک است.",
+       "en": "The hat doesn't fit me, it's too small.",
+       "symbole": [
+        "Der Hut=mNan"
+       ]
+      },
+      {
+       "fa": "در wehtun کلمه‌ی weh آخر جمله می‌آید:",
+       "en": "With wehtun, weh goes to the end:"
+      },
+      {
+       "de": "Mein Arm **tut mir weh**.",
+       "fa": "دستم درد می‌کند.",
+       "en": "My arm hurts.",
+       "symbole": [
+        "Mein Arm=mNun"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1772,7 +1813,30 @@
       "Der Plan=mNan",
       "meinem Team=nDun"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Die grüne Bluse steht deiner Mutter sehr gut.",
+     "meaningFA": "بلوز سبز خیلی به مادرت می‌آید.",
+     "meaningEN": "The green blouse suits your mother very well.",
+     "symbole": [
+      "Die grüne Bluse=fNaen",
+      "deiner Mutter=fDun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Nach dem Training tun ihm die Füße weh.",
+     "meaningFA": "بعد از تمرین پاهایش درد می‌کند.",
+     "meaningEN": "His feet hurt after training.",
+     "symbole": [
+      "dem Training=nDan",
+      "die Füße=pNan"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1918,7 +1982,369 @@
     "ex-dat-7",
     "ex-dat-8",
     "ex-dat-9",
-    "ex-dat-10"
+    "ex-dat-10",
+    "ex-dativergaenzung-k1",
+    "ex-dativergaenzung-k2",
+    "ex-dativergaenzung-k3",
+    "ex-dativergaenzung-k4",
+    "ex-dativergaenzung-k5",
+    "ex-dativergaenzung-k6",
+    "ex-dativergaenzung-k7",
+    "ex-dativergaenzung-k8",
+    "ex-dativergaenzung-k9",
+    "ex-dativergaenzung-k10",
+    "ex-dativergaenzung-k11",
+    "ex-dativergaenzung-k12",
+    "ex-dativergaenzung-k13",
+    "ex-dativergaenzung-k14",
+    "ex-dativergaenzung-k15",
+    "ex-dativergaenzung-k16",
+    "ex-dativergaenzung-k17",
+    "ex-dativergaenzung-k18",
+    "ex-dativergaenzung-k19"
+   ]
+  },
+  {
+   "id": "verb-und-ergaenzungen",
+   "slug": "verb-und-ergaenzungen",
+   "titleDE": "lachen, trinken, schenken: Was braucht das Verb?",
+   "titleFA": "هر فعل چه چیزی لازم دارد؟",
+   "titleEN": "What does each verb need?",
+   "levels": [
+    "A2"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Das Verb ist der Chef",
+     "headingFA": "فعل رئیس جمله است",
+     "headingEN": "The verb is in charge",
+     "bodyDE": "Das Verb entscheidet, welche Teile der Satz braucht. Es gibt drei große Gruppen: nur ein Subjekt, Subjekt und Objekt, Subjekt und Person und Objekt.",
+     "teile": [
+      {
+       "fa": "فعل تصمیم می‌گیرد جمله چند بخش لازم دارد. سه گروه بزرگ داریم:",
+       "en": "The verb decides which parts a sentence needs. There are three big groups:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "lachen",
+         "fa": "فقط فاعل",
+         "en": "subject only"
+        },
+        {
+         "de": "trinken",
+         "fa": "فاعل و یک چیز",
+         "en": "subject and a thing"
+        },
+        {
+         "de": "schenken",
+         "fa": "فاعل، یک شخص و یک چیز",
+         "en": "subject, a person and a thing"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur ein Subjekt",
+     "headingFA": "فقط فاعل",
+     "headingEN": "Subject only",
+     "bodyDE": "Verben wie lachen, schlafen, kommen und wohnen haben kein Objekt. Das Subjekt kann eine Person oder eine Sache sein.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها مفعول ندارند. فاعل می‌تواند آدم یا چیز باشد:",
+       "en": "These verbs have no object. The subject can be a person or a thing:"
+      },
+      {
+       "de": "**Der Nachbar** schläft.",
+       "fa": "همسایه خوابیده است.",
+       "en": "The neighbour is asleep.",
+       "analyse": [
+        {
+         "de": "Wer?",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ],
+       "symbole": [
+        "Der Nachbar=mNan"
+       ]
+      },
+      {
+       "de": "**Die Blumen** blühen.",
+       "fa": "گل‌ها شکفته‌اند.",
+       "en": "The flowers are blooming.",
+       "analyse": [
+        {
+         "de": "Was?",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ],
+       "symbole": [
+        "Die Blumen=pNan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Subjekt und Akkusativ",
+     "headingFA": "فاعل و Akkusativ",
+     "headingEN": "Subject and accusative",
+     "bodyDE": "Die meisten Verben haben ein Objekt im Akkusativ: trinken, suchen, lesen, lieben, besuchen. Das Objekt kann auch eine Person sein.",
+     "teile": [
+      {
+       "fa": "بیشتر فعل‌ها یک مفعول Akkusativ دارند. این مفعول می‌تواند آدم هم باشد:",
+       "en": "Most verbs have an accusative object. It can be a person too:"
+      },
+      {
+       "de": "Die Lehrerin trinkt **einen Tee**.",
+       "fa": "معلم یک چای می‌خورد.",
+       "en": "The teacher is drinking a tea.",
+       "analyse": [
+        {
+         "de": "Was?",
+         "fa": "چه چیزی را؟",
+         "en": "what?"
+        }
+       ],
+       "symbole": [
+        "Die Lehrerin=fNan",
+        "einen Tee=mAun"
+       ]
+      },
+      {
+       "de": "Ich besuche **meinen Bruder**.",
+       "fa": "به دیدن برادرم می‌روم.",
+       "en": "I'm visiting my brother.",
+       "analyse": [
+        {
+         "de": "Wen?",
+         "fa": "چه کسی را؟",
+         "en": "whom?"
+        }
+       ],
+       "symbole": [
+        "meinen Bruder=mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Subjekt, Dativ und Akkusativ",
+     "headingFA": "فاعل، Dativ و Akkusativ",
+     "headingEN": "Subject, dative and accusative",
+     "bodyDE": "Bei geben, schenken, zeigen, bringen und schicken gibt es noch eine zweite Person. Sie bekommt etwas und steht im Dativ. Ohne Präposition ist der Dativ immer eine Person oder ein Tier.",
+     "teile": [
+      {
+       "fa": "با فعل‌هایی مثل geben، zeigen و schicken یک نفر چیزی می‌گیرد. این گیرنده Dativ است و همیشه آدم یا حیوان است:",
+       "en": "With verbs such as geben, zeigen and schicken somebody receives something. The receiver is in the dative and is always a person or an animal:"
+      },
+      {
+       "de": "Der Junge gibt **der Katze** **einen Ball**.",
+       "fa": "پسر به گربه یک توپ می‌دهد.",
+       "en": "The boy gives the cat a ball.",
+       "analyse": [
+        {
+         "de": "der Katze",
+         "fa": "Wem? به چه کسی؟",
+         "en": "to whom?"
+        },
+        {
+         "de": "einen Ball",
+         "fa": "Was? چه چیزی را؟",
+         "en": "what?"
+        }
+       ],
+       "symbole": [
+        "Der Junge=mNan",
+        "der Katze=fDan",
+        "einen Ball=mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Was sagt das Wörterbuch?",
+     "headingFA": "لغت‌نامه چه می‌گوید؟",
+     "headingEN": "What does the dictionary say?",
+     "bodyDE": "Im Wörterbuch findest du Abkürzungen: tr. (transitiv) = mit Akkusativ, itr. (intransitiv) = ohne Akkusativ. Oft steht dort auch jemanden (Akkusativ), jemandem (Dativ) und etwas (Sache).",
+     "teile": [
+      {
+       "fa": "در لغت‌نامه کنار فعل نشانه‌هایی هست که همین را می‌گویند:",
+       "en": "Dictionaries use these signs next to a verb:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "tr.",
+         "fa": "با Akkusativ",
+         "en": "with an accusative"
+        },
+        {
+         "de": "itr.",
+         "fa": "بدون Akkusativ",
+         "en": "without an accusative"
+        },
+        {
+         "de": "jemanden besuchen",
+         "fa": "شخص در Akkusativ",
+         "en": "person in the accusative"
+        },
+        {
+         "de": "jemandem etwas schenken",
+         "fa": "شخص در Dativ، چیز در Akkusativ",
+         "en": "person in the dative, thing in the accusative"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Bus kommt in fünf Minuten.",
+     "meaningFA": "اتوبوس پنج دقیقه‌ی دیگر می‌آید.",
+     "meaningEN": "The bus is coming in five minutes.",
+     "symbole": [
+      "Der Bus=mNan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Unsere Nachbarn haben ein Pferd.",
+     "meaningFA": "همسایه‌هایمان یک اسب دارند.",
+     "meaningEN": "Our neighbours have a horse.",
+     "symbole": [
+      "Unsere Nachbarn=pNun",
+      "ein Pferd=nAun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Ärztin zeigt dem Patienten das Bild.",
+     "meaningFA": "پزشک عکس را به بیمار نشان می‌دهد.",
+     "meaningEN": "The doctor shows the patient the picture.",
+     "symbole": [
+      "Die Ärztin=fNan",
+      "dem Patienten=mDan",
+      "das Bild=nAan"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Heute scheint die Sonne.",
+     "meaningFA": "امروز آفتابی است.",
+     "meaningEN": "The sun is shining today.",
+     "symbole": [
+      "die Sonne=fNan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Taxifahrer findet die Straße nicht.",
+     "meaningFA": "راننده‌ی تاکسی خیابان را پیدا نمی‌کند.",
+     "meaningEN": "The taxi driver can't find the street.",
+     "symbole": [
+      "Der Taxifahrer=mNan",
+      "die Straße=fAan"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Meine Tante schickt mir jedes Jahr ein Paket.",
+     "meaningFA": "خاله‌ام هر سال برایم یک بسته می‌فرستد.",
+     "meaningEN": "My aunt sends me a parcel every year.",
+     "symbole": [
+      "Meine Tante=fNun",
+      "ein Paket=nAun"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Bringst du dem Hund Wasser?",
+     "meaningFA": "برای سگ آب می‌آوری؟",
+     "meaningEN": "Will you bring the dog some water?",
+     "symbole": [
+      "dem Hund=mDan"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Drei Gruppen",
+     "titleFA": "سه گروه فعل",
+     "titleEN": "Three groups",
+     "style": "simple",
+     "columns": [
+      "Beispiel",
+      "Weitere Verben"
+     ],
+     "rows": [
+      {
+       "rowLabel": "nur Subjekt",
+       "cells": [
+        "Er schläft.",
+        "kommen, gehen, wohnen, lachen, tanzen"
+       ]
+      },
+      {
+       "rowLabel": "+ Akkusativ",
+       "cells": [
+        "Er liest einen Brief.",
+        "haben, suchen, brauchen, essen, kennen, treffen"
+       ]
+      },
+      {
+       "rowLabel": "+ Dativ + Akkusativ",
+       "cells": [
+        "Er gibt dem Kind ein Buch.",
+        "zeigen, schenken, schicken, bringen, leihen, erklären"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-akkusativ-ergaenzung",
+    "akkusativergaenzung",
+    "dativ-artikel"
+   ],
+   "exerciseSlugs": [
+    "ex-verb-und-ergaenzungen-k1",
+    "ex-verb-und-ergaenzungen-k2",
+    "ex-verb-und-ergaenzungen-k3",
+    "ex-verb-und-ergaenzungen-k4",
+    "ex-verb-und-ergaenzungen-k5",
+    "ex-verb-und-ergaenzungen-k6",
+    "ex-verb-und-ergaenzungen-k7",
+    "ex-verb-und-ergaenzungen-k8",
+    "ex-verb-und-ergaenzungen-k9",
+    "ex-verb-und-ergaenzungen-k10",
+    "ex-verb-und-ergaenzungen-k11",
+    "ex-verb-und-ergaenzungen-k12",
+    "ex-verb-und-ergaenzungen-k13",
+    "ex-verb-und-ergaenzungen-k14",
+    "ex-verb-und-ergaenzungen-k15",
+    "ex-verb-und-ergaenzungen-k16",
+    "ex-verb-und-ergaenzungen-k17",
+    "ex-verb-und-ergaenzungen-k18",
+    "ex-verb-und-ergaenzungen-k19",
+    "ex-verb-und-ergaenzungen-k20",
+    "ex-verb-und-ergaenzungen-k21",
+    "ex-verb-und-ergaenzungen-k22",
+    "ex-verb-und-ergaenzungen-k23",
+    "ex-verb-und-ergaenzungen-k24",
+    "ex-verb-und-ergaenzungen-k25"
    ]
   },
   {
@@ -2025,6 +2451,83 @@
        "richtig": true
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "kaufen, kochen, backen: für wen?",
+     "headingFA": "کار برای یک نفر دیگر",
+     "headingEN": "Doing something for someone",
+     "bodyDE": "Viele Verben brauchen den Dativ nicht, können ihn aber haben: Ich kaufe einen Ball. Ich kaufe meinem Neffen einen Ball. Der Dativ sagt: für wen?",
+     "teile": [
+      {
+       "fa": "خیلی از فعل‌ها بدون Dativ هم کامل‌اند، ولی می‌توانی گیرنده را اضافه کنی:",
+       "en": "Many verbs are complete without a dative, but you can add who it is for:"
+      },
+      {
+       "de": "Ich backe **einen Kuchen**.",
+       "fa": "یک کیک می‌پزم.",
+       "en": "I'm baking a cake.",
+       "symbole": [
+        "einen Kuchen=mAun"
+       ]
+      },
+      {
+       "de": "Ich backe **meinem Neffen** einen Kuchen.",
+       "fa": "برای خواهرزاده‌ام یک کیک می‌پزم.",
+       "en": "I'm baking my nephew a cake.",
+       "symbole": [
+        "meinem Neffen=mDun",
+        "einen Kuchen=mAun"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "kaufen",
+         "fa": "خریدن",
+         "en": "to buy"
+        },
+        {
+         "de": "kochen",
+         "fa": "پختن",
+         "en": "to cook"
+        },
+        {
+         "de": "backen",
+         "fa": "پختن کیک یا نان",
+         "en": "to bake"
+        },
+        {
+         "de": "reparieren",
+         "fa": "تعمیر کردن",
+         "en": "to repair"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Zeit am Anfang",
+     "headingFA": "وقتی زمان اول می‌آید",
+     "headingEN": "Time at the beginning",
+     "bodyDE": "Steht die Zeit auf Position 1, kommt das Subjekt nach dem Verb. Danach: Dativ, dann Akkusativ.",
+     "teile": [
+      {
+       "fa": "اگر زمان اول باشد، فاعل بعد از فعل می‌آید. ترتیب Dativ و Akkusativ عوض نمی‌شود:",
+       "en": "If the time comes first, the subject follows the verb. The order dative, accusative stays the same:"
+      },
+      {
+       "de": "Heute bringt der Koch **den Kindern** **das Essen**.",
+       "fa": "امروز آشپز غذای بچه‌ها را می‌آورد.",
+       "en": "Today the cook is bringing the children their food.",
+       "symbole": [
+        "der Koch=mNan",
+        "den Kindern=pDan",
+        "das Essen=nAav"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2089,7 +2592,30 @@
       "Der Kellner=mNan",
       "die Rechnung=fAan"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Kaufst du deiner Tochter ein Fahrrad?",
+     "meaningFA": "برای دخترت دوچرخه می‌خری؟",
+     "meaningEN": "Are you buying your daughter a bike?",
+     "symbole": [
+      "deiner Tochter=fDun",
+      "ein Fahrrad=nAun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Abends liest er seinem Sohn eine Geschichte vor.",
+     "meaningFA": "شب‌ها برای پسرش قصه می‌خواند.",
+     "meaningEN": "In the evening he reads his son a story.",
+     "symbole": [
+      "seinem Sohn=mDun",
+      "eine Geschichte=fAun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2217,7 +2743,48 @@
     "ex-datakk-7",
     "ex-datakk-8",
     "ex-datakk-9",
-    "ex-datakk-10"
+    "ex-datakk-10",
+    "ex-dativ-akkusativ-ergaenzung-k1",
+    "ex-dativ-akkusativ-ergaenzung-k2",
+    "ex-dativ-akkusativ-ergaenzung-k3",
+    "ex-dativ-akkusativ-ergaenzung-k4",
+    "ex-dativ-akkusativ-ergaenzung-k5",
+    "ex-dativ-akkusativ-ergaenzung-k6",
+    "ex-dativ-akkusativ-ergaenzung-k7",
+    "ex-dativ-akkusativ-ergaenzung-k8",
+    "ex-dativ-akkusativ-ergaenzung-k9",
+    "ex-dativ-akkusativ-ergaenzung-k10",
+    "ex-dativ-akkusativ-ergaenzung-k11",
+    "ex-dativ-akkusativ-ergaenzung-k12",
+    "ex-dativ-akkusativ-ergaenzung-k13",
+    "ex-dativ-akkusativ-ergaenzung-k14",
+    "ex-dativ-akkusativ-ergaenzung-k15",
+    "ex-dativ-akkusativ-ergaenzung-k16",
+    "ex-dativ-akkusativ-ergaenzung-k17",
+    "ex-dativ-akkusativ-ergaenzung-k18",
+    "ex-dativ-akkusativ-ergaenzung-k19",
+    "ex-dativ-akkusativ-ergaenzung-k20",
+    "ex-dativ-akkusativ-ergaenzung-k21",
+    "ex-dativ-akkusativ-ergaenzung-k22",
+    "ex-dativ-akkusativ-ergaenzung-k23",
+    "ex-dativ-akkusativ-ergaenzung-k24",
+    "ex-dativ-akkusativ-ergaenzung-k25",
+    "ex-dativ-akkusativ-ergaenzung-k26",
+    "ex-dativ-akkusativ-ergaenzung-k27",
+    "ex-dativ-akkusativ-ergaenzung-k28",
+    "ex-dativ-akkusativ-ergaenzung-k29",
+    "ex-dativ-akkusativ-ergaenzung-k30",
+    "ex-dativ-akkusativ-ergaenzung-k31",
+    "ex-dativ-akkusativ-ergaenzung-k32",
+    "ex-dativ-akkusativ-ergaenzung-k33",
+    "ex-dativ-akkusativ-ergaenzung-k34",
+    "ex-dativ-akkusativ-ergaenzung-k35",
+    "ex-dativ-akkusativ-ergaenzung-k36",
+    "ex-dativ-akkusativ-ergaenzung-k37",
+    "ex-dativ-akkusativ-ergaenzung-k38",
+    "ex-dativ-akkusativ-ergaenzung-k39",
+    "ex-dativ-akkusativ-ergaenzung-k40",
+    "ex-dativ-akkusativ-ergaenzung-k41"
    ]
   },
   {
@@ -2995,7 +3562,16 @@
     "ex-daterst-5",
     "ex-daterst-6",
     "ex-daterst-7",
-    "ex-daterst-8"
+    "ex-daterst-8",
+    "ex-dativ-erste-verben-k1",
+    "ex-dativ-erste-verben-k2",
+    "ex-dativ-erste-verben-k3",
+    "ex-dativ-erste-verben-k4",
+    "ex-dativ-erste-verben-k5",
+    "ex-dativ-erste-verben-k6",
+    "ex-dativ-erste-verben-k7",
+    "ex-dativ-erste-verben-k8",
+    "ex-dativ-erste-verben-k9"
    ]
   },
   {
@@ -3152,6 +3728,58 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Eine Person, drei Formen",
+     "headingFA": "یک نفر، سه شکل",
+     "headingEN": "One person, three forms",
+     "bodyDE": "Dieselbe Person kann Subjekt, Akkusativ oder Dativ sein. Das Verb entscheidet: Er ist nett. Ich mag ihn. Ich helfe ihm.",
+     "teile": [
+      {
+       "fa": "یک نفر در هر جمله شکل دیگری می‌گیرد، چون فعل عوض می‌شود:",
+       "en": "The same person takes a different form each time because the verb changes:"
+      },
+      {
+       "de": "**Er** ist mein Nachbar.",
+       "fa": "او همسایه‌ی من است.",
+       "en": "He is my neighbour.",
+       "analyse": [
+        {
+         "de": "Er",
+         "fa": "Nominativ",
+         "en": "nominative"
+        }
+       ],
+       "symbole": [
+        "mein Nachbar=mNun"
+       ]
+      },
+      {
+       "de": "Ich rufe **ihn** oft an.",
+       "fa": "زیاد به او زنگ می‌زنم.",
+       "en": "I often call him.",
+       "analyse": [
+        {
+         "de": "ihn",
+         "fa": "anrufen با Akkusativ",
+         "en": "anrufen + accusative"
+        }
+       ]
+      },
+      {
+       "de": "Ich höre **ihm** gern zu.",
+       "fa": "دوست دارم به او گوش بدهم.",
+       "en": "I like listening to him.",
+       "analyse": [
+        {
+         "de": "ihm",
+         "fa": "zuhören با Dativ",
+         "en": "zuhören + dative"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3229,7 +3857,30 @@
        ]
       }
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Der Polizist fragt die Touristin, und sie antwortet ihm.",
+     "meaningFA": "پلیس از گردشگر می‌پرسد و او جواب می‌دهد.",
+     "meaningEN": "The policeman asks the tourist and she answers him.",
+     "symbole": [
+      "Der Polizist=mNan",
+      "die Touristin=fAan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Mein Rücken tut weh, ich rufe den Arzt an.",
+     "meaningFA": "کمرم درد می‌کند، به دکتر زنگ می‌زنم.",
+     "meaningEN": "My back hurts, I'm calling the doctor.",
+     "symbole": [
+      "Mein Rücken=mNun",
+      "den Arzt=mAan"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -3323,7 +3974,25 @@
     "ex-datakkwahl-6",
     "ex-datakkwahl-7",
     "ex-datakkwahl-8",
-    "ex-datakkwahl-9"
+    "ex-datakkwahl-9",
+    "ex-dativ-oder-akkusativ-k1",
+    "ex-dativ-oder-akkusativ-k2",
+    "ex-dativ-oder-akkusativ-k3",
+    "ex-dativ-oder-akkusativ-k4",
+    "ex-dativ-oder-akkusativ-k5",
+    "ex-dativ-oder-akkusativ-k6",
+    "ex-dativ-oder-akkusativ-k7",
+    "ex-dativ-oder-akkusativ-k8",
+    "ex-dativ-oder-akkusativ-k9",
+    "ex-dativ-oder-akkusativ-k10",
+    "ex-dativ-oder-akkusativ-k11",
+    "ex-dativ-oder-akkusativ-k12",
+    "ex-dativ-oder-akkusativ-k13",
+    "ex-dativ-oder-akkusativ-k14",
+    "ex-dativ-oder-akkusativ-k15",
+    "ex-dativ-oder-akkusativ-k16",
+    "ex-dativ-oder-akkusativ-k17",
+    "ex-dativ-oder-akkusativ-k18"
    ]
   },
   {
@@ -31345,6 +32014,3632 @@
      "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
      "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
     }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k1",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "Was braucht das Verb? Verbinde.",
+   "promptFA": "این فعل چه چیزی لازم دارد؟ وصل کن.",
+   "promptEN": "What does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "lachen",
+      "right": "wer?"
+     },
+     {
+      "left": "trinken",
+      "right": "wer? + was?"
+     },
+     {
+      "left": "geben",
+      "right": "wer? + wem? + was?"
+     },
+     {
+      "left": "wohnen",
+      "right": "wer?"
+     },
+     {
+      "left": "besuchen",
+      "right": "wer? + wen?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frag nach dem Verb: Wer? Wen oder was? Wem?",
+   "erklaerung": [
+    {
+     "fa": "با سه سؤال wer، was و wem می‌فهمی فعل چه چیزی لازم دارد.",
+     "en": "Three questions, wer, was and wem, show you what the verb needs."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k2",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "Was braucht das Verb? Verbinde.",
+   "promptFA": "این فعل چه چیزی لازم دارد؟ وصل کن.",
+   "promptEN": "What does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "kommen",
+      "right": "wer?"
+     },
+     {
+      "left": "essen",
+      "right": "wer? + was?"
+     },
+     {
+      "left": "zeigen",
+      "right": "wer? + wem? + was?"
+     },
+     {
+      "left": "tanzen",
+      "right": "wer?"
+     },
+     {
+      "left": "lieben",
+      "right": "wer? + wen?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frag nach dem Verb: Wer? Wen oder was? Wem?",
+   "erklaerung": [
+    {
+     "fa": "با سه سؤال wer، was و wem می‌فهمی فعل چه چیزی لازم دارد.",
+     "en": "Three questions, wer, was and wem, show you what the verb needs."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k3",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "Was braucht das Verb? Verbinde.",
+   "promptFA": "این فعل چه چیزی لازم دارد؟ وصل کن.",
+   "promptEN": "What does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "schlafen",
+      "right": "wer?"
+     },
+     {
+      "left": "suchen",
+      "right": "wer? + was?"
+     },
+     {
+      "left": "schicken",
+      "right": "wer? + wem? + was?"
+     },
+     {
+      "left": "sitzen",
+      "right": "wer?"
+     },
+     {
+      "left": "heiraten",
+      "right": "wer? + wen?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frag nach dem Verb: Wer? Wen oder was? Wem?",
+   "erklaerung": [
+    {
+     "fa": "با سه سؤال wer، was و wem می‌فهمی فعل چه چیزی لازم دارد.",
+     "en": "Three questions, wer, was and wem, show you what the verb needs."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k4",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "Was braucht das Verb? Verbinde.",
+   "promptFA": "این فعل چه چیزی لازم دارد؟ وصل کن.",
+   "promptEN": "What does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "weinen",
+      "right": "wer?"
+     },
+     {
+      "left": "öffnen",
+      "right": "wer? + was?"
+     },
+     {
+      "left": "leihen",
+      "right": "wer? + wem? + was?"
+     },
+     {
+      "left": "springen",
+      "right": "wer?"
+     },
+     {
+      "left": "treffen",
+      "right": "wer? + wen?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frag nach dem Verb: Wer? Wen oder was? Wem?",
+   "erklaerung": [
+    {
+     "fa": "با سه سؤال wer، was و wem می‌فهمی فعل چه چیزی لازم دارد.",
+     "en": "Three questions, wer, was and wem, show you what the verb needs."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k5",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "Was braucht das Verb? Verbinde.",
+   "promptFA": "این فعل چه چیزی لازم دارد؟ وصل کن.",
+   "promptEN": "What does the verb need? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "blühen",
+      "right": "wer?"
+     },
+     {
+      "left": "haben",
+      "right": "wer? + was?"
+     },
+     {
+      "left": "empfehlen",
+      "right": "wer? + wem? + was?"
+     },
+     {
+      "left": "husten",
+      "right": "wer?"
+     },
+     {
+      "left": "kennen",
+      "right": "wer? + wen?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frag nach dem Verb: Wer? Wen oder was? Wem?",
+   "erklaerung": [
+    {
+     "fa": "با سه سؤال wer، was و wem می‌فهمی فعل چه چیزی لازم دارد.",
+     "en": "Three questions, wer, was and wem, show you what the verb needs."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k6",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Mein Onkel baut seiner Tochter ein Haus.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mein Onkel",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "seiner Tochter",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "ein Haus",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k7",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Heute kocht Papa den Gästen eine Suppe.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Papa",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "den Gästen",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "eine Suppe",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k8",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Der Katze gibt das Mädchen Milch.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "das Mädchen",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "der Katze",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "Milch",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k9",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Einen Teddy bringt sie dem Baby.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sie",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "dem Baby",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "einen Teddy",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k10",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Unsere Firma schickt allen Kunden einen Kalender.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "unsere Firma",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "allen Kunden",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "einen Kalender",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k11",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "matching",
+   "promptDE": "„Am Abend schreibt mein Bruder seiner Freundin ein Gedicht.“ Welcher Kasus ist das? Verbinde.",
+   "promptFA": "هر بخش در چه حالتی است؟ وصل کن.",
+   "promptEN": "Which case is each part in? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mein Bruder",
+      "right": "Nominativ (Wer?)"
+     },
+     {
+      "left": "seiner Freundin",
+      "right": "Dativ (Wem?)"
+     },
+     {
+      "left": "ein Gedicht",
+      "right": "Akkusativ (Was?)"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k12",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ bringt der Bote das Paket? – Der Nachbarin.",
+    "correctAnswer": "Wem",
+    "alternatives": [
+     "Wen",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    },
+    {
+     "de": "Wem bringt der Bote das Paket? – Der Nachbarin.",
+     "fa": "پیک بسته را برای چه کسی می‌آورد؟ برای خانم همسایه.",
+     "en": "Who is the courier bringing the parcel to? The neighbour."
+    }
+   ],
+   "symbole": [
+    "Der Nachbarin=fDan",
+    "das Paket=nAan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k13",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ bringt der Bote der Nachbarin? – Ein Paket.",
+    "correctAnswer": "Was",
+    "alternatives": [
+     "Wem",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    },
+    {
+     "de": "Was bringt der Bote der Nachbarin? – Ein Paket.",
+     "fa": "پیک چه چیزی برای خانم همسایه می‌آورد؟ یک بسته.",
+     "en": "What is the courier bringing the neighbour? A parcel."
+    }
+   ],
+   "symbole": [
+    "Ein Paket=nAun",
+    "der Nachbarin=fDan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k14",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ bringt der Nachbarin ein Paket? – Der Bote.",
+    "correctAnswer": "Wer",
+    "alternatives": [
+     "Wen",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer? Nominativ. Wem? Dativ. Was? Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "کننده‌ی کار Nominativ است، گیرنده Dativ و خود چیز Akkusativ.",
+     "en": "The doer is in the nominative, the receiver in the dative and the thing in the accusative."
+    },
+    {
+     "de": "Wer bringt der Nachbarin ein Paket? – Der Bote.",
+     "fa": "چه کسی برای خانم همسایه بسته می‌آورد؟ پیک.",
+     "en": "Who is bringing the neighbour a parcel? The courier."
+    }
+   ],
+   "symbole": [
+    "Der Bote=mNan",
+    "der Nachbarin=fDan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k15",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ besucht ihr am Wochenende? – Unseren Onkel.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Wem",
+     "Wer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Akkusativobjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک مفعول Akkusativ دارد.",
+     "en": "This verb takes an accusative object."
+    },
+    {
+     "de": "Wen besucht ihr am Wochenende? – Unseren Onkel.",
+     "fa": "آخر هفته به دیدن چه کسی می‌روید؟ دایی‌مان.",
+     "en": "Who are you visiting at the weekend? Our uncle."
+    }
+   ],
+   "symbole": [
+    "Unseren Onkel=mAun"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k16",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "„Die Blumen blühen heute.“ Hat der Satz ein Objekt? Welches?",
+   "promptFA": "این جمله مفعول دارد؟ کدام؟",
+   "promptEN": "Does the sentence have an object? Which one?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kein Objekt",
+     "die Blumen",
+     "heute"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur ein Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل دارد و مفعول نمی‌گیرد.",
+     "en": "This verb has only a subject and takes no object."
+    },
+    {
+     "de": "Die Blumen blühen heute.",
+     "fa": "گل‌ها امروز شکفته‌اند.",
+     "en": "The flowers are blooming today."
+    }
+   ],
+   "symbole": [
+    "Die Blumen=pNan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k17",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "„Der Junge sieht den Bus.“ Hat der Satz ein Objekt? Welches?",
+   "promptFA": "این جمله مفعول دارد؟ کدام؟",
+   "promptEN": "Does the sentence have an object? Which one?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der Junge",
+     "den Bus",
+     "kein Objekt"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Akkusativobjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک مفعول Akkusativ دارد.",
+     "en": "This verb takes an accusative object."
+    },
+    {
+     "de": "Der Junge sieht den Bus.",
+     "fa": "پسر اتوبوس را می‌بیند.",
+     "en": "The boy sees the bus."
+    }
+   ],
+   "symbole": [
+    "Der Junge=mNan",
+    "den Bus=mAan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k18",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "„Meine Tante wohnt in Wien.“ Hat der Satz ein Objekt? Welches?",
+   "promptFA": "این جمله مفعول دارد؟ کدام؟",
+   "promptEN": "Does the sentence have an object? Which one?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in Wien",
+     "meine Tante",
+     "kein Objekt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur ein Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل دارد و مفعول نمی‌گیرد.",
+     "en": "This verb has only a subject and takes no object."
+    },
+    {
+     "de": "Meine Tante wohnt in Wien.",
+     "fa": "خاله‌ام در وین زندگی می‌کند.",
+     "en": "My aunt lives in Vienna."
+    }
+   ],
+   "symbole": [
+    "Meine Tante=fNun"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k19",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "„Peter sucht seinen Schlüssel.“ Hat der Satz ein Objekt? Welches?",
+   "promptFA": "این جمله مفعول دارد؟ کدام؟",
+   "promptEN": "Does the sentence have an object? Which one?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "seinen Schlüssel",
+     "Peter",
+     "kein Objekt"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Akkusativobjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک مفعول Akkusativ دارد.",
+     "en": "This verb takes an accusative object."
+    },
+    {
+     "de": "Peter sucht seinen Schlüssel.",
+     "fa": "پیتر دنبال کلیدش می‌گردد.",
+     "en": "Peter is looking for his key."
+    }
+   ],
+   "symbole": [
+    "seinen Schlüssel=mAun"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k20",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf die Ergänzungen.",
+   "promptFA": "کدام فعل می‌خورد؟ به بخش‌های دیگر جمله دقت کن.",
+   "promptEN": "Which verb fits? Look at the other parts of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Verkäufer ___ der Kundin eine Jacke.",
+    "correctAnswer": "zeigt",
+    "alternatives": [
+     "sieht",
+     "kommt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat eine Person im Dativ und eine Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک شخص در Dativ و یک چیز در Akkusativ می‌گیرد.",
+     "en": "This verb takes a person in the dative and a thing in the accusative."
+    },
+    {
+     "de": "Der Verkäufer zeigt der Kundin eine Jacke.",
+     "fa": "فروشنده یک کاپشن به خانم مشتری نشان می‌دهد.",
+     "en": "The shop assistant shows the customer a jacket."
+    }
+   ],
+   "symbole": [
+    "der Kundin=fDan",
+    "eine Jacke=fAun"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k21",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf die Ergänzungen.",
+   "promptFA": "کدام فعل می‌خورد؟ به بخش‌های دیگر جمله دقت کن.",
+   "promptEN": "Which verb fits? Look at the other parts of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Baby ___ seit einer Stunde.",
+    "correctAnswer": "schläft",
+    "alternatives": [
+     "gibt",
+     "kauft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur ein Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل دارد و مفعول نمی‌گیرد.",
+     "en": "This verb has only a subject and takes no object."
+    },
+    {
+     "de": "Das Baby schläft seit einer Stunde.",
+     "fa": "نوزاد یک ساعت است خوابیده.",
+     "en": "The baby has been asleep for an hour."
+    }
+   ],
+   "symbole": [
+    "Das Baby=nNan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k22",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf die Ergänzungen.",
+   "promptFA": "کدام فعل می‌خورد؟ به بخش‌های دیگر جمله دقت کن.",
+   "promptEN": "Which verb fits? Look at the other parts of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Kollegin ___ einen neuen Computer.",
+    "correctAnswer": "braucht",
+    "alternatives": [
+     "hilft",
+     "lacht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Akkusativobjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک مفعول Akkusativ دارد.",
+     "en": "This verb takes an accusative object."
+    },
+    {
+     "de": "Meine Kollegin braucht einen neuen Computer.",
+     "fa": "همکارم یک کامپیوتر نو لازم دارد.",
+     "en": "My colleague needs a new computer."
+    }
+   ],
+   "symbole": [
+    "einen neuen Computer=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k23",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf die Ergänzungen.",
+   "promptFA": "کدام فعل می‌خورد؟ به بخش‌های دیگر جمله دقت کن.",
+   "promptEN": "Which verb fits? Look at the other parts of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ dir morgen das Geld.",
+    "correctAnswer": "gebe",
+    "alternatives": [
+     "besuche",
+     "komme"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat eine Person im Dativ und eine Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک شخص در Dativ و یک چیز در Akkusativ می‌گیرد.",
+     "en": "This verb takes a person in the dative and a thing in the accusative."
+    },
+    {
+     "de": "Ich gebe dir morgen das Geld.",
+     "fa": "پول را فردا به تو می‌دهم.",
+     "en": "I'll give you the money tomorrow."
+    }
+   ],
+   "symbole": [
+    "das Geld=nAan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k24",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Mann liebt dem Winter.",
+     "Der Mann liebt den Winter.",
+     "Der Mann liebt der Winter."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Akkusativobjekt.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک مفعول Akkusativ دارد.",
+     "en": "This verb takes an accusative object."
+    },
+    {
+     "de": "Der Mann liebt den Winter.",
+     "fa": "آن آقا عاشق زمستان است.",
+     "en": "The man loves winter."
+    }
+   ],
+   "symbole": [
+    "den Winter=mAan"
+   ]
+  },
+  {
+   "id": "ex-verb-und-ergaenzungen-k25",
+   "lessonSlug": "verb-und-ergaenzungen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich erkläre den Schüler die Aufgabe.",
+     "Ich erkläre dem Schüler der Aufgabe.",
+     "Ich erkläre dem Schüler die Aufgabe."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat eine Person im Dativ und eine Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل یک شخص در Dativ و یک چیز در Akkusativ می‌گیرد.",
+     "en": "This verb takes a person in the dative and a thing in the accusative."
+    },
+    {
+     "de": "Ich erkläre dem Schüler die Aufgabe.",
+     "fa": "تمرین را برای دانش‌آموز توضیح می‌دهم.",
+     "en": "I'm explaining the task to the pupil."
+    }
+   ],
+   "symbole": [
+    "dem Schüler=mDan",
+    "die Aufgabe=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k1",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Hausmeister Karl hört heute auf. (unser)",
+    "correctAnswer": "Unser",
+    "alternatives": [
+     "Unseren",
+     "Unserem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer macht das? Subjekt im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Unser Hausmeister Karl hört heute auf.",
+     "fa": "سرایدارمان کارل امروز بازنشسته می‌شود.",
+     "en": "Our caretaker Karl is finishing today."
+    }
+   ],
+   "symbole": [
+    "Unser Hausmeister=mNun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k2",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Direktorin schenkt ___ Hausmeister eine Uhr. (der Hausmeister)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Die Direktorin schenkt dem Hausmeister eine Uhr.",
+     "fa": "خانم مدیر به سرایدار یک ساعت هدیه می‌دهد.",
+     "en": "The headteacher gives the caretaker a watch."
+    }
+   ],
+   "symbole": [
+    "dem Hausmeister=mDan",
+    "eine Uhr=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k3",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Karl findet ___ Uhr sehr schön.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Karl findet die Uhr sehr schön.",
+     "fa": "به نظر کارل ساعت خیلی قشنگ است.",
+     "en": "Karl thinks the watch is very nice."
+    }
+   ],
+   "symbole": [
+    "die Uhr=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k4",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei Lehrerinnen backen ___ Mann einen Kuchen. (der Mann)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Zwei Lehrerinnen backen dem Mann einen Kuchen.",
+     "fa": "دو معلم برای آن آقا کیک می‌پزند.",
+     "en": "Two teachers bake the man a cake."
+    }
+   ],
+   "symbole": [
+    "dem Mann=mDan",
+    "einen Kuchen=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k5",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle probieren ___ Kuchen. (der Kuchen)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Alle probieren den Kuchen.",
+     "fa": "همه کیک را می‌چشند.",
+     "en": "Everyone tries the cake."
+    }
+   ],
+   "symbole": [
+    "den Kuchen=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k6",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kuchen ist nach zehn Minuten weg. (der Kuchen)",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer macht das? Subjekt im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Der Kuchen ist nach zehn Minuten weg.",
+     "fa": "کیک بعد از ده دقیقه تمام می‌شود.",
+     "en": "The cake is gone after ten minutes."
+    }
+   ],
+   "symbole": [
+    "Der Kuchen=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k7",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Karl zeigt ___ Gästen alte Fotos. (die Gäste)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Karl zeigt den Gästen alte Fotos.",
+     "fa": "کارل عکس‌های قدیمی را به مهمان‌ها نشان می‌دهد.",
+     "en": "Karl shows the guests old photos."
+    }
+   ],
+   "symbole": [
+    "den Gästen=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k8",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Gäste lachen viel. (die Gäste)",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Den",
+     "Der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer macht das? Subjekt im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Die Gäste lachen viel.",
+     "fa": "مهمان‌ها زیاد می‌خندند.",
+     "en": "The guests laugh a lot."
+    }
+   ],
+   "symbole": [
+    "Die Gäste=pNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k9",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Frau bringt ___ Kindern Saft. (die Kinder)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Seine Frau bringt den Kindern Saft.",
+     "fa": "خانمش برای بچه‌ها آب‌میوه می‌آورد.",
+     "en": "His wife brings the children juice."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k10",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder malen ___ Großvater ein Bild. (ihr Großvater)",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihr",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Die Kinder malen ihrem Großvater ein Bild.",
+     "fa": "بچه‌ها برای پدربزرگشان نقاشی می‌کشند.",
+     "en": "The children paint their grandfather a picture."
+    }
+   ],
+   "symbole": [
+    "ihrem Großvater=mDun",
+    "ein Bild=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k11",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Karl kauft ___ Enkelin ein Eis. (seine Enkelin)",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Karl kauft seiner Enkelin ein Eis.",
+     "fa": "کارل برای نوه‌اش بستنی می‌خرد.",
+     "en": "Karl buys his granddaughter an ice cream."
+    }
+   ],
+   "symbole": [
+    "seiner Enkelin=fDun",
+    "ein Eis=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k12",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ein Fest für den Hausmeister: Ergänze.",
+   "promptFA": "جشنی برای سرایدار: کامل کن.",
+   "promptEN": "A party for the caretaker: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Ende trägt er ___ Geschenke ins Auto.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Am Ende trägt er die Geschenke ins Auto.",
+     "fa": "آخر سر هدیه‌ها را به ماشین می‌برد.",
+     "en": "At the end he carries the presents to the car."
+    }
+   ],
+   "symbole": [
+    "die Geschenke=pAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k13",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kellner bringt ___ Frau am Fenster die Karte. (die Frau)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Der Kellner bringt der Frau am Fenster die Karte.",
+     "fa": "گارسون منو را برای خانمِ کنار پنجره می‌آورد.",
+     "en": "The waiter brings the woman by the window the menu."
+    }
+   ],
+   "symbole": [
+    "der Frau=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k14",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bestellt ___ Fisch mit Reis. (ein Fisch)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Sie bestellt einen Fisch mit Reis.",
+     "fa": "او یک ماهی با برنج سفارش می‌دهد.",
+     "en": "She orders fish with rice."
+    }
+   ],
+   "symbole": [
+    "einen Fisch=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k15",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Koch empfiehlt ___ Gast die Suppe. (der Gast)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Der Koch empfiehlt dem Gast die Suppe.",
+     "fa": "آشپز سوپ را به مهمان پیشنهاد می‌کند.",
+     "en": "The chef recommends the soup to the guest."
+    }
+   ],
+   "symbole": [
+    "dem Gast=mDan",
+    "die Suppe=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k16",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Gast isst ___ Suppe langsam.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Der Gast isst die Suppe langsam.",
+     "fa": "مهمان سوپ را آهسته می‌خورد.",
+     "en": "The guest eats the soup slowly."
+    }
+   ],
+   "symbole": [
+    "Der Gast=mNan",
+    "die Suppe=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k17",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Dame gibt ___ Hund ein Stück Fleisch. (ihr Hund)",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihr",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Eine Dame gibt ihrem Hund ein Stück Fleisch.",
+     "fa": "خانمی یک تکه گوشت به سگش می‌دهد.",
+     "en": "A lady gives her dog a piece of meat."
+    }
+   ],
+   "symbole": [
+    "ihrem Hund=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k18",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Hund frisst das Fleisch sofort. (der Hund)",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer macht das? Subjekt im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Der Hund frisst das Fleisch sofort.",
+     "fa": "سگ گوشت را فوراً می‌خورد.",
+     "en": "The dog eats the meat at once."
+    }
+   ],
+   "symbole": [
+    "Der Hund=mNan",
+    "das Fleisch=nAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k19",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kellnerin serviert ___ Familie die Getränke. (die Familie)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Die Kellnerin serviert der Familie die Getränke.",
+     "fa": "گارسون نوشیدنی‌ها را برای خانواده سرو می‌کند.",
+     "en": "The waitress serves the family their drinks."
+    }
+   ],
+   "symbole": [
+    "der Familie=fDan",
+    "die Getränke=pAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k20",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Mädchen möchte ___ Saft. (ein Saft)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Das Mädchen möchte einen Saft.",
+     "fa": "دختر یک آب‌میوه می‌خواهد.",
+     "en": "The girl would like a juice."
+    }
+   ],
+   "symbole": [
+    "einen Saft=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k21",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Vater bezahlt ___ Rechnung.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Der Vater bezahlt die Rechnung.",
+     "fa": "پدر صورت‌حساب را می‌پردازد.",
+     "en": "The father pays the bill."
+    }
+   ],
+   "symbole": [
+    "die Rechnung=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k22",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er gibt ___ Kellnerin drei Euro Trinkgeld. (die Kellnerin)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Er gibt der Kellnerin drei Euro Trinkgeld.",
+     "fa": "به گارسون سه یورو انعام می‌دهد.",
+     "en": "He gives the waitress a three-euro tip."
+    }
+   ],
+   "symbole": [
+    "der Kellnerin=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k23",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Draußen kauft er ___ Tochter noch ein Eis. (seine Tochter)",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Draußen kauft er seiner Tochter noch ein Eis.",
+     "fa": "بیرون برای دخترش یک بستنی هم می‌خرد.",
+     "en": "Outside he buys his daughter an ice cream too."
+    }
+   ],
+   "symbole": [
+    "seiner Tochter=fDun",
+    "ein Eis=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k24",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Im Restaurant: Ergänze.",
+   "promptFA": "در رستوران: کامل کن.",
+   "promptEN": "At the restaurant: fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Tochter isst das Eis im Auto. (seine Tochter)",
+    "correctAnswer": "Seine",
+    "alternatives": [
+     "Seiner",
+     "Seinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wer macht das? Subjekt im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Seine Tochter isst das Eis im Auto.",
+     "fa": "دخترش بستنی را در ماشین می‌خورد.",
+     "en": "His daughter eats the ice cream in the car."
+    }
+   ],
+   "symbole": [
+    "Seine Tochter=fNun",
+    "das Eis=nAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k25",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Nachbarin ist sehr nett. Ich mag ___ gern.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Meine Nachbarin ist sehr nett. Ich mag sie gern.",
+     "fa": "خانم همسایه‌ام خیلی مهربان است. دوستش دارم.",
+     "en": "My neighbour is very nice. I like her."
+    }
+   ],
+   "symbole": [
+    "Meine Nachbarin=fNun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k26",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen hat sie Geburtstag. Ich kaufe ___ Rosen.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "ihn",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Morgen hat sie Geburtstag. Ich kaufe ihr Rosen.",
+     "fa": "فردا تولدش است. برایش گل رز می‌خرم.",
+     "en": "It's her birthday tomorrow. I'm buying her roses."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k27",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Laden steht ein Verkäufer. Ich frage ___.",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Im Laden steht ein Verkäufer. Ich frage ihn.",
+     "fa": "در مغازه یک فروشنده ایستاده. از او می‌پرسم.",
+     "en": "There is a shop assistant in the shop. I ask him."
+    }
+   ],
+   "symbole": [
+    "ein Verkäufer=mNun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k28",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche Rosen. Der Verkäufer zeigt ___ rote und gelbe.",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "dich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Ich suche Rosen. Der Verkäufer zeigt mir rote und gelbe.",
+     "fa": "دنبال گل رز می‌گردم. فروشنده قرمز و زرد نشانم می‌دهد.",
+     "en": "I'm looking for roses. The assistant shows me red and yellow ones."
+    }
+   ],
+   "symbole": [
+    "Der Verkäufer=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k29",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die roten Rosen sind schön. Ich nehme ___.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihnen",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen oder was? Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول مستقیم است، پس Akkusativ می‌آید.",
+     "en": "This is the direct object, so it is in the accusative."
+    },
+    {
+     "de": "Die roten Rosen sind schön. Ich nehme sie.",
+     "fa": "رزهای قرمز قشنگ‌اند. همان‌ها را برمی‌دارم.",
+     "en": "The red roses are lovely. I'll take them."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k30",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Rosen für die Nachbarin: Ergänze das Pronomen.",
+   "promptFA": "گل رز برای خانم همسایه: ضمیر را کامل کن.",
+   "promptEN": "Roses for the neighbour: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen besuche ich die Nachbarin und gebe ___ die Rosen.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Morgen besuche ich die Nachbarin und gebe ihr die Rosen.",
+     "fa": "فردا به دیدن خانم همسایه می‌روم و گل‌ها را به او می‌دهم.",
+     "en": "Tomorrow I'll visit my neighbour and give her the roses."
+    }
+   ],
+   "symbole": [
+    "die Nachbarin=fAan",
+    "die Rosen=pAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k31",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mein",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mein",
+   "promptEN": "Put the words in order. Start with: Mein",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "meinem",
+     "Mein",
+     "kauft",
+     "Vater",
+     "Laptop",
+     "einen",
+     "Bruder"
+    ],
+    "correctSentence": "Mein Vater kauft meinem Bruder einen Laptop."
+   },
+   "explanationAfterAnswerDE": "Bei zwei Nomen: erst Dativ, dann Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "وقتی دو اسم داریم، اول Dativ می‌آید و بعد Akkusativ.",
+     "en": "With two nouns, the dative comes first and then the accusative."
+    },
+    {
+     "de": "Mein Vater kauft meinem Bruder einen Laptop.",
+     "fa": "پدرم برای برادرم یک لپ‌تاپ می‌خرد.",
+     "en": "My father is buying my brother a laptop."
+    }
+   ],
+   "symbole": [
+    "meinem Bruder=mDun",
+    "einen Laptop=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k32",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Tina",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Tina",
+   "promptEN": "Put the words in order. Start with: Tina",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Postkarte",
+     "ihrer",
+     "schreibt",
+     "Freundin",
+     "eine",
+     "Tina"
+    ],
+    "correctSentence": "Tina schreibt ihrer Freundin eine Postkarte."
+   },
+   "explanationAfterAnswerDE": "Bei zwei Nomen: erst Dativ, dann Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "وقتی دو اسم داریم، اول Dativ می‌آید و بعد Akkusativ.",
+     "en": "With two nouns, the dative comes first and then the accusative."
+    },
+    {
+     "de": "Tina schreibt ihrer Freundin eine Postkarte.",
+     "fa": "تینا برای دوستش یک کارت پستال می‌نویسد.",
+     "en": "Tina is writing her friend a postcard."
+    }
+   ],
+   "symbole": [
+    "ihrer Freundin=fDun",
+    "eine Postkarte=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k33",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "backen",
+     "Wir",
+     "unseren",
+     "Apfelkuchen",
+     "Gästen",
+     "einen"
+    ],
+    "correctSentence": "Wir backen unseren Gästen einen Apfelkuchen."
+   },
+   "explanationAfterAnswerDE": "Bei zwei Nomen: erst Dativ, dann Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "وقتی دو اسم داریم، اول Dativ می‌آید و بعد Akkusativ.",
+     "en": "With two nouns, the dative comes first and then the accusative."
+    },
+    {
+     "de": "Wir backen unseren Gästen einen Apfelkuchen.",
+     "fa": "برای مهمان‌هایمان کیک سیب می‌پزیم.",
+     "en": "We are baking our guests an apple cake."
+    }
+   ],
+   "symbole": [
+    "unseren Gästen=pDun",
+    "einen Apfelkuchen=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k34",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Morgen",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Morgen",
+   "promptEN": "Put the words in order. Start with: Morgen",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "den",
+     "Morgen",
+     "Kindern",
+     "Zaubertrick",
+     "Opa",
+     "zeigt",
+     "einen"
+    ],
+    "correctSentence": "Morgen zeigt Opa den Kindern einen Zaubertrick."
+   },
+   "explanationAfterAnswerDE": "Bei zwei Nomen: erst Dativ, dann Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "وقتی دو اسم داریم، اول Dativ می‌آید و بعد Akkusativ.",
+     "en": "With two nouns, the dative comes first and then the accusative."
+    },
+    {
+     "de": "Morgen zeigt Opa den Kindern einen Zaubertrick.",
+     "fa": "فردا پدربزرگ به بچه‌ها یک شعبده نشان می‌دهد.",
+     "en": "Tomorrow Grandpa will show the children a magic trick."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan",
+    "einen Zaubertrick=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k35",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Lehrer gibt ein Buch.",
+    "instructionDE": "Wem? die Schülerin. Ergänze die Person. Schreib den ganzen Satz.",
+    "instructionFA": "به چه کسی؟ به die Schülerin. شخص را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "To whom? die Schülerin. Add the person. Write the whole sentence.",
+    "correctAnswer": "Der Lehrer gibt der Schülerin ein Buch."
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Der Lehrer gibt der Schülerin ein Buch.",
+     "fa": "معلم به دانش‌آموز یک کتاب می‌دهد.",
+     "en": "The teacher gives the pupil a book."
+    }
+   ],
+   "symbole": [
+    "der Schülerin=fDan",
+    "ein Buch=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k36",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich schicke ein Foto.",
+    "instructionDE": "Wem? meine Eltern. Ergänze die Personen. Schreib den ganzen Satz.",
+    "instructionFA": "برای چه کسی؟ برای meine Eltern. شخص را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "To whom? meine Eltern. Add the people. Write the whole sentence.",
+    "correctAnswer": "Ich schicke meinen Eltern ein Foto."
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Ich schicke meinen Eltern ein Foto.",
+     "fa": "برای پدر و مادرم یک عکس می‌فرستم.",
+     "en": "I'm sending my parents a photo."
+    }
+   ],
+   "symbole": [
+    "meinen Eltern=pDun",
+    "ein Foto=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k37",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Oma strickt einen Schal.",
+    "instructionDE": "Wem? der Enkel. Ergänze die Person. Schreib den ganzen Satz.",
+    "instructionFA": "برای چه کسی؟ برای der Enkel. شخص را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "For whom? der Enkel. Add the person. Write the whole sentence.",
+    "correctAnswer": "Oma strickt dem Enkel einen Schal."
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Oma strickt dem Enkel einen Schal.",
+     "fa": "مادربزرگ برای نوه‌اش شال‌گردن می‌بافد.",
+     "en": "Grandma is knitting her grandson a scarf."
+    }
+   ],
+   "symbole": [
+    "dem Enkel=mDan",
+    "einen Schal=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k38",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er repariert das Fahrrad.",
+    "instructionDE": "Wem? sein Sohn. Ergänze die Person. Schreib den ganzen Satz.",
+    "instructionFA": "برای چه کسی؟ برای sein Sohn. شخص را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "For whom? sein Sohn. Add the person. Write the whole sentence.",
+    "correctAnswer": "Er repariert seinem Sohn das Fahrrad."
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Er repariert seinem Sohn das Fahrrad.",
+     "fa": "دوچرخه‌ی پسرش را برایش تعمیر می‌کند.",
+     "en": "He is repairing the bike for his son."
+    }
+   ],
+   "symbole": [
+    "seinem Sohn=mDun",
+    "das Fahrrad=nAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k39",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir bringen Blumen.",
+    "instructionDE": "Wem? die Lehrerinnen. Ergänze die Personen. Schreib den ganzen Satz.",
+    "instructionFA": "برای چه کسی؟ برای die Lehrerinnen. شخص را اضافه کن. کل جمله را بنویس.",
+    "instructionEN": "To whom? die Lehrerinnen. Add the people. Write the whole sentence.",
+    "correctAnswer": "Wir bringen den Lehrerinnen Blumen."
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Wir bringen den Lehrerinnen Blumen.",
+     "fa": "برای معلم‌ها گل می‌بریم.",
+     "en": "We are bringing the teachers flowers."
+    }
+   ],
+   "symbole": [
+    "den Lehrerinnen=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k40",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich leihe meinen Freund mein Auto.",
+     "Ich leihe meinem Freund meinem Auto.",
+     "Ich leihe meinem Freund mein Auto."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Wem? Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص گیرنده است، پس Dativ می‌آید.",
+     "en": "This is the receiver, so it is in the dative."
+    },
+    {
+     "de": "Ich leihe meinem Freund mein Auto.",
+     "fa": "ماشینم را به دوستم قرض می‌دهم.",
+     "en": "I'm lending my friend my car."
+    }
+   ],
+   "symbole": [
+    "meinem Freund=mDun",
+    "mein Auto=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-akkusativ-ergaenzung-k41",
+   "lessonSlug": "dativ-akkusativ-ergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er schenkt seiner Frau eine Kette.",
+     "Er schenkt seine Frau eine Kette.",
+     "Er schenkt seiner Frau einer Kette."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Bei zwei Nomen: erst Dativ, dann Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "وقتی دو اسم داریم، اول Dativ می‌آید و بعد Akkusativ.",
+     "en": "With two nouns, the dative comes first and then the accusative."
+    },
+    {
+     "de": "Er schenkt seiner Frau eine Kette.",
+     "fa": "به همسرش یک گردنبند هدیه می‌دهد.",
+     "en": "He gives his wife a necklace."
+    }
+   ],
+   "symbole": [
+    "seiner Frau=fDun",
+    "eine Kette=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k1",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin zu spät. Das tut ___ sehr leid.",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "dir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Ich bin zu spät. Das tut mir sehr leid.",
+     "fa": "دیر رسیدم. خیلی متأسفم.",
+     "en": "I'm late. I'm very sorry."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k2",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tochter hat den Schlüssel verloren. Es tut ___ leid.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Meine Tochter hat den Schlüssel verloren. Es tut ihr leid.",
+     "fa": "دخترم کلید را گم کرده. متأسف است.",
+     "en": "My daughter has lost the key. She is sorry."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k3",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Sohn war gestern unhöflich. Es tut ___ leid.",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Mein Sohn war gestern unhöflich. Es tut ihm leid.",
+     "fa": "پسرم دیروز بی‌ادب بود. متأسف است.",
+     "en": "My son was rude yesterday. He is sorry."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k4",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben den Termin vergessen. Es tut ___ leid.",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "wir",
+     "euch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Wir haben den Termin vergessen. Es tut uns leid.",
+     "fa": "قرار را فراموش کردیم. متأسفیم.",
+     "en": "We forgot the appointment. We are sorry."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k5",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Nachbarn waren zu laut. Es tut ___ leid.",
+    "correctAnswer": "ihnen",
+    "alternatives": [
+     "sie",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Die Nachbarn waren zu laut. Es tut ihnen leid.",
+     "fa": "همسایه‌ها خیلی پرسروصدا بودند. متأسف‌اند.",
+     "en": "The neighbours were too loud. They are sorry."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k6",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr habt nicht angerufen. Tut es ___ leid?",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "ihr",
+     "uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Ihr habt nicht angerufen. Tut es euch leid?",
+     "fa": "زنگ نزدید. متأسفید؟",
+     "en": "You didn't call. Are you sorry?"
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k7",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast meinen Kaffee getrunken. Tut es ___ leid?",
+    "correctAnswer": "dir",
+    "alternatives": [
+     "dich",
+     "mir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Du hast meinen Kaffee getrunken. Tut es dir leid?",
+     "fa": "قهوه‌ام را خوردی. متأسفی؟",
+     "en": "You drank my coffee. Are you sorry?"
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k8",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "fillBlank",
+   "promptDE": "Wem tut es leid? Ergänze das Pronomen.",
+   "promptFA": "چه کسی متأسف است؟ ضمیر را کامل کن.",
+   "promptEN": "Who is sorry? Fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Adler, Sie kommen schon wieder zu spät. Tut es ___ nicht leid?",
+    "correctAnswer": "Ihnen",
+    "alternatives": [
+     "Sie",
+     "Ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es tut … leid: Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص همیشه Dativ است.",
+     "en": "In this phrase the person is always in the dative."
+    },
+    {
+     "de": "Herr Adler, Sie kommen schon wieder zu spät. Tut es Ihnen nicht leid?",
+     "fa": "آقای آدلر، باز هم دیر آمدید. متأسف نیستید؟",
+     "en": "Mr Adler, you are late again. Aren't you sorry?"
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-erste-verben-k9",
+   "lessonSlug": "dativ-erste-verben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wie",
+   "promptEN": "Put the words in order. Start with: Wie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Eltern",
+     "geht",
+     "deinen",
+     "es",
+     "Wie"
+    ],
+    "correctSentence": "Wie geht es deinen Eltern?"
+   },
+   "explanationAfterAnswerDE": "Wie geht es …? Die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در پرسیدن حال، شخص Dativ است.",
+     "en": "When asking how someone is, the person is in the dative."
+    },
+    {
+     "de": "Wie geht es deinen Eltern?",
+     "fa": "حال پدر و مادرت چطور است؟",
+     "en": "How are your parents?"
+    }
+   ],
+   "symbole": [
+    "deinen Eltern=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k1",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Meine",
+     "Kollegin",
+     "Patienten",
+     "einem",
+     "hilft"
+    ],
+    "correctSentence": "Meine Kollegin hilft einem Patienten."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Meine Kollegin hilft einem Patienten.",
+     "fa": "همکارم به یک بیمار کمک می‌کند.",
+     "en": "My colleague is helping a patient."
+    }
+   ],
+   "symbole": [
+    "einem Patienten=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k2",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Tom",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Tom",
+   "promptEN": "Put the words in order. Start with: Tom",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tom",
+     "seiner",
+     "Chefin",
+     "gratuliert"
+    ],
+    "correctSentence": "Tom gratuliert seiner Chefin."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Tom gratuliert seiner Chefin.",
+     "fa": "تام به رئیسش تبریک می‌گوید.",
+     "en": "Tom congratulates his boss."
+    }
+   ],
+   "symbole": [
+    "seiner Chefin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k3",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Unsere",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Unsere",
+   "promptEN": "Put the words in order. Start with: Unsere",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Großvater",
+     "hören",
+     "Unsere",
+     "dem",
+     "zu",
+     "Enkel"
+    ],
+    "correctSentence": "Unsere Enkel hören dem Großvater zu."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Unsere Enkel hören dem Großvater zu.",
+     "fa": "نوه‌هایمان به پدربزرگ گوش می‌دهند.",
+     "en": "Our grandchildren listen to their grandfather."
+    }
+   ],
+   "symbole": [
+    "Unsere Enkel=pNun",
+    "dem Großvater=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k4",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Das",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Das",
+   "promptEN": "Put the words in order. Start with: Das",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Das",
+     "gefällt",
+     "Bild",
+     "meinen",
+     "Freunden"
+    ],
+    "correctSentence": "Das Bild gefällt meinen Freunden."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Das Bild gefällt meinen Freunden.",
+     "fa": "دوست‌هایم از این تابلو خوششان می‌آید.",
+     "en": "My friends like the picture."
+    }
+   ],
+   "symbole": [
+    "Das Bild=nNan",
+    "meinen Freunden=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k5",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Dieser",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Dieser",
+   "promptEN": "Put the words in order. Start with: Dieser",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gut",
+     "Bruder",
+     "Pullover",
+     "Dieser",
+     "deinem",
+     "steht"
+    ],
+    "correctSentence": "Dieser Pullover steht deinem Bruder gut."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Dieser Pullover steht deinem Bruder gut.",
+     "fa": "این پلیور به برادرت می‌آید.",
+     "en": "This jumper suits your brother."
+    }
+   ],
+   "symbole": [
+    "Dieser Pullover=mNqn",
+    "deinem Bruder=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k6",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Stiefel",
+     "passen",
+     "meiner",
+     "nicht",
+     "Die",
+     "Tochter"
+    ],
+    "correctSentence": "Die Stiefel passen meiner Tochter nicht."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Die Stiefel passen meiner Tochter nicht.",
+     "fa": "چکمه‌ها اندازه‌ی دخترم نیستند.",
+     "en": "The boots don't fit my daughter."
+    }
+   ],
+   "symbole": [
+    "Die Stiefel=pNan",
+    "meiner Tochter=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k7",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Dieser",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Dieser",
+   "promptEN": "Put the words in order. Start with: Dieser",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Koffer",
+     "einer",
+     "Dieser",
+     "Touristin",
+     "gehört"
+    ],
+    "correctSentence": "Dieser Koffer gehört einer Touristin."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Dieser Koffer gehört einer Touristin.",
+     "fa": "این چمدان مال یک گردشگر است.",
+     "en": "This suitcase belongs to a tourist."
+    }
+   ],
+   "symbole": [
+    "Dieser Koffer=mNqn",
+    "einer Touristin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k8",
+   "lessonSlug": "dativergaenzung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meinem",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meinem",
+   "promptEN": "Put the words in order. Start with: Meinem",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "tut",
+     "Opa",
+     "weh",
+     "Meinem",
+     "Knie",
+     "das"
+    ],
+    "correctSentence": "Meinem Opa tut das Knie weh."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Meinem Opa tut das Knie weh.",
+     "fa": "زانوی پدربزرگم درد می‌کند.",
+     "en": "My grandad's knee hurts."
+    }
+   ],
+   "symbole": [
+    "Meinem Opa=mDun",
+    "das Knie=nNan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k9",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mag die Stadt.",
+    "instructionDE": "Benutze „gefallen“. Beginne mit „Die Stadt“. Schreib den ganzen Satz.",
+    "instructionFA": "با gefallen بگو و با Die Stadt شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"gefallen\". Start with \"Die Stadt\". Write the whole sentence.",
+    "correctAnswer": "Die Stadt gefällt mir."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Die Stadt gefällt mir.",
+     "fa": "از این شهر خوشم می‌آید.",
+     "en": "I like the town."
+    }
+   ],
+   "symbole": [
+    "Die Stadt=fNan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k10",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist mein Schirm.",
+    "instructionDE": "Benutze „gehören“. Beginne mit „Der Schirm“. Schreib den ganzen Satz.",
+    "instructionFA": "با gehören بگو و با Der Schirm شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"gehören\". Start with \"Der Schirm\". Write the whole sentence.",
+    "correctAnswer": "Der Schirm gehört mir."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Der Schirm gehört mir.",
+     "fa": "چتر مال من است.",
+     "en": "The umbrella belongs to me."
+    }
+   ],
+   "symbole": [
+    "Der Schirm=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k11",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir finden das Brot lecker.",
+    "instructionDE": "Benutze „schmecken“. Beginne mit „Das Brot“. Schreib den ganzen Satz.",
+    "instructionFA": "با schmecken بگو و با Das Brot شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"schmecken\". Start with \"Das Brot\". Write the whole sentence.",
+    "correctAnswer": "Das Brot schmeckt uns."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Das Brot schmeckt uns.",
+     "fa": "این نان به ما مزه می‌دهد.",
+     "en": "We like the bread."
+    }
+   ],
+   "symbole": [
+    "Das Brot=nNan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k12",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat Kopfschmerzen.",
+    "instructionDE": "Benutze „wehtun“. Beginne mit „Der Kopf“. Schreib den ganzen Satz.",
+    "instructionFA": "با wehtun بگو و با Der Kopf شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"wehtun\". Start with \"Der Kopf\". Write the whole sentence.",
+    "correctAnswer": "Der Kopf tut ihr weh."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Der Kopf tut ihr weh.",
+     "fa": "سرش درد می‌کند.",
+     "en": "Her head hurts."
+    }
+   ],
+   "symbole": [
+    "Der Kopf=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k13",
+   "lessonSlug": "dativergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist krank.",
+    "instructionDE": "Benutze „schlecht gehen“. Beginne mit „Es“. Schreib den ganzen Satz.",
+    "instructionFA": "با schlecht gehen بگو و با Es شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use \"schlecht gehen\". Start with \"Es\". Write the whole sentence.",
+    "correctAnswer": "Es geht ihm schlecht."
+   },
+   "explanationAfterAnswerDE": "es geht … gut oder schlecht: Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در این عبارت شخص Dativ است و فاعل es است.",
+     "en": "In this phrase the person is in the dative and the subject is es."
+    },
+    {
+     "de": "Es geht ihm schlecht.",
+     "fa": "حالش بد است.",
+     "en": "He is unwell."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k14",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf den Dativ.",
+   "promptFA": "کدام فعل با Dativ می‌آید و می‌خورد؟",
+   "promptEN": "Which verb fits? Look at the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Santos hat eine Frage. Der Beamte ___ ihr.",
+    "correctAnswer": "antwortet",
+    "alternatives": [
+     "fragt",
+     "versteht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Frau Santos hat eine Frage. Der Beamte antwortet ihr.",
+     "fa": "خانم سانتوس سؤالی دارد. کارمند به او جواب می‌دهد.",
+     "en": "Ms Santos has a question. The official answers her."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k15",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf den Dativ.",
+   "promptFA": "کدام فعل با Dativ می‌آید و می‌خورد؟",
+   "promptEN": "Which verb fits? Look at the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Paul hat die Prüfung geschafft. Wir ___ ihm.",
+    "correctAnswer": "gratulieren",
+    "alternatives": [
+     "loben",
+     "besuchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Paul hat die Prüfung geschafft. Wir gratulieren ihm.",
+     "fa": "پاول در امتحان قبول شده. به او تبریک می‌گوییم.",
+     "en": "Paul has passed the exam. We congratulate him."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k16",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf den Dativ.",
+   "promptFA": "کدام فعل با Dativ می‌آید و می‌خورد؟",
+   "promptEN": "Which verb fits? Look at the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast viel Arbeit. Ich ___ dir.",
+    "correctAnswer": "helfe",
+    "alternatives": [
+     "unterstütze",
+     "besuche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Du hast viel Arbeit. Ich helfe dir.",
+     "fa": "خیلی کار داری. کمکت می‌کنم.",
+     "en": "You have a lot of work. I'll help you."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k17",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf den Dativ.",
+   "promptFA": "کدام فعل با Dativ می‌آید و می‌خورد؟",
+   "promptEN": "Which verb fits? Look at the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das stimmt nicht. Ich ___ dir nicht!",
+    "correctAnswer": "glaube",
+    "alternatives": [
+     "verstehe",
+     "kenne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Nominativ und Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط فاعل و یک شخص در Dativ دارد.",
+     "en": "This verb takes only a subject and a person in the dative."
+    },
+    {
+     "de": "Das stimmt nicht. Ich glaube dir nicht!",
+     "fa": "این درست نیست. حرفت را باور نمی‌کنم!",
+     "en": "That's not true. I don't believe you!"
+    }
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k18",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt? Achte auf den Dativ.",
+   "promptFA": "کدام فعل با Dativ می‌آید و می‌خورد؟",
+   "promptEN": "Which verb fits? Look at the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das blaue Kleid ___ dir sehr gut.",
+    "correctAnswer": "steht",
+    "alternatives": [
+     "mag",
+     "findet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Das blaue Kleid steht dir sehr gut.",
+     "fa": "پیراهن آبی خیلی به تو می‌آید.",
+     "en": "The blue dress really suits you."
+    }
+   ],
+   "symbole": [
+    "Das blaue Kleid=nNaen"
+   ]
+  },
+  {
+   "id": "ex-dativergaenzung-k19",
+   "lessonSlug": "dativergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Dienstag habe ich Zeit. Der Termin passt ___.",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل جمله است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject and the person is in the dative."
+    },
+    {
+     "de": "Am Dienstag habe ich Zeit. Der Termin passt mir.",
+     "fa": "سه‌شنبه وقت دارم. این وقت برایم مناسب است.",
+     "en": "I'm free on Tuesday. The appointment suits me."
+    }
+   ],
+   "symbole": [
+    "Der Termin=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k1",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Nele. ___ ist meine beste Freundin.",
+    "correctAnswer": "Sie",
+    "alternatives": [
+     "Ihr",
+     "Ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Subjekt: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل جمله است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Das ist Nele. Sie ist meine beste Freundin.",
+     "fa": "این نله است. او بهترین دوست من است.",
+     "en": "This is Nele. She is my best friend."
+    }
+   ],
+   "symbole": [
+    "meine beste Freundin=fNuen"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k2",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele ist lustig. Ich kenne ___ seit zehn Jahren.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Nele ist lustig. Ich kenne sie seit zehn Jahren.",
+     "fa": "نله بامزه است. ده سال است او را می‌شناسم.",
+     "en": "Nele is funny. I have known her for ten years."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k3",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele trägt oft Blau. Die Farbe steht ___ gut.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Nele trägt oft Blau. Die Farbe steht ihr gut.",
+     "fa": "نله زیاد آبی می‌پوشد. این رنگ به او می‌آید.",
+     "en": "Nele often wears blue. The colour suits her."
+    }
+   ],
+   "symbole": [
+    "Die Farbe=fNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k4",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele wohnt jetzt in Graz. Ich rufe ___ jeden Sonntag an.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Nele wohnt jetzt in Graz. Ich rufe sie jeden Sonntag an.",
+     "fa": "نله الان در گراتس زندگی می‌کند. هر یکشنبه به او زنگ می‌زنم.",
+     "en": "Nele lives in Graz now. I call her every Sunday."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k5",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele erzählt viel. Ich höre ___ gern zu.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Nele erzählt viel. Ich höre ihr gern zu.",
+     "fa": "نله زیاد حرف می‌زند. دوست دارم به او گوش بدهم.",
+     "en": "Nele talks a lot. I like listening to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k6",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele zieht bald um. Ich helfe ___.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Nele zieht bald um. Ich helfe ihr.",
+     "fa": "نله به‌زودی اسباب‌کشی دارد. به او کمک می‌کنم.",
+     "en": "Nele is moving soon. I'm helping her."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k7",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele liegt im Krankenhaus. Ich besuche ___ morgen.",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Nele liegt im Krankenhaus. Ich besuche sie morgen.",
+     "fa": "نله در بیمارستان است. فردا به دیدنش می‌روم.",
+     "en": "Nele is in hospital. I'm visiting her tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k8",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Meine Freundin Nele: Ergänze das Pronomen.",
+   "promptFA": "دوستم نله: ضمیر را کامل کن.",
+   "promptEN": "My friend Nele: fill in the pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nele hat ein neues Sofa. Es gefällt ___ sehr.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Nele hat ein neues Sofa. Es gefällt ihr sehr.",
+     "fa": "نله یک مبل نو دارد. خیلی از آن خوشش می‌آید.",
+     "en": "Nele has a new sofa. She likes it a lot."
+    }
+   ],
+   "symbole": [
+    "ein neues Sofa=nAuen"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k9",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Chef fragt ___ Praktikantin.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Der Chef fragt die Praktikantin.",
+     "fa": "رئیس از کارآموز می‌پرسد.",
+     "en": "The boss asks the intern."
+    }
+   ],
+   "symbole": [
+    "die Praktikantin=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k10",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Praktikantin antwortet ___ Chef. (der Chef)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Die Praktikantin antwortet dem Chef.",
+     "fa": "کارآموز به رئیس جواب می‌دهد.",
+     "en": "The intern answers the boss."
+    }
+   ],
+   "symbole": [
+    "dem Chef=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k11",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tante schenkt ___ Baby eine Mütze. (das Baby)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person bekommt etwas: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این شخص چیزی می‌گیرد، پس Dativ می‌آید.",
+     "en": "This person receives something, so the dative is used."
+    },
+    {
+     "de": "Die Tante schenkt dem Baby eine Mütze.",
+     "fa": "خاله به نوزاد یک کلاه هدیه می‌دهد.",
+     "en": "The aunt gives the baby a hat."
+    }
+   ],
+   "symbole": [
+    "dem Baby=nDan",
+    "eine Mütze=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k12",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Mütze passt ___ Baby noch nicht. (das Baby)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Die Mütze passt dem Baby noch nicht.",
+     "fa": "کلاه هنوز اندازه‌ی نوزاد نیست.",
+     "en": "The hat doesn't fit the baby yet."
+    }
+   ],
+   "symbole": [
+    "dem Baby=nDan",
+    "Die Mütze=fNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k13",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Trainerin lobt ___ Torwart. (der Torwart)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Die Trainerin lobt den Torwart.",
+     "fa": "مربی از دروازه‌بان تعریف می‌کند.",
+     "en": "The coach praises the goalkeeper."
+    }
+   ],
+   "symbole": [
+    "den Torwart=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k14",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Torwart dankt ___ Trainerin. (die Trainerin)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Der Torwart dankt der Trainerin.",
+     "fa": "دروازه‌بان از مربی تشکر می‌کند.",
+     "en": "The goalkeeper thanks the coach."
+    }
+   ],
+   "symbole": [
+    "Der Torwart=mNan",
+    "der Trainerin=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k15",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Hund beißt ___ Briefträger. (der Briefträger)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Ein Hund beißt den Briefträger.",
+     "fa": "سگی پستچی را گاز می‌گیرد.",
+     "en": "A dog bites the postman."
+    }
+   ],
+   "symbole": [
+    "den Briefträger=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k16",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Akkusativ oder Dativ? Ergänze den Artikel.",
+   "promptFA": "Akkusativ یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Accusative or dative? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt tut ___ Briefträger das Bein weh. (der Briefträger)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Jetzt tut dem Briefträger das Bein weh.",
+     "fa": "حالا پای پستچی درد می‌کند.",
+     "en": "Now the postman's leg hurts."
+    }
+   ],
+   "symbole": [
+    "dem Briefträger=mDan",
+    "das Bein=nNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k17",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich gratuliere meine Schwester.",
+     "Ich gratuliere mein Schwester.",
+     "Ich gratuliere meiner Schwester."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Dativ می‌خواهد.",
+     "en": "This verb takes the dative."
+    },
+    {
+     "de": "Ich gratuliere meiner Schwester.",
+     "fa": "به خواهرم تبریک می‌گویم.",
+     "en": "I congratulate my sister."
+    }
+   ],
+   "symbole": [
+    "meiner Schwester=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-oder-akkusativ-k18",
+   "lessonSlug": "dativ-oder-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir laden unsere Freunde ein.",
+     "Wir laden unseren Freunden ein.",
+     "Wir laden unserem Freunde ein."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dieses Verb steht mit Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل Akkusativ می‌خواهد، حتی وقتی مفعول یک شخص است.",
+     "en": "This verb takes the accusative, even when the object is a person."
+    },
+    {
+     "de": "Wir laden unsere Freunde ein.",
+     "fa": "دوست‌هایمان را دعوت می‌کنیم.",
+     "en": "We are inviting our friends."
+    }
+   ],
+   "symbole": [
+    "unsere Freunde=pAun"
    ]
   }
  ]

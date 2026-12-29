@@ -94,13 +94,15 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۵ ✅ (2026-12-29):** فصل‌های A21 تا A24 کامل شد؛ دو درس تازه: `verb-und-ergaenzungen` (A21)، `praeteritum-sein-haben` (A23). هشت تمرین Perfekt از `regelmaessige-verben` با `key` به `perfekt` رفت؛ شش مثال Perfekt همان‌جا ماند، چون تمرین‌های خودکارشان (و پیشرفت لایتنر) به جایشان وصل است. فصل A2 جایشان ۸ تمرین تازه گرفت.
+
 **مرحله‌ی ۴، دور ۴ ✅ (2026-12-29):** فصل‌های A17 تا A19 کامل شد (Dativ، آرتیکل ملکی، welcher و dieser)؛ دو درس تازه برای A17: `dativ-artikel`، `dativ-ein-kein-mein`. حالا A1 تا A20 کامل است.
 
 **مرحله‌ی ۴، دور ۳ ✅ (2026-12-29):** فصل‌های A13 تا A16 کامل شد (جمع، آرتیکل، منفی، Akkusativ)؛ درس تازه لازم نبود.
 
 **مرحله‌ی ۴، دور ۲ ✅ (2026-12-29):** فصل‌های A9 تا A12 کامل شد؛ دو درس تازه: `ja-nein-fragen` (A10)، `satzklammer` (A12).
 
-**مرحله‌ی ۴، دور ۱ ✅ (2026-12-29):** فصل‌های A1 تا A8 و A20 کامل شد (تیک `م۴` در بند ۹، عددها در بند ۱۱). درس تازه: `personalpronomen-akkusativ-dativ` (A20)، از `personalpronomen` جدا شد. ⏳ یک کار برای فصل A24: مثال و تمرین‌های Perfekt در `regelmaessige-verben` (A2) بعد از خواندن ص ۶۰ به درس Perfekt بروند (با `key`).
+**مرحله‌ی ۴، دور ۱ ✅ (2026-12-29):** فصل‌های A1 تا A8 و A20 کامل شد (تیک `م۴` در بند ۹، عددها در بند ۱۱). درس تازه: `personalpronomen-akkusativ-dativ` (A20)، از `personalpronomen` جدا شد. (تمرین‌های Perfekt در `regelmaessige-verben`: ✅ دور ۵.)
 
 **مرحله‌ی ۱ ✅ (2026-12-28):**
 - داده: `teile` (۲۷ بخش) و `kapitel` (۱۶۸ فصل، id = شماره‌ی جدول: `a08`، `b31`) در `assets/data/grammatik_katalog.json`، فارسی و انگلیسی. دو نام با شماره ادامه یافت تا دو پوشه یک نام نداشته باشند: Präpositionen 3 و Adjektive 3.
@@ -157,15 +159,15 @@
 | A18 | Possessivartikel | A1 | 46 | ✅ | ✅ | ✅ |
 | A19 | Frage- und Demonstrativartikel | A1 | 48 | ✅ | ✅ | ✅ |
 | A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | ✅ | ✅ |
-| A21 | Verben mit Dativ und Akkusativ | A2 | 52 | ✅ | ✅ | [ ] |
-| A22 | Verben mit Dativ | A2 | 54 | ✅ | ✅ | [ ] |
+| A21 | Verben mit Dativ und Akkusativ | A2 | 52 | ✅ | ✅ | ✅ |
+| A22 | Verben mit Dativ | A2 | 54 | ✅ | ✅ | ✅ |
 
 #### A-4. Verben 2
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A23 | Präteritum von sein und haben | A1 | 58 | ✅ | خالی | [ ] |
-| A24 | Perfekt mit haben | A1 | 60 | ✅ | ✅ | [ ] |
+| A23 | Präteritum von sein und haben | A1 | 58 | ✅ | ✅ | ✅ |
+| A24 | Perfekt mit haben | A1 | 60 | ✅ | ✅ | ✅ |
 | A25 | Perfekt mit sein | A2 | 62 | ✅ | ✅ | [ ] |
 | A26 | Partizip II: Formen | A2 | 64 | ✅ | ✅ | [ ] |
 | A27 | Präteritum der Modalverben | A2 | 66 | ✅ | ✅ | [ ] |
@@ -468,8 +470,9 @@
 | A17 Dativ | A1 | 44، 45 | `dativ-artikel` · `dativ-ein-kein-mein` (هر دو تازه، مرحله‌ی ۴) |
 | A18 Possessivartikel | A1 | 46، 47 | `possessivartikel` · `possessivartikel-endungen` (A2 ⇐ حالا A1) |
 | A19 Frage- und Demonstrativartikel | A1 | 48، 49 | `demonstrativartikel` (A2 ⇐ حالا A1) · `interrogativartikel` (A2 ⇐ حالا A1) |
-| A21 Verben mit Dativ und Akkusativ | A2 | 52، 53 | `dativ-akkusativ-ergaenzung` |
+| A21 Verben mit Dativ und Akkusativ | A2 | 52، 53 | `verb-und-ergaenzungen` (تازه، مرحله‌ی ۴) · `dativ-akkusativ-ergaenzung` |
 | A22 Verben mit Dativ | A2 | 54، 55 | `dativ-erste-verben` (A1 ⇐ حالا A2) · `dativergaenzung` · `dativ-oder-akkusativ` |
+| A23 Präteritum von sein und haben | A1 | 58، 59 | `praeteritum-sein-haben` (تازه، مرحله‌ی ۴) |
 | A24 Perfekt mit haben | A1 | 60، 61 | `perfekt` |
 | A25 Perfekt mit sein | A2 | 62، 63 | `perfekt-haben-oder-sein` |
 | A26 Partizip II: Formen | A2 | 64، 65 | `partizip-unregelmaessig` · `trennbar-perfekt` |
@@ -748,7 +751,7 @@
 | فصل | سؤال کتاب | سؤال اپ قبل | سؤال اپ حالا |
 |---|---|---|---|
 | **A1** | 46 | 15 | 49 |
-| **A2** | 76 | 22 | 81 |
+| **A2** | 76 | 22 | 78 |
 | **A3** | 73 | 36 | 75 |
 | **A4** | 64 | 15 | 68 |
 | **A5** | 52 | 23 | 58 |
@@ -767,3 +770,7 @@
 | **A18** | 56 | 23 | 73 |
 | **A19** | 49 | 20 | 69 |
 | **A20** | 53 | 0 | 56 |
+| **A21** | 106 | 12 | 110 |
+| **A22** (با صفحه‌ی دونفره) | 78 | 39 | 85 |
+| **A23** | 66 | 0 | 72 |
+| **A24** | 42 | 11 | 56 |

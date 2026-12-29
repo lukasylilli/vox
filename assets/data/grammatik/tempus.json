@@ -12,6 +12,401 @@
  },
  "lessons": [
   {
+   "id": "praeteritum-sein-haben",
+   "slug": "praeteritum-sein-haben",
+   "titleDE": "Ich war, ich hatte: sein und haben früher",
+   "titleFA": "گذشته‌ی sein و haben: war و hatte",
+   "titleEN": "The past of sein and haben: war and hatte",
+   "levels": [
+    "A1"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Heute bin ich, gestern war ich",
+     "headingFA": "امروز و دیروز",
+     "headingEN": "Today and yesterday",
+     "bodyDE": "Für die Vergangenheit von sein sagt man war, für haben sagt man hatte. Diese Form heißt Präteritum.",
+     "teile": [
+      {
+       "fa": "برای گذشته‌ی این دو فعل فقط همین دو شکل را لازم داری:",
+       "en": "For the past of these two verbs you need just two forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich bin · ich war",
+         "fa": "هستم، بودم",
+         "en": "I am, I was"
+        },
+        {
+         "de": "ich habe · ich hatte",
+         "fa": "دارم، داشتم",
+         "en": "I have, I had"
+        }
+       ]
+      },
+      {
+       "de": "Heute **bin** ich gesund, gestern **war** ich krank.",
+       "fa": "امروز سالمم، دیروز مریض بودم.",
+       "en": "Today I'm well, yesterday I was ill.",
+       "symbole": [
+        "bin=v.w.pr",
+        "war=v.w.pt"
+       ]
+      },
+      {
+       "de": "Heute **habe** ich Zeit, gestern **hatte** ich Stress.",
+       "fa": "امروز وقت دارم، دیروز استرس داشتم.",
+       "en": "Today I have time, yesterday I was stressed.",
+       "symbole": [
+        "habe=v.w.pr",
+        "hatte=v.w.pt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Die Endungen",
+     "headingFA": "پایان‌ها",
+     "headingEN": "The endings",
+     "bodyDE": "ich und er/sie/es haben dieselbe Form: ich war, er war; ich hatte, er hatte. Bei du kommt -st, bei ihr -t, bei wir und sie -n oder -en.",
+     "teile": [
+      {
+       "fa": "برای ich و er شکل یکی است و پایان اضافه ندارد. بقیه مثل زمان حال‌اند:",
+       "en": "ich and er share the same form with no extra ending. The rest look like the present endings:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich, er, sie, es",
+         "fa": "war · hatte",
+         "en": "was · had"
+        },
+        {
+         "de": "du",
+         "fa": "warst · hattest",
+         "en": "were · had"
+        },
+        {
+         "de": "wir, sie, Sie",
+         "fa": "waren · hatten",
+         "en": "were · had"
+        },
+        {
+         "de": "ihr",
+         "fa": "wart · hattet",
+         "en": "were · had"
+        }
+       ]
+      },
+      {
+       "de": "**Wart** ihr müde? – Ja, wir **hatten** viel Arbeit.",
+       "fa": "خسته بودید؟ بله، خیلی کار داشتیم.",
+       "en": "Were you tired? Yes, we had a lot of work.",
+       "symbole": [
+        "Wart=v.w.pt",
+        "hatten=v.w.pt"
+       ]
+      },
+      {
+       "de": "Er wart gestern krank.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wörter für früher und für jetzt",
+     "headingFA": "کلمه‌های گذشته و حال",
+     "headingEN": "Words for then and now",
+     "bodyDE": "gestern, früher, letztes Jahr, 2015, vor zwei Tagen: Präteritum. heute, jetzt, im Moment: meistens Präsens.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی زمان به تو می‌گوید کدام شکل لازم است:",
+       "en": "The time word tells you which form you need:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gestern · früher",
+         "fa": "دیروز، قبلاً",
+         "en": "yesterday, in the past"
+        },
+        {
+         "de": "letztes Jahr · 2015",
+         "fa": "پارسال، سال ۲۰۱۵",
+         "en": "last year, in 2015"
+        },
+        {
+         "de": "vor zwei Tagen",
+         "fa": "دو روز پیش",
+         "en": "two days ago"
+        },
+        {
+         "de": "jetzt · im Moment",
+         "fa": "الان",
+         "en": "now, at the moment"
+        }
+       ]
+      },
+      {
+       "de": "Früher **war** hier ein Kino, jetzt **ist** hier ein Supermarkt.",
+       "fa": "قبلاً اینجا سینما بود، الان سوپرمارکت است.",
+       "en": "There used to be a cinema here, now there is a supermarket.",
+       "symbole": [
+        "war=v.w.pt",
+        "ein Kino=nNun",
+        "ist=v.w.pr",
+        "ein Supermarkt=mNun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Warum nicht Perfekt?",
+     "headingFA": "چرا Perfekt نه؟",
+     "headingEN": "Why not the perfect?",
+     "bodyDE": "Andere Verben stehen beim Sprechen im Perfekt: Ich habe gearbeitet. Bei sein und haben sagt man meistens war und hatte, auch im Gespräch.",
+     "teile": [
+      {
+       "fa": "فعل‌های دیگر در گفت‌وگو Perfekt می‌شوند، ولی برای sein و haben معمولاً همین شکل کوتاه می‌آید، حتی وقتی حرف می‌زنیم:",
+       "en": "Other verbs use the perfect in conversation, but for sein and haben people normally use this short form, even when speaking:"
+      },
+      {
+       "de": "Ich **war** im Büro und **habe** viel **gearbeitet**.",
+       "fa": "در اداره بودم و زیاد کار کردم.",
+       "en": "I was at the office and worked a lot.",
+       "symbole": [
+        "war=v.w.pt",
+        "habe=v.wl",
+        "gearbeitet=v.k.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wo warst du gestern Abend?",
+     "meaningFA": "دیشب کجا بودی؟",
+     "meaningEN": "Where were you last night?",
+     "symbole": [
+      "warst=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Als Kind hatte ich einen Hamster.",
+     "meaningFA": "بچه که بودم یک همستر داشتم.",
+     "meaningEN": "As a child I had a hamster.",
+     "symbole": [
+      "hatte=v.w.pt",
+      "einen Hamster=mAun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Prüfung war nicht schwer.",
+     "meaningFA": "امتحان سخت نبود.",
+     "meaningEN": "The exam wasn't difficult.",
+     "symbole": [
+      "Die Prüfung=fNan",
+      "war=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Wir hatten keinen Hunger mehr.",
+     "meaningFA": "دیگر گرسنه نبودیم.",
+     "meaningEN": "We weren't hungry any more.",
+     "symbole": [
+      "hatten=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Wart ihr schon einmal in Berlin?",
+     "meaningFA": "تا حالا در برلین بوده‌اید؟",
+     "meaningEN": "Have you ever been to Berlin?",
+     "symbole": [
+      "Wart=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Meine Großeltern hatten sechs Kinder.",
+     "meaningFA": "پدربزرگ و مادربزرگم شش بچه داشتند.",
+     "meaningEN": "My grandparents had six children.",
+     "symbole": [
+      "Meine Großeltern=pNun",
+      "hatten=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Hatten Sie eine gute Reise?",
+     "meaningFA": "سفر خوبی داشتید؟",
+     "meaningEN": "Did you have a good trip?",
+     "symbole": [
+      "Hatten=v.w.pt",
+      "eine gute Reise=fAuen"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "sein und haben: früher und heute",
+     "titleFA": "sein و haben: گذشته و حال",
+     "titleEN": "sein and haben: past and present",
+     "style": "simple",
+     "columns": [
+      "sein früher",
+      "haben früher",
+      "sein heute",
+      "haben heute"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "war",
+        "hatte",
+        "bin",
+        "habe"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "warst",
+        "hattest",
+        "bist",
+        "hast"
+       ]
+      },
+      {
+       "rowLabel": "er, sie, es",
+       "cells": [
+        "war",
+        "hatte",
+        "ist",
+        "hat"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "waren",
+        "hatten",
+        "sind",
+        "haben"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "wart",
+        "hattet",
+        "seid",
+        "habt"
+       ]
+      },
+      {
+       "rowLabel": "sie, Sie",
+       "cells": [
+        "waren",
+        "hatten",
+        "sind",
+        "haben"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt",
+    "verb-sein",
+    "praeteritum"
+   ],
+   "exerciseSlugs": [
+    "ex-praeteritum-sein-haben-k1",
+    "ex-praeteritum-sein-haben-k2",
+    "ex-praeteritum-sein-haben-k3",
+    "ex-praeteritum-sein-haben-k4",
+    "ex-praeteritum-sein-haben-k5",
+    "ex-praeteritum-sein-haben-k6",
+    "ex-praeteritum-sein-haben-k7",
+    "ex-praeteritum-sein-haben-k8",
+    "ex-praeteritum-sein-haben-k9",
+    "ex-praeteritum-sein-haben-k10",
+    "ex-praeteritum-sein-haben-k11",
+    "ex-praeteritum-sein-haben-k12",
+    "ex-praeteritum-sein-haben-k13",
+    "ex-praeteritum-sein-haben-k14",
+    "ex-praeteritum-sein-haben-k15",
+    "ex-praeteritum-sein-haben-k16",
+    "ex-praeteritum-sein-haben-k17",
+    "ex-praeteritum-sein-haben-k18",
+    "ex-praeteritum-sein-haben-k19",
+    "ex-praeteritum-sein-haben-k20",
+    "ex-praeteritum-sein-haben-k21",
+    "ex-praeteritum-sein-haben-k22",
+    "ex-praeteritum-sein-haben-k23",
+    "ex-praeteritum-sein-haben-k24",
+    "ex-praeteritum-sein-haben-k25",
+    "ex-praeteritum-sein-haben-k26",
+    "ex-praeteritum-sein-haben-k27",
+    "ex-praeteritum-sein-haben-k28",
+    "ex-praeteritum-sein-haben-k29",
+    "ex-praeteritum-sein-haben-k30",
+    "ex-praeteritum-sein-haben-k31",
+    "ex-praeteritum-sein-haben-k32",
+    "ex-praeteritum-sein-haben-k33",
+    "ex-praeteritum-sein-haben-k34",
+    "ex-praeteritum-sein-haben-k35",
+    "ex-praeteritum-sein-haben-k36",
+    "ex-praeteritum-sein-haben-k37",
+    "ex-praeteritum-sein-haben-k38",
+    "ex-praeteritum-sein-haben-k39",
+    "ex-praeteritum-sein-haben-k40",
+    "ex-praeteritum-sein-haben-k41",
+    "ex-praeteritum-sein-haben-k42",
+    "ex-praeteritum-sein-haben-k43",
+    "ex-praeteritum-sein-haben-k44",
+    "ex-praeteritum-sein-haben-k45",
+    "ex-praeteritum-sein-haben-k46",
+    "ex-praeteritum-sein-haben-k47",
+    "ex-praeteritum-sein-haben-k48",
+    "ex-praeteritum-sein-haben-k49",
+    "ex-praeteritum-sein-haben-k50",
+    "ex-praeteritum-sein-haben-k51",
+    "ex-praeteritum-sein-haben-k52",
+    "ex-praeteritum-sein-haben-k53",
+    "ex-praeteritum-sein-haben-k54",
+    "ex-praeteritum-sein-haben-k55",
+    "ex-praeteritum-sein-haben-k56",
+    "ex-praeteritum-sein-haben-k57",
+    "ex-praeteritum-sein-haben-k58",
+    "ex-praeteritum-sein-haben-k59",
+    "ex-praeteritum-sein-haben-k60",
+    "ex-praeteritum-sein-haben-k61",
+    "ex-praeteritum-sein-haben-k62",
+    "ex-praeteritum-sein-haben-k63",
+    "ex-praeteritum-sein-haben-k64",
+    "ex-praeteritum-sein-haben-k65",
+    "ex-praeteritum-sein-haben-k66"
+   ]
+  },
+  {
    "id": "perfekt",
    "slug": "perfekt",
    "titleDE": "Das Perfekt mit haben: Ich habe gearbeitet",
@@ -232,6 +627,104 @@
        "en": "I was tired."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Gestern und heute",
+     "headingFA": "دیروز و امروز",
+     "headingEN": "Yesterday and today",
+     "bodyDE": "Zeitwörter für das Perfekt: gestern, vor einer Stunde, vor zwei Wochen, letztes Jahr. Für heute und jetzt steht oft das Präsens.",
+     "teile": [
+      {
+       "fa": "همان کار را دیروز و امروز مقایسه کن. در گذشته دو بخش داریم و در حال یک بخش:",
+       "en": "Compare the same action yesterday and today. The past has two parts, the present only one:"
+      },
+      {
+       "de": "Gestern **hat** Nina einen Salat **gemacht**.",
+       "fa": "دیروز نینا سالاد درست کرد.",
+       "en": "Yesterday Nina made a salad.",
+       "symbole": [
+        "hat=v.wl",
+        "einen Salat=mAun",
+        "gemacht=v.k.p2"
+       ]
+      },
+      {
+       "de": "Heute **macht** Nina eine Suppe.",
+       "fa": "امروز نینا سوپ درست می‌کند.",
+       "en": "Today Nina is making soup.",
+       "symbole": [
+        "macht=v.k",
+        "eine Suppe=fAun"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "vor einer Stunde",
+         "fa": "یک ساعت پیش",
+         "en": "an hour ago"
+        },
+        {
+         "de": "vor zwei Wochen",
+         "fa": "دو هفته پیش",
+         "en": "two weeks ago"
+        },
+        {
+         "de": "letzten Montag",
+         "fa": "دوشنبه‌ی گذشته",
+         "en": "last Monday"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Vom Partizip zum Infinitiv",
+     "headingFA": "از Partizip به مصدر",
+     "headingEN": "From the participle to the infinitive",
+     "bodyDE": "Im Wörterbuch steht der Infinitiv. Lerne darum immer beide Formen zusammen: treffen, getroffen.",
+     "teile": [
+      {
+       "fa": "در لغت‌نامه مصدر را پیدا می‌کنی. پس همیشه هر دو شکل را با هم یاد بگیر:",
+       "en": "The dictionary lists the infinitive. So always learn both forms together:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "treffen · getroffen",
+         "fa": "ملاقات کردن",
+         "en": "to meet"
+        },
+        {
+         "de": "finden · gefunden",
+         "fa": "پیدا کردن",
+         "en": "to find"
+        },
+        {
+         "de": "schreiben · geschrieben",
+         "fa": "نوشتن",
+         "en": "to write"
+        },
+        {
+         "de": "nehmen · genommen",
+         "fa": "برداشتن",
+         "en": "to take"
+        },
+        {
+         "de": "verstehen · verstanden",
+         "fa": "فهمیدن",
+         "en": "to understand"
+        },
+        {
+         "de": "bezahlen · bezahlt",
+         "fa": "پرداخت کردن",
+         "en": "to pay"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -298,7 +791,32 @@
       "hat=v.wl",
       "eingestellt=v.k.p2"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Vor zwei Wochen habe ich meinen Chef im Kino getroffen.",
+     "meaningFA": "دو هفته پیش رئیسم را در سینما دیدم.",
+     "meaningEN": "Two weeks ago I met my boss at the cinema.",
+     "symbole": [
+      "habe=v.wl",
+      "meinen Chef=mAun",
+      "getroffen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Habt ihr das Hotel gleich gefunden?",
+     "meaningFA": "هتل را زود پیدا کردید؟",
+     "meaningEN": "Did you find the hotel straight away?",
+     "symbole": [
+      "Habt=v.wl",
+      "das Hotel=nAan",
+      "gefunden=v.w.p2"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -370,7 +888,49 @@
     "ex-perfekt-7",
     "ex-perfekt-8",
     "ex-perfekt-9",
-    "ex-perfekt-10"
+    "ex-perfekt-10",
+    "ex-regelmaessig-1",
+    "ex-regelmaessig-2",
+    "ex-regelmaessig-3",
+    "ex-regelmaessig-4",
+    "ex-regelmaessig-5",
+    "ex-regelmaessig-6",
+    "ex-regelmaessig-7",
+    "ex-regelmaessig-8",
+    "ex-perfekt-k1",
+    "ex-perfekt-k2",
+    "ex-perfekt-k3",
+    "ex-perfekt-k4",
+    "ex-perfekt-k5",
+    "ex-perfekt-k6",
+    "ex-perfekt-k7",
+    "ex-perfekt-k8",
+    "ex-perfekt-k9",
+    "ex-perfekt-k10",
+    "ex-perfekt-k11",
+    "ex-perfekt-k12",
+    "ex-perfekt-k13",
+    "ex-perfekt-k14",
+    "ex-perfekt-k15",
+    "ex-perfekt-k16",
+    "ex-perfekt-k17",
+    "ex-perfekt-k18",
+    "ex-perfekt-k19",
+    "ex-perfekt-k20",
+    "ex-perfekt-k21",
+    "ex-perfekt-k22",
+    "ex-perfekt-k23",
+    "ex-perfekt-k24",
+    "ex-perfekt-k25",
+    "ex-perfekt-k26",
+    "ex-perfekt-k27",
+    "ex-perfekt-k28",
+    "ex-perfekt-k29",
+    "ex-perfekt-k30",
+    "ex-perfekt-k31",
+    "ex-perfekt-k32",
+    "ex-perfekt-k33",
+    "ex-perfekt-k34"
    ]
   },
   {
@@ -4884,6 +5444,3483 @@
     "behoben=v.w.p2",
     "worden=v.w.p2",
     "sein=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-1",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-1",
+   "type": "multipleChoice",
+   "promptDE": "Wir haben das Projekt ___.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "plant",
+     "geplant",
+     "planen",
+     "planten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Partizip II von 'planen': ge + plan + t.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ge-plan-t",
+       "fa": "Partizip II از planen",
+       "en": "Partizip II of planen"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-2",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-2",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "Partizip II را کامل کن.",
+   "promptEN": "Complete with the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe meinen Schlüssel ___ (suchen).",
+    "correctAnswer": "gesucht",
+    "alternatives": [
+     "gesucht habe",
+     "suchte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip II von 'suchen': ge + such + t.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "ge-such-t",
+       "fa": "Partizip II از suchen",
+       "en": "Partizip II of suchen"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "suchen=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-3",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-3",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz im Perfekt.",
+   "promptFA": "جمله را در زمان Perfekt بچین.",
+   "promptEN": "Form a correct sentence in the Perfect tense.",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "geöffnet",
+     "du",
+     "Tür",
+     "die",
+     "Hast",
+     "schon"
+    ],
+    "correctSentence": "Hast du die Tür schon geöffnet?"
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht das Hilfsverb an Position 2, das Partizip II am Satzende.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt، فعل کمکی در جایگاه دوم و Partizip II در انتهای جمله می‌آید.",
+     "en": "In the Perfect tense, the auxiliary verb is in position 2, and the Partizip II is at the end."
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-4",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-4",
+   "type": "transform",
+   "promptDE": "Wandle den Satz ins Perfekt um.",
+   "promptFA": "جمله را به Perfekt تبدیل کن.",
+   "promptEN": "Transform the sentence into the Perfect tense.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kollegen organisieren das Meeting.",
+    "instructionDE": "Wandle den Satz ins Perfekt um.",
+    "instructionFA": "جمله را به زمان Perfekt تبدیل کن.",
+    "instructionEN": "Transform the sentence into the Perfect tense.",
+    "correctAnswer": "Die Kollegen haben das Meeting organisiert."
+   },
+   "explanationAfterAnswerDE": "Regelmäßige Verben bilden das Perfekt mit 'haben' + Partizip II (ge-...-t).",
+   "erklaerung": [
+    {
+     "fa": "افعال باقاعده Perfekt را با «haben» + Partizip II (ge-...-t) می‌سازند.",
+     "en": "Regular verbs form the Perfect tense with 'haben' + Partizip II (ge-...-t)."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "organisiert=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-5",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-5",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: او در هامبورگ کار کرده است)",
+   "promptEN": "Complete with the correct form. (Meaning: He worked in Hamburg)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat in Hamburg ___.",
+    "correctAnswer": "gearbeitet",
+    "alternatives": [
+     "gearbeit",
+     "arbeiten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Er hat in Hamburg gearbeitet.",
+   "erklaerung": [
+    {
+     "de": "Er hat in Hamburg gearbeitet.",
+     "fa": "او در هامبورگ کار کرده است.",
+     "en": "He worked in Hamburg."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-6",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-6",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: دیروز پیتزا خریدیم)",
+   "promptEN": "Complete with the correct form. (Meaning: We bought pizza yesterday)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben gestern Pizza ___.",
+    "correctAnswer": "gekauft",
+    "alternatives": [
+     "kaufen",
+     "gekaufen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wir haben gestern Pizza gekauft.",
+   "erklaerung": [
+    {
+     "de": "Wir haben gestern Pizza gekauft.",
+     "fa": "دیروز پیتزا خریدیم.",
+     "en": "We bought pizza yesterday."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-7",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-7",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Ordne zu.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "machen",
+      "right": "gemacht"
+     },
+     {
+      "left": "öffnen",
+      "right": "geöffnet"
+     },
+     {
+      "left": "aufräumen",
+      "right": "aufgeräumt"
+     },
+     {
+      "left": "organisieren",
+      "right": "organisiert"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "machen – gemacht · öffnen – geöffnet · aufräumen – aufgeräumt · organisieren – organisiert",
+   "erklaerung": [
+    {
+     "fa": "به فاعل، زمان و جای فعل دقت کن.",
+     "en": "Watch the subject, the tense and the position of the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-regelmaessig-8",
+   "lessonSlug": "perfekt",
+   "key": "regelmaessige-verben/ex-regelmaessig-8",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie putzt das Fenster.",
+    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
+    "correctAnswer": "Sie hat das Fenster geputzt."
+   },
+   "explanationAfterAnswerDE": "Sie hat das Fenster geputzt.",
+   "erklaerung": [
+    {
+     "de": "Sie hat das Fenster geputzt.",
+     "fa": "او پنجره را تمیز کرد.",
+     "en": "She cleaned the window."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k1",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wo ___ du am Samstag, Elif? (sein)",
+    "correctAnswer": "warst",
+    "alternatives": [
+     "war",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "Wo warst du am Samstag, Elif?",
+     "fa": "الیف، شنبه کجا بودی؟",
+     "en": "Where were you on Saturday, Elif?"
+    }
+   ],
+   "symbole": [
+    "warst=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k2",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ich ___ in Innsbruck.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "warst",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Ich war in Innsbruck.“",
+     "fa": "من در اینسبروک بودم.",
+     "en": "I was in Innsbruck."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k3",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du dort Besuch? (haben)",
+    "correctAnswer": "Hattest",
+    "alternatives": [
+     "Hatte",
+     "Hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Hattest du dort Besuch?",
+     "fa": "آنجا مهمان داشتی؟",
+     "en": "Did you have visitors there?"
+    }
+   ],
+   "symbole": [
+    "Hattest=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k4",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Nein, ich ___ frei.“ (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hattest",
+     "hatten"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Nein, ich hatte frei.“",
+     "fa": "نه، تعطیل بودم.",
+     "en": "No, I had the day off."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k5",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Und ihr, ___ ihr zu Hause?“ (sein)",
+    "correctAnswer": "wart",
+    "alternatives": [
+     "waren",
+     "warst"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Und ihr, wart ihr zu Hause?“",
+     "fa": "و شما، خانه بودید؟",
+     "en": "And you, were you at home?"
+    }
+   ],
+   "symbole": [
+    "wart=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k6",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ja, wir ___ im Garten.“ (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "wart",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Ja, wir waren im Garten.“",
+     "fa": "بله، در باغ بودیم.",
+     "en": "Yes, we were in the garden."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k7",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Wir ___ Glück mit dem Wetter.“ (haben)",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "hattet",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Wir hatten Glück mit dem Wetter.“",
+     "fa": "از نظر هوا شانس آوردیم.",
+     "en": "We were lucky with the weather."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k8",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Montag im Büro: Ergänze das Präteritum.",
+   "promptFA": "دوشنبه در اداره: شکل گذشته را کامل کن.",
+   "promptEN": "Monday at the office: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr auch Gäste? (haben)",
+    "correctAnswer": "Hattet",
+    "alternatives": [
+     "Hatten",
+     "Hattest"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Hattet ihr auch Gäste?",
+     "fa": "مهمان هم داشتید؟",
+     "en": "Did you have guests too?"
+    }
+   ],
+   "symbole": [
+    "Hattet=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k9",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie ___ Ihr Urlaub, Frau Stein? (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "waren",
+     "warst"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "Wie war Ihr Urlaub, Frau Stein?",
+     "fa": "خانم اشتاین، سفرتان چطور بود؟",
+     "en": "How was your holiday, Ms Stein?"
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k10",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Das Hotel ___ sehr schön.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "waren",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Das Hotel war sehr schön.“",
+     "fa": "هتل خیلی قشنگ بود.",
+     "en": "The hotel was very nice."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k11",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Die Zimmer ___ groß und hell.“ (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "war",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Die Zimmer waren groß und hell.“",
+     "fa": "اتاق‌ها بزرگ و روشن بودند.",
+     "en": "The rooms were big and bright."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k12",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sie auch einen Balkon? (haben)",
+    "correctAnswer": "Hatten",
+    "alternatives": [
+     "Hatte",
+     "Hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Hatten Sie auch einen Balkon?",
+     "fa": "بالکن هم داشتید؟",
+     "en": "Did you have a balcony too?"
+    }
+   ],
+   "symbole": [
+    "Hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k13",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Nein, aber wir ___ einen Garten.“ (haben)",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "hattet",
+     "hattest"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Nein, aber wir hatten einen Garten.“",
+     "fa": "نه، ولی یک باغ داشتیم.",
+     "en": "No, but we had a garden."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k14",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Mein Mann ___ leider eine Erkältung.“ (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hatten",
+     "hattest"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Mein Mann hatte leider eine Erkältung.“",
+     "fa": "شوهرم متأسفانه سرما خورده بود.",
+     "en": "Unfortunately my husband had a cold."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k15",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Er ___ zwei Tage im Bett.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "waren",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Er war zwei Tage im Bett.“",
+     "fa": "دو روز در رختخواب بود.",
+     "en": "He was in bed for two days."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k16",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ich ___ allein am Strand.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "warst",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Ich war allein am Strand.“",
+     "fa": "من تنها کنار ساحل بودم.",
+     "en": "I was alone on the beach."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k17",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Die Kellner ___ sehr freundlich.“ (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "war",
+     "warst"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Die Kellner waren sehr freundlich.“",
+     "fa": "گارسون‌ها خیلی مهربان بودند.",
+     "en": "The waiters were very friendly."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k18",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Meine Kinder ___ Angst vor dem Hund.“ (haben)",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "hatte",
+     "hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Meine Kinder hatten Angst vor dem Hund.“",
+     "fa": "بچه‌هایم از سگ می‌ترسیدند.",
+     "en": "My children were afraid of the dog."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k19",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Unsere Tochter ___ dort Geburtstag.“ (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hatten",
+     "hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Unsere Tochter hatte dort Geburtstag.“",
+     "fa": "تولد دخترمان آنجا بود.",
+     "en": "Our daughter had her birthday there."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k20",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Nach dem Urlaub: Ergänze das Präteritum.",
+   "promptFA": "بعد از سفر: شکل گذشته را کامل کن.",
+   "promptEN": "After the holiday: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Am Ende ___ alle zufrieden.“ (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "war",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Am Ende waren alle zufrieden.“",
+     "fa": "آخرش همه راضی بودند.",
+     "en": "In the end everyone was happy."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k21",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Früher ___ ich Kellner. (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "bin",
+     "warst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist vorbei.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال گذشته است.",
+     "en": "The time expression shows that this is in the past."
+    },
+    {
+     "de": "Früher war ich Kellner.",
+     "fa": "قبلاً گارسون بودم.",
+     "en": "I used to be a waiter."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k22",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt ___ ich Koch. (sein)",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "war",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Jetzt bin ich Koch.",
+     "fa": "الان آشپزم.",
+     "en": "Now I'm a chef."
+    }
+   ],
+   "symbole": [
+    "bin=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k23",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "2015 ___ ich noch kein Auto. (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "habe",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist vorbei.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال گذشته است.",
+     "en": "The time expression shows that this is in the past."
+    },
+    {
+     "de": "2015 hatte ich noch kein Auto.",
+     "fa": "سال ۲۰۱۵ هنوز ماشین نداشتم.",
+     "en": "In 2015 I didn't have a car yet."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k24",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ___ ich sogar zwei Autos. (haben)",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hatte",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Heute habe ich sogar zwei Autos.",
+     "fa": "امروز حتی دو ماشین دارم.",
+     "en": "Today I even have two cars."
+    }
+   ],
+   "symbole": [
+    "habe=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k25",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letztes Jahr ___ wir in Norwegen. (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "sind",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist vorbei.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال گذشته است.",
+     "en": "The time expression shows that this is in the past."
+    },
+    {
+     "de": "Letztes Jahr waren wir in Norwegen.",
+     "fa": "پارسال در نروژ بودیم.",
+     "en": "Last year we were in Norway."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k26",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Moment ___ wir zu Hause. (sein)",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "waren",
+     "seid"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Im Moment sind wir zu Hause.",
+     "fa": "الان خانه‌ایم.",
+     "en": "At the moment we are at home."
+    }
+   ],
+   "symbole": [
+    "sind=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k27",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor zehn Jahren ___ meine Schwester lange Haare. (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hat",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist vorbei.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال گذشته است.",
+     "en": "The time expression shows that this is in the past."
+    },
+    {
+     "de": "Vor zehn Jahren hatte meine Schwester lange Haare.",
+     "fa": "ده سال پیش خواهرم موهای بلند داشت.",
+     "en": "Ten years ago my sister had long hair."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k28",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Heute oder früher? Ergänze.",
+   "promptFA": "حالا یا گذشته؟ کامل کن.",
+   "promptEN": "Now or in the past? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ___ ihre Haare kurz. (sein)",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "waren",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Heute sind ihre Haare kurz.",
+     "fa": "امروز موهایش کوتاه است.",
+     "en": "Today her hair is short."
+    }
+   ],
+   "symbole": [
+    "sind=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k29",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Wochenende ___ wir in Salzburg.",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "hatten",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Am Wochenende waren wir in Salzburg.",
+     "fa": "آخر هفته در زالتسبورگ بودیم.",
+     "en": "At the weekend we were in Salzburg."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k30",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag ___ es kalt.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Am Samstag war es kalt.",
+     "fa": "شنبه هوا سرد بود.",
+     "en": "It was cold on Saturday."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k31",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ keine warmen Jacken.",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "waren",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Wir hatten keine warmen Jacken.",
+     "fa": "کاپشن گرم نداشتیم.",
+     "en": "We had no warm jackets."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k32",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder ___ Hunger.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "war",
+     "hatten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man hat Hunger, Lust, Spaß, Zeit: haben",
+   "erklaerung": [
+    {
+     "fa": "با Hunger، Lust، Spaß و Zeit فعل haben می‌آید.",
+     "en": "Hunger, Lust, Spaß and Zeit go with haben."
+    },
+    {
+     "de": "Mein Bruder hatte Hunger.",
+     "fa": "برادرم گرسنه بود.",
+     "en": "My brother was hungry."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k33",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Café ___ leider voll.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Das Café war leider voll.",
+     "fa": "کافه متأسفانه پر بود.",
+     "en": "Unfortunately the café was full."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k34",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Leute dort ___ sehr nett.",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "hatten",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Die Leute dort waren sehr nett.",
+     "fa": "آدم‌های آنجا خیلی مهربان بودند.",
+     "en": "The people there were very nice."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k35",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ Lust auf Kuchen.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "war",
+     "hatten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man hat Hunger, Lust, Spaß, Zeit: haben",
+   "erklaerung": [
+    {
+     "fa": "با Hunger، Lust، Spaß و Zeit فعل haben می‌آید.",
+     "en": "Hunger, Lust, Spaß and Zeit go with haben."
+    },
+    {
+     "de": "Ich hatte Lust auf Kuchen.",
+     "fa": "دلم کیک می‌خواست.",
+     "en": "I felt like some cake."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k36",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Mutter ___ müde.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Meine Mutter war müde.",
+     "fa": "مادرم خسته بود.",
+     "en": "My mother was tired."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k37",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Vater ___ Kopfschmerzen.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "war",
+     "hatten"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Mein Vater hatte Kopfschmerzen.",
+     "fa": "پدرم سردرد داشت.",
+     "en": "My father had a headache."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k38",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag ___ das Wetter besser.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Am Sonntag war das Wetter besser.",
+     "fa": "یکشنبه هوا بهتر بود.",
+     "en": "The weather was better on Sunday."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k39",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Museum ___ geschlossen.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hatte",
+     "waren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Eigenschaft oder Ort: sein",
+   "erklaerung": [
+    {
+     "fa": "برای حالت، ویژگی و مکان از sein استفاده می‌کنیم.",
+     "en": "For a state, a quality or a place, use sein."
+    },
+    {
+     "de": "Das Museum war geschlossen.",
+     "fa": "موزه بسته بود.",
+     "en": "The museum was closed."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k40",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotzdem ___ wir viel Spaß.",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "waren",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Man hat Hunger, Lust, Spaß, Zeit: haben",
+   "erklaerung": [
+    {
+     "fa": "با Hunger، Lust، Spaß و Zeit فعل haben می‌آید.",
+     "en": "Hunger, Lust, Spaß and Zeit go with haben."
+    },
+    {
+     "de": "Trotzdem hatten wir viel Spaß.",
+     "fa": "با این حال خیلی خوش گذشت.",
+     "en": "We had a lot of fun anyway."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k41",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ist Montag, und ich ___ wieder im Büro.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "war",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Heute ist Montag, und ich bin wieder im Büro.",
+     "fa": "امروز دوشنبه است و دوباره در اداره‌ام.",
+     "en": "Today is Monday and I'm back at the office."
+    }
+   ],
+   "symbole": [
+    "bin=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k42",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Ein Wochenende in Salzburg: sein oder haben? Ergänze.",
+   "promptFA": "آخر هفته در زالتسبورگ: sein یا haben؟ کامل کن.",
+   "promptEN": "A weekend in Salzburg: sein or haben? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber ich ___ heute keine Energie.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hatte",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeitangabe zeigt: Das ist jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی زمان نشان می‌دهد که موضوع مال الان است، پس زمان حال می‌آید.",
+     "en": "The time expression shows that this is now, so use the present."
+    },
+    {
+     "de": "Aber ich habe heute keine Energie.",
+     "fa": "ولی امروز انرژی ندارم.",
+     "en": "But I have no energy today."
+    }
+   ],
+   "symbole": [
+    "habe=v.w.pr"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k43",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Roth, ___ Sie gestern beim Elternabend? (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "wart",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "Herr Roth, waren Sie gestern beim Elternabend?",
+     "fa": "آقای روت، دیروز در جلسه‌ی اولیا بودید؟",
+     "en": "Mr Roth, were you at the parents' evening yesterday?"
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k44",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ja, es ___ ein langer Abend.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "waren",
+     "wart"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Ja, es war ein langer Abend.“",
+     "fa": "بله، شب طولانی‌ای بود.",
+     "en": "Yes, it was a long evening."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k45",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Wir ___ viele Fragen.“ (haben)",
+    "correctAnswer": "hatten",
+    "alternatives": [
+     "hattet",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Wir hatten viele Fragen.“",
+     "fa": "خیلی سؤال داشتیم.",
+     "en": "We had a lot of questions."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k46",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ die Lehrerin Zeit für alle? (haben)",
+    "correctAnswer": "Hatte",
+    "alternatives": [
+     "Hatten",
+     "Hattest"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Hatte die Lehrerin Zeit für alle?",
+     "fa": "معلم برای همه وقت داشت؟",
+     "en": "Did the teacher have time for everyone?"
+    }
+   ],
+   "symbole": [
+    "Hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k47",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ja, und der Direktor ___ auch da.“ (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "waren",
+     "warst"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Ja, und der Direktor war auch da.“",
+     "fa": "بله، مدیر هم آنجا بود.",
+     "en": "Yes, and the headteacher was there too."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k48",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Und wo ___ Sie, Frau Blau?“ (sein)",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "wart",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "„Und wo waren Sie, Frau Blau?“",
+     "fa": "و شما کجا بودید، خانم بلاو؟",
+     "en": "And where were you, Ms Blau?"
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k49",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "fillBlank",
+   "promptDE": "Der Elternabend: Ergänze das Präteritum.",
+   "promptFA": "جلسه‌ی اولیا: شکل گذشته را کامل کن.",
+   "promptEN": "The parents' evening: fill in the past form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Ich war zu Hause. Mein Kind ___ Fieber.“ (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hatten",
+     "hattet"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "„Ich war zu Hause. Mein Kind hatte Fieber.“",
+     "fa": "خانه بودم. بچه‌ام تب داشت.",
+     "en": "I was at home. My child had a fever."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k50",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Verbinde.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich",
+      "right": "war in Prag."
+     },
+     {
+      "left": "Du",
+      "right": "warst müde."
+     },
+     {
+      "left": "Ihr",
+      "right": "wart zu spät."
+     },
+     {
+      "left": "Nora und ich",
+      "right": "waren im Zoo."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k51",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Verbinde.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich",
+      "right": "hatte Hunger."
+     },
+     {
+      "left": "Du",
+      "right": "hattest recht."
+     },
+     {
+      "left": "Ihr",
+      "right": "hattet Pech."
+     },
+     {
+      "left": "Meine Eltern",
+      "right": "hatten Gäste."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k52",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute habe ich einen Hund.",
+    "instructionDE": "Beginne mit „Früher“ und sag: keinen Hund. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو keinen Hund. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: keinen Hund. Write the whole sentence.",
+    "correctAnswer": "Früher hatte ich keinen Hund."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hatte ich keinen Hund.",
+     "fa": "قبلاً سگ نداشتم.",
+     "en": "I didn't use to have a dog."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k53",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute bin ich gesund.",
+    "instructionDE": "Beginne mit „Früher“ und sag: krank. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو krank. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: krank. Write the whole sentence.",
+    "correctAnswer": "Früher war ich krank."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher war ich krank.",
+     "fa": "قبلاً مریض بودم.",
+     "en": "I used to be ill."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k54",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute haben wir eine Wohnung.",
+    "instructionDE": "Beginne mit „Früher“ und sag: keine Wohnung. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو keine Wohnung. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: keine Wohnung. Write the whole sentence.",
+    "correctAnswer": "Früher hatten wir keine Wohnung."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hatten wir keine Wohnung.",
+     "fa": "قبلاً آپارتمان نداشتیم.",
+     "en": "We didn't use to have a flat."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k55",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute ist er reich.",
+    "instructionDE": "Beginne mit „Früher“ und sag: arm. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو arm. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: arm. Write the whole sentence.",
+    "correctAnswer": "Früher war er arm."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher war er arm.",
+     "fa": "قبلاً فقیر بود.",
+     "en": "He used to be poor."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k56",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute hast du viele Freunde.",
+    "instructionDE": "Beginne mit „Früher“ und sag: wenige Freunde. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو wenige Freunde. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: wenige Freunde. Write the whole sentence.",
+    "correctAnswer": "Früher hattest du wenige Freunde."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hattest du wenige Freunde.",
+     "fa": "قبلاً دوست‌های کمی داشتی.",
+     "en": "You used to have few friends."
+    }
+   ],
+   "symbole": [
+    "hattest=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k57",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute habt ihr einen Garten.",
+    "instructionDE": "Beginne mit „Früher“ und sag: keinen Garten. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو keinen Garten. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: keinen Garten. Write the whole sentence.",
+    "correctAnswer": "Früher hattet ihr keinen Garten."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hattet ihr keinen Garten.",
+     "fa": "قبلاً باغ نداشتید.",
+     "en": "You didn't use to have a garden."
+    }
+   ],
+   "symbole": [
+    "hattet=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k58",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute ist die Straße laut.",
+    "instructionDE": "Beginne mit „Früher“ und sag: ruhig. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو ruhig. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: ruhig. Write the whole sentence.",
+    "correctAnswer": "Früher war die Straße ruhig."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher war die Straße ruhig.",
+     "fa": "قبلاً خیابان آرام بود.",
+     "en": "The street used to be quiet."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k59",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute haben die Leute Handys.",
+    "instructionDE": "Beginne mit „Früher“ und sag: keine Handys. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو keine Handys. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: keine Handys. Write the whole sentence.",
+    "correctAnswer": "Früher hatten die Leute keine Handys."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hatten die Leute keine Handys.",
+     "fa": "قبلاً مردم موبایل نداشتند.",
+     "en": "People didn't use to have mobile phones."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k60",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute sind meine Haare grau.",
+    "instructionDE": "Beginne mit „Früher“ und sag: schwarz. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو schwarz. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: schwarz. Write the whole sentence.",
+    "correctAnswer": "Früher waren meine Haare schwarz."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher waren meine Haare schwarz.",
+     "fa": "قبلاً موهایم سیاه بود.",
+     "en": "My hair used to be black."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k61",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute bist du pünktlich.",
+    "instructionDE": "Beginne mit „Früher“ und sag: unpünktlich. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو unpünktlich. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: unpünktlich. Write the whole sentence.",
+    "correctAnswer": "Früher warst du unpünktlich."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher warst du unpünktlich.",
+     "fa": "قبلاً وقت‌شناس نبودی.",
+     "en": "You used to be unpunctual."
+    }
+   ],
+   "symbole": [
+    "warst=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k62",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute hat sie viel Zeit.",
+    "instructionDE": "Beginne mit „Früher“ und sag: wenig Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو wenig Zeit. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: wenig Zeit. Write the whole sentence.",
+    "correctAnswer": "Früher hatte sie wenig Zeit."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher hatte sie wenig Zeit.",
+     "fa": "قبلاً وقت کمی داشت.",
+     "en": "She used to have little time."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k63",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute seid ihr verheiratet.",
+    "instructionDE": "Beginne mit „Früher“ und sag: ledig. Schreib den ganzen Satz.",
+    "instructionFA": "با Früher شروع کن و بگو ledig. کل جمله را بنویس.",
+    "instructionEN": "Start with \"Früher\" and say: ledig. Write the whole sentence.",
+    "correctAnswer": "Früher wart ihr ledig."
+   },
+   "explanationAfterAnswerDE": "Früher: war oder hatte auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "با Früher گذشته می‌آید و فعل جای دوم است.",
+     "en": "Früher calls for the past, and the verb comes second."
+    },
+    {
+     "de": "Früher wart ihr ledig.",
+     "fa": "قبلاً مجرد بودید.",
+     "en": "You used to be single."
+    }
+   ],
+   "symbole": [
+    "wart=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k64",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Gestern",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Gestern",
+   "promptEN": "Put the words in order. Start with: Gestern",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "zu",
+     "waren",
+     "Hause",
+     "Tag",
+     "den",
+     "Gestern",
+     "ganzen"
+    ],
+    "correctSentence": "Gestern waren wir den ganzen Tag zu Hause."
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "Gestern waren wir den ganzen Tag zu Hause.",
+     "fa": "دیروز تمام روز خانه بودیم.",
+     "en": "We were at home all day yesterday."
+    }
+   ],
+   "symbole": [
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k65",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hattest",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hattest",
+   "promptEN": "Put the words in order. Start with: Hattest",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "einen",
+     "Hattest",
+     "Montag",
+     "du",
+     "Termin",
+     "am"
+    ],
+    "correctSentence": "Hattest du am Montag einen Termin?"
+   },
+   "explanationAfterAnswerDE": "haben: hatte, hattest, hatte, hatten, hattet, hatten",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی haben همیشه با hatte شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of haben always starts with hatte; the ending changes with the subject."
+    },
+    {
+     "de": "Hattest du am Montag einen Termin?",
+     "fa": "دوشنبه قرار داشتی؟",
+     "en": "Did you have an appointment on Monday?"
+    }
+   ],
+   "symbole": [
+    "Hattest=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-sein-haben-k66",
+   "lessonSlug": "praeteritum-sein-haben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ihr waren gestern im Kino.",
+     "Ihr war gestern im Kino.",
+     "Ihr wart gestern im Kino."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sein: war, warst, war, waren, wart, waren",
+   "erklaerung": [
+    {
+     "fa": "گذشته‌ی sein همیشه با war شروع می‌شود؛ پایانش با فاعل عوض می‌شود.",
+     "en": "The past of sein always starts with war; the ending changes with the subject."
+    },
+    {
+     "de": "Ihr wart gestern im Kino.",
+     "fa": "دیروز سینما بودید.",
+     "en": "You were at the cinema yesterday."
+    }
+   ],
+   "symbole": [
+    "wart=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k1",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "am",
+     "lange",
+     "Montag",
+     "haben",
+     "Wir",
+     "gearbeitet"
+    ],
+    "correctSentence": "Wir haben am Montag lange gearbeitet."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Wir haben am Montag lange gearbeitet.",
+     "fa": "دوشنبه زیاد کار کردیم.",
+     "en": "We worked for a long time on Monday."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gearbeitet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k2",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Was",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Was",
+   "promptEN": "Put the words in order. Start with: Was",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gestern",
+     "Was",
+     "habt",
+     "ihr",
+     "gekocht"
+    ],
+    "correctSentence": "Was habt ihr gestern gekocht?"
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Was habt ihr gestern gekocht?",
+     "fa": "دیروز چه پختید؟",
+     "en": "What did you cook yesterday?"
+    }
+   ],
+   "symbole": [
+    "habt=v.wl",
+    "gekocht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k3",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Hast",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Hast",
+   "promptEN": "Put the words in order. Start with: Hast",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Nachricht",
+     "du",
+     "meine",
+     "gelesen",
+     "Hast"
+    ],
+    "correctSentence": "Hast du meine Nachricht gelesen?"
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Hast du meine Nachricht gelesen?",
+     "fa": "پیامم را خواندی؟",
+     "en": "Did you read my message?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl",
+    "gelesen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k4",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Ich",
+     "Frage",
+     "die",
+     "verstanden",
+     "habe",
+     "nicht"
+    ],
+    "correctSentence": "Ich habe die Frage nicht verstanden."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Ich habe die Frage nicht verstanden.",
+     "fa": "سؤال را نفهمیدم.",
+     "en": "I didn't understand the question."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "verstanden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k5",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ihre",
+     "Sie",
+     "Oma",
+     "nicht",
+     "hat",
+     "lange",
+     "gesehen"
+    ],
+    "correctSentence": "Sie hat ihre Oma lange nicht gesehen."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Sie hat ihre Oma lange nicht gesehen.",
+     "fa": "خیلی وقت است مادربزرگش را ندیده.",
+     "en": "She hasn't seen her grandma for a long time."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gesehen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k6",
+   "lessonSlug": "perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Haben",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Haben",
+   "promptEN": "Put the words in order. Start with: Haben",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Haben",
+     "Schlüssel",
+     "gefunden",
+     "Ihren",
+     "Sie"
+    ],
+    "correctSentence": "Haben Sie Ihren Schlüssel gefunden?"
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Haben Sie Ihren Schlüssel gefunden?",
+     "fa": "کلیدتان را پیدا کردید؟",
+     "en": "Did you find your key?"
+    }
+   ],
+   "symbole": [
+    "Haben=v.wl",
+    "gefunden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k7",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "„Lisa hat ein Lied gesungen.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sungen",
+     "gesingen",
+     "singen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Lisa hat ein Lied gesungen.",
+     "fa": "لیزا یک آهنگ خواند.",
+     "en": "Lisa sang a song."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gesungen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k8",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "„Tim hat eine E-Mail geschrieben.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "schrieben",
+     "schreiben",
+     "geschreiben"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Tim hat eine E-Mail geschrieben.",
+     "fa": "تیم یک ایمیل نوشت.",
+     "en": "Tim wrote an e-mail."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "geschrieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k9",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "„Ich habe den Bus genommen.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nommen",
+     "nehmen",
+     "nahmen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Ich habe den Bus genommen.",
+     "fa": "با اتوبوس رفتم.",
+     "en": "I took the bus."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "genommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k10",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "„Sie hat ihre Brille gefunden.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "finden",
+     "funden",
+     "fanden"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Sie hat ihre Brille gefunden.",
+     "fa": "عینکش را پیدا کرد.",
+     "en": "She found her glasses."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gefunden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k11",
+   "lessonSlug": "perfekt",
+   "type": "multipleChoice",
+   "promptDE": "„Er hat meine Hilfe gebraucht.“ Wie heißt der Infinitiv?",
+   "promptFA": "شکل مصدری این فعل چیست؟",
+   "promptEN": "What is the infinitive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "brauchten",
+     "gebrauchen",
+     "brauchen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: ge- und -t.",
+   "erklaerung": [
+    {
+     "fa": "این فعل باقاعده است و ge- و -t می‌گیرد.",
+     "en": "This verb is regular and takes ge- and -t."
+    },
+    {
+     "de": "Er hat meine Hilfe gebraucht.",
+     "fa": "به کمک من احتیاج داشت.",
+     "en": "He needed my help."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gebraucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k12",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gestern hat sie Suppe gegessen.",
+    "instructionDE": "Und heute? Schreib den ganzen Satz im Präsens. Beginne mit „Heute“.",
+    "instructionFA": "و امروز؟ با Heute شروع کن و زمان حال بگذار. کل جمله را بنویس.",
+    "instructionEN": "And today? Start with \"Heute\" and use the present. Write the whole sentence.",
+    "correctAnswer": "Heute isst sie Suppe."
+   },
+   "explanationAfterAnswerDE": "Präsens: nur ein Verb, auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در زمان حال فقط یک فعل داریم که جای دوم می‌آید.",
+     "en": "In the present there is only one verb, in second position."
+    },
+    {
+     "de": "Heute isst sie Suppe.",
+     "fa": "امروز سوپ می‌خورد.",
+     "en": "Today she is eating soup."
+    }
+   ],
+   "symbole": [
+    "isst=v.w"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k13",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gestern haben wir Karten gespielt.",
+    "instructionDE": "Und heute? Schreib den ganzen Satz im Präsens. Beginne mit „Heute“.",
+    "instructionFA": "و امروز؟ با Heute شروع کن و زمان حال بگذار. کل جمله را بنویس.",
+    "instructionEN": "And today? Start with \"Heute\" and use the present. Write the whole sentence.",
+    "correctAnswer": "Heute spielen wir Karten."
+   },
+   "explanationAfterAnswerDE": "Präsens: nur ein Verb, auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در زمان حال فقط یک فعل داریم که جای دوم می‌آید.",
+     "en": "In the present there is only one verb, in second position."
+    },
+    {
+     "de": "Heute spielen wir Karten.",
+     "fa": "امروز ورق بازی می‌کنیم.",
+     "en": "Today we are playing cards."
+    }
+   ],
+   "symbole": [
+    "spielen=v.k"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k14",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gestern hat er lange geschlafen.",
+    "instructionDE": "Und heute? Schreib den ganzen Satz im Präsens. Beginne mit „Heute“.",
+    "instructionFA": "و امروز؟ با Heute شروع کن و زمان حال بگذار. کل جمله را بنویس.",
+    "instructionEN": "And today? Start with \"Heute\" and use the present. Write the whole sentence.",
+    "correctAnswer": "Heute schläft er lange."
+   },
+   "explanationAfterAnswerDE": "Präsens: nur ein Verb, auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در زمان حال فقط یک فعل داریم که جای دوم می‌آید.",
+     "en": "In the present there is only one verb, in second position."
+    },
+    {
+     "de": "Heute schläft er lange.",
+     "fa": "امروز زیاد می‌خوابد.",
+     "en": "Today he is sleeping in."
+    }
+   ],
+   "symbole": [
+    "schläft=v.w"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k15",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gestern hast du Tee getrunken.",
+    "instructionDE": "Und heute? Schreib den ganzen Satz im Präsens. Beginne mit „Heute“.",
+    "instructionFA": "و امروز؟ با Heute شروع کن و زمان حال بگذار. کل جمله را بنویس.",
+    "instructionEN": "And today? Start with \"Heute\" and use the present. Write the whole sentence.",
+    "correctAnswer": "Heute trinkst du Tee."
+   },
+   "explanationAfterAnswerDE": "Präsens: nur ein Verb, auf Position 2.",
+   "erklaerung": [
+    {
+     "fa": "در زمان حال فقط یک فعل داریم که جای دوم می‌آید.",
+     "en": "In the present there is only one verb, in second position."
+    },
+    {
+     "de": "Heute trinkst du Tee.",
+     "fa": "امروز چای می‌خوری.",
+     "en": "Today you are drinking tea."
+    }
+   ],
+   "symbole": [
+    "trinkst=v.w"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k16",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was haben Sie gekauft?",
+    "instructionDE": "Antworte mit „Ich“ und „einen Schirm“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich و einen Schirm جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ich\" and \"einen Schirm\". Write the whole sentence.",
+    "correctAnswer": "Ich habe einen Schirm gekauft."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Ich habe einen Schirm gekauft.",
+     "fa": "یک چتر خریدم.",
+     "en": "I bought an umbrella."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "gekauft=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k17",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was haben Sie gehört?",
+    "instructionDE": "Antworte mit „Ich“ und „ein Konzert“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich و ein Konzert جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ich\" and \"ein Konzert\". Write the whole sentence.",
+    "correctAnswer": "Ich habe ein Konzert gehört."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Ich habe ein Konzert gehört.",
+     "fa": "یک کنسرت گوش کردم.",
+     "en": "I listened to a concert."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "gehört=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k18",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was haben Sie geschrieben?",
+    "instructionDE": "Antworte mit „Ich“ und „einen Brief“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich و einen Brief جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ich\" and \"einen Brief\". Write the whole sentence.",
+    "correctAnswer": "Ich habe einen Brief geschrieben."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Ich habe einen Brief geschrieben.",
+     "fa": "یک نامه نوشتم.",
+     "en": "I wrote a letter."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "geschrieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k19",
+   "lessonSlug": "perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was haben Sie vergessen?",
+    "instructionDE": "Antworte mit „Ich“ und „das Passwort“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich و das Passwort جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ich\" and \"das Passwort\". Write the whole sentence.",
+    "correctAnswer": "Ich habe das Passwort vergessen."
+   },
+   "explanationAfterAnswerDE": "haben auf Position 2, Partizip II am Ende. In der Ja/Nein-Frage steht haben am Anfang.",
+   "erklaerung": [
+    {
+     "fa": "فعل haben جای دوم است و Partizip آخر جمله؛ در سؤال بله/خیر haben اول می‌آید.",
+     "en": "haben comes second and the participle last; in a yes/no question haben comes first."
+    },
+    {
+     "de": "Ich habe das Passwort vergessen.",
+     "fa": "رمز را فراموش کردم.",
+     "en": "I forgot the password."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "vergessen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k20",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Max hat lange eine Wohnung ___. (suchen)",
+    "correctAnswer": "gesucht",
+    "alternatives": [
+     "suchen",
+     "gesuchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: ge- und -t.",
+   "erklaerung": [
+    {
+     "fa": "این فعل باقاعده است و ge- و -t می‌گیرد.",
+     "en": "This verb is regular and takes ge- and -t."
+    },
+    {
+     "de": "Max hat lange eine Wohnung gesucht.",
+     "fa": "ماکس مدت زیادی دنبال آپارتمان گشت.",
+     "en": "Max looked for a flat for a long time."
+    }
+   ],
+   "symbole": [
+    "gesucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k21",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann hat er eine Anzeige ___. (lesen)",
+    "correctAnswer": "gelesen",
+    "alternatives": [
+     "gelest",
+     "lesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Dann hat er eine Anzeige gelesen.",
+     "fa": "بعد یک آگهی خواند.",
+     "en": "Then he read an advert."
+    }
+   ],
+   "symbole": [
+    "gelesen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k22",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat mit der Vermieterin ___. (telefonieren)",
+    "correctAnswer": "telefoniert",
+    "alternatives": [
+     "getelefoniert",
+     "telefonieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren und mit be-: kein ge-, am Ende -t.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren و فعل‌های باقاعده با be- بدون ge- هستند و -t می‌گیرند.",
+     "en": "Verbs in -ieren and regular verbs with be- have no ge- and end in -t."
+    },
+    {
+     "de": "Er hat mit der Vermieterin telefoniert.",
+     "fa": "با خانم صاحب‌خانه تلفنی حرف زد.",
+     "en": "He spoke to the landlady on the phone."
+    }
+   ],
+   "symbole": [
+    "telefoniert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k23",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Freitag hat er sie ___. (treffen)",
+    "correctAnswer": "getroffen",
+    "alternatives": [
+     "getrefft",
+     "treffen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Am Freitag hat er sie getroffen.",
+     "fa": "جمعه او را دید.",
+     "en": "He met her on Friday."
+    }
+   ],
+   "symbole": [
+    "getroffen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k24",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat ihm alle Zimmer ___. (zeigen)",
+    "correctAnswer": "gezeigt",
+    "alternatives": [
+     "gezeigen",
+     "zeigen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: ge- und -t.",
+   "erklaerung": [
+    {
+     "fa": "این فعل باقاعده است و ge- و -t می‌گیرد.",
+     "en": "This verb is regular and takes ge- and -t."
+    },
+    {
+     "de": "Sie hat ihm alle Zimmer gezeigt.",
+     "fa": "همه‌ی اتاق‌ها را به او نشان داد.",
+     "en": "She showed him all the rooms."
+    }
+   ],
+   "symbole": [
+    "gezeigt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k25",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie haben zusammen Kaffee ___. (trinken)",
+    "correctAnswer": "getrunken",
+    "alternatives": [
+     "getrinkt",
+     "trinken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "Sie haben zusammen Kaffee getrunken.",
+     "fa": "با هم قهوه خوردند.",
+     "en": "They had coffee together."
+    }
+   ],
+   "symbole": [
+    "getrunken=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k26",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Max hat sofort Ja ___. (sagen)",
+    "correctAnswer": "gesagt",
+    "alternatives": [
+     "gesagen",
+     "sagen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: ge- und -t.",
+   "erklaerung": [
+    {
+     "fa": "این فعل باقاعده است و ge- و -t می‌گیرد.",
+     "en": "This verb is regular and takes ge- and -t."
+    },
+    {
+     "de": "Max hat sofort Ja gesagt.",
+     "fa": "ماکس فوراً بله گفت.",
+     "en": "Max said yes at once."
+    }
+   ],
+   "symbole": [
+    "gesagt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k27",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat die erste Miete ___. (bezahlen)",
+    "correctAnswer": "bezahlt",
+    "alternatives": [
+     "gebezahlt",
+     "bezahlen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben auf -ieren und mit be-: kein ge-, am Ende -t.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های -ieren و فعل‌های باقاعده با be- بدون ge- هستند و -t می‌گیرند.",
+     "en": "Verbs in -ieren and regular verbs with be- have no ge- and end in -t."
+    },
+    {
+     "de": "Er hat die erste Miete bezahlt.",
+     "fa": "اجاره‌ی اول را پرداخت.",
+     "en": "He paid the first rent."
+    }
+   ],
+   "symbole": [
+    "bezahlt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k28",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Max sucht eine Wohnung. Ergänze das Partizip II.",
+   "promptFA": "ماکس دنبال آپارتمان است. Partizip II را کامل کن.",
+   "promptEN": "Max is looking for a flat. Fill in the past participle.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Nacht hat er sehr gut ___. (schlafen)",
+    "correctAnswer": "geschlafen",
+    "alternatives": [
+     "geschlaft",
+     "schlafen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: ge- und -en, oft mit anderem Vokal.",
+   "erklaerung": [
+    {
+     "fa": "این فعل بی‌قاعده است: ge- و -en می‌گیرد و گاهی مصوتش هم عوض می‌شود.",
+     "en": "This verb is irregular: it takes ge- and -en, sometimes with a vowel change."
+    },
+    {
+     "de": "In der Nacht hat er sehr gut geschlafen.",
+     "fa": "شب خیلی خوب خوابید.",
+     "en": "He slept very well that night."
+    }
+   ],
+   "symbole": [
+    "geschlafen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k29",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Liebe Eva, ich ___ einen Tanzkurs gemacht.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hat",
+     "haben"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Liebe Eva, ich habe einen Tanzkurs gemacht.",
+     "fa": "اوای عزیز، در یک کلاس رقص شرکت کردم.",
+     "en": "Dear Eva, I took a dance course."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k30",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort ___ ich Luis kennengelernt.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hast",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Dort habe ich Luis kennengelernt.",
+     "fa": "آنجا با لوئیس آشنا شدم.",
+     "en": "I met Luis there."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k31",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ mich zum Tanzen eingeladen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "habt",
+     "habe"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Er hat mich zum Tanzen eingeladen.",
+     "fa": "او مرا به رقص دعوت کرد.",
+     "en": "He asked me to dance."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k32",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ bis elf Uhr getanzt.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "habt",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Wir haben bis elf Uhr getanzt.",
+     "fa": "تا ساعت یازده رقصیدیم.",
+     "en": "We danced until eleven."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k33",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du schon einmal Tango getanzt?",
+    "correctAnswer": "Hast",
+    "alternatives": [
+     "Hat",
+     "Habt"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Hast du schon einmal Tango getanzt?",
+     "fa": "تا حالا تانگو رقصیده‌ای؟",
+     "en": "Have you ever danced the tango?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl"
+   ]
+  },
+  {
+   "id": "ex-perfekt-k34",
+   "lessonSlug": "perfekt",
+   "type": "fillBlank",
+   "promptDE": "Eine E-Mail an Eva: Ergänze haben.",
+   "promptFA": "ایمیلی به اوا: شکل درست haben را کامل کن.",
+   "promptEN": "An e-mail to Eva: fill in the right form of haben.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ___ ihr am Wochenende gemacht?",
+    "correctAnswer": "habt",
+    "alternatives": [
+     "haben",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "haben passt zum Subjekt. Das Partizip bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "فقط haben با فاعل عوض می‌شود؛ Partizip ثابت است.",
+     "en": "Only haben changes with the subject; the participle stays the same."
+    },
+    {
+     "de": "Was habt ihr am Wochenende gemacht?",
+     "fa": "آخر هفته چه کار کردید؟",
+     "en": "What did you do at the weekend?"
+    }
+   ],
+   "symbole": [
+    "habt=v.wl"
    ]
   }
  ]

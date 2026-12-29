@@ -1427,14 +1427,6 @@
     "konjugation-praesens"
    ],
    "exerciseSlugs": [
-    "ex-regelmaessig-1",
-    "ex-regelmaessig-2",
-    "ex-regelmaessig-3",
-    "ex-regelmaessig-4",
-    "ex-regelmaessig-5",
-    "ex-regelmaessig-6",
-    "ex-regelmaessig-7",
-    "ex-regelmaessig-8",
     "ex-regelmaessige-verben-k1",
     "ex-regelmaessige-verben-k2",
     "ex-regelmaessige-verben-k3",
@@ -1453,7 +1445,15 @@
     "ex-regelmaessige-verben-k16",
     "ex-regelmaessige-verben-k17",
     "ex-regelmaessige-verben-k18",
-    "ex-regelmaessige-verben-k19"
+    "ex-regelmaessige-verben-k19",
+    "ex-regelmaessige-verben-k20",
+    "ex-regelmaessige-verben-k21",
+    "ex-regelmaessige-verben-k22",
+    "ex-regelmaessige-verben-k23",
+    "ex-regelmaessige-verben-k24",
+    "ex-regelmaessige-verben-k25",
+    "ex-regelmaessige-verben-k26",
+    "ex-regelmaessige-verben-k27"
    ]
   }
  ],
@@ -2166,248 +2166,6 @@
      "de": "Er hat ein Fahrrad.",
      "fa": "او دوچرخه دارد.",
      "en": "He has a bicycle."
-    }
-   ],
-   "symbole": [
-    "hat=v.wl"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-1",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "multipleChoice",
-   "promptDE": "Wir haben das Projekt ___.",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "plant",
-     "geplant",
-     "planen",
-     "planten"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Partizip II von 'planen': ge + plan + t.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "ge-plan-t",
-       "fa": "Partizip II از planen",
-       "en": "Partizip II of planen"
-      }
-     ]
-    }
-   ],
-   "symbole": [
-    "haben=v.wl"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-2",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "fillBlank",
-   "promptDE": "Ergänze das Partizip II.",
-   "promptFA": "Partizip II را کامل کن.",
-   "promptEN": "Complete with the Partizip II.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Ich habe meinen Schlüssel ___ (suchen).",
-    "correctAnswer": "gesucht",
-    "alternatives": [
-     "gesucht habe",
-     "suchte"
-    ]
-   },
-   "explanationAfterAnswerDE": "Partizip II von 'suchen': ge + such + t.",
-   "erklaerung": [
-    {
-     "analyse": [
-      {
-       "de": "ge-such-t",
-       "fa": "Partizip II از suchen",
-       "en": "Partizip II of suchen"
-      }
-     ]
-    }
-   ],
-   "symbole": [
-    "habe=v.wl",
-    "suchen=v.k"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-3",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz im Perfekt.",
-   "promptFA": "جمله را در زمان Perfekt بچین.",
-   "promptEN": "Form a correct sentence in the Perfect tense.",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "geöffnet",
-     "du",
-     "Tür",
-     "die",
-     "Hast",
-     "schon"
-    ],
-    "correctSentence": "Hast du die Tür schon geöffnet?"
-   },
-   "explanationAfterAnswerDE": "Im Perfekt steht das Hilfsverb an Position 2, das Partizip II am Satzende.",
-   "erklaerung": [
-    {
-     "fa": "در Perfekt، فعل کمکی در جایگاه دوم و Partizip II در انتهای جمله می‌آید.",
-     "en": "In the Perfect tense, the auxiliary verb is in position 2, and the Partizip II is at the end."
-    }
-   ],
-   "symbole": [
-    "Hast=v.wl"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-4",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "transform",
-   "promptDE": "Wandle den Satz ins Perfekt um.",
-   "promptFA": "جمله را به Perfekt تبدیل کن.",
-   "promptEN": "Transform the sentence into the Perfect tense.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Die Kollegen organisieren das Meeting.",
-    "instructionDE": "Wandle den Satz ins Perfekt um.",
-    "instructionFA": "جمله را به زمان Perfekt تبدیل کن.",
-    "instructionEN": "Transform the sentence into the Perfect tense.",
-    "correctAnswer": "Die Kollegen haben das Meeting organisiert."
-   },
-   "explanationAfterAnswerDE": "Regelmäßige Verben bilden das Perfekt mit 'haben' + Partizip II (ge-...-t).",
-   "erklaerung": [
-    {
-     "fa": "افعال باقاعده Perfekt را با «haben» + Partizip II (ge-...-t) می‌سازند.",
-     "en": "Regular verbs form the Perfect tense with 'haben' + Partizip II (ge-...-t)."
-    }
-   ],
-   "symbole": [
-    "haben=v.wl",
-    "organisiert=v.k"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-5",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (معنی: او در هامبورگ کار کرده است)",
-   "promptEN": "Complete with the correct form. (Meaning: He worked in Hamburg)",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Er hat in Hamburg ___.",
-    "correctAnswer": "gearbeitet",
-    "alternatives": [
-     "gearbeit",
-     "arbeiten"
-    ]
-   },
-   "explanationAfterAnswerDE": "Er hat in Hamburg gearbeitet.",
-   "erklaerung": [
-    {
-     "de": "Er hat in Hamburg gearbeitet.",
-     "fa": "او در هامبورگ کار کرده است.",
-     "en": "He worked in Hamburg."
-    }
-   ],
-   "symbole": [
-    "hat=v.wl"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-6",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (معنی: دیروز پیتزا خریدیم)",
-   "promptEN": "Complete with the correct form. (Meaning: We bought pizza yesterday)",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Wir haben gestern Pizza ___.",
-    "correctAnswer": "gekauft",
-    "alternatives": [
-     "kaufen",
-     "gekaufen"
-    ]
-   },
-   "explanationAfterAnswerDE": "Wir haben gestern Pizza gekauft.",
-   "erklaerung": [
-    {
-     "de": "Wir haben gestern Pizza gekauft.",
-     "fa": "دیروز پیتزا خریدیم.",
-     "en": "We bought pizza yesterday."
-    }
-   ],
-   "symbole": [
-    "haben=v.wl"
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-7",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "matching",
-   "promptDE": "Welche Form passt? Ordne zu.",
-   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
-   "promptEN": "Which form fits? Match.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "machen",
-      "right": "gemacht"
-     },
-     {
-      "left": "öffnen",
-      "right": "geöffnet"
-     },
-     {
-      "left": "aufräumen",
-      "right": "aufgeräumt"
-     },
-     {
-      "left": "organisieren",
-      "right": "organisiert"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "machen – gemacht · öffnen – geöffnet · aufräumen – aufgeräumt · organisieren – organisiert",
-   "erklaerung": [
-    {
-     "fa": "به فاعل، زمان و جای فعل دقت کن.",
-     "en": "Watch the subject, the tense and the position of the verb."
-    }
-   ]
-  },
-  {
-   "id": "ex-regelmaessig-8",
-   "lessonSlug": "regelmaessige-verben",
-   "type": "transform",
-   "promptDE": "Forme den Satz um.",
-   "promptFA": "جمله را تغییر بده.",
-   "promptEN": "Rewrite the sentence.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Sie putzt das Fenster.",
-    "instructionDE": "Setz den Satz ins Perfekt. Schreib den ganzen Satz.",
-    "instructionFA": "جمله را به زمان Perfekt ببر. کل جمله را بنویس.",
-    "instructionEN": "Put the sentence into the perfect tense. Write the whole sentence.",
-    "correctAnswer": "Sie hat das Fenster geputzt."
-   },
-   "explanationAfterAnswerDE": "Sie hat das Fenster geputzt.",
-   "erklaerung": [
-    {
-     "de": "Sie hat das Fenster geputzt.",
-     "fa": "او پنجره را تمیز کرد.",
-     "en": "She cleaned the window."
     }
    ],
    "symbole": [
@@ -4390,6 +4148,262 @@
    ],
    "symbole": [
     "Hast=v.wl"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k20",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Opa ___ gern Geschichten. (erzählen)",
+    "correctAnswer": "erzählt",
+    "alternatives": [
+     "erzählst",
+     "erzählen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Opa erzählt gern Geschichten.",
+     "fa": "پدربزرگ دوست دارد قصه تعریف کند.",
+     "en": "Grandpa likes telling stories."
+    }
+   ],
+   "symbole": [
+    "erzählt=v.k.u"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k21",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ einen Stift. (brauchen)",
+    "correctAnswer": "brauche",
+    "alternatives": [
+     "braucht",
+     "brauchst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Ich brauche einen Stift.",
+     "fa": "یک خودکار لازم دارم.",
+     "en": "I need a pen."
+    }
+   ],
+   "symbole": [
+    "brauche=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k22",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ sehr gut Klavier. (spielen)",
+    "correctAnswer": "spielt",
+    "alternatives": [
+     "spielen",
+     "spielst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Ihr spielt sehr gut Klavier.",
+     "fa": "شما خیلی خوب پیانو می‌زنید.",
+     "en": "You play the piano very well."
+    }
+   ],
+   "symbole": [
+    "spielt=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k23",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warum ___ du nicht? (antworten)",
+    "correctAnswer": "antwortest",
+    "alternatives": [
+     "antwortst",
+     "antwortet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: vor -st und -t kommt ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d تمام می‌شود، پس قبل از -st و -t یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, so an -e- comes before -st and -t."
+    },
+    {
+     "de": "Warum antwortest du nicht?",
+     "fa": "چرا جواب نمی‌دهی؟",
+     "en": "Why don't you answer?"
+    }
+   ],
+   "symbole": [
+    "antwortest=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k24",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind ___ viel. (weinen)",
+    "correctAnswer": "weint",
+    "alternatives": [
+     "weinst",
+     "weinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Das Kind weint viel.",
+     "fa": "بچه زیاد گریه می‌کند.",
+     "en": "The child cries a lot."
+    }
+   ],
+   "symbole": [
+    "weint=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k25",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr am Bahnhof? (warten)",
+    "correctAnswer": "Wartet",
+    "alternatives": [
+     "Warte",
+     "Wartest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm auf -t oder -d: vor -st und -t kommt ein -e-.",
+   "erklaerung": [
+    {
+     "fa": "ریشه به -t یا -d تمام می‌شود، پس قبل از -st و -t یک -e- می‌آید.",
+     "en": "The stem ends in -t or -d, so an -e- comes before -st and -t."
+    },
+    {
+     "de": "Wartet ihr am Bahnhof?",
+     "fa": "در ایستگاه منتظرید؟",
+     "en": "Are you waiting at the station?"
+    }
+   ],
+   "symbole": [
+    "Wartet=v.k"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k26",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Nachbarn ___ ihr Haus.",
+    "correctAnswer": "verkaufen",
+    "alternatives": [
+     "verkauft",
+     "verkaufst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Die Nachbarn verkaufen ihr Haus.",
+     "fa": "همسایه‌ها خانه‌شان را می‌فروشند.",
+     "en": "The neighbours are selling their house."
+    }
+   ],
+   "symbole": [
+    "verkaufen=v.k.u"
+   ]
+  },
+  {
+   "id": "ex-regelmaessige-verben-k27",
+   "lessonSlug": "regelmaessige-verben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präsens.",
+   "promptFA": "فعل را در زمان حال کامل کن.",
+   "promptEN": "Fill in the verb in the present.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder ___ jeden Tag Gitarre. (üben)",
+    "correctAnswer": "übt",
+    "alternatives": [
+     "übst",
+     "üben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Stamm + Endung: -e, -st, -t, -en, -t, -en",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل ثابت می‌ماند و فقط پایان با فاعل عوض می‌شود.",
+     "en": "The stem stays the same and only the ending changes with the subject."
+    },
+    {
+     "de": "Mein Bruder übt jeden Tag Gitarre.",
+     "fa": "برادرم هر روز گیتار تمرین می‌کند.",
+     "en": "My brother practises the guitar every day."
+    }
+   ],
+   "symbole": [
+    "übt=v.k"
    ]
   }
  ]
