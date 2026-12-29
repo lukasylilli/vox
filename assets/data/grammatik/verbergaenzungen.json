@@ -706,6 +706,855 @@
    ]
   },
   {
+   "id": "dativ-artikel",
+   "slug": "dativ-artikel",
+   "titleDE": "Mit dem Bus, mit der Bahn: der Dativ",
+   "titleFA": "حالت Dativ: dem، der، den",
+   "titleEN": "The dative: dem, der, den",
+   "levels": [
+    "A1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Wer? Wen? Wem?",
+     "headingFA": "سه نقش، سه سؤال",
+     "headingEN": "Three roles, three questions",
+     "bodyDE": "Der Dativ ist der dritte Kasus. Nach einer Person im Dativ fragt man mit „wem?“. Oft ist es die Person, die etwas bekommt oder der man hilft.",
+     "teile": [
+      {
+       "fa": "یک اسم در جمله می‌تواند سه نقش داشته باشد و آرتیکل این نقش را نشان می‌دهد. Dativ یعنی «به چه کسی» یا «با چه کسی» و سؤالش wem است:",
+       "en": "A noun can have three roles in a sentence, and the article shows which. The dative answers the question wem, \"to whom\" or \"with whom\":"
+      },
+      {
+       "de": "**Der Mann** wohnt hier.",
+       "fa": "آن آقا اینجا زندگی می‌کند.",
+       "en": "The man lives here.",
+       "analyse": [
+        {
+         "de": "Wer?",
+         "fa": "چه کسی؟ Nominativ",
+         "en": "who? nominative"
+        }
+       ],
+       "symbole": [
+        "Der Mann=mNan"
+       ]
+      },
+      {
+       "de": "Ich sehe **den Mann**.",
+       "fa": "آن آقا را می‌بینم.",
+       "en": "I see the man.",
+       "analyse": [
+        {
+         "de": "Wen?",
+         "fa": "چه کسی را؟ Akkusativ",
+         "en": "whom? accusative"
+        }
+       ],
+       "symbole": [
+        "den Mann=mAan"
+       ]
+      },
+      {
+       "de": "Ich helfe **dem Mann**.",
+       "fa": "به آن آقا کمک می‌کنم.",
+       "en": "I help the man.",
+       "analyse": [
+        {
+         "de": "Wem?",
+         "fa": "به چه کسی؟ Dativ",
+         "en": "to whom? dative"
+        }
+       ],
+       "symbole": [
+        "dem Mann=mDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "dem, der, den",
+     "headingFA": "آرتیکل معین در Dativ",
+     "headingEN": "The definite article in the dative",
+     "bodyDE": "Im Dativ ändern sich alle Artikel: der und das werden zu dem, die wird zu der, die im Plural wird zu den. Maskulin und neutral sind gleich.",
+     "teile": [
+      {
+       "fa": "در Akkusativ فقط مذکر عوض می‌شد؛ در Dativ همه عوض می‌شوند. مذکر و خنثی یک شکل دارند:",
+       "en": "In the accusative only the masculine changed; in the dative all articles change. Masculine and neuter share one form:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Zug · dem Zug",
+         "fa": "مذکر",
+         "en": "masculine"
+        },
+        {
+         "de": "das Schiff · dem Schiff",
+         "fa": "خنثی",
+         "en": "neuter"
+        },
+        {
+         "de": "die Bahn · der Bahn",
+         "fa": "مؤنث",
+         "en": "feminine"
+        },
+        {
+         "de": "die Leute · den Leuten",
+         "fa": "جمع",
+         "en": "plural"
+        }
+       ]
+      },
+      {
+       "fa": "مواظب باش: der همیشه مذکر نیست. اینجا آرتیکلِ یک اسم مؤنث در Dativ است:",
+       "en": "Careful: der is not always masculine. Here it belongs to a feminine noun in the dative:"
+      },
+      {
+       "de": "Ich fahre mit **der Bahn**.",
+       "fa": "با قطار می‌روم.",
+       "en": "I go by train.",
+       "symbole": [
+        "der Bahn=fDan"
+       ]
+      },
+      {
+       "de": "Ich fahre mit die Bahn.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Plural: Das Nomen bekommt ein -n",
+     "headingFA": "جمع: خود اسم هم -n می‌گیرد",
+     "headingEN": "Plural: the noun takes an -n",
+     "bodyDE": "Im Dativ Plural bekommt auch das Nomen ein -n: die Kinder, mit den Kindern. Endet der Plural schon auf -n oder auf -s, kommt kein -n dazu.",
+     "teile": [
+      {
+       "fa": "در Dativ جمع دو چیز عوض می‌شود: آرتیکل den می‌شود و اسم یک -n می‌گیرد:",
+       "en": "In the dative plural two things change: the article becomes den and the noun takes an -n:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Kinder · den Kindern",
+         "fa": "با -n",
+         "en": "with -n"
+        },
+        {
+         "de": "die Freunde · den Freunden",
+         "fa": "با -n",
+         "en": "with -n"
+        },
+        {
+         "de": "die Frauen · den Frauen",
+         "fa": "خودش -n دارد",
+         "en": "already ends in -n"
+        },
+        {
+         "de": "die Autos · den Autos",
+         "fa": "جمع با -s، بدون -n",
+         "en": "plural in -s, no -n"
+        }
+       ]
+      },
+      {
+       "de": "Oma spielt mit **den Kindern**.",
+       "fa": "مادربزرگ با بچه‌ها بازی می‌کند.",
+       "en": "Grandma is playing with the children.",
+       "symbole": [
+        "den Kindern=pDan"
+       ]
+      },
+      {
+       "de": "Oma spielt mit den Kinder.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Nach mit, bei, von, zu, nach, aus",
+     "headingFA": "بعد از mit، bei، von، zu، nach، aus",
+     "headingEN": "After mit, bei, von, zu, nach, aus",
+     "bodyDE": "Nach mit, bei, von, zu, nach und aus steht immer der Dativ. In der Alltagssprache verschmelzen einige mit dem Artikel: zum, zur, beim, vom.",
+     "teile": [
+      {
+       "fa": "بعد از این حرف‌های اضافه همیشه Dativ می‌آید:",
+       "en": "These prepositions always take the dative:"
+      },
+      {
+       "de": "Nach **dem Kurs** gehe ich zu **der Ärztin**.",
+       "fa": "بعد از کلاس پیش خانم دکتر می‌روم.",
+       "en": "After the course I go to the doctor.",
+       "symbole": [
+        "dem Kurs=mDan",
+        "der Ärztin=fDan"
+       ]
+      },
+      {
+       "fa": "چند تا از آن‌ها معمولاً با آرتیکل یکی می‌شوند:",
+       "en": "Some of them usually merge with the article:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "zu dem · zum",
+         "fa": "به، پیشِ",
+         "en": "to"
+        },
+        {
+         "de": "zu der · zur",
+         "fa": "به، پیشِ",
+         "en": "to"
+        },
+        {
+         "de": "bei dem · beim",
+         "fa": "پیشِ، کنارِ",
+         "en": "at"
+        },
+        {
+         "de": "von dem · vom",
+         "fa": "از",
+         "en": "from"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nach helfen, danken, geben",
+     "headingFA": "بعد از helfen، danken، geben",
+     "headingEN": "After helfen, danken, geben",
+     "bodyDE": "Manche Verben brauchen den Dativ: helfen, danken, gratulieren, gehören. Bei geben, schenken und zeigen steht die Person im Dativ und die Sache im Akkusativ.",
+     "teile": [
+      {
+       "fa": "بعضی فعل‌ها Dativ می‌خواهند، مثل helfen، danken و gehören:",
+       "en": "Some verbs need the dative, such as helfen, danken and gehören:"
+      },
+      {
+       "de": "Wir danken **der Lehrerin**.",
+       "fa": "از معلم تشکر می‌کنیم.",
+       "en": "We thank the teacher.",
+       "symbole": [
+        "der Lehrerin=fDan"
+       ]
+      },
+      {
+       "fa": "با geben، schenken و zeigen دو مفعول داریم: آدم در Dativ و چیز در Akkusativ:",
+       "en": "With geben, schenken and zeigen there are two objects: the person in the dative and the thing in the accusative:"
+      },
+      {
+       "de": "Ich gebe **dem Kind** einen Apfel.",
+       "fa": "به بچه یک سیب می‌دهم.",
+       "en": "I give the child an apple.",
+       "analyse": [
+        {
+         "de": "dem Kind",
+         "fa": "به چه کسی؟",
+         "en": "to whom?"
+        },
+        {
+         "de": "einen Apfel",
+         "fa": "چه چیزی را؟",
+         "en": "what?"
+        }
+       ],
+       "symbole": [
+        "dem Kind=nDan",
+        "einen Apfel=mAun"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Arzt spricht mit der Patientin.",
+     "meaningFA": "پزشک با بیمار صحبت می‌کند.",
+     "meaningEN": "The doctor is talking to the patient.",
+     "symbole": [
+      "Der Arzt=mNan",
+      "der Patientin=fDan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Fahrrad gehört dem Mädchen.",
+     "meaningFA": "دوچرخه مال آن دختر است.",
+     "meaningEN": "The bicycle belongs to the girl.",
+     "symbole": [
+      "Das Fahrrad=nNan",
+      "dem Mädchen=nDan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Nach dem Essen trinken wir Tee.",
+     "meaningFA": "بعد از غذا چای می‌خوریم.",
+     "meaningEN": "We drink tea after the meal.",
+     "symbole": [
+      "dem Essen=nDav"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie zeigt den Touristen das Rathaus.",
+     "meaningFA": "او ساختمان شهرداری را به گردشگرها نشان می‌دهد.",
+     "meaningEN": "She shows the tourists the town hall.",
+     "symbole": [
+      "den Touristen=pDan",
+      "das Rathaus=nAan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Brief ist von der Schule.",
+     "meaningFA": "نامه از مدرسه است.",
+     "meaningEN": "The letter is from the school.",
+     "symbole": [
+      "Der Brief=mNan",
+      "der Schule=fDan"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Hilfst du dem Nachbarn beim Umzug?",
+     "meaningFA": "در اسباب‌کشی به همسایه کمک می‌کنی؟",
+     "meaningEN": "Are you helping the neighbour move?",
+     "symbole": [
+      "dem Nachbarn=mDan"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Am Sonntag essen wir bei den Großeltern.",
+     "meaningFA": "یکشنبه پیش پدربزرگ و مادربزرگ غذا می‌خوریم.",
+     "meaningEN": "On Sunday we eat at the grandparents'.",
+     "symbole": [
+      "den Großeltern=pDan"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wem gehört die Jacke? – Dem Kellner.",
+     "meaningFA": "این کاپشن مال کیست؟ مال گارسون.",
+     "meaningEN": "Whose jacket is this? The waiter's.",
+     "symbole": [
+      "die Jacke=fNan",
+      "Dem Kellner=mDan"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Der bestimmte Artikel in drei Fällen",
+     "titleFA": "آرتیکل معین در سه حالت",
+     "titleEN": "The definite article in three cases",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "wer? was?",
+        "der Mann",
+        "das Kind",
+        "die Frau",
+        "die Leute"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "wen? was?",
+        "den Mann",
+        "das Kind",
+        "die Frau",
+        "die Leute"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "wem?",
+        "dem Mann",
+        "dem Kind",
+        "der Frau",
+        "den Leuten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-ein-kein-mein",
+    "akkusativergaenzung",
+    "praepositionen-dativ",
+    "dativ-erste-verben"
+   ],
+   "exerciseSlugs": [
+    "ex-dativ-artikel-k1",
+    "ex-dativ-artikel-k2",
+    "ex-dativ-artikel-k3",
+    "ex-dativ-artikel-k4",
+    "ex-dativ-artikel-k5",
+    "ex-dativ-artikel-k6",
+    "ex-dativ-artikel-k7",
+    "ex-dativ-artikel-k8",
+    "ex-dativ-artikel-k9",
+    "ex-dativ-artikel-k10",
+    "ex-dativ-artikel-k11",
+    "ex-dativ-artikel-k12",
+    "ex-dativ-artikel-k13",
+    "ex-dativ-artikel-k14",
+    "ex-dativ-artikel-k15",
+    "ex-dativ-artikel-k16",
+    "ex-dativ-artikel-k17",
+    "ex-dativ-artikel-k18",
+    "ex-dativ-artikel-k19",
+    "ex-dativ-artikel-k20",
+    "ex-dativ-artikel-k21",
+    "ex-dativ-artikel-k22",
+    "ex-dativ-artikel-k23",
+    "ex-dativ-artikel-k24",
+    "ex-dativ-artikel-k25",
+    "ex-dativ-artikel-k26",
+    "ex-dativ-artikel-k27",
+    "ex-dativ-artikel-k28",
+    "ex-dativ-artikel-k29",
+    "ex-dativ-artikel-k30",
+    "ex-dativ-artikel-k31",
+    "ex-dativ-artikel-k32",
+    "ex-dativ-artikel-k33",
+    "ex-dativ-artikel-k34",
+    "ex-dativ-artikel-k35",
+    "ex-dativ-artikel-k36",
+    "ex-dativ-artikel-k37",
+    "ex-dativ-artikel-k38",
+    "ex-dativ-artikel-k39",
+    "ex-dativ-artikel-k40",
+    "ex-dativ-artikel-k41",
+    "ex-dativ-artikel-k42",
+    "ex-dativ-artikel-k43",
+    "ex-dativ-artikel-k44",
+    "ex-dativ-artikel-k45",
+    "ex-dativ-artikel-k46",
+    "ex-dativ-artikel-k47",
+    "ex-dativ-artikel-k48",
+    "ex-dativ-artikel-k49",
+    "ex-dativ-artikel-k50"
+   ]
+  },
+  {
+   "id": "dativ-ein-kein-mein",
+   "slug": "dativ-ein-kein-mein",
+   "titleDE": "mit einem Freund, mit meiner Schwester: ein, kein, mein im Dativ",
+   "titleFA": "ein، kein و mein در حالت Dativ",
+   "titleEN": "ein, kein and mein in the dative",
+   "levels": [
+    "A1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "einem und einer",
+     "headingFA": "einem و einer",
+     "headingEN": "einem and einer",
+     "bodyDE": "Der unbestimmte Artikel hat im Dativ dieselben letzten Buchstaben wie der bestimmte: dem und einem, der und einer.",
+     "teile": [
+      {
+       "fa": "حرف‌های آخر را با آرتیکل معین مقایسه کن؛ همان پایان برمی‌گردد:",
+       "en": "Compare the last letters with the definite article; the same ending returns:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "dem Freund · einem Freund",
+         "fa": "مذکر",
+         "en": "masculine"
+        },
+        {
+         "de": "dem Kind · einem Kind",
+         "fa": "خنثی",
+         "en": "neuter"
+        },
+        {
+         "de": "der Freundin · einer Freundin",
+         "fa": "مؤنث",
+         "en": "feminine"
+        }
+       ]
+      },
+      {
+       "de": "Ich gehe mit **einem Freund** ins Konzert.",
+       "fa": "با یک دوست به کنسرت می‌روم.",
+       "en": "I'm going to the concert with a friend.",
+       "symbole": [
+        "einem Freund=mDun"
+       ]
+      },
+      {
+       "de": "Er wohnt bei **einer Tante**.",
+       "fa": "او پیش یکی از خاله‌هایش زندگی می‌کند.",
+       "en": "He lives with an aunt.",
+       "symbole": [
+        "einer Tante=fDun"
+       ]
+      },
+      {
+       "de": "Ich gehe mit ein Freund ins Konzert.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Plural ohne Artikel",
+     "headingFA": "جمع بدون آرتیکل",
+     "headingEN": "Plural without an article",
+     "bodyDE": "ein hat keinen Plural. Im Dativ Plural sieht man den Kasus nur am Nomen: mit Freunden, mit zwei Kindern. Nach -n und -s kommt nichts dazu.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ein جمع ندارد. پس Dativ را فقط در آخر خود اسم می‌بینی، حتی بعد از عدد:",
+       "en": "ein has no plural. So the dative shows only at the end of the noun, even after a number:"
+      },
+      {
+       "de": "Sie kommt mit **zwei Kindern**.",
+       "fa": "او با دو بچه می‌آید.",
+       "en": "She is coming with two children.",
+       "symbole": [
+        "Kindern=pDn"
+       ]
+      },
+      {
+       "de": "Wir wandern gern mit **Freunden**.",
+       "fa": "دوست داریم با دوست‌ها به کوه برویم.",
+       "en": "We like hiking with friends.",
+       "symbole": [
+        "Freunden=pDn"
+       ]
+      },
+      {
+       "fa": "جمعی که با -s تمام می‌شود، -n نمی‌گیرد:",
+       "en": "A plural in -s takes no -n:"
+      },
+      {
+       "de": "Die Familie reist mit drei **Babys**.",
+       "fa": "خانواده با سه نوزاد سفر می‌کند.",
+       "en": "The family is travelling with three babies.",
+       "symbole": [
+        "Die Familie=fNan",
+        "Babys=pDn"
+       ]
+      },
+      {
+       "de": "Sie kommt mit zwei Kinder.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "kein und mein gehen genauso",
+     "headingFA": "kein و mein هم همین‌طورند",
+     "headingEN": "kein and mein work the same way",
+     "bodyDE": "kein, mein, dein, sein, ihr, unser und euer haben dieselben Endungen: -em, -em, -er, im Plural -en.",
+     "teile": [
+      {
+       "fa": "همه‌ی این کلمه‌ها یک الگو دارند. فقط جمع را هم اضافه کن که -en می‌گیرد:",
+       "en": "All these words follow one pattern. Just add the plural, which takes -en:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "keinem Mann · meinem Mann",
+         "fa": "مذکر",
+         "en": "masculine"
+        },
+        {
+         "de": "keinem Kind · meinem Kind",
+         "fa": "خنثی",
+         "en": "neuter"
+        },
+        {
+         "de": "keiner Frau · meiner Frau",
+         "fa": "مؤنث",
+         "en": "feminine"
+        },
+        {
+         "de": "keinen Leuten · meinen Leuten",
+         "fa": "جمع",
+         "en": "plural"
+        }
+       ]
+      },
+      {
+       "de": "Sie spricht mit **keinem Nachbarn**.",
+       "fa": "او با هیچ همسایه‌ای حرف نمی‌زند.",
+       "en": "She doesn't talk to any neighbour.",
+       "symbole": [
+        "keinem Nachbarn=mDun"
+       ]
+      },
+      {
+       "de": "Ich telefoniere mit **meiner Mutter**.",
+       "fa": "با مادرم تلفنی حرف می‌زنم.",
+       "en": "I'm on the phone with my mother.",
+       "symbole": [
+        "meiner Mutter=fDun"
+       ]
+      },
+      {
+       "de": "Wir essen bei **unseren Eltern**.",
+       "fa": "پیش پدر و مادرمان غذا می‌خوریم.",
+       "en": "We are eating at our parents'.",
+       "symbole": [
+        "unseren Eltern=pDun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "meinen: Akkusativ oder Dativ?",
+     "headingFA": "meinen: مفعول مذکر یا جمع Dativ؟",
+     "headingEN": "meinen: accusative or dative?",
+     "bodyDE": "meinen kann zwei Dinge sein: maskulin im Akkusativ (Ich sehe meinen Bruder) oder Plural im Dativ (mit meinen Brüdern).",
+     "teile": [
+      {
+       "fa": "شکل meinen دو کار دارد. به اسم نگاه کن: مفرد است یا جمع؟",
+       "en": "The form meinen has two jobs. Look at the noun: singular or plural?"
+      },
+      {
+       "de": "Ich sehe **meinen Bruder**.",
+       "fa": "برادرم را می‌بینم.",
+       "en": "I see my brother.",
+       "analyse": [
+        {
+         "de": "meinen Bruder",
+         "fa": "یک نفر، Akkusativ",
+         "en": "one person, accusative"
+        }
+       ],
+       "symbole": [
+        "meinen Bruder=mAun"
+       ]
+      },
+      {
+       "de": "Ich spiele mit **meinen Brüdern**.",
+       "fa": "با برادرهایم بازی می‌کنم.",
+       "en": "I play with my brothers.",
+       "analyse": [
+        {
+         "de": "meinen Brüdern",
+         "fa": "چند نفر، Dativ",
+         "en": "several people, dative"
+        }
+       ],
+       "symbole": [
+        "meinen Brüdern=pDun"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Meine Schwester arbeitet bei einer Bank.",
+     "meaningFA": "خواهرم در یک بانک کار می‌کند.",
+     "meaningEN": "My sister works at a bank.",
+     "symbole": [
+      "Meine Schwester=fNun",
+      "einer Bank=fDun"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir fahren mit einem Bus nach Prag.",
+     "meaningFA": "با یک اتوبوس به پراگ می‌رویم.",
+     "meaningEN": "We are going to Prague on a coach.",
+     "symbole": [
+      "einem Bus=mDun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Er hilft seinem Sohn bei Mathe.",
+     "meaningFA": "او در ریاضی به پسرش کمک می‌کند.",
+     "meaningEN": "He helps his son with maths.",
+     "symbole": [
+      "seinem Sohn=mDun"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Nach einer Stunde machen wir Pause.",
+     "meaningFA": "بعد از یک ساعت استراحت می‌کنیم.",
+     "meaningEN": "We take a break after an hour.",
+     "symbole": [
+      "einer Stunde=fDun"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Das ist ein Zimmer mit drei Betten.",
+     "meaningFA": "این اتاقی با سه تخت است.",
+     "meaningEN": "This is a room with three beds.",
+     "symbole": [
+      "ein Zimmer=nNun",
+      "Betten=pDn"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie schreibt ihren Eltern jede Woche.",
+     "meaningFA": "او هر هفته برای پدر و مادرش نامه می‌نویسد.",
+     "meaningEN": "She writes to her parents every week.",
+     "symbole": [
+      "ihren Eltern=pDun"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Ich gehe zu keinem anderen Friseur.",
+     "meaningFA": "پیش هیچ آرایشگر دیگری نمی‌روم.",
+     "meaningEN": "I don't go to any other hairdresser.",
+     "symbole": [
+      "keinem anderen Friseur=mDuen"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Kommst du mit deinem Hund?",
+     "meaningFA": "با سگت می‌آیی؟",
+     "meaningEN": "Are you bringing your dog?",
+     "symbole": [
+      "deinem Hund=mDun"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "ein, kein, mein im Dativ",
+     "titleFA": "ein، kein و mein در Dativ",
+     "titleEN": "ein, kein and mein in the dative",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Nominativ",
+       "cells": [
+        "ein / kein Freund",
+        "ein / kein Kind",
+        "eine / keine Frau",
+        "– / keine Leute"
+       ]
+      },
+      {
+       "rowLabel": "Akkusativ",
+       "cells": [
+        "einen / keinen Freund",
+        "ein / kein Kind",
+        "eine / keine Frau",
+        "– / keine Leute"
+       ]
+      },
+      {
+       "rowLabel": "Dativ",
+       "cells": [
+        "einem / keinem Freund",
+        "einem / keinem Kind",
+        "einer / keiner Frau",
+        "– / keinen Leuten"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "dativ-artikel",
+    "possessivartikel-endungen",
+    "negation",
+    "praepositionen-dativ"
+   ],
+   "exerciseSlugs": [
+    "ex-dativ-ein-kein-mein-k1",
+    "ex-dativ-ein-kein-mein-k2",
+    "ex-dativ-ein-kein-mein-k3",
+    "ex-dativ-ein-kein-mein-k4",
+    "ex-dativ-ein-kein-mein-k5",
+    "ex-dativ-ein-kein-mein-k6",
+    "ex-dativ-ein-kein-mein-k7",
+    "ex-dativ-ein-kein-mein-k8",
+    "ex-dativ-ein-kein-mein-k9",
+    "ex-dativ-ein-kein-mein-k10",
+    "ex-dativ-ein-kein-mein-k11",
+    "ex-dativ-ein-kein-mein-k12",
+    "ex-dativ-ein-kein-mein-k13",
+    "ex-dativ-ein-kein-mein-k14",
+    "ex-dativ-ein-kein-mein-k15",
+    "ex-dativ-ein-kein-mein-k16",
+    "ex-dativ-ein-kein-mein-k17",
+    "ex-dativ-ein-kein-mein-k18",
+    "ex-dativ-ein-kein-mein-k19",
+    "ex-dativ-ein-kein-mein-k20",
+    "ex-dativ-ein-kein-mein-k21",
+    "ex-dativ-ein-kein-mein-k22",
+    "ex-dativ-ein-kein-mein-k23",
+    "ex-dativ-ein-kein-mein-k24",
+    "ex-dativ-ein-kein-mein-k25",
+    "ex-dativ-ein-kein-mein-k26",
+    "ex-dativ-ein-kein-mein-k27",
+    "ex-dativ-ein-kein-mein-k28",
+    "ex-dativ-ein-kein-mein-k29",
+    "ex-dativ-ein-kein-mein-k30",
+    "ex-dativ-ein-kein-mein-k31",
+    "ex-dativ-ein-kein-mein-k32",
+    "ex-dativ-ein-kein-mein-k33",
+    "ex-dativ-ein-kein-mein-k34",
+    "ex-dativ-ein-kein-mein-k35",
+    "ex-dativ-ein-kein-mein-k36",
+    "ex-dativ-ein-kein-mein-k37",
+    "ex-dativ-ein-kein-mein-k38",
+    "ex-dativ-ein-kein-mein-k39",
+    "ex-dativ-ein-kein-mein-k40",
+    "ex-dativ-ein-kein-mein-k41",
+    "ex-dativ-ein-kein-mein-k42"
+   ]
+  },
+  {
    "id": "dativergaenzung",
    "slug": "dativergaenzung",
    "titleDE": "Die Dativergänzung",
@@ -27531,6 +28380,2970 @@
     {
      "fa": "برای آدم wer و برای چیز was می‌پرسیم.",
      "en": "For a person ask wer, for a thing ask was."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k1",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme heute mit ___ Bus. (der Bus)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Ich komme heute mit dem Bus.",
+     "fa": "امروز با اتوبوس می‌آیم.",
+     "en": "I'm coming by bus today."
+    }
+   ],
+   "symbole": [
+    "dem Bus=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k2",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir reisen mit ___ Nachtzug nach Rom. (der Nachtzug)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Wir reisen mit dem Nachtzug nach Rom.",
+     "fa": "با قطار شب به رم سفر می‌کنیم.",
+     "en": "We are travelling to Rome on the night train."
+    }
+   ],
+   "symbole": [
+    "dem Nachtzug=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k3",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Chefin kommt mit ___ Motorrad ins Büro. (das Motorrad)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Meine Chefin kommt mit dem Motorrad ins Büro.",
+     "fa": "رئیسم با موتور به اداره می‌آید.",
+     "en": "My boss comes to the office by motorbike."
+    }
+   ],
+   "symbole": [
+    "dem Motorrad=nDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k4",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend nimmt er kein Auto, er fährt mit ___ Metro. (die Metro)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Am Abend nimmt er kein Auto, er fährt mit der Metro.",
+     "fa": "شب‌ها ماشین برنمی‌دارد، با مترو می‌رود.",
+     "en": "He doesn't take a car in the evening, he goes by metro."
+    }
+   ],
+   "symbole": [
+    "der Metro=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k5",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Reist ihr mit ___ Schiff? (das Schiff)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Reist ihr mit dem Schiff?",
+     "fa": "با کشتی سفر می‌کنید؟",
+     "en": "Are you travelling by ship?"
+    }
+   ],
+   "symbole": [
+    "dem Schiff=nDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k6",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er bringt das Sofa mit ___ Lastwagen. (der Lastwagen)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Er bringt das Sofa mit dem Lastwagen.",
+     "fa": "مبل را با کامیون می‌آورد.",
+     "en": "He is bringing the sofa by lorry."
+    }
+   ],
+   "symbole": [
+    "dem Lastwagen=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k7",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Touristen fahren mit ___ Kutsche durch Wien. (die Kutsche)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Die Touristen fahren mit der Kutsche durch Wien.",
+     "fa": "گردشگرها با کالسکه در وین می‌گردند.",
+     "en": "The tourists ride through Vienna in the carriage."
+    }
+   ],
+   "symbole": [
+    "der Kutsche=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k8",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Skiern ist er sehr schnell. (die Skier, Plural)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Mit den Skiern ist er sehr schnell.",
+     "fa": "با اسکی خیلی سریع است.",
+     "en": "He is very fast on skis."
+    }
+   ],
+   "symbole": [
+    "den Skiern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k9",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lehrerin spielt mit den ___. (die Kinder)",
+    "correctAnswer": "Kindern",
+    "alternatives": [
+     "Kinder",
+     "Kind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Die Lehrerin spielt mit den Kindern.",
+     "fa": "معلم با بچه‌ها بازی می‌کند.",
+     "en": "The teacher is playing with the children."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k10",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag telefoniere ich mit den ___. (die Freunde)",
+    "correctAnswer": "Freunden",
+    "alternatives": [
+     "Freunde",
+     "Freund"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Am Sonntag telefoniere ich mit den Freunden.",
+     "fa": "یکشنبه‌ها با دوست‌ها تلفنی حرف می‌زنم.",
+     "en": "On Sundays I talk to my friends on the phone."
+    }
+   ],
+   "symbole": [
+    "den Freunden=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k11",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Trainerin hilft den ___. (die Spieler)",
+    "correctAnswer": "Spielern",
+    "alternatives": [
+     "Spieler",
+     "Spielers"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Die Trainerin hilft den Spielern.",
+     "fa": "مربی به بازیکن‌ها کمک می‌کند.",
+     "en": "The coach helps the players."
+    }
+   ],
+   "symbole": [
+    "den Spielern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k12",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir danken den ___ im Krankenhaus. (die Ärzte)",
+    "correctAnswer": "Ärzten",
+    "alternatives": [
+     "Ärzte",
+     "Arzt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Wir danken den Ärzten im Krankenhaus.",
+     "fa": "از پزشک‌های بیمارستان تشکر می‌کنیم.",
+     "en": "We thank the doctors at the hospital."
+    }
+   ],
+   "symbole": [
+    "den Ärzten=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k13",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt spricht mit den ___. (die Frau, Plural)",
+    "correctAnswer": "Frauen",
+    "alternatives": [
+     "Frau",
+     "Frauens"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endet der Plural schon auf -n, bleibt das Nomen gleich.",
+   "erklaerung": [
+    {
+     "fa": "جمع این اسم خودش با -n تمام می‌شود، پس عوض نمی‌شود.",
+     "en": "The plural already ends in -n, so the noun does not change."
+    },
+    {
+     "de": "Der Arzt spricht mit den Frauen.",
+     "fa": "پزشک با آن خانم‌ها صحبت می‌کند.",
+     "en": "The doctor is talking to the women."
+    }
+   ],
+   "symbole": [
+    "den Frauen=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k14",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "اسم را در حالت Dativ جمع کامل کن.",
+   "promptEN": "Fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit den ___ seid ihr schnell am See. (das Auto, Plural)",
+    "correctAnswer": "Autos",
+    "alternatives": [
+     "Auto",
+     "Auton"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural auf -s: kein -n im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "جمعی که با -s تمام می‌شود، در Dativ دیگر -n نمی‌گیرد.",
+     "en": "A plural ending in -s takes no -n in the dative."
+    },
+    {
+     "de": "Mit den Autos seid ihr schnell am See.",
+     "fa": "با ماشین‌ها زود به دریاچه می‌رسید.",
+     "en": "With the cars you will be at the lake quickly."
+    }
+   ],
+   "symbole": [
+    "den Autos=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k15",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jonas hilft ___ Nachbarin im Garten. (die Nachbarin)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Jonas hilft der Nachbarin im Garten.",
+     "fa": "یوناس در باغچه به خانم همسایه کمک می‌کند.",
+     "en": "Jonas helps the neighbour in the garden."
+    }
+   ],
+   "symbole": [
+    "der Nachbarin=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k16",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er trägt ___ Großvater die Tasche. (der Großvater)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Er trägt dem Großvater die Tasche.",
+     "fa": "کیف پدربزرگ را برایش می‌برد.",
+     "en": "He carries the bag for his grandfather."
+    }
+   ],
+   "symbole": [
+    "dem Großvater=mDan",
+    "die Tasche=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k17",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kocht ___ Eltern am Sonntag eine Suppe. (die Eltern)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Er kocht den Eltern am Sonntag eine Suppe.",
+     "fa": "یکشنبه برای پدر و مادر سوپ می‌پزد.",
+     "en": "On Sunday he cooks soup for his parents."
+    }
+   ],
+   "symbole": [
+    "den Eltern=pDan",
+    "eine Suppe=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k18",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er liest ___ Kind eine Geschichte vor. (das Kind)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Er liest dem Kind eine Geschichte vor.",
+     "fa": "برای بچه یک قصه می‌خواند.",
+     "en": "He reads the child a story."
+    }
+   ],
+   "symbole": [
+    "dem Kind=nDan",
+    "eine Geschichte=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k19",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er bringt ___ Kolleginnen Kaffee. (die Kolleginnen)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Er bringt den Kolleginnen Kaffee.",
+     "fa": "برای همکارهای خانم قهوه می‌آورد.",
+     "en": "He brings his colleagues coffee."
+    }
+   ],
+   "symbole": [
+    "den Kolleginnen=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k20",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er gibt ___ Hund frisches Wasser. (der Hund)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Er gibt dem Hund frisches Wasser.",
+     "fa": "به سگ آب تازه می‌دهد.",
+     "en": "He gives the dog fresh water."
+    }
+   ],
+   "symbole": [
+    "dem Hund=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k21",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er schickt ___ Tante in Berlin Blumen. (die Tante)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Er schickt der Tante in Berlin Blumen.",
+     "fa": "برای خاله در برلین گل می‌فرستد.",
+     "en": "He sends his aunt in Berlin flowers."
+    }
+   ],
+   "symbole": [
+    "der Tante=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k22",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er zeigt ___ Gästen die Stadt. (die Gäste)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Er zeigt den Gästen die Stadt.",
+     "fa": "شهر را به مهمان‌ها نشان می‌دهد.",
+     "en": "He shows the guests the town."
+    }
+   ],
+   "symbole": [
+    "den Gästen=pDan",
+    "die Stadt=fAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k23",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kauft ___ Schwester ein Buch. (die Schwester)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Er kauft der Schwester ein Buch.",
+     "fa": "برای خواهرش یک کتاب می‌خرد.",
+     "en": "He buys his sister a book."
+    }
+   ],
+   "symbole": [
+    "der Schwester=fDan",
+    "ein Buch=nAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k24",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Jonas ist hilfsbereit. Ergänze den Artikel im Dativ.",
+   "promptFA": "یوناس اهل کمک است. آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Jonas likes to help. Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und er dankt ___ Lehrer für die Hilfe. (der Lehrer)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Und er dankt dem Lehrer für die Hilfe.",
+     "fa": "و از معلم برای کمکش تشکر می‌کند.",
+     "en": "And he thanks the teacher for the help."
+    }
+   ],
+   "symbole": [
+    "dem Lehrer=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k25",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin heute um zehn bei ___ Zahnärztin. (die Zahnärztin)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Ich bin heute um zehn bei der Zahnärztin.",
+     "fa": "امروز ساعت ده پیش دندان‌پزشکم.",
+     "en": "I'm at the dentist's at ten today."
+    }
+   ],
+   "symbole": [
+    "der Zahnärztin=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k26",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach ___ Schule gehen wir schwimmen. (die Schule)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Nach der Schule gehen wir schwimmen.",
+     "fa": "بعد از مدرسه می‌رویم شنا.",
+     "en": "We are going swimming after school."
+    }
+   ],
+   "symbole": [
+    "der Schule=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k27",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Schlüssel liegt bei ___ Nachbarinnen. (die Nachbarinnen)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Der Schlüssel liegt bei den Nachbarinnen.",
+     "fa": "کلید پیش خانم‌های همسایه است.",
+     "en": "The key is with the neighbours."
+    }
+   ],
+   "symbole": [
+    "den Nachbarinnen=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k28",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Paket ist von ___ Firma in Linz. (die Firma)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Das Paket ist von der Firma in Linz.",
+     "fa": "بسته از شرکتِ لینتس است.",
+     "en": "The parcel is from the company in Linz."
+    }
+   ],
+   "symbole": [
+    "der Firma=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k29",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach ___ Film essen wir eine Pizza. (der Film)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Nach dem Film essen wir eine Pizza.",
+     "fa": "بعد از فیلم یک پیتزا می‌خوریم.",
+     "en": "After the film we'll have a pizza."
+    }
+   ],
+   "symbole": [
+    "dem Film=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k30",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Karte zahlst du schneller. (die Karte)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Mit der Karte zahlst du schneller.",
+     "fa": "با کارت سریع‌تر پرداخت می‌کنی.",
+     "en": "You pay faster by card."
+    }
+   ],
+   "symbole": [
+    "der Karte=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k31",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schüler kommen gerade aus ___ Museum. (das Museum)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Die Schüler kommen gerade aus dem Museum.",
+     "fa": "دانش‌آموزها همین الان از موزه بیرون می‌آیند.",
+     "en": "The pupils are just coming out of the museum."
+    }
+   ],
+   "symbole": [
+    "dem Museum=nDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k32",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel im Dativ.",
+   "promptFA": "آرتیکل را در حالت Dativ کامل کن.",
+   "promptEN": "Fill in the article in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Bild ist von ___ Kindern im Kurs. (die Kinder)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Das Bild ist von den Kindern im Kurs.",
+     "fa": "این نقاشی کار بچه‌های کلاس است.",
+     "en": "The picture is by the children in the course."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k33",
+   "lessonSlug": "dativ-artikel",
+   "type": "multipleChoice",
+   "promptDE": "„Das Mädchen gibt dem Pferd einen Apfel.“ Was ist hier der Dativ?",
+   "promptFA": "اینجا کدام بخش Dativ است؟",
+   "promptEN": "Which part is in the dative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Mädchen",
+     "dem Pferd",
+     "einen Apfel"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Das Mädchen gibt dem Pferd einen Apfel.",
+     "fa": "دختر به اسب یک سیب می‌دهد.",
+     "en": "The girl gives the horse an apple."
+    }
+   ],
+   "symbole": [
+    "dem Pferd=nDan",
+    "einen Apfel=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k34",
+   "lessonSlug": "dativ-artikel",
+   "type": "multipleChoice",
+   "promptDE": "„Heute hilft der Vater der Tochter.“ Was ist hier der Dativ?",
+   "promptFA": "اینجا کدام بخش Dativ است؟",
+   "promptEN": "Which part is in the dative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der Vater",
+     "der Tochter",
+     "heute"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Heute hilft der Vater der Tochter.",
+     "fa": "امروز پدر به دخترش کمک می‌کند.",
+     "en": "Today the father is helping his daughter."
+    }
+   ],
+   "symbole": [
+    "der Vater=mNan",
+    "der Tochter=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k35",
+   "lessonSlug": "dativ-artikel",
+   "type": "multipleChoice",
+   "promptDE": "„Den Gästen schmeckt die Suppe.“ Was ist hier der Dativ?",
+   "promptFA": "اینجا کدام بخش Dativ است؟",
+   "promptEN": "Which part is in the dative here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "die Suppe",
+     "schmeckt",
+     "Den Gästen"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Plural: Im Dativ wird die zu den.",
+   "erklaerung": [
+    {
+     "fa": "این اسم جمع است؛ در Dativ به‌جای die می‌گوییم den.",
+     "en": "This noun is plural; in the dative, die becomes den."
+    },
+    {
+     "de": "Den Gästen schmeckt die Suppe.",
+     "fa": "سوپ به مهمان‌ها مزه می‌دهد.",
+     "en": "The guests like the soup."
+    }
+   ],
+   "symbole": [
+    "Den Gästen=pDan",
+    "die Suppe=fNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k36",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Nominativ, Akkusativ oder Dativ? Ergänze.",
+   "promptFA": "Nominativ، Akkusativ یا Dativ؟ کامل کن.",
+   "promptEN": "Nominative, accusative or dative? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Mann wohnt im ersten Stock.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Subjekt: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل جمله است، پس Nominativ می‌آید.",
+     "en": "This is the subject, so it is in the nominative."
+    },
+    {
+     "de": "Der Mann wohnt im ersten Stock.",
+     "fa": "آن آقا در طبقه‌ی اول زندگی می‌کند.",
+     "en": "The man lives on the first floor."
+    }
+   ],
+   "symbole": [
+    "Der Mann=mNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k37",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Nominativ, Akkusativ oder Dativ? Ergänze.",
+   "promptFA": "Nominativ، Akkusativ یا Dativ؟ کامل کن.",
+   "promptEN": "Nominative, accusative or dative? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kenne ___ Mann seit einem Jahr.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb kennen braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعل kennen مفعول Akkusativ می‌خواهد.",
+     "en": "The verb kennen takes the accusative."
+    },
+    {
+     "de": "Ich kenne den Mann seit einem Jahr.",
+     "fa": "این آقا را یک سال است می‌شناسم.",
+     "en": "I have known the man for a year."
+    }
+   ],
+   "symbole": [
+    "den Mann=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k38",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Nominativ, Akkusativ oder Dativ? Ergänze.",
+   "promptFA": "Nominativ، Akkusativ یا Dativ؟ کامل کن.",
+   "promptEN": "Nominative, accusative or dative? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich helfe ___ Mann beim Umzug.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Ich helfe dem Mann beim Umzug.",
+     "fa": "در اسباب‌کشی به آن آقا کمک می‌کنم.",
+     "en": "I'm helping the man move house."
+    }
+   ],
+   "symbole": [
+    "dem Mann=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k39",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ schenkst du die Blumen? – Der Mutter.",
+    "correctAnswer": "Wem",
+    "alternatives": [
+     "Wer",
+     "Wen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: wer? Akkusativ: wen? Dativ: wem?",
+   "erklaerung": [
+    {
+     "fa": "برای Nominativ می‌پرسیم wer، برای Akkusativ می‌پرسیم wen و برای Dativ می‌پرسیم wem.",
+     "en": "Ask wer for the nominative, wen for the accusative and wem for the dative."
+    },
+    {
+     "de": "Wem schenkst du die Blumen? – Der Mutter.",
+     "fa": "گل‌ها را به چه کسی هدیه می‌دهی؟ به مادرم.",
+     "en": "Who are you giving the flowers to? To my mother."
+    }
+   ],
+   "symbole": [
+    "Der Mutter=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k40",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ siehst du jeden Morgen? – Den Busfahrer.",
+    "correctAnswer": "Wen",
+    "alternatives": [
+     "Wer",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: wer? Akkusativ: wen? Dativ: wem?",
+   "erklaerung": [
+    {
+     "fa": "برای Nominativ می‌پرسیم wer، برای Akkusativ می‌پرسیم wen و برای Dativ می‌پرسیم wem.",
+     "en": "Ask wer for the nominative, wen for the accusative and wem for the dative."
+    },
+    {
+     "de": "Wen siehst du jeden Morgen? – Den Busfahrer.",
+     "fa": "هر روز صبح چه کسی را می‌بینی؟ راننده‌ی اتوبوس را.",
+     "en": "Who do you see every morning? The bus driver."
+    }
+   ],
+   "symbole": [
+    "Den Busfahrer=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k41",
+   "lessonSlug": "dativ-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Fragewort.",
+   "promptFA": "کلمه‌ی پرسشی را کامل کن.",
+   "promptEN": "Fill in the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ wohnt neben dir? – Die Familie Yilmaz.",
+    "correctAnswer": "Wer",
+    "alternatives": [
+     "Wen",
+     "Wem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: wer? Akkusativ: wen? Dativ: wem?",
+   "erklaerung": [
+    {
+     "fa": "برای Nominativ می‌پرسیم wer، برای Akkusativ می‌پرسیم wen و برای Dativ می‌پرسیم wem.",
+     "en": "Ask wer for the nominative, wen for the accusative and wem for the dative."
+    },
+    {
+     "de": "Wer wohnt neben dir? – Die Familie Yilmaz.",
+     "fa": "چه کسی کنار تو زندگی می‌کند؟ خانواده‌ی ییلماز.",
+     "en": "Who lives next door to you? The Yilmaz family."
+    }
+   ],
+   "symbole": [
+    "Die Familie=fNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k42",
+   "lessonSlug": "dativ-artikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich spreche mit der Lehrerin.",
+     "Ich spreche mit die Lehrerin.",
+     "Ich spreche mit dem Lehrerin."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Ich spreche mit der Lehrerin.",
+     "fa": "با معلم صحبت می‌کنم.",
+     "en": "I'm talking to the teacher."
+    }
+   ],
+   "symbole": [
+    "der Lehrerin=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k43",
+   "lessonSlug": "dativ-artikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Spielzeug gehört den Kindern.",
+     "Das Spielzeug gehört den Kinder.",
+     "Das Spielzeug gehört die Kinder."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Das Spielzeug gehört den Kindern.",
+     "fa": "اسباب‌بازی مال بچه‌هاست.",
+     "en": "The toys belong to the children."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k44",
+   "lessonSlug": "dativ-artikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kind",
+     "Ball",
+     "dem",
+     "gehört",
+     "Der"
+    ],
+    "correctSentence": "Der Ball gehört dem Kind."
+   },
+   "explanationAfterAnswerDE": "neutral: Im Dativ wird das zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم خنثی است؛ در Dativ به‌جای das می‌گوییم dem.",
+     "en": "This noun is neuter; in the dative, das becomes dem."
+    },
+    {
+     "de": "Der Ball gehört dem Kind.",
+     "fa": "توپ مال بچه است.",
+     "en": "The ball belongs to the child."
+    }
+   ],
+   "symbole": [
+    "dem Kind=nDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k45",
+   "lessonSlug": "dativ-artikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mit",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mit",
+   "promptEN": "Put the words in order. Start with: Mit",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schneller",
+     "Mit",
+     "der",
+     "Bahn",
+     "ich",
+     "bin"
+    ],
+    "correctSentence": "Mit der Bahn bin ich schneller."
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Mit der Bahn bin ich schneller.",
+     "fa": "با قطار زودتر می‌رسم.",
+     "en": "I'm faster by train."
+    }
+   ],
+   "symbole": [
+    "der Bahn=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k46",
+   "lessonSlug": "dativ-artikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre mit dem Auto.",
+    "instructionDE": "Ersetze „Auto“ durch „Straßenbahn“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Auto بگو Straßenbahn. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Auto\" with \"Straßenbahn\". Write the whole sentence.",
+    "correctAnswer": "Ich fahre mit der Straßenbahn."
+   },
+   "explanationAfterAnswerDE": "feminin: Im Dativ wird die zu der.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مؤنث است؛ در Dativ به‌جای die می‌گوییم der.",
+     "en": "This noun is feminine; in the dative, die becomes der."
+    },
+    {
+     "de": "Ich fahre mit der Straßenbahn.",
+     "fa": "با تراموا می‌روم.",
+     "en": "I'm going by tram."
+    }
+   ],
+   "symbole": [
+    "der Straßenbahn=fDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k47",
+   "lessonSlug": "dativ-artikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie spielt mit dem Kind.",
+    "instructionDE": "Setze „Kind“ in den Plural. Schreib den ganzen Satz.",
+    "instructionFA": "اسم Kind را جمع کن. کل جمله را بنویس.",
+    "instructionEN": "Make \"Kind\" plural. Write the whole sentence.",
+    "correctAnswer": "Sie spielt mit den Kindern."
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم هم یک -n می‌گیرد.",
+     "en": "In the dative plural the noun takes an extra -n."
+    },
+    {
+     "de": "Sie spielt mit den Kindern.",
+     "fa": "او با بچه‌ها بازی می‌کند.",
+     "en": "She is playing with the children."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k48",
+   "lessonSlug": "dativ-artikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir danken der Ärztin.",
+    "instructionDE": "Ersetze „Ärztin“ durch „Arzt“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Ärztin بگو Arzt. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Ärztin\" with \"Arzt\". Write the whole sentence.",
+    "correctAnswer": "Wir danken dem Arzt."
+   },
+   "explanationAfterAnswerDE": "maskulin: Im Dativ wird der zu dem.",
+   "erklaerung": [
+    {
+     "fa": "این اسم مذکر است؛ در Dativ به‌جای der می‌گوییم dem.",
+     "en": "This noun is masculine; in the dative, der becomes dem."
+    },
+    {
+     "de": "Wir danken dem Arzt.",
+     "fa": "از پزشک تشکر می‌کنیم.",
+     "en": "We thank the doctor."
+    }
+   ],
+   "symbole": [
+    "dem Arzt=mDan"
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k49",
+   "lessonSlug": "dativ-artikel",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Verbinde.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wer?",
+      "right": "der Bäcker"
+     },
+     {
+      "left": "wen?",
+      "right": "den Bäcker"
+     },
+     {
+      "left": "wem?",
+      "right": "dem Bäcker"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: wer? Akkusativ: wen? Dativ: wem?",
+   "erklaerung": [
+    {
+     "fa": "برای Nominativ می‌پرسیم wer، برای Akkusativ می‌پرسیم wen و برای Dativ می‌پرسیم wem.",
+     "en": "Ask wer for the nominative, wen for the accusative and wem for the dative."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-artikel-k50",
+   "lessonSlug": "dativ-artikel",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Verbinde.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit … Schlüssel",
+      "right": "dem"
+     },
+     {
+      "left": "mit … Brille",
+      "right": "der"
+     },
+     {
+      "left": "mit … Schuhen",
+      "right": "den"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: wer? Akkusativ: wen? Dativ: wem?",
+   "erklaerung": [
+    {
+     "fa": "برای Nominativ می‌پرسیم wer، برای Akkusativ می‌پرسیم wen و برای Dativ می‌پرسیم wem.",
+     "en": "Ask wer for the nominative, wen for the accusative and wem for the dative."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k1",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich lerne mit ___ Nachbarin. (eine Nachbarin)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Ich lerne mit einer Nachbarin.",
+     "fa": "من با یک خانم همسایه درس می‌خوانم.",
+     "en": "I study with a neighbour."
+    }
+   ],
+   "symbole": [
+    "einer Nachbarin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k2",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Amir lernt mit ___ Freund aus Köln. (ein Freund)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Amir lernt mit einem Freund aus Köln.",
+     "fa": "امیر با دوستی از کلن درس می‌خواند.",
+     "en": "Amir studies with a friend from Cologne."
+    }
+   ],
+   "symbole": [
+    "einem Freund=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k3",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sara lernt lieber mit ___ Buch. (ein Buch)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Sara lernt lieber mit einem Buch.",
+     "fa": "سارا ترجیح می‌دهد با کتاب یاد بگیرد.",
+     "en": "Sara prefers learning with a book."
+    }
+   ],
+   "symbole": [
+    "einem Buch=nDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k4",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Lin übt mit ___ App. (eine App)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Lin übt mit einer App.",
+     "fa": "لین با یک برنامه تمرین می‌کند.",
+     "en": "Lin practises with an app."
+    }
+   ],
+   "symbole": [
+    "einer App=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k5",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Tim hat Unterricht bei ___ Lehrer aus Salzburg. (ein Lehrer)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Tim hat Unterricht bei einem Lehrer aus Salzburg.",
+     "fa": "تیم پیش معلمی از زالتسبورگ درس می‌گیرد.",
+     "en": "Tim has lessons with a teacher from Salzburg."
+    }
+   ],
+   "symbole": [
+    "einem Lehrer=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k6",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mina spricht oft mit ___ Mädchen aus ihrer Klasse. (ein Mädchen)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Mina spricht oft mit einem Mädchen aus ihrer Klasse.",
+     "fa": "مینا زیاد با دختری از کلاسش حرف می‌زند.",
+     "en": "Mina often talks to a girl from her class."
+    }
+   ],
+   "symbole": [
+    "einem Mädchen=nDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k7",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Mit wem oder womit lernen sie Deutsch? Ergänze.",
+   "promptFA": "با چه کسی یا با چه چیزی آلمانی یاد می‌گیرند؟ کامل کن.",
+   "promptEN": "Who or what do they learn German with? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Paul übt jeden Dienstag mit ___ Gruppe im Park. (eine Gruppe)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Paul übt jeden Dienstag mit einer Gruppe im Park.",
+     "fa": "پاول هر سه‌شنبه با گروهی در پارک تمرین می‌کند.",
+     "en": "Paul practises with a group in the park every Tuesday."
+    }
+   ],
+   "symbole": [
+    "einer Gruppe=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k8",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wohnt mit drei ___ auf dem Land. (die Hunde)",
+    "correctAnswer": "Hunden",
+    "alternatives": [
+     "Hunde",
+     "Hund"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Sie wohnt mit drei Hunden auf dem Land.",
+     "fa": "او با سه سگ در روستا زندگی می‌کند.",
+     "en": "She lives in the country with three dogs."
+    }
+   ],
+   "symbole": [
+    "Hunden=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k9",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir feiern mit zwanzig ___. (die Gäste)",
+    "correctAnswer": "Gästen",
+    "alternatives": [
+     "Gäste",
+     "Gast"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Wir feiern mit zwanzig Gästen.",
+     "fa": "با بیست مهمان جشن می‌گیریم.",
+     "en": "We are celebrating with twenty guests."
+    }
+   ],
+   "symbole": [
+    "Gästen=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k10",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er reist mit zwei ___. (der Koffer, Plural)",
+    "correctAnswer": "Koffern",
+    "alternatives": [
+     "Koffer",
+     "Koffers"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Er reist mit zwei Koffern.",
+     "fa": "او با دو چمدان سفر می‌کند.",
+     "en": "He is travelling with two suitcases."
+    }
+   ],
+   "symbole": [
+    "Koffern=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k11",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche ein Haus mit vier ___. (die Zimmer)",
+    "correctAnswer": "Zimmern",
+    "alternatives": [
+     "Zimmer",
+     "Zimmers"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Ich suche ein Haus mit vier Zimmern.",
+     "fa": "دنبال خانه‌ای با چهار اتاق می‌گردم.",
+     "en": "I'm looking for a house with four rooms."
+    }
+   ],
+   "symbole": [
+    "Zimmern=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k12",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Gruppe fährt mit drei ___ zum Hotel. (das Taxi, Plural)",
+    "correctAnswer": "Taxis",
+    "alternatives": [
+     "Taxi",
+     "Taxin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural auf -s: kein -n im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "جمعی که با -s تمام می‌شود، در Dativ دیگر -n نمی‌گیرد.",
+     "en": "A plural ending in -s takes no -n in the dative."
+    },
+    {
+     "de": "Die Gruppe fährt mit drei Taxis zum Hotel.",
+     "fa": "گروه با سه تاکسی به هتل می‌رود.",
+     "en": "The group is going to the hotel in three taxis."
+    }
+   ],
+   "symbole": [
+    "Taxis=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k13",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Kita spielt er mit vielen ___. (das Baby, Plural)",
+    "correctAnswer": "Babys",
+    "alternatives": [
+     "Baby",
+     "Babyn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural auf -s: kein -n im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "جمعی که با -s تمام می‌شود، در Dativ دیگر -n نمی‌گیرد.",
+     "en": "A plural ending in -s takes no -n in the dative."
+    },
+    {
+     "de": "In der Kita spielt er mit vielen Babys.",
+     "fa": "او در مهدکودک با نوزادهای زیادی بازی می‌کند.",
+     "en": "At the nursery he plays with lots of babies."
+    }
+   ],
+   "symbole": [
+    "Babys=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k14",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Nicht nur einer: Ergänze das Nomen im Dativ Plural.",
+   "promptFA": "این بار بیشتر از یکی است. اسم را در Dativ جمع کامل کن.",
+   "promptEN": "More than one: fill in the noun in the dative plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie telefoniert heute mit fünf ___. (die Kundin, Plural)",
+    "correctAnswer": "Kundinnen",
+    "alternatives": [
+     "Kundin",
+     "Kundinnens"
+    ]
+   },
+   "explanationAfterAnswerDE": "Endet der Plural schon auf -n, bleibt das Nomen gleich.",
+   "erklaerung": [
+    {
+     "fa": "جمع این اسم خودش با -n تمام می‌شود، پس عوض نمی‌شود.",
+     "en": "The plural already ends in -n, so the noun does not change."
+    },
+    {
+     "de": "Sie telefoniert heute mit fünf Kundinnen.",
+     "fa": "امروز با پنج مشتری خانم تلفنی حرف می‌زند.",
+     "en": "She is phoning five customers today."
+    }
+   ],
+   "symbole": [
+    "Kundinnen=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k15",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Frau Berger arbeitet bei der Information. Ergänze.",
+   "promptFA": "خانم برگر در بخش اطلاعات کار می‌کند. کامل کن.",
+   "promptEN": "Ms Berger works at the information desk. Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Berger hilft ___ Touristin aus Japan. (eine Touristin)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Frau Berger hilft einer Touristin aus Japan.",
+     "fa": "خانم برگر به گردشگری از ژاپن کمک می‌کند.",
+     "en": "Ms Berger is helping a tourist from Japan."
+    }
+   ],
+   "symbole": [
+    "einer Touristin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k16",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Frau Berger arbeitet bei der Information. Ergänze.",
+   "promptFA": "خانم برگر در بخش اطلاعات کار می‌کند. کامل کن.",
+   "promptEN": "Ms Berger works at the information desk. Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie gibt ___ Kind einen Luftballon. (ein Kind)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Sie gibt einem Kind einen Luftballon.",
+     "fa": "به یک بچه بادکنک می‌دهد.",
+     "en": "She gives a child a balloon."
+    }
+   ],
+   "symbole": [
+    "einem Kind=nDun",
+    "einen Luftballon=mAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k17",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Frau Berger arbeitet bei der Information. Ergänze.",
+   "promptFA": "خانم برگر در بخش اطلاعات کار می‌کند. کامل کن.",
+   "promptEN": "Ms Berger works at the information desk. Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie zeigt ___ Autofahrer den Weg. (ein Autofahrer)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "ein",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Sie zeigt einem Autofahrer den Weg.",
+     "fa": "به یک راننده راه را نشان می‌دهد.",
+     "en": "She shows a driver the way."
+    }
+   ],
+   "symbole": [
+    "einem Autofahrer=mDun",
+    "den Weg=mAan"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k18",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Frau Berger arbeitet bei der Information. Ergänze.",
+   "promptFA": "خانم برگر در بخش اطلاعات کار می‌کند. کامل کن.",
+   "promptEN": "Ms Berger works at the information desk. Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend schreibt sie ___ Freundin eine Nachricht. (eine Freundin)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "einem",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Am Abend schreibt sie einer Freundin eine Nachricht.",
+     "fa": "شب برای دوستی پیام می‌نویسد.",
+     "en": "In the evening she writes a message to a friend."
+    }
+   ],
+   "symbole": [
+    "einer Freundin=fDun",
+    "eine Nachricht=fAun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k19",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er antwortet heute ___ Kundin. (keine Kundin)",
+    "correctAnswer": "keiner",
+    "alternatives": [
+     "keine",
+     "keinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Er antwortet heute keiner Kundin.",
+     "fa": "امروز جواب هیچ مشتری‌ای را نمی‌دهد.",
+     "en": "He doesn't answer any customer today."
+    }
+   ],
+   "symbole": [
+    "keiner Kundin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k20",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er dankt ___ Verkäufer. (kein Verkäufer)",
+    "correctAnswer": "keinem",
+    "alternatives": [
+     "kein",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Er dankt keinem Verkäufer.",
+     "fa": "از هیچ فروشنده‌ای تشکر نمی‌کند.",
+     "en": "He doesn't thank any shop assistant."
+    }
+   ],
+   "symbole": [
+    "keinem Verkäufer=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k21",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er spielt mit ___ Kind. (kein Kind)",
+    "correctAnswer": "keinem",
+    "alternatives": [
+     "kein",
+     "keiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Er spielt mit keinem Kind.",
+     "fa": "با هیچ بچه‌ای بازی نمی‌کند.",
+     "en": "He doesn't play with any child."
+    }
+   ],
+   "symbole": [
+    "keinem Kind=nDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k22",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er schenkt ___ Musikerin auf der Straße Geld. (keine Musikerin)",
+    "correctAnswer": "keiner",
+    "alternatives": [
+     "keine",
+     "keinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Er schenkt keiner Musikerin auf der Straße Geld.",
+     "fa": "به هیچ نوازنده‌ی خیابانی پول نمی‌دهد.",
+     "en": "He gives no musician in the street any money."
+    }
+   ],
+   "symbole": [
+    "keiner Musikerin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k23",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er schreibt ___ Freunden zum Geburtstag. (keine Freunde)",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "keine",
+     "keiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
+    },
+    {
+     "de": "Er schreibt keinen Freunden zum Geburtstag.",
+     "fa": "برای تولد به هیچ دوستی پیام نمی‌دهد.",
+     "en": "He doesn't write to any friends on their birthdays."
+    }
+   ],
+   "symbole": [
+    "keinen Freunden=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k24",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er spricht heute mit ___ Menschen. (kein Mensch)",
+    "correctAnswer": "keinem",
+    "alternatives": [
+     "kein",
+     "keiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Er spricht heute mit keinem Menschen.",
+     "fa": "امروز با هیچ‌کس حرف نمی‌زند.",
+     "en": "He isn't talking to anyone today."
+    }
+   ],
+   "symbole": [
+    "keinem Menschen=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k25",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Herr Kohl hat heute schlechte Laune. Ergänze kein im Dativ.",
+   "promptFA": "آقای کول امروز بداخلاق است. شکل Dativ کلمه‌ی kein را کامل کن.",
+   "promptEN": "Mr Kohl is in a bad mood today. Fill in kein in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hilft ___ Nachbarn im Haus. (keine Nachbarn, Plural)",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "keine",
+     "keiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
+    },
+    {
+     "de": "Er hilft keinen Nachbarn im Haus.",
+     "fa": "به هیچ همسایه‌ای در ساختمان کمک نمی‌کند.",
+     "en": "He doesn't help any neighbours in the building."
+    }
+   ],
+   "symbole": [
+    "keinen Nachbarn=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k26",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst tanze ich mit ___ Vater. (mein Vater)",
+    "correctAnswer": "meinem",
+    "alternatives": [
+     "mein",
+     "meinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Zuerst tanze ich mit meinem Vater.",
+     "fa": "اول با پدرم می‌رقصم.",
+     "en": "First I dance with my father."
+    }
+   ],
+   "symbole": [
+    "meinem Vater=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k27",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Cousine kommt mit ___ Mann. (ihr Mann)",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihr",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Meine Cousine kommt mit ihrem Mann.",
+     "fa": "دخترعمویم با شوهرش می‌آید.",
+     "en": "My cousin is coming with her husband."
+    }
+   ],
+   "symbole": [
+    "ihrem Mann=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k28",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Onkel kommt mit ___ Tochter. (seine Tochter)",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Mein Onkel kommt mit seiner Tochter.",
+     "fa": "عمویم با دخترش می‌آید.",
+     "en": "My uncle is coming with his daughter."
+    }
+   ],
+   "symbole": [
+    "seiner Tochter=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k29",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir feiern bei ___ Großeltern im Garten. (meine Großeltern)",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "meine",
+     "meiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
+    },
+    {
+     "de": "Wir feiern bei meinen Großeltern im Garten.",
+     "fa": "در باغ پدربزرگ و مادربزرگم جشن می‌گیریم.",
+     "en": "We are celebrating in my grandparents' garden."
+    }
+   ],
+   "symbole": [
+    "meinen Großeltern=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k30",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Nachbarn sind mit ___ Kindern da. (ihre Kinder)",
+    "correctAnswer": "ihren",
+    "alternatives": [
+     "ihre",
+     "ihrem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
+    },
+    {
+     "de": "Die Nachbarn sind mit ihren Kindern da.",
+     "fa": "همسایه‌ها با بچه‌هایشان آمده‌اند.",
+     "en": "The neighbours are here with their children."
+    }
+   ],
+   "symbole": [
+    "ihren Kindern=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k31",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Torte ist von ___ Schwester. (meine Schwester)",
+    "correctAnswer": "meiner",
+    "alternatives": [
+     "meine",
+     "meinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Die Torte ist von meiner Schwester.",
+     "fa": "کیک را خواهرم آورده است.",
+     "en": "The cake is from my sister."
+    }
+   ],
+   "symbole": [
+    "meiner Schwester=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k32",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Später singe ich mit ___ Freunden. (meine Freunde)",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "meine",
+     "meiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
+    },
+    {
+     "de": "Später singe ich mit meinen Freunden.",
+     "fa": "بعدتر با دوست‌هایم آواز می‌خوانم.",
+     "en": "Later I sing with my friends."
+    }
+   ],
+   "symbole": [
+    "meinen Freunden=pDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k33",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "fillBlank",
+   "promptDE": "Auf der Hochzeit: Ergänze den Possessivartikel im Dativ.",
+   "promptFA": "در عروسی: آرتیکل ملکی را در Dativ کامل کن.",
+   "promptEN": "At the wedding: fill in the possessive in the dative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Foto schicke ich ___ Bruder in Kanada. (mein Bruder)",
+    "correctAnswer": "meinem",
+    "alternatives": [
+     "mein",
+     "meinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Das Foto schicke ich meinem Bruder in Kanada.",
+     "fa": "عکس را برای برادرم در کانادا می‌فرستم.",
+     "en": "I'll send the photo to my brother in Canada."
+    }
+   ],
+   "symbole": [
+    "meinem Bruder=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k34",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich wohne bei einer Freundin.",
+     "Ich wohne bei eine Freundin.",
+     "Ich wohne bei einem Freundin."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Ich wohne bei einer Freundin.",
+     "fa": "پیش یک دوست زندگی می‌کنم.",
+     "en": "I'm staying with a friend."
+    }
+   ],
+   "symbole": [
+    "einer Freundin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k35",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie kommt mit vier Kindern.",
+     "Sie kommt mit vier Kinder.",
+     "Sie kommt mit vieren Kinder."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Sie kommt mit vier Kindern.",
+     "fa": "او با چهار بچه می‌آید.",
+     "en": "She is coming with four children."
+    }
+   ],
+   "symbole": [
+    "Kindern=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k36",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meinem",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meinem",
+   "promptEN": "Put the words in order. Start with: Meinem",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Meinem",
+     "Motorrad",
+     "das",
+     "gehört",
+     "Bruder"
+    ],
+    "correctSentence": "Meinem Bruder gehört das Motorrad."
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Meinem Bruder gehört das Motorrad.",
+     "fa": "موتور مال برادرم است.",
+     "en": "The motorbike belongs to my brother."
+    }
+   ],
+   "symbole": [
+    "Meinem Bruder=mDun",
+    "das Motorrad=nNan"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k37",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Mit",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Mit",
+   "promptEN": "Put the words in order. Start with: Mit",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Mit",
+     "deiner",
+     "das",
+     "Hilfe",
+     "ich",
+     "schaffe"
+    ],
+    "correctSentence": "Mit deiner Hilfe schaffe ich das."
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Mit deiner Hilfe schaffe ich das.",
+     "fa": "با کمک تو از پسش برمی‌آیم.",
+     "en": "With your help I'll manage it."
+    }
+   ],
+   "symbole": [
+    "deiner Hilfe=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k38",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich koche mit einem Freund.",
+    "instructionDE": "Ersetze „Freund“ durch „Freundin“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Freund بگو Freundin. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Freund\" with \"Freundin\". Write the whole sentence.",
+    "correctAnswer": "Ich koche mit einer Freundin."
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er.",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث است، پس پایان Dativ می‌شود -er.",
+     "en": "The noun is feminine, so the dative ending is -er."
+    },
+    {
+     "de": "Ich koche mit einer Freundin.",
+     "fa": "با یک دوست خانم آشپزی می‌کنم.",
+     "en": "I'm cooking with a (female) friend."
+    }
+   ],
+   "symbole": [
+    "einer Freundin=fDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k39",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er spielt mit seiner Katze.",
+    "instructionDE": "Ersetze „Katze“ durch „Hund“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Katze بگو Hund. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Katze\" with \"Hund\". Write the whole sentence.",
+    "correctAnswer": "Er spielt mit seinem Hund."
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    },
+    {
+     "de": "Er spielt mit seinem Hund.",
+     "fa": "او با سگش بازی می‌کند.",
+     "en": "He is playing with his dog."
+    }
+   ],
+   "symbole": [
+    "seinem Hund=mDun"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k40",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie reist mit einem Kind.",
+    "instructionDE": "Sag: zwei Kinder. Schreib den ganzen Satz.",
+    "instructionFA": "این بار دو بچه همراهش هستند. کل جمله را بنویس.",
+    "instructionEN": "This time she has two children with her. Write the whole sentence.",
+    "correctAnswer": "Sie reist mit zwei Kindern."
+   },
+   "explanationAfterAnswerDE": "Dativ Plural: Das Nomen bekommt ein -n.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ جمع، خود اسم یک -n می‌گیرد، حتی بدون آرتیکل.",
+     "en": "In the dative plural the noun takes an -n, even without an article."
+    },
+    {
+     "de": "Sie reist mit zwei Kindern.",
+     "fa": "او با دو بچه سفر می‌کند.",
+     "en": "She is travelling with two children."
+    }
+   ],
+   "symbole": [
+    "Kindern=pDn"
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k41",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "matching",
+   "promptDE": "Welche Form passt? Verbinde.",
+   "promptFA": "کدام شکل می‌خورد؟ وصل کن.",
+   "promptEN": "Which form fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit … Onkel",
+      "right": "meinem"
+     },
+     {
+      "left": "mit … Tante",
+      "right": "meiner"
+     },
+     {
+      "left": "mit … Cousins",
+      "right": "meinen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em.",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی است، پس پایان Dativ می‌شود -em.",
+     "en": "The noun is masculine or neuter, so the dative ending is -em."
+    }
+   ]
+  },
+  {
+   "id": "ex-dativ-ein-kein-mein-k42",
+   "lessonSlug": "dativ-ein-kein-mein",
+   "type": "matching",
+   "promptDE": "Wie heißt die Form im Dativ? Verbinde.",
+   "promptFA": "شکل Dativ کدام است؟ وصل کن.",
+   "promptEN": "What is the dative form? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein Freund",
+      "right": "einem Freund"
+     },
+     {
+      "left": "eine Freundin",
+      "right": "einer Freundin"
+     },
+     {
+      "left": "Freunde",
+      "right": "Freunden"
+     },
+     {
+      "left": "keine Freunde",
+      "right": "keinen Freunden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en, und das Nomen endet auf -n.",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع است، پس پایان Dativ می‌شود -en و خود اسم هم به -n تمام می‌شود.",
+     "en": "The noun is plural, so the dative ending is -en and the noun ends in -n."
     }
    ]
   }

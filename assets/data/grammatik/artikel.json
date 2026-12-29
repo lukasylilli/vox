@@ -1166,6 +1166,105 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "ihr, ihr, Ihr",
+     "headingFA": "یک شکل، سه معنی",
+     "headingEN": "One form, three meanings",
+     "bodyDE": "„ihr“ kann zu einer Frau oder zu mehreren Personen gehören. „Ihr“ mit großem I gehört zu „Sie“. Der Zusammenhang hilft.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی ihr می‌تواند مال یک زن باشد یا مال چند نفر. با حرف بزرگ یعنی مالِ شما، محترمانه:",
+       "en": "ihr can refer to one woman or to several people. With a capital letter it is the polite \"your\":"
+      },
+      {
+       "de": "Lisa sucht **ihr** Handy.",
+       "fa": "لیزا دنبال موبایلش می‌گردد.",
+       "en": "Lisa is looking for her phone.",
+       "analyse": [
+        {
+         "de": "ihr",
+         "fa": "مالِ لیزا",
+         "en": "Lisa's"
+        }
+       ],
+       "symbole": [
+        "ihr Handy=nAun"
+       ]
+      },
+      {
+       "de": "Lisa und Tom suchen **ihr** Hotel.",
+       "fa": "لیزا و تام دنبال هتلشان می‌گردند.",
+       "en": "Lisa and Tom are looking for their hotel.",
+       "analyse": [
+        {
+         "de": "ihr",
+         "fa": "مالِ هر دو",
+         "en": "belongs to both"
+        }
+       ],
+       "symbole": [
+        "ihr Hotel=nAun"
+       ]
+      },
+      {
+       "de": "Frau Lind, ist das **Ihr** Koffer?",
+       "fa": "خانم لیند، این چمدان شماست؟",
+       "en": "Ms Lind, is this your suitcase?",
+       "analyse": [
+        {
+         "de": "Ihr",
+         "fa": "مالِ شما",
+         "en": "yours, polite"
+        }
+       ],
+       "symbole": [
+        "Ihr Koffer=mNun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Zwei Fragen: Wer? Und welches Nomen?",
+     "headingFA": "دو سؤال: مال کی؟ و کدام اسم؟",
+     "headingEN": "Two questions: whose? and which noun?",
+     "bodyDE": "Frage zuerst: Wem gehört es? Das gibt den Stamm (sein, ihr, unser). Dann: Welches Genus hat das Nomen? Das gibt die Endung.",
+     "teile": [
+      {
+       "fa": "اول صاحبش را پیدا کن؛ این خود کلمه را تعیین می‌کند. بعد به اسم نگاه کن؛ این پایان را تعیین می‌کند:",
+       "en": "First find the owner; that gives you the word. Then look at the noun; that gives you the ending:"
+      },
+      {
+       "de": "Omar liebt Musik. Das ist **seine** Gitarre.",
+       "fa": "عمر عاشق موسیقی است. این گیتار اوست.",
+       "en": "Omar loves music. This is his guitar.",
+       "analyse": [
+        {
+         "de": "sein-",
+         "fa": "چون عمر مرد است",
+         "en": "because Omar is a man"
+        },
+        {
+         "de": "-e",
+         "fa": "چون Gitarre مؤنث است",
+         "en": "because Gitarre is feminine"
+        }
+       ],
+       "symbole": [
+        "seine Gitarre=fNun"
+       ]
+      },
+      {
+       "de": "Wir haben zwei Kinder. **Unsere** Kinder sind klein.",
+       "fa": "دو بچه داریم. بچه‌هایمان کوچک‌اند.",
+       "en": "We have two children. Our children are small.",
+       "symbole": [
+        "Unsere Kinder=pNun"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1223,7 +1322,28 @@
      "symbole": [
       "Sein Bruder=mNun"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Eure Wohnung ist wirklich gemütlich.",
+     "meaningFA": "آپارتمانتان واقعاً دنج است.",
+     "meaningEN": "Your flat is really cosy.",
+     "symbole": [
+      "Eure Wohnung=fNun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Tina und Ralf verkaufen ihr Auto.",
+     "meaningFA": "تینا و رالف ماشینشان را می‌فروشند.",
+     "meaningEN": "Tina and Ralf are selling their car.",
+     "symbole": [
+      "ihr Auto=nAun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1280,6 +1400,93 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Alle Formen im Nominativ",
+     "titleFA": "همه‌ی شکل‌ها در Nominativ",
+     "titleEN": "All forms in the nominative",
+     "style": "simple",
+     "columns": [
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "mein Vater",
+        "mein Auto",
+        "meine Mutter",
+        "meine Eltern"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "dein Vater",
+        "dein Auto",
+        "deine Mutter",
+        "deine Eltern"
+       ]
+      },
+      {
+       "rowLabel": "er / es",
+       "cells": [
+        "sein Vater",
+        "sein Auto",
+        "seine Mutter",
+        "seine Eltern"
+       ]
+      },
+      {
+       "rowLabel": "sie",
+       "cells": [
+        "ihr Vater",
+        "ihr Auto",
+        "ihre Mutter",
+        "ihre Eltern"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "unser Vater",
+        "unser Auto",
+        "unsere Mutter",
+        "unsere Eltern"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "euer Vater",
+        "euer Auto",
+        "eure Mutter",
+        "eure Eltern"
+       ]
+      },
+      {
+       "rowLabel": "sie (Plural)",
+       "cells": [
+        "ihr Vater",
+        "ihr Auto",
+        "ihre Mutter",
+        "ihre Eltern"
+       ]
+      },
+      {
+       "rowLabel": "Sie",
+       "cells": [
+        "Ihr Vater",
+        "Ihr Auto",
+        "Ihre Mutter",
+        "Ihre Eltern"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -1294,7 +1501,38 @@
     "ex-poss-5",
     "ex-poss-6",
     "ex-poss-7",
-    "ex-poss-8"
+    "ex-poss-8",
+    "ex-possessivartikel-k1",
+    "ex-possessivartikel-k2",
+    "ex-possessivartikel-k3",
+    "ex-possessivartikel-k4",
+    "ex-possessivartikel-k5",
+    "ex-possessivartikel-k6",
+    "ex-possessivartikel-k7",
+    "ex-possessivartikel-k8",
+    "ex-possessivartikel-k9",
+    "ex-possessivartikel-k10",
+    "ex-possessivartikel-k11",
+    "ex-possessivartikel-k12",
+    "ex-possessivartikel-k13",
+    "ex-possessivartikel-k14",
+    "ex-possessivartikel-k15",
+    "ex-possessivartikel-k16",
+    "ex-possessivartikel-k17",
+    "ex-possessivartikel-k18",
+    "ex-possessivartikel-k19",
+    "ex-possessivartikel-k20",
+    "ex-possessivartikel-k21",
+    "ex-possessivartikel-k22",
+    "ex-possessivartikel-k23",
+    "ex-possessivartikel-k24",
+    "ex-possessivartikel-k25",
+    "ex-possessivartikel-k26",
+    "ex-possessivartikel-k27",
+    "ex-possessivartikel-k28",
+    "ex-possessivartikel-k29",
+    "ex-possessivartikel-k30",
+    "ex-possessivartikel-k31"
    ]
   },
   {
@@ -1428,6 +1666,51 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Immer wie kein",
+     "headingFA": "همیشه مثل kein",
+     "headingEN": "Always like kein",
+     "bodyDE": "Der Possessivartikel hat in jedem Kasus dieselbe Endung wie „kein“. Wer kein kann, kann auch mein, dein, unser.",
+     "teile": [
+      {
+       "fa": "اگر شک داری، kein را جای آن بگذار. پایان هر دو همیشه یکی است:",
+       "en": "If in doubt, try kein instead. The endings are always the same:"
+      },
+      {
+       "de": "Ich habe **keinen Stift**.",
+       "fa": "خودکار ندارم.",
+       "en": "I don't have a pen.",
+       "symbole": [
+        "keinen Stift=mAun"
+       ]
+      },
+      {
+       "de": "Ich habe **deinen Stift**.",
+       "fa": "خودکار تو دست من است.",
+       "en": "I have your pen.",
+       "symbole": [
+        "deinen Stift=mAun"
+       ]
+      },
+      {
+       "de": "Er hilft **keinen Leuten**.",
+       "fa": "او به هیچ‌کس کمک نمی‌کند.",
+       "en": "He doesn't help any people.",
+       "symbole": [
+        "keinen Leuten=pDun"
+       ]
+      },
+      {
+       "de": "Er hilft **seinen Freunden**.",
+       "fa": "او به دوست‌هایش کمک می‌کند.",
+       "en": "He helps his friends.",
+       "symbole": [
+        "seinen Freunden=pDun"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1485,7 +1768,29 @@
      "symbole": [
       "Ihren Ausweis=mAun"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Wir laden unsere Nachbarn zum Essen ein.",
+     "meaningFA": "همسایه‌هایمان را به غذا دعوت می‌کنیم.",
+     "meaningEN": "We are inviting our neighbours to a meal.",
+     "symbole": [
+      "unsere Nachbarn=pAun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Das Buch gehört meinem Kollegen.",
+     "meaningFA": "کتاب مال همکارم است.",
+     "meaningEN": "The book belongs to my colleague.",
+     "symbole": [
+      "Das Buch=nNan",
+      "meinem Kollegen=mDun"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1533,6 +1838,52 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "euer mit und ohne Endung",
+     "titleFA": "euer با پایان و بدون پایان",
+     "titleEN": "euer with and without an ending",
+     "style": "simple",
+     "columns": [
+      "Nominativ",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "euer Vater",
+        "euren Vater",
+        "eurem Vater"
+       ]
+      },
+      {
+       "rowLabel": "neutral",
+       "cells": [
+        "euer Auto",
+        "euer Auto",
+        "eurem Auto"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "eure Mutter",
+        "eure Mutter",
+        "eurer Mutter"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "eure Eltern",
+        "eure Eltern",
+        "euren Eltern"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -1546,7 +1897,23 @@
     "ex-possessivartikel-endungen-5",
     "ex-possessivartikel-endungen-6",
     "ex-possessivartikel-endungen-7",
-    "ex-possessivartikel-endungen-8"
+    "ex-possessivartikel-endungen-8",
+    "ex-possessivartikel-endungen-k1",
+    "ex-possessivartikel-endungen-k2",
+    "ex-possessivartikel-endungen-k3",
+    "ex-possessivartikel-endungen-k4",
+    "ex-possessivartikel-endungen-k5",
+    "ex-possessivartikel-endungen-k6",
+    "ex-possessivartikel-endungen-k7",
+    "ex-possessivartikel-endungen-k8",
+    "ex-possessivartikel-endungen-k9",
+    "ex-possessivartikel-endungen-k10",
+    "ex-possessivartikel-endungen-k11",
+    "ex-possessivartikel-endungen-k12",
+    "ex-possessivartikel-endungen-k13",
+    "ex-possessivartikel-endungen-k14",
+    "ex-possessivartikel-endungen-k15",
+    "ex-possessivartikel-endungen-k16"
    ]
   },
   {
@@ -1691,6 +2058,81 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Welcher? – Dieser!",
+     "headingFA": "سؤال و جواب با یک پایان",
+     "headingEN": "Question and answer, one ending",
+     "bodyDE": "welcher und dieser haben immer dieselbe Endung. In der Antwort kann das Nomen fehlen, dann steht dieser allein.",
+     "teile": [
+      {
+       "fa": "پایان welch- و dies- همیشه یکی است. در جواب لازم نیست اسم را تکرار کنی:",
+       "en": "welch- and dies- always share the same ending. You need not repeat the noun in the answer:"
+      },
+      {
+       "de": "**Welcher** Schrank ist alt? – **Dieser.**",
+       "fa": "کدام کمد قدیمی است؟ این یکی.",
+       "en": "Which cupboard is old? This one.",
+       "symbole": [
+        "Welcher Schrank=mNqn",
+        "Dieser=mNq"
+       ]
+      },
+      {
+       "de": "**Welches** Kleid nimmst du? – **Dieses.**",
+       "fa": "کدام پیراهن را برمی‌داری؟ این یکی را.",
+       "en": "Which dress are you taking? This one.",
+       "symbole": [
+        "Welches Kleid=nAqn",
+        "Dieses=nAq"
+       ]
+      },
+      {
+       "de": "**Welchen** Käse kaufen wir? – **Diesen.**",
+       "fa": "کدام پنیر را بخریم؟ این یکی را.",
+       "en": "Which cheese shall we buy? This one.",
+       "symbole": [
+        "Welchen Käse=mAqn",
+        "Diesen=mAq"
+       ]
+      },
+      {
+       "de": "Welchen Käse kaufen wir? – Dieser.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "dieser im Dativ",
+     "headingFA": "dieser در Dativ",
+     "headingEN": "dieser in the dative",
+     "bodyDE": "Im Dativ: diesem Mann, diesem Kind, dieser Frau, diesen Leuten. Im Plural bekommt das Nomen ein -n.",
+     "teile": [
+      {
+       "fa": "در Dativ هم پایان را از آرتیکل معین بگیر. در جمع، اسم هم -n می‌گیرد:",
+       "en": "In the dative too, take the ending from the definite article. In the plural the noun also takes -n:"
+      },
+      {
+       "de": "In **dieser** Straße gibt es drei Bäcker.",
+       "fa": "در این خیابان سه نانوایی هست.",
+       "en": "There are three bakeries in this street.",
+       "symbole": [
+        "dieser Straße=fDqn"
+       ]
+      },
+      {
+       "de": "Von **diesen** Bildern gefällt mir keins.",
+       "fa": "از هیچ‌کدام از این نقاشی‌ها خوشم نمی‌آید.",
+       "en": "I don't like any of these pictures.",
+       "symbole": [
+        "diesen Bildern=pDqn"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1752,7 +2194,29 @@
      "symbole": [
       "Diesen Film=mAqn"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Mit dieser App lerne ich jeden Tag.",
+     "meaningFA": "با این برنامه هر روز یاد می‌گیرم.",
+     "meaningEN": "I study with this app every day.",
+     "symbole": [
+      "dieser App=fDqn"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Welches Brot möchten Sie? – Dieses hier, bitte.",
+     "meaningFA": "کدام نان را می‌خواهید؟ لطفاً این یکی را.",
+     "meaningEN": "Which bread would you like? This one, please.",
+     "symbole": [
+      "Welches Brot=nAqn",
+      "Dieses=nAq"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -1810,7 +2274,26 @@
     "ex-demo-5",
     "ex-demo-6",
     "ex-demo-7",
-    "ex-demo-8"
+    "ex-demo-8",
+    "ex-demonstrativartikel-k1",
+    "ex-demonstrativartikel-k2",
+    "ex-demonstrativartikel-k3",
+    "ex-demonstrativartikel-k4",
+    "ex-demonstrativartikel-k5",
+    "ex-demonstrativartikel-k6",
+    "ex-demonstrativartikel-k7",
+    "ex-demonstrativartikel-k8",
+    "ex-demonstrativartikel-k9",
+    "ex-demonstrativartikel-k10",
+    "ex-demonstrativartikel-k11",
+    "ex-demonstrativartikel-k12",
+    "ex-demonstrativartikel-k13",
+    "ex-demonstrativartikel-k14",
+    "ex-demonstrativartikel-k15",
+    "ex-demonstrativartikel-k16",
+    "ex-demonstrativartikel-k17",
+    "ex-demonstrativartikel-k18",
+    "ex-demonstrativartikel-k19"
    ]
   },
   {
@@ -2705,6 +3188,93 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Plural und feminin",
+     "headingFA": "جمع و مؤنث",
+     "headingEN": "Plural and feminine",
+     "bodyDE": "Im Nominativ und Akkusativ heißt es feminin und im Plural „welche“. Im Dativ: feminin „welcher“, Plural „welchen“.",
+     "teile": [
+      {
+       "fa": "در Nominativ و Akkusativ برای مؤنث و جمع welche می‌آید. در Dativ این دو از هم جدا می‌شوند:",
+       "en": "In the nominative and accusative, feminine and plural both use welche. In the dative they differ:"
+      },
+      {
+       "de": "**Welche** Bücher liest du gern?",
+       "fa": "چه کتاب‌هایی را دوست داری بخوانی؟",
+       "en": "Which books do you like to read?",
+       "analyse": [
+        {
+         "de": "welche",
+         "fa": "جمع، Akkusativ",
+         "en": "plural, accusative"
+        }
+       ],
+       "symbole": [
+        "Welche Bücher=pAqn"
+       ]
+      },
+      {
+       "de": "Mit **welcher** Kollegin arbeitest du?",
+       "fa": "با کدام همکار خانم کار می‌کنی؟",
+       "en": "Which colleague do you work with?",
+       "analyse": [
+        {
+         "de": "welcher",
+         "fa": "مؤنث، Dativ",
+         "en": "feminine, dative"
+        }
+       ],
+       "symbole": [
+        "welcher Kollegin=fDqn"
+       ]
+      },
+      {
+       "de": "Mit **welchen** Kollegen arbeitest du?",
+       "fa": "با کدام همکارها کار می‌کنی؟",
+       "en": "Which colleagues do you work with?",
+       "analyse": [
+        {
+         "de": "welchen",
+         "fa": "جمع، Dativ",
+         "en": "plural, dative"
+        }
+       ],
+       "symbole": [
+        "welchen Kollegen=pDqn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Die Antwort steht im selben Kasus",
+     "headingFA": "جواب در همان حالت سؤال است",
+     "headingEN": "The answer keeps the same case",
+     "bodyDE": "Frage und Antwort haben denselben Kasus. Steht in der Frage eine Präposition, steht sie auch in der Antwort.",
+     "teile": [
+      {
+       "fa": "اگر سؤال حرف اضافه دارد، جواب کوتاه هم همان را لازم دارد:",
+       "en": "If the question has a preposition, the short answer needs it too:"
+      },
+      {
+       "de": "**Zu welchem** Friseur gehst du? – **Zu** Friseur Klein.",
+       "fa": "پیش کدام آرایشگر می‌روی؟ پیش آرایشگر کلاین.",
+       "en": "Which hairdresser do you go to? To Klein's.",
+       "symbole": [
+        "welchem Friseur=mDqn"
+       ]
+      },
+      {
+       "de": "**Welchen** Tee möchtest du? – **Den grünen.**",
+       "fa": "کدام چای را می‌خواهی؟ سبز را.",
+       "en": "Which tea would you like? The green one.",
+       "symbole": [
+        "Welchen Tee=mAqn"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -2765,7 +3335,29 @@
      "symbole": [
       "Welchen Film=mAqn"
      ]
+    },
+    {
+     "id": "ex-7",
+     "german": "In welcher Klasse ist dein Sohn?",
+     "meaningFA": "پسرت کلاس چندم است؟",
+     "meaningEN": "Which class is your son in?",
+     "symbole": [
+      "welcher Klasse=fDqn",
+      "dein Sohn=mNun"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Welchen Schülern hilfst du am Nachmittag?",
+     "meaningFA": "بعدازظهرها به کدام دانش‌آموزها کمک می‌کنی؟",
+     "meaningEN": "Which pupils do you help in the afternoon?",
+     "symbole": [
+      "Welchen Schülern=pDqn"
+     ]
     }
+   ],
+   "beispielStaende": [
+    6
    ],
    "tables": [
     {
@@ -2823,7 +3415,27 @@
     "ex-interr-5",
     "ex-interr-6",
     "ex-interr-7",
-    "ex-interr-8"
+    "ex-interr-8",
+    "ex-interrogativartikel-k1",
+    "ex-interrogativartikel-k2",
+    "ex-interrogativartikel-k3",
+    "ex-interrogativartikel-k4",
+    "ex-interrogativartikel-k5",
+    "ex-interrogativartikel-k6",
+    "ex-interrogativartikel-k7",
+    "ex-interrogativartikel-k8",
+    "ex-interrogativartikel-k9",
+    "ex-interrogativartikel-k10",
+    "ex-interrogativartikel-k11",
+    "ex-interrogativartikel-k12",
+    "ex-interrogativartikel-k13",
+    "ex-interrogativartikel-k14",
+    "ex-interrogativartikel-k15",
+    "ex-interrogativartikel-k16",
+    "ex-interrogativartikel-k17",
+    "ex-interrogativartikel-k18",
+    "ex-interrogativartikel-k19",
+    "ex-interrogativartikel-k20"
    ]
   },
   {
@@ -6852,6 +7464,2788 @@
      "de": "Meine Tante ist Krankenschwester.",
      "fa": "خاله‌ام پرستار است.",
      "en": "My aunt is a nurse."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k1",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe einen Bruder. ___ Bruder heißt Ali.",
+    "correctAnswer": "Mein",
+    "alternatives": [
+     "Meine",
+     "Dein"
+    ]
+   },
+   "explanationAfterAnswerDE": "ich: mein",
+   "erklaerung": [
+    {
+     "fa": "برای ich می‌گوییم mein؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "ich goes with mein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Ich habe einen Bruder. Mein Bruder heißt Ali.",
+     "fa": "یک برادر دارم. اسم برادرم علی است.",
+     "en": "I have a brother. My brother's name is Ali."
+    }
+   ],
+   "symbole": [
+    "Mein Bruder=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k2",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast ein Rad. ___ Rad ist schön.",
+    "correctAnswer": "Dein",
+    "alternatives": [
+     "Deine",
+     "Sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "du: dein",
+   "erklaerung": [
+    {
+     "fa": "برای du می‌گوییم dein؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "du goes with dein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Du hast ein Rad. Dein Rad ist schön.",
+     "fa": "تو یک دوچرخه داری. دوچرخه‌ات قشنگ است.",
+     "en": "You have a bike. Your bike is nice."
+    }
+   ],
+   "symbole": [
+    "Dein Rad=nNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k3",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Markus hat eine Katze. ___ Katze ist weiß.",
+    "correctAnswer": "Seine",
+    "alternatives": [
+     "Sein",
+     "Ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Markus hat eine Katze. Seine Katze ist weiß.",
+     "fa": "مارکوس یک گربه دارد. گربه‌اش سفید است.",
+     "en": "Markus has a cat. His cat is white."
+    }
+   ],
+   "symbole": [
+    "Seine Katze=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k4",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Laura hat einen Hund. ___ Hund ist alt.",
+    "correctAnswer": "Ihr",
+    "alternatives": [
+     "Ihre",
+     "Sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Laura hat einen Hund. Ihr Hund ist alt.",
+     "fa": "لاورا یک سگ دارد. سگش پیر است.",
+     "en": "Laura has a dog. Her dog is old."
+    }
+   ],
+   "symbole": [
+    "Ihr Hund=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k5",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben zwei Töchter. ___ Töchter studieren.",
+    "correctAnswer": "Unsere",
+    "alternatives": [
+     "Unser",
+     "Eure"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir: unser",
+   "erklaerung": [
+    {
+     "fa": "برای wir می‌گوییم unser؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "wir goes with unser; the noun that follows decides the ending."
+    },
+    {
+     "de": "Wir haben zwei Töchter. Unsere Töchter studieren.",
+     "fa": "دو دختر داریم. دخترهایمان دانشجو هستند.",
+     "en": "We have two daughters. Our daughters are at university."
+    }
+   ],
+   "symbole": [
+    "Unsere Töchter=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k6",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr habt einen Garten. ___ Garten ist groß.",
+    "correctAnswer": "Euer",
+    "alternatives": [
+     "Eure",
+     "Unser"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr: euer, mit Endung eur-",
+   "erklaerung": [
+    {
+     "fa": "برای ihr می‌گوییم euer، و وقتی پایان بگیرد eure.",
+     "en": "ihr goes with euer, which becomes eure when it takes an ending."
+    },
+    {
+     "de": "Ihr habt einen Garten. Euer Garten ist groß.",
+     "fa": "شما یک باغ دارید. باغتان بزرگ است.",
+     "en": "You have a garden. Your garden is big."
+    }
+   ],
+   "symbole": [
+    "Euer Garten=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k7",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sofia und Jan haben ein Haus. ___ Haus ist neu.",
+    "correctAnswer": "Ihr",
+    "alternatives": [
+     "Ihre",
+     "Sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (Plural): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش چند نفرند، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "There are several owners, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Sofia und Jan haben ein Haus. Ihr Haus ist neu.",
+     "fa": "سوفیا و یان یک خانه دارند. خانه‌شان نو است.",
+     "en": "Sofia and Jan have a house. Their house is new."
+    }
+   ],
+   "symbole": [
+    "Ihr Haus=nNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k8",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Wem gehört es? Ergänze.",
+   "promptFA": "مال کیست؟ کامل کن.",
+   "promptEN": "Who does it belong to? Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Huber, Sie haben heute einen Termin. ___ Termin ist um zehn.",
+    "correctAnswer": "Ihr",
+    "alternatives": [
+     "Ihre",
+     "Sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sie (höflich): Ihr, immer groß",
+   "erklaerung": [
+    {
+     "fa": "در خطاب محترمانه Ihr می‌آید، همیشه با حرف بزرگ.",
+     "en": "In polite address use Ihr, always with a capital letter."
+    },
+    {
+     "de": "Frau Huber, Sie haben heute einen Termin. Ihr Termin ist um zehn.",
+     "fa": "خانم هوبر، امروز وقت دارید. وقتتان ساعت ده است.",
+     "en": "Ms Huber, you have an appointment today. Your appointment is at ten."
+    }
+   ],
+   "symbole": [
+    "Ihr Termin=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k9",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist Herr Wolf und das ist ___ Büro.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "seine",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Das ist Herr Wolf und das ist sein Büro.",
+     "fa": "این آقای ولف است و این دفترش است.",
+     "en": "This is Mr Wolf and this is his office."
+    }
+   ],
+   "symbole": [
+    "sein Büro=nNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k10",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Wolf ist da, aber ___ Frau ist krank.",
+    "correctAnswer": "seine",
+    "alternatives": [
+     "sein",
+     "ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Herr Wolf ist da, aber seine Frau ist krank.",
+     "fa": "آقای ولف آمده، ولی خانمش مریض است.",
+     "en": "Mr Wolf is here, but his wife is ill."
+    }
+   ],
+   "symbole": [
+    "seine Frau=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k11",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr Wolf packt. Hier liegen ___ Hemden.",
+    "correctAnswer": "seine",
+    "alternatives": [
+     "sein",
+     "ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Herr Wolf packt. Hier liegen seine Hemden.",
+     "fa": "آقای ولف چمدان می‌بندد. پیراهن‌هایش اینجاست.",
+     "en": "Mr Wolf is packing. Here are his shirts."
+    }
+   ],
+   "symbole": [
+    "seine Hemden=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k12",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Wolf kommt später. ___ Zug hat Verspätung.",
+    "correctAnswer": "Ihr",
+    "alternatives": [
+     "Ihre",
+     "Sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Frau Wolf kommt später. Ihr Zug hat Verspätung.",
+     "fa": "خانم ولف دیرتر می‌آید. قطارش تأخیر دارد.",
+     "en": "Ms Wolf is coming later. Her train is delayed."
+    }
+   ],
+   "symbole": [
+    "Ihr Zug=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k13",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Wolf ist Ärztin. ___ Praxis ist im Zentrum.",
+    "correctAnswer": "Ihre",
+    "alternatives": [
+     "Ihr",
+     "Seine"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Frau Wolf ist Ärztin. Ihre Praxis ist im Zentrum.",
+     "fa": "خانم ولف پزشک است. مطبش در مرکز شهر است.",
+     "en": "Ms Wolf is a doctor. Her practice is in the centre."
+    }
+   ],
+   "symbole": [
+    "Ihre Praxis=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k14",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Wolf liest viel. Das sind ___ Romane.",
+    "correctAnswer": "ihre",
+    "alternatives": [
+     "ihr",
+     "seine"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Frau Wolf liest viel. Das sind ihre Romane.",
+     "fa": "خانم ولف زیاد کتاب می‌خواند. این‌ها رمان‌هایش هستند.",
+     "en": "Ms Wolf reads a lot. These are her novels."
+    }
+   ],
+   "symbole": [
+    "ihre Romane=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k15",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr und Frau Wolf wohnen hier. Das ist ___ Balkon.",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "ihre",
+     "sein"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (Plural): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش چند نفرند، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "There are several owners, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Herr und Frau Wolf wohnen hier. Das ist ihr Balkon.",
+     "fa": "آقا و خانم ولف اینجا زندگی می‌کنند. این بالکنشان است.",
+     "en": "Mr and Ms Wolf live here. This is their balcony."
+    }
+   ],
+   "symbole": [
+    "ihr Balkon=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k16",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "sein oder ihr? Achte auch auf die Endung.",
+   "promptFA": "کدام می‌خورد، sein یا ihr؟ به پایان هم دقت کن.",
+   "promptEN": "sein or ihr? Watch the ending too.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Herr und Frau Wolf haben zwei Söhne. ___ Söhne spielen Handball.",
+    "correctAnswer": "Ihre",
+    "alternatives": [
+     "Ihr",
+     "Seine"
+    ]
+   },
+   "explanationAfterAnswerDE": "sie (Plural): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش چند نفرند، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "There are several owners, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Herr und Frau Wolf haben zwei Söhne. Ihre Söhne spielen Handball.",
+     "fa": "آقا و خانم ولف دو پسر دارند. پسرهایشان هندبال بازی می‌کنند.",
+     "en": "Mr and Ms Wolf have two sons. Their sons play handball."
+    }
+   ],
+   "symbole": [
+    "Ihre Söhne=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k17",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Kinder, wo ist ___ Ball?“",
+    "correctAnswer": "euer",
+    "alternatives": [
+     "eure",
+     "euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr: euer, mit Endung eur-",
+   "erklaerung": [
+    {
+     "fa": "برای ihr می‌گوییم euer، و وقتی پایان بگیرد eure.",
+     "en": "ihr goes with euer, which becomes eure when it takes an ending."
+    },
+    {
+     "de": "„Kinder, wo ist euer Ball?“",
+     "fa": "بچه‌ها، توپتان کجاست؟",
+     "en": "Children, where is your ball?"
+    }
+   ],
+   "symbole": [
+    "euer Ball=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k18",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„___ Ball ist im Garten, Papa.“",
+    "correctAnswer": "Unser",
+    "alternatives": [
+     "Unsere",
+     "Unseren"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir: unser",
+   "erklaerung": [
+    {
+     "fa": "برای wir می‌گوییم unser؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "wir goes with unser; the noun that follows decides the ending."
+    },
+    {
+     "de": "„Unser Ball ist im Garten, Papa.“",
+     "fa": "توپمان در باغ است، بابا.",
+     "en": "Our ball is in the garden, Dad."
+    }
+   ],
+   "symbole": [
+    "Unser Ball=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k19",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Und wo sind ___ Schuhe, Kinder?“",
+    "correctAnswer": "eure",
+    "alternatives": [
+     "euer",
+     "euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr: euer, mit Endung eur-",
+   "erklaerung": [
+    {
+     "fa": "برای ihr می‌گوییم euer، و وقتی پایان بگیرد eure.",
+     "en": "ihr goes with euer, which becomes eure when it takes an ending."
+    },
+    {
+     "de": "„Und wo sind eure Schuhe, Kinder?“",
+     "fa": "و کفش‌هایتان کجاست، بچه‌ها؟",
+     "en": "And where are your shoes, children?"
+    }
+   ],
+   "symbole": [
+    "eure Schuhe=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k20",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„___ Schuhe stehen vor der Tür.“",
+    "correctAnswer": "Unsere",
+    "alternatives": [
+     "Unser",
+     "Unserer"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir: unser",
+   "erklaerung": [
+    {
+     "fa": "برای wir می‌گوییم unser؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "wir goes with unser; the noun that follows decides the ending."
+    },
+    {
+     "de": "„Unsere Schuhe stehen vor der Tür.“",
+     "fa": "کفش‌هایمان جلوی در است.",
+     "en": "Our shoes are outside the door."
+    }
+   ],
+   "symbole": [
+    "Unsere Schuhe=pNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k21",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Wie heißt denn ___ Lehrerin, Kinder?“",
+    "correctAnswer": "eure",
+    "alternatives": [
+     "euer",
+     "eurer"
+    ]
+   },
+   "explanationAfterAnswerDE": "ihr: euer, mit Endung eur-",
+   "erklaerung": [
+    {
+     "fa": "برای ihr می‌گوییم euer، و وقتی پایان بگیرد eure.",
+     "en": "ihr goes with euer, which becomes eure when it takes an ending."
+    },
+    {
+     "de": "„Wie heißt denn eure Lehrerin, Kinder?“",
+     "fa": "بچه‌ها، اسم معلمتان چیست؟",
+     "en": "What is your teacher's name, children?"
+    }
+   ],
+   "symbole": [
+    "eure Lehrerin=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k22",
+   "lessonSlug": "possessivartikel",
+   "type": "fillBlank",
+   "promptDE": "Vater und Kinder sprechen. Ergänze den Possessivartikel.",
+   "promptFA": "پدر و بچه‌ها حرف می‌زنند. آرتیکل ملکی را کامل کن.",
+   "promptEN": "A father and his children are talking. Fill in the possessive.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„___ Lehrerin heißt Frau Sommer.“",
+    "correctAnswer": "Unsere",
+    "alternatives": [
+     "Unser",
+     "Unseren"
+    ]
+   },
+   "explanationAfterAnswerDE": "wir: unser",
+   "erklaerung": [
+    {
+     "fa": "برای wir می‌گوییم unser؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "wir goes with unser; the noun that follows decides the ending."
+    },
+    {
+     "de": "„Unsere Lehrerin heißt Frau Sommer.“",
+     "fa": "اسم معلممان خانم زومر است.",
+     "en": "Our teacher's name is Ms Sommer."
+    }
+   ],
+   "symbole": [
+    "Unsere Lehrerin=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k23",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Frau Kaya, ist das Ihr Schirm?“ Wem gehört es?",
+   "promptFA": "مال کیست؟",
+   "promptEN": "Who does it belong to?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einer anderen Frau",
+     "den Kindern",
+     "Frau Kaya"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Sie (höflich): Ihr, immer groß",
+   "erklaerung": [
+    {
+     "fa": "در خطاب محترمانه Ihr می‌آید، همیشه با حرف بزرگ.",
+     "en": "In polite address use Ihr, always with a capital letter."
+    },
+    {
+     "de": "Frau Kaya, ist das Ihr Schirm?",
+     "fa": "خانم کایا، این چتر شماست؟",
+     "en": "Ms Kaya, is this your umbrella?"
+    }
+   ],
+   "symbole": [
+    "Ihr Schirm=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k24",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Mina ruft Tom, denn er hat ihr Handy.“ Wem gehört es?",
+   "promptFA": "مال کیست؟",
+   "promptEN": "Who does it belong to?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Tom",
+     "Tom und Mina",
+     "Mina"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Mina ruft Tom, denn er hat ihr Handy.",
+     "fa": "مینا تام را صدا می‌زند، چون موبایلش دست اوست.",
+     "en": "Mina is calling Tom because he has her phone."
+    }
+   ],
+   "symbole": [
+    "ihr Handy=nAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k25",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Die Nachbarn sind nett, aber ihr Hund ist laut.“ Wem gehört es?",
+   "promptFA": "مال کیست؟",
+   "promptEN": "Who does it belong to?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "den Nachbarn",
+     "nur einer Frau",
+     "uns"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "sie (Plural): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش چند نفرند، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "There are several owners, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Die Nachbarn sind nett, aber ihr Hund ist laut.",
+     "fa": "همسایه‌ها مهربان‌اند، ولی سگشان پرسروصداست.",
+     "en": "The neighbours are nice, but their dog is loud."
+    }
+   ],
+   "symbole": [
+    "ihr Hund=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k26",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Ist das euer Zelt?“ Wem gehört es?",
+   "promptFA": "مال کیست؟",
+   "promptEN": "Who does it belong to?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "uns",
+     "ihnen",
+     "euch"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "ihr: euer, mit Endung eur-",
+   "erklaerung": [
+    {
+     "fa": "برای ihr می‌گوییم euer، و وقتی پایان بگیرد eure.",
+     "en": "ihr goes with euer, which becomes eure when it takes an ending."
+    },
+    {
+     "de": "Ist das euer Zelt?",
+     "fa": "این چادر شماست؟",
+     "en": "Is this your tent?"
+    }
+   ],
+   "symbole": [
+    "euer Zelt=nNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k27",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Lena besucht Paul und seine Schwester.“ Zu wem gehört die Schwester?",
+   "promptFA": "این خواهرِ چه کسی است؟",
+   "promptEN": "Whose sister is it?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zu Lena",
+     "zu Paul",
+     "zu Lena und Paul"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Lena besucht Paul und seine Schwester.",
+     "fa": "لنا به دیدن پاول و خواهر او می‌رود.",
+     "en": "Lena is visiting Paul and his sister."
+    }
+   ],
+   "symbole": [
+    "seine Schwester=fAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k28",
+   "lessonSlug": "possessivartikel",
+   "type": "multipleChoice",
+   "promptDE": "„Paul besucht Lena und ihre Schwester.“ Zu wem gehört die Schwester?",
+   "promptFA": "این خواهرِ چه کسی است؟",
+   "promptEN": "Whose sister is it?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "zu Lena",
+     "zu Paul",
+     "zu Lena und Paul"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Paul besucht Lena und ihre Schwester.",
+     "fa": "پاول به دیدن لنا و خواهر او می‌رود.",
+     "en": "Paul is visiting Lena and her sister."
+    }
+   ],
+   "symbole": [
+    "ihre Schwester=fAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k29",
+   "lessonSlug": "possessivartikel",
+   "type": "matching",
+   "promptDE": "Wem gehört welches Fahrrad? Verbinde.",
+   "promptFA": "کدام دوچرخه مال چه کسی است؟ وصل کن.",
+   "promptEN": "Whose bicycle is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ben",
+      "right": "sein Fahrrad"
+     },
+     {
+      "left": "Eva",
+      "right": "ihr Fahrrad"
+     },
+     {
+      "left": "Eva und ich",
+      "right": "unser Fahrrad"
+     },
+     {
+      "left": "Eva und du",
+      "right": "euer Fahrrad"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Erst der Besitzer, dann das Nomen.",
+   "erklaerung": [
+    {
+     "fa": "اول ببین صاحبش کیست، بعد به اسم نگاه کن.",
+     "en": "First ask who the owner is, then look at the noun."
+    }
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k30",
+   "lessonSlug": "possessivartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist die Tasche von Timo.",
+    "instructionDE": "Benutze „sein“ und lass „Timo“ weg. Schreib den ganzen Satz.",
+    "instructionFA": "با sein بگو و اسم Timo را نیاور. کل جمله را بنویس.",
+    "instructionEN": "Use \"sein\" and leave out \"Timo\". Write the whole sentence.",
+    "correctAnswer": "Das ist seine Tasche."
+   },
+   "explanationAfterAnswerDE": "er: sein",
+   "erklaerung": [
+    {
+     "fa": "صاحبش مرد است، پس sein می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a man, so use sein; the noun that follows decides the ending."
+    },
+    {
+     "de": "Das ist seine Tasche.",
+     "fa": "این کیف اوست.",
+     "en": "This is his bag."
+    }
+   ],
+   "symbole": [
+    "seine Tasche=fNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-k31",
+   "lessonSlug": "possessivartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist der Computer von Eva.",
+    "instructionDE": "Benutze „ihr“ und lass „Eva“ weg. Schreib den ganzen Satz.",
+    "instructionFA": "با ihr بگو و اسم Eva را نیاور. کل جمله را بنویس.",
+    "instructionEN": "Use \"ihr\" and leave out \"Eva\". Write the whole sentence.",
+    "correctAnswer": "Das ist ihr Computer."
+   },
+   "explanationAfterAnswerDE": "sie (eine Frau): ihr",
+   "erklaerung": [
+    {
+     "fa": "صاحبش زن است، پس ihr می‌آید؛ پایانش را اسمِ بعدی تعیین می‌کند.",
+     "en": "The owner is a woman, so use ihr; the noun that follows decides the ending."
+    },
+    {
+     "de": "Das ist ihr Computer.",
+     "fa": "این کامپیوتر اوست.",
+     "en": "This is her computer."
+    }
+   ],
+   "symbole": [
+    "ihr Computer=mNun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k1",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Juli besuche ich ___ Tante am See.",
+    "correctAnswer": "meine",
+    "alternatives": [
+     "mein",
+     "meiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin und Plural im Akkusativ: -e",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث یا جمع است و در Akkusativ فقط -e می‌گیرد.",
+     "en": "The noun is feminine or plural, so in the accusative the ending is just -e."
+    },
+    {
+     "de": "Im Juli besuche ich meine Tante am See.",
+     "fa": "در ژوئیه به دیدن خاله‌ام کنار دریاچه می‌روم.",
+     "en": "In July I visit my aunt at the lake."
+    }
+   ],
+   "symbole": [
+    "meine Tante=fAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k2",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wohnt dort mit ___ Mann.",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihr",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی و در حالت Dativ است، پس پایانش -em است.",
+     "en": "The noun is masculine or neuter and in the dative, so the ending is -em."
+    },
+    {
+     "de": "Sie wohnt dort mit ihrem Mann.",
+     "fa": "او آنجا با شوهرش زندگی می‌کند.",
+     "en": "She lives there with her husband."
+    }
+   ],
+   "symbole": [
+    "ihrem Mann=mDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k3",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr Sohn bringt ___ Freundin mit.",
+    "correctAnswer": "seine",
+    "alternatives": [
+     "sein",
+     "seiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin und Plural im Akkusativ: -e",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث یا جمع است و در Akkusativ فقط -e می‌گیرد.",
+     "en": "The noun is feminine or plural, so in the accusative the ending is just -e."
+    },
+    {
+     "de": "Ihr Sohn bringt seine Freundin mit.",
+     "fa": "پسرش دوست‌دخترش را هم می‌آورد.",
+     "en": "Her son is bringing his girlfriend."
+    }
+   ],
+   "symbole": [
+    "Ihr Sohn=mNun",
+    "seine Freundin=fAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k4",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder lieben ___ Cousin sehr.",
+    "correctAnswer": "ihren",
+    "alternatives": [
+     "ihr",
+     "ihrem"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin im Akkusativ: -en",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر و مفعول Akkusativ است، پس پایانش -en است.",
+     "en": "The noun is masculine and accusative, so the ending is -en."
+    },
+    {
+     "de": "Die Kinder lieben ihren Cousin sehr.",
+     "fa": "بچه‌ها پسرخاله‌شان را خیلی دوست دارند.",
+     "en": "The children love their cousin very much."
+    }
+   ],
+   "symbole": [
+    "ihren Cousin=mAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k5",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir schlafen bei ___ Großmutter.",
+    "correctAnswer": "unserer",
+    "alternatives": [
+     "unsere",
+     "unserem"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث و در حالت Dativ است، پس پایانش -er است.",
+     "en": "The noun is feminine and in the dative, so the ending is -er."
+    },
+    {
+     "de": "Wir schlafen bei unserer Großmutter.",
+     "fa": "پیش مادربزرگمان می‌خوابیم.",
+     "en": "We stay at our grandmother's."
+    }
+   ],
+   "symbole": [
+    "unserer Großmutter=fDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k6",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Abends grillen wir mit ___ Nachbarn. (Plural)",
+    "correctAnswer": "unseren",
+    "alternatives": [
+     "unsere",
+     "unserer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع و در حالت Dativ است، پس پایانش -en است.",
+     "en": "The noun is plural and in the dative, so the ending is -en."
+    },
+    {
+     "de": "Abends grillen wir mit unseren Nachbarn.",
+     "fa": "شب‌ها با همسایه‌هایمان کباب درست می‌کنیم.",
+     "en": "In the evenings we have a barbecue with our neighbours."
+    }
+   ],
+   "symbole": [
+    "unseren Nachbarn=pDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k7",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Sommer am See: Ergänze die richtige Form.",
+   "promptFA": "تابستان کنار دریاچه: شکل درست را کامل کن.",
+   "promptEN": "Summer at the lake: fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder schreibt ___ Kollegen eine Karte. (Plural)",
+    "correctAnswer": "seinen",
+    "alternatives": [
+     "seine",
+     "seiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural im Dativ: -en",
+   "erklaerung": [
+    {
+     "fa": "اسم جمع و در حالت Dativ است، پس پایانش -en است.",
+     "en": "The noun is plural and in the dative, so the ending is -en."
+    },
+    {
+     "de": "Mein Bruder schreibt seinen Kollegen eine Karte.",
+     "fa": "برادرم برای همکارهایش یک کارت پستال می‌نویسد.",
+     "en": "My brother writes a postcard to his colleagues."
+    }
+   ],
+   "symbole": [
+    "Mein Bruder=mNun",
+    "seinen Kollegen=pDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k8",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Habt ihr ___ Fahrräder dabei?",
+    "correctAnswer": "eure",
+    "alternatives": [
+     "euer",
+     "euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin und Plural im Akkusativ: -e",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث یا جمع است و در Akkusativ فقط -e می‌گیرد.",
+     "en": "The noun is feminine or plural, so in the accusative the ending is just -e."
+    },
+    {
+     "de": "Habt ihr eure Fahrräder dabei?",
+     "fa": "دوچرخه‌هایتان را آورده‌اید؟",
+     "en": "Have you got your bikes with you?"
+    }
+   ],
+   "symbole": [
+    "eure Fahrräder=pAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k9",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kommt ihr mit ___ Hund?",
+    "correctAnswer": "eurem",
+    "alternatives": [
+     "euer",
+     "euren"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی و در حالت Dativ است، پس پایانش -em است.",
+     "en": "The noun is masculine or neuter and in the dative, so the ending is -em."
+    },
+    {
+     "de": "Kommt ihr mit eurem Hund?",
+     "fa": "با سگتان می‌آیید؟",
+     "en": "Are you coming with your dog?"
+    }
+   ],
+   "symbole": [
+    "eurem Hund=mDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k10",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Lang, nehmen Sie bitte ___ Mantel mit.",
+    "correctAnswer": "Ihren",
+    "alternatives": [
+     "Ihr",
+     "Ihrem"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin im Akkusativ: -en",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر و مفعول Akkusativ است، پس پایانش -en است.",
+     "en": "The noun is masculine and accusative, so the ending is -en."
+    },
+    {
+     "de": "Frau Lang, nehmen Sie bitte Ihren Mantel mit.",
+     "fa": "خانم لانگ، لطفاً پالتوتان را بردارید.",
+     "en": "Ms Lang, please take your coat with you."
+    }
+   ],
+   "symbole": [
+    "Ihren Mantel=mAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k11",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sprich doch mit ___ Chef, Tom!",
+    "correctAnswer": "deinem",
+    "alternatives": [
+     "dein",
+     "deinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی و در حالت Dativ است، پس پایانش -em است.",
+     "en": "The noun is masculine or neuter and in the dative, so the ending is -em."
+    },
+    {
+     "de": "Sprich doch mit deinem Chef, Tom!",
+     "fa": "تام، خب با رئیست حرف بزن!",
+     "en": "Why don't you talk to your boss, Tom!"
+    }
+   ],
+   "symbole": [
+    "deinem Chef=mDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k12",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne ___ Brille sehe ich nichts.",
+    "correctAnswer": "meine",
+    "alternatives": [
+     "mein",
+     "meiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "feminin und Plural im Akkusativ: -e",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث یا جمع است و در Akkusativ فقط -e می‌گیرد.",
+     "en": "The noun is feminine or plural, so in the accusative the ending is just -e."
+    },
+    {
+     "de": "Ohne meine Brille sehe ich nichts.",
+     "fa": "بدون عینکم هیچ‌چیز نمی‌بینم.",
+     "en": "I can't see anything without my glasses."
+    }
+   ],
+   "symbole": [
+    "meine Brille=fAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k13",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Seinem",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Seinem",
+   "promptEN": "Put the words in order. Start with: Seinem",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Seinem",
+     "hilft",
+     "Vater",
+     "jeden",
+     "er",
+     "Samstag"
+    ],
+    "correctSentence": "Seinem Vater hilft er jeden Samstag."
+   },
+   "explanationAfterAnswerDE": "maskulin und neutral im Dativ: -em",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر یا خنثی و در حالت Dativ است، پس پایانش -em است.",
+     "en": "The noun is masculine or neuter and in the dative, so the ending is -em."
+    },
+    {
+     "de": "Seinem Vater hilft er jeden Samstag.",
+     "fa": "هر شنبه به پدرش کمک می‌کند.",
+     "en": "He helps his father every Saturday."
+    }
+   ],
+   "symbole": [
+    "Seinem Vater=mDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k14",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kennst du meine Eltern?",
+     "Kennst du mein Eltern?",
+     "Kennst du meinen Eltern?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "feminin und Plural im Akkusativ: -e",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث یا جمع است و در Akkusativ فقط -e می‌گیرد.",
+     "en": "The noun is feminine or plural, so in the accusative the ending is just -e."
+    },
+    {
+     "de": "Kennst du meine Eltern?",
+     "fa": "پدر و مادرم را می‌شناسی؟",
+     "en": "Do you know my parents?"
+    }
+   ],
+   "symbole": [
+    "meine Eltern=pAun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k15",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre mit meinem Bruder.",
+    "instructionDE": "Ersetze „Bruder“ durch „Schwester“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Bruder بگو Schwester. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Bruder\" with \"Schwester\". Write the whole sentence.",
+    "correctAnswer": "Ich fahre mit meiner Schwester."
+   },
+   "explanationAfterAnswerDE": "feminin im Dativ: -er",
+   "erklaerung": [
+    {
+     "fa": "اسم مؤنث و در حالت Dativ است، پس پایانش -er است.",
+     "en": "The noun is feminine and in the dative, so the ending is -er."
+    },
+    {
+     "de": "Ich fahre mit meiner Schwester.",
+     "fa": "با خواهرم می‌روم.",
+     "en": "I'm going with my sister."
+    }
+   ],
+   "symbole": [
+    "meiner Schwester=fDun"
+   ]
+  },
+  {
+   "id": "ex-possessivartikel-endungen-k16",
+   "lessonSlug": "possessivartikel-endungen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir besuchen unsere Tante.",
+    "instructionDE": "Ersetze „Tante“ durch „Onkel“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Tante بگو Onkel. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Tante\" with \"Onkel\". Write the whole sentence.",
+    "correctAnswer": "Wir besuchen unseren Onkel."
+   },
+   "explanationAfterAnswerDE": "maskulin im Akkusativ: -en",
+   "erklaerung": [
+    {
+     "fa": "اسم مذکر و مفعول Akkusativ است، پس پایانش -en است.",
+     "en": "The noun is masculine and accusative, so the ending is -en."
+    },
+    {
+     "de": "Wir besuchen unseren Onkel.",
+     "fa": "به دیدن دایی‌مان می‌رویم.",
+     "en": "We are visiting our uncle."
+    }
+   ],
+   "symbole": [
+    "unseren Onkel=mAun"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k1",
+   "lessonSlug": "interrogativartikel",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Welcher Stuhl?",
+      "right": "Dieser hier."
+     },
+     {
+      "left": "Welche Lampe?",
+      "right": "Diese hier."
+     },
+     {
+      "left": "Welches Regal?",
+      "right": "Dieses hier."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage und Antwort haben denselben Kasus.",
+   "erklaerung": [
+    {
+     "fa": "سؤال و جواب در یک حالت‌اند؛ حرف اضافه‌ی سؤال در جواب هم می‌آید.",
+     "en": "Question and answer share the same case; a preposition in the question returns in the answer."
+    }
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k2",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Tisch ist noch frei?",
+    "correctAnswer": "Welcher",
+    "alternatives": [
+     "Welche",
+     "Welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: welcher, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان welch- مثل der، das و die است.",
+     "en": "This is the subject; the ending of welch- matches der, das and die."
+    },
+    {
+     "de": "Welcher Tisch ist noch frei?",
+     "fa": "کدام میز هنوز خالی است؟",
+     "en": "Which table is still free?"
+    }
+   ],
+   "symbole": [
+    "Welcher Tisch=mNqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k3",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kasse ist offen?",
+    "correctAnswer": "Welche",
+    "alternatives": [
+     "Welcher",
+     "Welches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: welcher, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان welch- مثل der، das و die است.",
+     "en": "This is the subject; the ending of welch- matches der, das and die."
+    },
+    {
+     "de": "Welche Kasse ist offen?",
+     "fa": "کدام صندوق باز است؟",
+     "en": "Which till is open?"
+    }
+   ],
+   "symbole": [
+    "Welche Kasse=fNqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k4",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Zimmer hat einen Balkon?",
+    "correctAnswer": "Welches",
+    "alternatives": [
+     "Welcher",
+     "Welche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: welcher, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان welch- مثل der، das و die است.",
+     "en": "This is the subject; the ending of welch- matches der, das and die."
+    },
+    {
+     "de": "Welches Zimmer hat einen Balkon?",
+     "fa": "کدام اتاق بالکن دارد؟",
+     "en": "Which room has a balcony?"
+    }
+   ],
+   "symbole": [
+    "Welches Zimmer=nNqn",
+    "einen Balkon=mAun"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k5",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Äpfel sind süß?",
+    "correctAnswer": "Welche",
+    "alternatives": [
+     "Welcher",
+     "Welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: welcher, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان welch- مثل der، das و die است.",
+     "en": "This is the subject; the ending of welch- matches der, das and die."
+    },
+    {
+     "de": "Welche Äpfel sind süß?",
+     "fa": "کدام سیب‌ها شیرین‌اند؟",
+     "en": "Which apples are sweet?"
+    }
+   ],
+   "symbole": [
+    "Welche Äpfel=pNqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k6",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Rucksack kaufst du?",
+    "correctAnswer": "Welchen",
+    "alternatives": [
+     "Welcher",
+     "Welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: welchen, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و welchen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to welchen."
+    },
+    {
+     "de": "Welchen Rucksack kaufst du?",
+     "fa": "کدام کوله‌پشتی را می‌خری؟",
+     "en": "Which rucksack are you buying?"
+    }
+   ],
+   "symbole": [
+    "Welchen Rucksack=mAqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k7",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Sprache lernst du gerade?",
+    "correctAnswer": "Welche",
+    "alternatives": [
+     "Welcher",
+     "Welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: welchen, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و welchen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to welchen."
+    },
+    {
+     "de": "Welche Sprache lernst du gerade?",
+     "fa": "الان کدام زبان را یاد می‌گیری؟",
+     "en": "Which language are you learning at the moment?"
+    }
+   ],
+   "symbole": [
+    "Welche Sprache=fAqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k8",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Handy findest du besser?",
+    "correctAnswer": "Welches",
+    "alternatives": [
+     "Welcher",
+     "Welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: welchen, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و welchen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to welchen."
+    },
+    {
+     "de": "Welches Handy findest du besser?",
+     "fa": "به نظرت کدام موبایل بهتر است؟",
+     "en": "Which phone do you think is better?"
+    }
+   ],
+   "symbole": [
+    "Welches Handy=nAqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k9",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Schuhe ziehst du heute an?",
+    "correctAnswer": "Welche",
+    "alternatives": [
+     "Welchen",
+     "Welcher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: welchen, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و welchen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to welchen."
+    },
+    {
+     "de": "Welche Schuhe ziehst du heute an?",
+     "fa": "امروز کدام کفش‌ها را می‌پوشی؟",
+     "en": "Which shoes are you wearing today?"
+    }
+   ],
+   "symbole": [
+    "Welche Schuhe=pAqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k10",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Zug fährst du nach Bern?",
+    "correctAnswer": "welchem",
+    "alternatives": [
+     "welcher",
+     "welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Mit welchem Zug fährst du nach Bern?",
+     "fa": "با کدام قطار به برن می‌روی؟",
+     "en": "Which train are you taking to Bern?"
+    }
+   ],
+   "symbole": [
+    "welchem Zug=mDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k11",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ Firma arbeitet deine Frau?",
+    "correctAnswer": "welcher",
+    "alternatives": [
+     "welche",
+     "welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Bei welcher Firma arbeitet deine Frau?",
+     "fa": "همسرت در کدام شرکت کار می‌کند؟",
+     "en": "Which company does your wife work for?"
+    }
+   ],
+   "symbole": [
+    "welcher Firma=fDqn",
+    "deine Frau=fNun"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k12",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aus ___ Stadt kommst du?",
+    "correctAnswer": "welcher",
+    "alternatives": [
+     "welche",
+     "welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Aus welcher Stadt kommst du?",
+     "fa": "اهل کدام شهری؟",
+     "en": "Which city are you from?"
+    }
+   ],
+   "symbole": [
+    "welcher Stadt=fDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k13",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Von ___ Kollegin ist die Nachricht?",
+    "correctAnswer": "welcher",
+    "alternatives": [
+     "welche",
+     "welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Von welcher Kollegin ist die Nachricht?",
+     "fa": "این پیام از کدام همکار خانم است؟",
+     "en": "Which colleague is the message from?"
+    }
+   ],
+   "symbole": [
+    "welcher Kollegin=fDqn",
+    "die Nachricht=fNan"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k14",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kind gehört der rote Ball?",
+    "correctAnswer": "Welchem",
+    "alternatives": [
+     "Welches",
+     "Welchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Welchem Kind gehört der rote Ball?",
+     "fa": "توپ قرمز مال کدام بچه است؟",
+     "en": "Which child does the red ball belong to?"
+    }
+   ],
+   "symbole": [
+    "Welchem Kind=nDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k15",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Leuten gehst du wandern?",
+    "correctAnswer": "welchen",
+    "alternatives": [
+     "welche",
+     "welchem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Mit welchen Leuten gehst du wandern?",
+     "fa": "با کدام آدم‌ها به کوه می‌روی؟",
+     "en": "Which people are you going hiking with?"
+    }
+   ],
+   "symbole": [
+    "welchen Leuten=pDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k16",
+   "lessonSlug": "interrogativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von welch-.",
+   "promptFA": "شکل درست welch- را کامل کن.",
+   "promptEN": "Fill in the correct form of welch-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Stock wohnt ihr?",
+    "correctAnswer": "welchem",
+    "alternatives": [
+     "welcher",
+     "welches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "In welchem Stock wohnt ihr?",
+     "fa": "در کدام طبقه زندگی می‌کنید؟",
+     "en": "Which floor do you live on?"
+    }
+   ],
+   "symbole": [
+    "welchem Stock=mDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k17",
+   "lessonSlug": "interrogativartikel",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب می‌خورد؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "In welchem Monat hast du Urlaub?",
+      "right": "Im August."
+     },
+     {
+      "left": "An welchem Tag ist der Test?",
+      "right": "Am Freitag."
+     },
+     {
+      "left": "Mit welcher Karte zahlst du?",
+      "right": "Mit der blauen."
+     },
+     {
+      "left": "Welchem Nachbarn hilfst du?",
+      "right": "Dem Mann im ersten Stock."
+     },
+     {
+      "left": "Bei welcher Bank bist du?",
+      "right": "Bei der Sparkasse."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage und Antwort haben denselben Kasus.",
+   "erklaerung": [
+    {
+     "fa": "سؤال و جواب در یک حالت‌اند؛ حرف اضافه‌ی سؤال در جواب هم می‌آید.",
+     "en": "Question and answer share the same case; a preposition in the question returns in the answer."
+    }
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k18",
+   "lessonSlug": "interrogativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Welcher Pullover gefällt dir?",
+    "instructionDE": "Ersetze „Pullover“ durch „Hose“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Pullover بگو Hose. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Pullover\" with \"Hose\". Write the whole sentence.",
+    "correctAnswer": "Welche Hose gefällt dir?"
+   },
+   "explanationAfterAnswerDE": "Nominativ: welcher, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان welch- مثل der، das و die است.",
+     "en": "This is the subject; the ending of welch- matches der, das and die."
+    },
+    {
+     "de": "Welche Hose gefällt dir?",
+     "fa": "از کدام شلوار خوشت می‌آید؟",
+     "en": "Which trousers do you like?"
+    }
+   ],
+   "symbole": [
+    "Welche Hose=fNqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k19",
+   "lessonSlug": "interrogativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mit welchem Bus fährst du?",
+    "instructionDE": "Ersetze „Bus“ durch „Straßenbahn“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Bus بگو Straßenbahn. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Bus\" with \"Straßenbahn\". Write the whole sentence.",
+    "correctAnswer": "Mit welcher Straßenbahn fährst du?"
+   },
+   "explanationAfterAnswerDE": "Dativ: welchem, welcher, Plural welchen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان welch- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of welch- matches dem, der and den."
+    },
+    {
+     "de": "Mit welcher Straßenbahn fährst du?",
+     "fa": "با کدام تراموا می‌روی؟",
+     "en": "Which tram are you taking?"
+    }
+   ],
+   "symbole": [
+    "welcher Straßenbahn=fDqn"
+   ]
+  },
+  {
+   "id": "ex-interrogativartikel-k20",
+   "lessonSlug": "interrogativartikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Welcher Kuchen möchtest du?",
+     "Welchem Kuchen möchtest du?",
+     "Welchen Kuchen möchtest du?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Akkusativ: welchen, welches, welche",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و welchen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to welchen."
+    },
+    {
+     "de": "Welchen Kuchen möchtest du?",
+     "fa": "کدام کیک را می‌خواهی؟",
+     "en": "Which cake would you like?"
+    }
+   ],
+   "symbole": [
+    "Welchen Kuchen=mAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k1",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welcher Hut gehört dir? – ___ hier.",
+    "correctAnswer": "Dieser",
+    "alternatives": [
+     "Diese",
+     "Diesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Welcher Hut gehört dir? – Dieser hier.",
+     "fa": "کدام کلاه مال توست؟ این یکی.",
+     "en": "Which hat is yours? This one."
+    }
+   ],
+   "symbole": [
+    "Welcher Hut=mNqn",
+    "Dieser=mNq"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k2",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welches Bild ist von Klara? – ___ da.",
+    "correctAnswer": "Dieses",
+    "alternatives": [
+     "Dieser",
+     "Diesem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Welches Bild ist von Klara? – Dieses da.",
+     "fa": "کدام نقاشی کار کلاراست؟ آن یکی.",
+     "en": "Which picture is by Klara? That one."
+    }
+   ],
+   "symbole": [
+    "Welches Bild=nNqn",
+    "Dieses=nNq"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k3",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welche Handschuhe sind warm? – ___ hier.",
+    "correctAnswer": "Diese",
+    "alternatives": [
+     "Dieser",
+     "Diesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Welche Handschuhe sind warm? – Diese hier.",
+     "fa": "کدام دستکش‌ها گرم‌اند؟ این‌ها.",
+     "en": "Which gloves are warm? These ones."
+    }
+   ],
+   "symbole": [
+    "Welche Handschuhe=pNqn",
+    "Diese=pNq"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k4",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welche Bluse ist neu? – ___ hier.",
+    "correctAnswer": "Diese",
+    "alternatives": [
+     "Dieser",
+     "Dieses"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Welche Bluse ist neu? – Diese hier.",
+     "fa": "کدام بلوز نو است؟ این یکی.",
+     "en": "Which blouse is new? This one."
+    }
+   ],
+   "symbole": [
+    "Welche Bluse=fNqn",
+    "Diese=fNq"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k5",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Kaffee schmeckt wunderbar.",
+    "correctAnswer": "Dieser",
+    "alternatives": [
+     "Diesen",
+     "Dieses"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Dieser Kaffee schmeckt wunderbar.",
+     "fa": "این قهوه خیلی خوشمزه است.",
+     "en": "This coffee tastes wonderful."
+    }
+   ],
+   "symbole": [
+    "Dieser Kaffee=mNqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k6",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Fenster geht nicht auf.",
+    "correctAnswer": "Dieses",
+    "alternatives": [
+     "Dieser",
+     "Diese"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Dieses Fenster geht nicht auf.",
+     "fa": "این پنجره باز نمی‌شود.",
+     "en": "This window won't open."
+    }
+   ],
+   "symbole": [
+    "Dieses Fenster=nNqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k7",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Welchen Stift brauchst du? – ___ hier.",
+    "correctAnswer": "Diesen",
+    "alternatives": [
+     "Dieser",
+     "Diesem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Welchen Stift brauchst du? – Diesen hier.",
+     "fa": "کدام خودکار را لازم داری؟ این یکی را.",
+     "en": "Which pen do you need? This one."
+    }
+   ],
+   "symbole": [
+    "Welchen Stift=mAqn",
+    "Diesen=mAq"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k8",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich nehme ___ Sessel, er ist bequem.",
+    "correctAnswer": "diesen",
+    "alternatives": [
+     "dieser",
+     "dieses"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Ich nehme diesen Sessel, er ist bequem.",
+     "fa": "این مبل را برمی‌دارم، راحت است.",
+     "en": "I'll take this armchair, it's comfortable."
+    }
+   ],
+   "symbole": [
+    "diesen Sessel=mAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k9",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kennst du ___ Lied?",
+    "correctAnswer": "dieses",
+    "alternatives": [
+     "dieser",
+     "diesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Kennst du dieses Lied?",
+     "fa": "این آهنگ را می‌شناسی؟",
+     "en": "Do you know this song?"
+    }
+   ],
+   "symbole": [
+    "dieses Lied=nAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k10",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir kaufen ___ Stühle nicht.",
+    "correctAnswer": "diese",
+    "alternatives": [
+     "diesen",
+     "dieser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Wir kaufen diese Stühle nicht.",
+     "fa": "این صندلی‌ها را نمی‌خریم.",
+     "en": "We are not buying these chairs."
+    }
+   ],
+   "symbole": [
+    "diese Stühle=pAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k11",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Zimmer schlafen die Gäste.",
+    "correctAnswer": "diesem",
+    "alternatives": [
+     "dieses",
+     "dieser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: diesem, dieser, Plural diesen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان dies- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of dies- matches dem, der and den."
+    },
+    {
+     "de": "In diesem Zimmer schlafen die Gäste.",
+     "fa": "مهمان‌ها در این اتاق می‌خوابند.",
+     "en": "The guests sleep in this room."
+    }
+   ],
+   "symbole": [
+    "diesem Zimmer=nDqn",
+    "die Gäste=pNan"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k12",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ Hitze bleibe ich zu Hause.",
+    "correctAnswer": "dieser",
+    "alternatives": [
+     "diese",
+     "diesem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: diesem, dieser, Plural diesen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان dies- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of dies- matches dem, der and den."
+    },
+    {
+     "de": "Bei dieser Hitze bleibe ich zu Hause.",
+     "fa": "در این گرما در خانه می‌مانم.",
+     "en": "In this heat I'm staying at home."
+    }
+   ],
+   "symbole": [
+    "dieser Hitze=fDqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k13",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ Schuhen kannst du gut laufen.",
+    "correctAnswer": "diesen",
+    "alternatives": [
+     "diese",
+     "dieser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: diesem, dieser, Plural diesen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان dies- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of dies- matches dem, der and den."
+    },
+    {
+     "de": "Mit diesen Schuhen kannst du gut laufen.",
+     "fa": "با این کفش‌ها راحت می‌توانی بدوی.",
+     "en": "You can run well in these shoes."
+    }
+   ],
+   "symbole": [
+    "diesen Schuhen=pDqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k14",
+   "lessonSlug": "demonstrativartikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von dies-.",
+   "promptFA": "شکل درست dies- را کامل کن.",
+   "promptEN": "Fill in the correct form of dies-.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich helfe ___ Frau mit dem Gepäck.",
+    "correctAnswer": "dieser",
+    "alternatives": [
+     "diese",
+     "diesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: diesem, dieser, Plural diesen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان dies- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of dies- matches dem, der and den."
+    },
+    {
+     "de": "Ich helfe dieser Frau mit dem Gepäck.",
+     "fa": "در بردن چمدان‌ها به این خانم کمک می‌کنم.",
+     "en": "I'm helping this woman with her luggage."
+    }
+   ],
+   "symbole": [
+    "dieser Frau=fDqn",
+    "dem Gepäck=nDan"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k15",
+   "lessonSlug": "demonstrativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Kurs ist interessant.",
+    "instructionDE": "Ersetze „Der“ durch „dies-“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Der شکل درست dies- را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace \"Der\" with the right form of \"dies-\". Write the whole sentence.",
+    "correctAnswer": "Dieser Kurs ist interessant."
+   },
+   "explanationAfterAnswerDE": "Nominativ: dieser, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش فاعل است؛ پایان dies- مثل der، das و die است.",
+     "en": "This is the subject; the ending of dies- matches der, das and die."
+    },
+    {
+     "de": "Dieser Kurs ist interessant.",
+     "fa": "این دوره جالب است.",
+     "en": "This course is interesting."
+    }
+   ],
+   "symbole": [
+    "Dieser Kurs=mNqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k16",
+   "lessonSlug": "demonstrativartikel",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wohnen in dem Haus.",
+    "instructionDE": "Ersetze „dem“ durch „dies-“. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای dem شکل درست dies- را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace \"dem\" with the right form of \"dies-\". Write the whole sentence.",
+    "correctAnswer": "Wir wohnen in diesem Haus."
+   },
+   "explanationAfterAnswerDE": "Dativ: diesem, dieser, Plural diesen",
+   "erklaerung": [
+    {
+     "fa": "اینجا Dativ لازم است؛ پایان dies- مثل dem، der و den است.",
+     "en": "The dative is needed here; the ending of dies- matches dem, der and den."
+    },
+    {
+     "de": "Wir wohnen in diesem Haus.",
+     "fa": "ما در این خانه زندگی می‌کنیم.",
+     "en": "We live in this house."
+    }
+   ],
+   "symbole": [
+    "diesem Haus=nDqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k17",
+   "lessonSlug": "demonstrativartikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Diesen Wein trinke ich gern.",
+     "Dieser Wein trinke ich gern.",
+     "Diesem Wein trinke ich gern."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Diesen Wein trinke ich gern.",
+     "fa": "این شراب را دوست دارم.",
+     "en": "I like drinking this wine."
+    }
+   ],
+   "symbole": [
+    "Diesen Wein=mAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k18",
+   "lessonSlug": "demonstrativartikel",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Dieses",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Dieses",
+   "promptEN": "Put the words in order. Start with: Dieses",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "Buch",
+     "Abend",
+     "Dieses",
+     "lese",
+     "jeden"
+    ],
+    "correctSentence": "Dieses Buch lese ich jeden Abend."
+   },
+   "explanationAfterAnswerDE": "Akkusativ: diesen, dieses, diese",
+   "erklaerung": [
+    {
+     "fa": "این بخش مفعول Akkusativ است؛ فقط مذکر عوض می‌شود و diesen می‌گیرد.",
+     "en": "This is an accusative object; only the masculine changes, to diesen."
+    },
+    {
+     "de": "Dieses Buch lese ich jeden Abend.",
+     "fa": "این کتاب را هر شب می‌خوانم.",
+     "en": "I read this book every evening."
+    }
+   ],
+   "symbole": [
+    "Dieses Buch=nAqn"
+   ]
+  },
+  {
+   "id": "ex-demonstrativartikel-k19",
+   "lessonSlug": "demonstrativartikel",
+   "type": "matching",
+   "promptDE": "Welche Endung ist gleich? Verbinde.",
+   "promptFA": "کدام پایان یکی است؟ وصل کن.",
+   "promptEN": "Which ending is the same? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der",
+      "right": "dieser"
+     },
+     {
+      "left": "den",
+      "right": "diesen"
+     },
+     {
+      "left": "dem",
+      "right": "diesem"
+     },
+     {
+      "left": "das",
+      "right": "dieses"
+     },
+     {
+      "left": "die",
+      "right": "diese"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "dies- hat die Endungen von der, das, die.",
+   "erklaerung": [
+    {
+     "fa": "پایان dies- همان حرف آخر آرتیکل معین است.",
+     "en": "dies- ends in the same letter as the definite article."
     }
    ]
   }

@@ -94,6 +94,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۴ ✅ (2026-12-29):** فصل‌های A17 تا A19 کامل شد (Dativ، آرتیکل ملکی، welcher و dieser)؛ دو درس تازه برای A17: `dativ-artikel`، `dativ-ein-kein-mein`. حالا A1 تا A20 کامل است.
+
 **مرحله‌ی ۴، دور ۳ ✅ (2026-12-29):** فصل‌های A13 تا A16 کامل شد (جمع، آرتیکل، منفی، Akkusativ)؛ درس تازه لازم نبود.
 
 **مرحله‌ی ۴، دور ۲ ✅ (2026-12-29):** فصل‌های A9 تا A12 کامل شد؛ دو درس تازه: `ja-nein-fragen` (A10)، `satzklammer` (A12).
@@ -151,9 +153,9 @@
 | A14 | Bestimmter, unbestimmter und kein Artikel | A1 | 38 | ✅ | ✅ | ✅ |
 | A15 | Negation | A1 | 40 | ✅ | ✅ | ✅ |
 | A16 | Akkusativ | A1 | 42 | ✅ | ✅ | ✅ |
-| A17 | Dativ | A1 | 44 | ✅ | خالی | [ ] |
-| A18 | Possessivartikel | A1 | 46 | ✅ | ✅ | [ ] |
-| A19 | Frage- und Demonstrativartikel | A1 | 48 | ✅ | ✅ | [ ] |
+| A17 | Dativ | A1 | 44 | ✅ | ✅ | ✅ |
+| A18 | Possessivartikel | A1 | 46 | ✅ | ✅ | ✅ |
+| A19 | Frage- und Demonstrativartikel | A1 | 48 | ✅ | ✅ | ✅ |
 | A20 | Personalpronomen im Akkusativ und Dativ | A1 | 50 | ✅ | ✅ | ✅ |
 | A21 | Verben mit Dativ und Akkusativ | A2 | 52 | ✅ | ✅ | [ ] |
 | A22 | Verben mit Dativ | A2 | 54 | ✅ | ✅ | [ ] |
@@ -463,6 +465,7 @@
 | A14 Bestimmter, unbestimmter und kein Artikel | A1 | 38، 39 | `bestimmter-unbestimmter-artikel` · `nullartikel` (A2 ⇐ حالا A1) |
 | A15 Negation | A1 | 40، 41 | `negation-verneinung` · `negation-genauer` (A2 ⇐ حالا A1) |
 | A16 Akkusativ | A1 | 42، 43 | `nominativergaenzung` · `akkusativergaenzung` |
+| A17 Dativ | A1 | 44، 45 | `dativ-artikel` · `dativ-ein-kein-mein` (هر دو تازه، مرحله‌ی ۴) |
 | A18 Possessivartikel | A1 | 46، 47 | `possessivartikel` · `possessivartikel-endungen` (A2 ⇐ حالا A1) |
 | A19 Frage- und Demonstrativartikel | A1 | 48، 49 | `demonstrativartikel` (A2 ⇐ حالا A1) · `interrogativartikel` (A2 ⇐ حالا A1) |
 | A21 Verben mit Dativ und Akkusativ | A2 | 52، 53 | `dativ-akkusativ-ergaenzung` |
@@ -760,4 +763,7 @@
 | **A14** | 58 | 20 | 59 |
 | **A15** | 46 | 22 | 49 |
 | **A16** | 79 | 23 | 80 |
+| **A17** | 81 | 0 | 101 |
+| **A18** | 56 | 23 | 73 |
+| **A19** | 49 | 20 | 69 |
 | **A20** | 53 | 0 | 56 |
