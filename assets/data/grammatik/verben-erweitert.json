@@ -50,7 +50,8 @@
    "haette-sollen — کاری که باید می‌شد و نشد",
    "passiv-mit-modalverb — مجهول با فعل وجهی",
    "modalverben-indirekte-rede — افعال وجهی در نقل قول",
-   "modalverben-vermutung — حدس زدن با افعال وجهی",
+   "modalverben-vermutung — حدس درباره‌ی الان با فعل وجهی: muss، müsste، dürfte، könnte",
+   "modalverben-vermutung-vergangenheit — حدس درباره‌ی گذشته با فعل وجهی: muss … verpasst haben",
    "sollen-wollen-behauptung — شایعه و ادعا",
    "modalverben-ersatzformen — به‌جای فعل وجهی",
    "modalverben-verbalkomplex — چند فعل پشت سر هم در آخر جمله",
@@ -1479,7 +1480,7 @@
    "titleFA": "افعال وجهی در همه‌ی زمان‌ها",
    "titleEN": "Modal Verbs in All Tenses",
    "levels": [
-    "B1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -3725,7 +3726,7 @@
    "titleFA": "جای sich در جمله‌ی وابسته و با zu",
    "titleEN": "Position of 'sich' in Subordinate Clauses and with 'zu'",
    "levels": [
-    "B1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -4438,7 +4439,7 @@
    "titleFA": "sich به‌جای مجهول",
    "titleEN": "'sich' Instead of the Passive",
    "levels": [
-    "B2"
+    "C1"
    ],
    "category": "passiv",
    "parentSlug": null,
@@ -5758,7 +5759,7 @@
    "titleFA": "ab-، an-، auf-، aus-، ein-، zu- یعنی چه؟",
    "titleEN": "What Do ab-, an-, auf-, aus-, ein-, zu- Mean?",
    "levels": [
-    "B1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -6107,7 +6108,7 @@
    "titleFA": "be-، ent-، er-، ver-، zer-، miss- یعنی چه؟",
    "titleEN": "What Do be-, ent-, er-, ver-, zer-, miss- Mean?",
    "levels": [
-    "B2"
+    "C1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -6502,7 +6503,7 @@
    "titleFA": "گاهی جدا، گاهی نه: übersetzen، umfahren، wiederholen",
    "titleEN": "Sometimes Separable: übersetzen, umfahren, wiederholen",
    "levels": [
-    "B2"
+    "C1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -14480,7 +14481,7 @@
    "titleFA": "فعل brauchen به‌جای müssen",
    "titleEN": "brauchen Instead of müssen",
    "levels": [
-    "B1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -15724,7 +15725,7 @@
    "titleFA": "افعال وجهی در نقل قول",
    "titleEN": "Modal Verbs in Reported Speech",
    "levels": [
-    "B2"
+    "C1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -16045,11 +16046,11 @@
   {
    "id": "modalverben-vermutung",
    "slug": "modalverben-vermutung",
-   "titleDE": "Vermutungen mit Modalverben: Sie muss krank sein",
-   "titleFA": "حدس زدن با افعال وجهی",
-   "titleEN": "Guesses with Modal Verbs",
+   "titleDE": "Er müsste gleich da sein: Vermutungen über jetzt",
+   "titleFA": "حدس درباره‌ی الان با فعل وجهی: muss، müsste، dürfte، könnte",
+   "titleEN": "Guesses about now with modal verbs: muss, müsste, dürfte, könnte",
    "levels": [
-    "C1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -16134,6 +16135,142 @@
     },
     {
      "id": "block-3",
+     "headingDE": "Modalverb statt vielleicht und wahrscheinlich",
+     "headingFA": "فعل وجهی به‌جای vielleicht و wahrscheinlich",
+     "headingEN": "A modal verb instead of vielleicht and wahrscheinlich",
+     "bodyDE": "Man kann eine Vermutung mit einem Adverb sagen oder mit einem Modalverb. Das Adverb fällt dann weg: Wahrscheinlich ist sie im Büro. = Sie dürfte im Büro sein. Der Infinitiv steht am Ende.",
+     "teile": [
+      {
+       "fa": "یک حدس را می‌شود با قید گفت یا با فعل وجهی. با فعل وجهی، قید حذف می‌شود و فعل اصلی به شکل مصدر آخر جمله می‌رود:",
+       "en": "You can express a guess with an adverb or with a modal verb. With the modal verb the adverb is dropped and the main verb goes to the end as an infinitive:"
+      },
+      {
+       "de": "Sie ist **wahrscheinlich** im Büro.",
+       "fa": "احتمالاً در دفتر است.",
+       "en": "She is probably at the office."
+      },
+      {
+       "de": "Sie **dürfte** im Büro **sein**.",
+       "fa": "احتمالاً در دفتر است.",
+       "en": "She is probably at the office.",
+       "symbole": [
+        "dürfte=v.wo"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "bestimmt, sicher",
+         "fa": "muss",
+         "en": "muss"
+        },
+        {
+         "de": "sehr wahrscheinlich",
+         "fa": "müsste",
+         "en": "müsste"
+        },
+        {
+         "de": "wahrscheinlich, vermutlich",
+         "fa": "dürfte",
+         "en": "dürfte"
+        },
+        {
+         "de": "vielleicht, möglicherweise",
+         "fa": "kann, könnte, mag",
+         "en": "kann, könnte, mag"
+        }
+       ]
+      },
+      {
+       "fa": "werden + مصدر هم همین کار را می‌کند، معمولاً با wohl:",
+       "en": "werden + infinitive does the same job, usually with wohl:"
+      },
+      {
+       "de": "Sie **wird wohl** im Büro **sein**.",
+       "fa": "لابد در دفتر است.",
+       "en": "She will be at the office, I suppose."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Pflicht oder Vermutung? Können oder Vermutung?",
+     "headingFA": "اجبار یا حدس؟ توانایی یا حدس؟",
+     "headingEN": "Duty or guess? Ability or guess?",
+     "bodyDE": "Dasselbe Modalverb kann beides heißen. Nur die Situation zeigt es. Probe: Kann man 'bestimmt' oder 'vielleicht' sagen? Dann ist es eine Vermutung.",
+     "teile": [
+      {
+       "fa": "یک فعل وجهی می‌تواند هر دو معنی را بدهد و فقط موقعیت نشان می‌دهد کدام است:",
+       "en": "The same modal verb can have both meanings; only the situation shows which one:"
+      },
+      {
+       "de": "Er **muss** heute arbeiten, sein Chef will das.",
+       "fa": "امروز مجبور است کار کند، رئیسش می‌خواهد.",
+       "en": "He has to work today, his boss wants it.",
+       "analyse": [
+        {
+         "de": "muss",
+         "fa": "اجبار",
+         "en": "duty"
+        }
+       ],
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "de": "Er **muss** bei der Arbeit sein, sein Auto steht dort.",
+       "fa": "حتماً سر کار است، ماشینش آنجاست.",
+       "en": "He must be at work, his car is there.",
+       "analyse": [
+        {
+         "de": "muss",
+         "fa": "حدس",
+         "en": "guess"
+        }
+       ],
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "de": "Sie **könnte** uns helfen, sie hat Zeit.",
+       "fa": "می‌تواند کمکمان کند، وقت دارد.",
+       "en": "She could help us, she has time.",
+       "analyse": [
+        {
+         "de": "könnte",
+         "fa": "توانایی، امکان",
+         "en": "ability"
+        }
+       ],
+       "symbole": [
+        "könnte=v.wo"
+       ]
+      },
+      {
+       "de": "Sie **könnte** noch im Zug sitzen.",
+       "fa": "شاید هنوز در قطار باشد.",
+       "en": "She might still be on the train.",
+       "analyse": [
+        {
+         "de": "könnte",
+         "fa": "حدس",
+         "en": "guess"
+        }
+       ],
+       "symbole": [
+        "könnte=v.wo"
+       ]
+      },
+      {
+       "fa": "آزمایش ساده: اگر بتوانی به‌جایش «حتماً» یا «شاید» بگویی، حدس است.",
+       "en": "A simple test: if you can replace it with \"certainly\" or \"maybe\", it is a guess."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
      "headingDE": "Das Gegenteil von muss: kann nicht",
      "headingFA": "برعکسِ muss: kann nicht",
      "headingEN": "The opposite of muss: kann nicht",
@@ -16169,47 +16306,6 @@
        "en": "That can't be true!",
        "symbole": [
         "kann=v.wo"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "block-4",
-     "headingDE": "Über die Vergangenheit: Infinitiv Perfekt",
-     "headingFA": "درباره‌ی گذشته: مصدر Perfekt",
-     "headingEN": "About the past: perfect infinitive",
-     "bodyDE": "Modalverb im Präsens + Partizip II + haben/sein: Er muss krank gewesen sein. Sie muss den Zug verpasst haben. Vergleiche die Pflicht: Er musste arbeiten.",
-     "teile": [
-      {
-       "fa": "فعل وجهی در زمان حال + Partizip II + haben/sein:",
-       "en": "Modal verb in the present + Partizip II + haben/sein:"
-      },
-      {
-       "de": "Er **muss** krank **gewesen sein**.",
-       "fa": "حتماً مریض بوده.",
-       "en": "He must have been ill.",
-       "symbole": [
-        "muss=v.wo"
-       ]
-      },
-      {
-       "de": "Sie **muss** den Zug **verpasst haben**.",
-       "fa": "حتماً به قطار نرسیده.",
-       "en": "She must have missed the train.",
-       "symbole": [
-        "muss=v.wo"
-       ]
-      },
-      {
-       "fa": "با اجبار اشتباه نکن:",
-       "en": "Compare the duty:"
-      },
-      {
-       "de": "Er **musste** arbeiten.",
-       "fa": "مجبور بود کار کند.",
-       "en": "He had to work.",
-       "symbole": [
-        "musste=v.wo"
        ]
       }
      ]
@@ -16266,14 +16362,14 @@
     },
     {
      "id": "ex-4",
-     "german": "Sie könnte den Bus verpasst haben.",
-     "meaningFA": "ممکن است به اتوبوس نرسیده باشد.",
-     "meaningEN": "She might have missed the bus.",
-     "noteDE": "möglich, Vergangenheit",
+     "german": "Das könnte der neue Nachbar sein.",
+     "meaningFA": "این شاید همسایه‌ی جدید باشد.",
+     "meaningEN": "That might be the new neighbour.",
+     "noteDE": "möglich",
      "note": [
       {
-       "fa": "ممکن، گذشته",
-       "en": "possible, past"
+       "fa": "ممکن",
+       "en": "possible"
       }
      ],
      "symbole": [
@@ -16372,20 +16468,381 @@
     }
    ],
    "relatedSlugs": [
-    "sollen-wollen-behauptung",
+    "modalverben-vermutung-vergangenheit",
+    "futur-1",
+    "sollen-wollen-behauptung"
+   ],
+   "exerciseSlugs": [
+    "ex-modalv-9",
+    "ex-mvver-1",
+    "ex-mvver-5",
+    "ex-mvver-8",
+    "ex-mvver-9",
+    "ex-mvver-10",
+    "ex-mvver-11",
+    "ex-mvver-12",
+    "ex-mvver-13",
+    "ex-mvver-14",
+    "ex-mvver-15",
+    "ex-mvver-16"
+   ]
+  },
+  {
+   "id": "modalverben-vermutung-vergangenheit",
+   "slug": "modalverben-vermutung-vergangenheit",
+   "titleDE": "Sie muss den Zug verpasst haben: Vermutungen über früher",
+   "titleFA": "حدس درباره‌ی گذشته با فعل وجهی: muss … verpasst haben",
+   "titleEN": "Guesses about the past with modal verbs: muss … verpasst haben",
+   "levels": [
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Form: Modalverb + Infinitiv Perfekt",
+     "headingFA": "ساخت: فعل وجهی + مصدر Perfekt",
+     "headingEN": "Form: modal verb + perfect infinitive",
+     "bodyDE": "Modalverb im Präsens oder im Konjunktiv II + Partizip II + haben/sein: Er muss krank gewesen sein. Sie muss den Zug verpasst haben. haben oder sein ist gleich wie im Perfekt.",
+     "teile": [
+      {
+       "fa": "فعل وجهی در زمان حال یا Konjunktiv II، و آخر جمله Partizip II + haben/sein:",
+       "en": "Modal verb in the present or Konjunktiv II, and at the end Partizip II + haben/sein:"
+      },
+      {
+       "de": "Er **muss** krank **gewesen sein**.",
+       "fa": "حتماً مریض بوده.",
+       "en": "He must have been ill.",
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "de": "Sie **muss** den Zug **verpasst haben**.",
+       "fa": "حتماً به قطار نرسیده.",
+       "en": "She must have missed the train.",
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "fa": "haben یا sein همان است که در Perfekt می‌آید:",
+       "en": "haben or sein is the same as in the Perfekt:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "hat verpasst",
+         "fa": "verpasst haben",
+         "en": "verpasst haben"
+        },
+        {
+         "de": "ist gewesen",
+         "fa": "gewesen sein",
+         "en": "gewesen sein"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wie sicher bin ich? Auch hier dieselbe Reihe",
+     "headingFA": "چقدر مطمئنم؟ همان ترتیب قبلی",
+     "headingEN": "How sure am I? The same scale",
+     "bodyDE": "muss = fast sicher, müsste = sehr wahrscheinlich, dürfte = wahrscheinlich, könnte, kann, mag = vielleicht. kann nicht = sicher nicht. Nur der Infinitiv ist anders: Er steht im Perfekt.",
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "muss",
+         "fa": "حتماً",
+         "en": "certainly"
+        },
+        {
+         "de": "müsste",
+         "fa": "به احتمال خیلی زیاد",
+         "en": "very probably"
+        },
+        {
+         "de": "dürfte",
+         "fa": "احتمالاً",
+         "en": "probably"
+        },
+        {
+         "de": "könnte, kann, mag",
+         "fa": "شاید",
+         "en": "maybe"
+        },
+        {
+         "de": "kann nicht",
+         "fa": "حتماً نه",
+         "en": "certainly not"
+        }
+       ]
+      },
+      {
+       "de": "Er **dürfte** gegen acht **angekommen sein**.",
+       "fa": "احتمالاً حدود هشت رسیده.",
+       "en": "He probably arrived around eight.",
+       "symbole": [
+        "dürfte=v.wo"
+       ]
+      },
+      {
+       "de": "Sie **kann** das **nicht gewusst haben**.",
+       "fa": "امکان ندارد این را می‌دانسته.",
+       "en": "She can't have known that.",
+       "symbole": [
+        "kann=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "musste arbeiten oder muss gearbeitet haben?",
+     "headingFA": "musste arbeiten یا muss gearbeitet haben؟",
+     "headingEN": "musste arbeiten or muss gearbeitet haben?",
+     "bodyDE": "Das Präteritum oder das Perfekt mit zwei Infinitiven zeigt die Pflicht von früher. Präsens + Infinitiv Perfekt ist eine Vermutung von heute über früher.",
+     "teile": [
+      {
+       "fa": "اگر خود فعل وجهی به گذشته برود، از اجبار آن زمان حرف می‌زنیم:",
+       "en": "If the modal verb itself goes into the past, we are talking about a duty at that time:"
+      },
+      {
+       "de": "Er **musste** gestern arbeiten.",
+       "fa": "دیروز مجبور بود کار کند.",
+       "en": "He had to work yesterday.",
+       "symbole": [
+        "musste=v.wo"
+       ]
+      },
+      {
+       "de": "Er **hat** gestern arbeiten **müssen**.",
+       "fa": "دیروز مجبور بود کار کند.",
+       "en": "He had to work yesterday.",
+       "symbole": [
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "fa": "اگر فعل وجهی در حال بماند و مصدر گذشته شود، الان درباره‌ی گذشته حدس می‌زنیم:",
+       "en": "If the modal verb stays in the present and the infinitive is in the past, we are guessing now about the past:"
+      },
+      {
+       "de": "Er **muss** gestern lange **gearbeitet haben**, er ist so müde.",
+       "fa": "حتماً دیروز زیاد کار کرده، خیلی خسته است.",
+       "en": "He must have worked a lot yesterday, he is so tired.",
+       "symbole": [
+        "muss=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Passiv: … worden sein",
+     "headingFA": "در مجهول: … worden sein",
+     "headingEN": "In the passive: … worden sein",
+     "bodyDE": "Vergangenheit: Partizip II + worden sein. Der Brief dürfte schon verschickt worden sein. Gegenwart: Partizip II + werden, am besten mit einer Zeitangabe wie gerade: Der Aufzug dürfte gerade repariert werden.",
+     "teile": [
+      {
+       "fa": "درباره‌ی گذشته: Partizip II + worden sein:",
+       "en": "About the past: Partizip II + worden sein:"
+      },
+      {
+       "de": "Das Fahrrad **muss gestohlen worden sein**.",
+       "fa": "دوچرخه حتماً دزدیده شده.",
+       "en": "The bike must have been stolen.",
+       "symbole": [
+        "muss=v.wo"
+       ]
+      },
+      {
+       "fa": "درباره‌ی الان: Partizip II + werden، با یک قید زمان مثل gerade. بدون آن، جمله معنی اجبار یا اجازه می‌گیرد:",
+       "en": "About now: Partizip II + werden, with a time word such as gerade. Without it the sentence sounds like a duty or a permission:"
+      },
+      {
+       "de": "Das Zimmer **dürfte gerade geputzt werden**.",
+       "fa": "احتمالاً الان دارند اتاق را تمیز می‌کنند.",
+       "en": "The room is probably being cleaned right now.",
+       "symbole": [
+        "dürfte=v.wo"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Sie könnte den Bus verpasst haben.",
+     "meaningFA": "ممکن است به اتوبوس نرسیده باشد.",
+     "meaningEN": "She might have missed the bus.",
+     "noteDE": "möglich",
+     "note": [
+      {
+       "fa": "ممکن",
+       "en": "possible"
+      }
+     ],
+     "symbole": [
+      "könnte=v.wo"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Jemand muss hier gewesen sein, das Fenster ist offen.",
+     "meaningFA": "حتماً کسی اینجا بوده، پنجره باز است.",
+     "meaningEN": "Someone must have been here, the window is open.",
+     "noteDE": "fast sicher",
+     "note": [
+      {
+       "fa": "تقریباً مطمئن",
+       "en": "almost certain"
+      }
+     ],
+     "symbole": [
+      "muss=v.wo"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Gespräch dürfte eine Stunde gedauert haben.",
+     "meaningFA": "گفت‌وگو احتمالاً یک ساعت طول کشیده.",
+     "meaningEN": "The conversation probably lasted an hour.",
+     "noteDE": "wahrscheinlich",
+     "note": [
+      {
+       "fa": "احتمال زیاد",
+       "en": "probable"
+      }
+     ],
+     "symbole": [
+      "dürfte=v.wo"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Er kann den Brief nicht gelesen haben, er liegt noch im Kasten.",
+     "meaningFA": "امکان ندارد نامه را خوانده باشد، هنوز در صندوق است.",
+     "meaningEN": "He can't have read the letter, it is still in the box.",
+     "noteDE": "sicher nicht",
+     "note": [
+      {
+       "fa": "حتماً نه",
+       "en": "certainly not"
+      }
+     ],
+     "symbole": [
+      "kann=v.wo"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Rechnung müsste gestern bezahlt worden sein.",
+     "meaningFA": "صورت‌حساب قاعدتاً دیروز پرداخت شده.",
+     "meaningEN": "The bill should have been paid yesterday.",
+     "noteDE": "Passiv, Erwartung",
+     "note": [
+      {
+       "fa": "مجهول، انتظار",
+       "en": "passive, expectation"
+      }
+     ],
+     "symbole": [
+      "müsste=v.wo"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie musste gestern lange warten.",
+     "meaningFA": "دیروز مجبور بود زیاد صبر کند.",
+     "meaningEN": "She had to wait a long time yesterday.",
+     "noteDE": "Pflicht, keine Vermutung",
+     "note": [
+      {
+       "fa": "اجبار، نه حدس",
+       "en": "a duty, not a guess"
+      }
+     ],
+     "symbole": [
+      "musste=v.wo"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Jetzt oder früher?",
+     "titleFA": "الان یا قبلاً؟",
+     "titleEN": "Now or earlier?",
+     "style": "simple",
+     "columns": [
+      "Modalverb",
+      "Vermutung über jetzt",
+      "Vermutung über früher"
+     ],
+     "rows": [
+      {
+       "rowLabel": "muss",
+       "cells": [
+        "Er muss zu Hause sein.",
+        "Er muss zu Hause gewesen sein."
+       ]
+      },
+      {
+       "rowLabel": "müsste",
+       "cells": [
+        "Sie müsste schlafen.",
+        "Sie müsste geschlafen haben."
+       ]
+      },
+      {
+       "rowLabel": "dürfte",
+       "cells": [
+        "Der Bus dürfte kommen.",
+        "Der Bus dürfte gekommen sein."
+       ]
+      },
+      {
+       "rowLabel": "könnte",
+       "cells": [
+        "Der Brief könnte gerade geschrieben werden.",
+        "Der Brief könnte schon geschrieben worden sein."
+       ]
+      },
+      {
+       "rowLabel": "kann nicht",
+       "cells": [
+        "Er kann das nicht wissen.",
+        "Er kann das nicht gewusst haben."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "modalverben-vermutung",
     "futur-2",
     "modalverben-verbalkomplex"
    ],
    "exerciseSlugs": [
-    "ex-modalv-9",
     "ex-modalv-10",
-    "ex-mvver-1",
     "ex-mvver-2",
     "ex-mvver-3",
     "ex-mvver-4",
-    "ex-mvver-5",
     "ex-mvver-6",
-    "ex-mvver-7"
+    "ex-mvver-7",
+    "ex-mvver-17",
+    "ex-mvver-18",
+    "ex-mvver-19",
+    "ex-mvver-20",
+    "ex-mvver-21",
+    "ex-mvver-22",
+    "ex-mvver-23"
    ]
   },
   {
@@ -16678,7 +17135,7 @@
    "titleFA": "به‌جای فعل وجهی",
    "titleEN": "Instead of a Modal Verb",
    "levels": [
-    "C1"
+    "B2"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -17080,7 +17537,7 @@
    "titleFA": "چند فعل پشت سر هم در آخر جمله",
    "titleEN": "Several Verbs at the End of the Clause",
    "levels": [
-    "C2"
+    "C1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -20627,7 +21084,7 @@
    "titleFA": "zur Verfügung stehen یا stellen؟ معنی مجازی",
    "titleEN": "zur Verfügung stehen or stellen? Figurative Uses",
    "levels": [
-    "B2"
+    "C1"
    ],
    "category": "verben",
    "parentSlug": null,
@@ -35131,7 +35588,7 @@
   },
   {
    "id": "ex-modalv-10",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "fillBlank",
    "promptDE": "Ergänze die richtige Form (Konjunktiv II).",
    "promptFA": "شکل درست را کامل کن (احتمال: «ممکن است»).",
@@ -35225,7 +35682,7 @@
   },
   {
    "id": "ex-mvver-2",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "multipleChoice",
    "promptDE": "Das Licht ist aus und das Auto ist weg. Sie ___ weggefahren sein.",
    "promptFA": "حدس با اطمینان زیاد، چون نشانه‌ها روشن است: کدام درست است؟",
@@ -35254,11 +35711,12 @@
    ],
    "symbole": [
     "muss=v.wo"
-   ]
+   ],
+   "key": "modalverben-vermutung/ex-mvver-2"
   },
   {
    "id": "ex-mvver-3",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "multipleChoice",
    "promptDE": "Er muss den Schlüssel im Büro ___.",
    "promptFA": "حتماً کلید را در دفتر جا گذاشته است (گذشته). کدام درست است؟",
@@ -35287,11 +35745,12 @@
    ],
    "symbole": [
     "muss=v.wo"
-   ]
+   ],
+   "key": "modalverben-vermutung/ex-mvver-3"
   },
   {
    "id": "ex-mvver-4",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "multipleChoice",
    "promptDE": "„Er musste arbeiten“ bedeutet: ___",
    "promptFA": "معنی درست را انتخاب کن.",
@@ -35325,7 +35784,8 @@
    ],
    "symbole": [
     "musste=v.wo"
-   ]
+   ],
+   "key": "modalverben-vermutung/ex-mvver-4"
   },
   {
    "id": "ex-mvver-5",
@@ -35360,7 +35820,7 @@
   },
   {
    "id": "ex-mvver-6",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "transform",
    "promptDE": "Forme den Satz um.",
    "promptFA": "جمله را تغییر بده.",
@@ -35387,11 +35847,12 @@
    ],
    "symbole": [
     "muss=v.wo"
-   ]
+   ],
+   "key": "modalverben-vermutung/ex-mvver-6"
   },
   {
    "id": "ex-mvver-7",
-   "lessonSlug": "modalverben-vermutung",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
    "type": "wordOrder",
    "promptDE": "Bilde einen richtigen Satz.",
    "promptFA": "جمله را به‌درستی بچین. (معنی: همسایه‌ها حتماً اسباب‌کشی کرده‌اند.)",
@@ -35417,6 +35878,568 @@
    ],
    "symbole": [
     "müssen=v.wo"
+   ],
+   "key": "modalverben-vermutung/ex-mvver-7"
+  },
+  {
+   "id": "ex-mvver-8",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "matching",
+   "promptDE": "Welches Adverb passt zu welchem Modalverb?",
+   "promptFA": "کدام قید با کدام فعل وجهی یک معنی دارد؟",
+   "promptEN": "Which adverb goes with which modal verb?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bestimmt",
+      "right": "muss"
+     },
+     {
+      "left": "sehr wahrscheinlich",
+      "right": "müsste"
+     },
+     {
+      "left": "vermutlich",
+      "right": "dürfte"
+     },
+     {
+      "left": "vielleicht",
+      "right": "könnte"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "bestimmt = muss, sehr wahrscheinlich = müsste, vermutlich = dürfte, vielleicht = könnte.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss",
+       "fa": "حتماً",
+       "en": "certainly"
+      },
+      {
+       "de": "müsste",
+       "fa": "به احتمال خیلی زیاد",
+       "en": "very probably"
+      },
+      {
+       "de": "dürfte",
+       "fa": "احتمالاً",
+       "en": "probably"
+      },
+      {
+       "de": "könnte",
+       "fa": "شاید",
+       "en": "maybe"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-mvver-9",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Vielleicht kennt Mira den Weg.",
+    "instructionDE": "Sag es mit 'könnte', ohne 'vielleicht'. Beginne mit 'Mira'. Schreib den ganzen Satz.",
+    "instructionFA": "با könnte و بدون vielleicht بگو و با Mira شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'könnte', without 'vielleicht'. Start with 'Mira'. Write the whole sentence.",
+    "correctAnswer": "Mira könnte den Weg kennen."
+   },
+   "explanationAfterAnswerDE": "vielleicht ⇒ könnte, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "vielleicht · könnte",
+       "fa": "همین معنی، با فعل وجهی",
+       "en": "the same meaning, with a modal verb"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "könnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-10",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Bestimmt hat Jonas Hunger.",
+    "instructionDE": "Sag es mit 'muss', ohne 'bestimmt'. Beginne mit 'Jonas'. Schreib den ganzen Satz.",
+    "instructionFA": "با muss و بدون bestimmt بگو و با Jonas شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'muss', without 'bestimmt'. Start with 'Jonas'. Write the whole sentence.",
+    "correctAnswer": "Jonas muss Hunger haben."
+   },
+   "explanationAfterAnswerDE": "bestimmt ⇒ muss, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "bestimmt · muss",
+       "fa": "تقریباً مطمئن",
+       "en": "almost certain"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-11",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "multipleChoice",
+   "promptDE": "„Der Bäcker muss um drei Uhr aufstehen, das gehört zu seinem Beruf.“ Was zeigt hier das Modalverb?",
+   "promptFA": "فعل وجهی اینجا چه چیزی را نشان می‌دهد؟",
+   "promptEN": "What does the modal verb show here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Pflicht",
+     "Erlaubnis",
+     "Wunsch"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das ist seine Pflicht, keine Vermutung.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss",
+       "fa": "اجبار: کارش این را می‌خواهد",
+       "en": "a duty: his job requires it"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-12",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "multipleChoice",
+   "promptDE": "„In der Küche riecht es gut. Oma muss gerade Kuchen backen.“ Was zeigt hier das Modalverb?",
+   "promptFA": "فعل وجهی اینجا چه چیزی را نشان می‌دهد؟",
+   "promptEN": "What does the modal verb show here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Pflicht",
+     "Verbot",
+     "Wunsch"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Geruch ist das Zeichen: Ich bin fast sicher.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss",
+       "fa": "حدس: بوی خوب نشانه‌ی آن است",
+       "en": "a guess: the smell is the sign"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-13",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "multipleChoice",
+   "promptDE": "„Meine Tochter kann schon bis hundert zählen.“ Was zeigt hier das Modalverb?",
+   "promptFA": "فعل وجهی اینجا چه چیزی را نشان می‌دهد؟",
+   "promptEN": "What does the modal verb show here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Pflicht",
+     "Fähigkeit",
+     "Verbot"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Sie hat es gelernt: Fähigkeit.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "kann",
+       "fa": "توانایی: یاد گرفته است",
+       "en": "an ability: she has learnt it"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "kann=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-14",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Preise steigen vermutlich nächstes Jahr.",
+    "instructionDE": "Sag es mit 'dürften', ohne 'vermutlich'. Beginne mit 'Die Preise'. Schreib den ganzen Satz.",
+    "instructionFA": "با dürften و بدون vermutlich بگو و با Die Preise شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'dürften', without 'vermutlich'. Start with 'Die Preise'. Write the whole sentence.",
+    "correctAnswer": "Die Preise dürften nächstes Jahr steigen."
+   },
+   "explanationAfterAnswerDE": "vermutlich ⇒ dürften (Plural).",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "vermutlich · dürften",
+       "fa": "جمع: dürften",
+       "en": "plural: dürften"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "dürften=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-15",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (حدس قوی: «امکان ندارد»)",
+   "promptEN": "Complete with the correct form. (strong guess: \"can't be\")",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ (können) nicht Tobias sein, er ist heute in Wien.",
+    "correctAnswer": "kann",
+    "alternatives": [
+     "könne",
+     "kannst"
+    ]
+   },
+   "explanationAfterAnswerDE": "kann nicht = Ich bin sicher, dass es nicht so ist.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "kann nicht",
+       "fa": "حتماً نه",
+       "en": "certainly not"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "kann=v.wo",
+    "können=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-16",
+   "lessonSlug": "modalverben-vermutung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: کلید قاعدتاً باید در کشو باشد.)",
+   "promptEN": "Form a correct sentence. (Meaning: The key should be in the drawer.)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "müsste",
+     "Schublade",
+     "Der",
+     "sein",
+     "Schlüssel",
+     "der",
+     "in"
+    ],
+    "correctSentence": "Der Schlüssel müsste in der Schublade sein."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم، مصدر آخر جمله.",
+     "en": "Modal verb in second position, infinitive at the end."
+    }
+   ],
+   "symbole": [
+    "müsste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-17",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Vielleicht hat er die Adresse verwechselt.",
+    "instructionDE": "Sag es mit 'könnte', ohne 'vielleicht'. Beginne mit 'Er'. Schreib den ganzen Satz.",
+    "instructionFA": "با könnte و بدون vielleicht بگو و با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'könnte', without 'vielleicht'. Start with 'Er'. Write the whole sentence.",
+    "correctAnswer": "Er könnte die Adresse verwechselt haben."
+   },
+   "explanationAfterAnswerDE": "könnte + verwechselt haben",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "könnte … verwechselt haben",
+       "fa": "شاید، درباره‌ی گذشته",
+       "en": "maybe, about the past"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "könnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-18",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wahrscheinlich sind die Gäste schon gegangen.",
+    "instructionDE": "Sag es mit 'dürften', ohne 'wahrscheinlich'. Beginne mit 'Die Gäste'. Schreib den ganzen Satz.",
+    "instructionFA": "با dürften و بدون wahrscheinlich بگو و با Die Gäste شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'dürften', without 'wahrscheinlich'. Start with 'Die Gäste'. Write the whole sentence.",
+    "correctAnswer": "Die Gäste dürften schon gegangen sein."
+   },
+   "explanationAfterAnswerDE": "dürften + gegangen sein",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "dürften … gegangen sein",
+       "fa": "احتمالاً، درباره‌ی گذشته؛ با sein",
+       "en": "probably, about the past; with sein"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "dürften=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-19",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "multipleChoice",
+   "promptDE": "Die Tür ist kaputt. Hier dürfte ___.",
+   "promptFA": "در شکسته است. احتمالاً اینجا دزدی شده (مجهول، گذشته). کدام درست است؟",
+   "promptEN": "The door is broken. There has probably been a break-in (passive, past). Which one is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eingebrochen haben",
+     "eingebrochen worden sein",
+     "eingebrochen werden",
+     "eingebrochen geworden sein"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Passiv in der Vergangenheit: Partizip II + worden sein.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "eingebrochen worden sein",
+       "fa": "مجهول درباره‌ی گذشته؛ worden بدون ge-",
+       "en": "passive about the past; worden without ge-"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "dürfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-20",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sicher ist das Paket falsch zugestellt worden.",
+    "instructionDE": "Sag es mit 'muss', ohne 'sicher'. Beginne mit 'Das Paket'. Schreib den ganzen Satz.",
+    "instructionFA": "با muss و بدون sicher بگو و با Das Paket شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with 'muss', without 'sicher'. Start with 'Das Paket'. Write the whole sentence.",
+    "correctAnswer": "Das Paket muss falsch zugestellt worden sein."
+   },
+   "explanationAfterAnswerDE": "muss + zugestellt worden sein",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss … zugestellt worden sein",
+       "fa": "حدس مجهول درباره‌ی گذشته",
+       "en": "a passive guess about the past"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-21",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist eine Vermutung?",
+   "promptFA": "کدام جمله یک حدس است؟",
+   "promptEN": "Which sentence is a guess?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie musste früh aufstehen.",
+     "Sie hat früh aufstehen müssen.",
+     "Sie muss früh aufgestanden sein.",
+     "Sie muss immer früh aufstehen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Präsens vom Modalverb + Infinitiv Perfekt = Vermutung über früher.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss … aufgestanden sein",
+       "fa": "حدس درباره‌ی گذشته",
+       "en": "a guess about the past"
+      },
+      {
+       "de": "musste, hat … müssen",
+       "fa": "اجبار در گذشته",
+       "en": "a duty in the past"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ex-mvver-22",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze haben oder sein.",
+   "promptFA": "جای خالی را با haben یا sein کامل کن.",
+   "promptEN": "Complete with haben or sein.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er muss die ganze Strecke zu Fuß gelaufen ___.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "haben",
+     "worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "laufen bildet das Perfekt mit sein: gelaufen sein.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "gelaufen sein",
+       "fa": "laufen در Perfekt با sein می‌آید",
+       "en": "laufen takes sein in the Perfekt"
+      }
+     ]
+    }
+   ],
+   "symbole": [
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-mvver-23",
+   "lessonSlug": "modalverben-vermutung-vergangenheit",
+   "type": "matching",
+   "promptDE": "Was passt zusammen?",
+   "promptFA": "کدام دو جمله یک معنی دارند؟",
+   "promptEN": "Which two sentences mean the same?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie muss geschlafen haben.",
+      "right": "Sicher hat sie geschlafen."
+     },
+     {
+      "left": "Sie könnte geschlafen haben.",
+      "right": "Vielleicht hat sie geschlafen."
+     },
+     {
+      "left": "Sie kann nicht geschlafen haben.",
+      "right": "Sicher hat sie nicht geschlafen."
+     },
+     {
+      "left": "Sie musste schlafen.",
+      "right": "Schlafen war notwendig."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "muss, könnte, kann nicht + Infinitiv Perfekt = Vermutung; musste = Notwendigkeit.",
+   "erklaerung": [
+    {
+     "analyse": [
+      {
+       "de": "muss … haben",
+       "fa": "حتماً",
+       "en": "certainly"
+      },
+      {
+       "de": "könnte … haben",
+       "fa": "شاید",
+       "en": "maybe"
+      },
+      {
+       "de": "kann nicht … haben",
+       "fa": "حتماً نه",
+       "en": "certainly not"
+      },
+      {
+       "de": "musste",
+       "fa": "اجبار در گذشته",
+       "en": "a duty in the past"
+      }
+     ]
+    }
    ]
   },
   {

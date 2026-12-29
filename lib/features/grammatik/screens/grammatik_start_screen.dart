@@ -73,10 +73,9 @@ class GrammatikStartScreen extends ConsumerWidget {
             AppSizes.md, 0, AppSizes.md, AppSizes.md),
         children: [
           OrdnerPfad([
-            if (k.thema(e.thema) case final t?) t.de,
-            if (k.ordnerVon(e) case final o?) o.de,
             e.niveau.toUpperCase(),
-            'Lektion ${e.nummer}',
+            ...k.wegVon(e),
+            'Lektion ${e.lehrgangNummer}',
           ], key: const ValueKey('grammatik_pfad')),
           const SizedBox(height: AppSizes.sm),
           BereichKopf(

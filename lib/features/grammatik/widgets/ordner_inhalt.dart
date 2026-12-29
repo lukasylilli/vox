@@ -21,9 +21,13 @@ List<Widget> grammatikOrdnerZeilen(
   required void Function(OrdnerKnoten ordner) onOrdner,
   void Function(KatalogEintrag lektion)? onLektion,
 
-  /// Unter dem Titel steht «Reflexive Verben · Lektion 2» — wo der Ordner
+  /// Unter dem Titel steht «Imperativ · Lektion 2» — wo der Ordner
   /// Lektionen verschiedener Grammatiken mischt.
   bool ortZeigen = false,
+
+  /// Ordner einer Grammatik (Ansichten nach Thema): ihre eigene Zählung statt
+  /// der des Kapitels.
+  bool nummerImOrdner = false,
 }) =>
     [
       for (final o in inhalt.kinder)
@@ -47,6 +51,7 @@ List<Widget> grammatikOrdnerZeilen(
         KatalogEintragTile(
           eintrag: e,
           ort: ortZeigen ? katalog.ortVon(e) : null,
+          nummer: nummerImOrdner ? e.nummer : null,
           onTap: onLektion == null ? null : () => onLektion(e),
         ),
     ];

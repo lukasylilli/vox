@@ -14,7 +14,7 @@ Iterable<String> grammatikWerte(KatalogEintrag e, GrammatikBereich b) =>
     switch (b) {
       GrammatikBereich.niveau => [e.niveau],
       GrammatikBereich.thema => e.schlagwoerter,
-      GrammatikBereich.lektion => ['${e.nummer}'],
+      GrammatikBereich.lektion => ['${e.lehrgangNummer}'],
       GrammatikBereich.deck => e.decks,
       GrammatikBereich.pruefung => e.pruefungen,
     };

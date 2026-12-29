@@ -269,12 +269,16 @@ class KatalogEintrag {
     this.pruefungen = const [],
     this.ordner = '',
     this.nummer = 0,
+    this.nummerImKapitel = 0,
     this.kapitel = '',
     this.teil = '',
   });
 
   factory KatalogEintrag.fromJson(Map<String, dynamic> j,
-          {required String thema, int nummer = 0, String teil = ''}) =>
+          {required String thema,
+          int nummer = 0,
+          int nummerImKapitel = 0,
+          String teil = ''}) =>
       KatalogEintrag(
         slug     : j['slug'] as String,
         de       : j['de'] as String,
@@ -290,6 +294,7 @@ class KatalogEintrag {
         pruefungen: _texte(j['pruefungen']),
         ordner   : j['ordner'] as String,
         nummer   : nummer,
+        nummerImKapitel: nummerImKapitel,
         kapitel  : j['kapitel'] as String? ?? '',
         teil     : teil,
       );
@@ -326,8 +331,17 @@ class KatalogEintrag {
   /// nie an der Nummer, sondern am [slug].
   final int nummer;
 
-  /// KatalogKapitel.id; '' ⇒ noch nicht in den Lehrgang eingeordnet
-  /// (GRAMMATIK_GERUEST.md, Stufe 2).
+  /// «Lektion n» in ihrem Kapitel und Niveau, ab 1 (Reihenfolge des
+  /// Katalogs); 0 ⇒ kein Kapitel.
+  final int nummerImKapitel;
+
+  /// Die Nummer, wo nicht nach [ordner] geordnet ist: im Lehrgang, in Suche
+  /// und Filter, auf der Startseite der Lektion. Passt zu
+  /// [GrammatikKatalog.ortVon].
+  int get lehrgangNummer => nummerImKapitel > 0 ? nummerImKapitel : nummer;
+
+  /// KatalogKapitel.id; '' ⇒ steht in keinem der beiden Bücher und liegt
+  /// darum nur im Ordner Auswendiglernen (GRAMMATIK_GERUEST.md, Stufe 2).
   final String kapitel;
 
   /// KatalogTeil.id — vom Kapitel geerbt.
@@ -379,12 +393,18 @@ class GrammatikKatalog {
     final thema = {for (final o in ordner) o.id: o.thema};
     final teil = {for (final k in kapitel) k.id: k.teil};
     final je = <String, Map<String, List<KatalogEintrag>>>{};
+    final imKapitel = <String, int>{};
     for (final e in roh) {
       final o = e['ordner'] as String;
-      final l = (je[(e['niveaus'] as List).first as String] ??= {})[o] ??= [];
+      final niveau = (e['niveaus'] as List).first as String;
+      final l = (je[niveau] ??= {})[o] ??= [];
+      final k = e['kapitel'] as String?;
       l.add(KatalogEintrag.fromJson(e,
           thema: thema[o]!,
           nummer: l.length + 1,
+          nummerImKapitel: k == null
+              ? 0
+              : imKapitel.update('$k $niveau', (n) => n + 1, ifAbsent: () => 1),
           teil: teil[e['kapitel']] ?? ''));
     }
     return [
@@ -427,8 +447,31 @@ class GrammatikKatalog {
     return null;
   }
 
-  /// «Reflexive Verben · Lektion 2» — wo die Lektion in ihrem Niveau steht.
+  KatalogKapitel? kapitelVon(KatalogEintrag e) =>
+      kapitel.where((c) => c.id == e.kapitel).firstOrNull;
+
+  /// Ordner der Lektion im Lehrgang, ohne Niveau: Teil und Kapitel; ohne
+  /// Kapitel Thema und Ordner.
+  List<String> wegVon(KatalogEintrag e) => switch (kapitelVon(e)) {
+        final c? => [
+            ...teile.where((t) => t.id == c.teil).map((t) => t.de),
+            c.de,
+          ],
+        null => [
+            if (thema(e.thema) case final t?) t.de,
+            if (ordnerVon(e) case final o?) o.de,
+          ],
+      };
+
+  /// «Imperativ · Lektion 2» — wo die Lektion in ihrem Niveau steht.
   String ortVon(KatalogEintrag e) => [
+        if (wegVon(e).lastOrNull case final name?) name,
+        'Lektion ${e.lehrgangNummer}',
+      ].join(' · ');
+
+  /// «Reflexive Verben · Lektion 2» — Ort in Prüfungen und Leitner, wo die
+  /// Übungen nach [KatalogEintrag.ordner] liegen.
+  String ordnerOrtVon(KatalogEintrag e) => [
         if (ordnerVon(e) case final o?) o.de,
         'Lektion ${e.nummer}',
       ].join(' · ');

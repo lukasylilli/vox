@@ -90,9 +90,14 @@ void main() {
       for (final e in katalog.eintraege)
         if (e.kapitel.isNotEmpty) e.kapitel,
     });
-    // Ohne Kapitel nur, was der Plan als offen nennt — und Redemittel, die
-    // allein im Ordner Auswendiglernen stehen.
-    final offen = plan.substring(plan.indexOf('### هنوز چیده نشده'));
+    // Jede Lektion hat ein Kapitel oder ein Deck (Stufe 3): nichts Neues
+    // außerhalb des Lehrgangs.
+    for (final e in katalog.eintraege.where((e) => e.kapitel.isEmpty)) {
+      expect(e.decks, isNotEmpty, reason: '${e.slug}: ohne Kapitel');
+    }
+    // Ohne Kapitel nur, was der Plan nennt — und Redemittel, die allein im
+    // Ordner Auswendiglernen stehen.
+    final offen = plan.substring(plan.indexOf('### بیرون از فصل‌ها'));
     expect({
       for (final e in katalog.eintraege)
         if (e.kapitel.isEmpty && !e.schlagwoerter.contains('redemittel'))
@@ -101,6 +106,29 @@ void main() {
       for (final z in RegExp(r'^\|.*$', multiLine: true).allMatches(offen))
         for (final s in RegExp(r'`([a-z0-9-]+)`').allMatches(z[0]!)) s[1]!,
     });
+  });
+
+  test('Lektion n: je Kapitel und Niveau 1, 2, 3 …; Weg und Reihenfolge', () {
+    expect(GrammatikAnsicht.standard, a);
+    for (final k in katalog.kapitel) {
+      for (final n in k.niveaus) {
+        final l = ansichtInhalt(katalog, a, [n, k.teil, k.id]).lektionen;
+        expect([for (final e in l) e.lehrgangNummer],
+            [for (var i = 1; i <= l.length; i++) i],
+            reason: '${k.id} $n');
+      }
+    }
+    // Leicht vor schwer, auch wenn die Lektionen aus mehreren Themen kommen.
+    List<String> slugs(List<String> pfad) =>
+        [for (final e in ansichtInhalt(katalog, a, pfad).lektionen) e.slug];
+    final a42 = slugs(['a2', 'satzverbindungen_1', 'a42']);
+    expect(a42.first, 'nebensaetze-einfuehrung');
+    expect(a42.last, 'modalverben-nebensatz');
+    expect(slugs(['b1', 'verben_3', 'a49']).first, 'praeteritum');
+    final e = katalog.eintraege.firstWhere((e) => e.slug == a42.first);
+    expect(katalog.ortVon(e),
+        'Nebensätze mit weil, dass, wenn · Lektion 1');
+    expect(katalog.wegVon(e).length, 2);
   });
 
   test('Ordner: Niveau › Teil › Kapitel, auch leere', () {

@@ -168,3 +168,4 @@
 - `temp/grammatik-geruest` (2026-12-28 gemergt: Kapitel-Gerüst und Hashtags)
 - `temp/grammatik-einordnen` (2026-12-28 gemergt: 121 Lektionen in Kapitel, Buch A)
 - `temp/zusatzthemen` (2026-12-28 gemergt: Zusatzthemen, Superlativ, Ort/Zeit, Perfekt mit haben)
+- `temp/buch-b-einordnen` (2026-12-29 gemergt: 117 Lektionen in Kapitel, Buch B; Lehrgang als Standardansicht)

@@ -19,14 +19,18 @@ class KatalogEintragTile extends StatelessWidget {
     super.key,
     required this.eintrag,
     this.ort,
+    this.nummer,
     this.onTap,
   });
 
   final KatalogEintrag eintrag;
 
-  /// «Reflexive Verben · Lektion 2» ([GrammatikKatalog.ortVon]) samt Niveau —
+  /// «Imperativ · Lektion 2» ([GrammatikKatalog.ortVon]) samt Niveau —
   /// in Listen, die mehrere Ordner mischen (Suche, Filter, A–Z).
   final String? ort;
+
+  /// Standard: [KatalogEintrag.lehrgangNummer], passend zu [ort].
+  final int? nummer;
   final VoidCallback? onTap;
 
   @override
@@ -40,7 +44,7 @@ class KatalogEintragTile extends StatelessWidget {
         leading: CircleAvatar(
           backgroundColor: color.withValues(alpha: 0.12),
           child: Text(
-            '${eintrag.nummer}',
+            '${nummer ?? eintrag.lehrgangNummer}',
             style: TextStyle(
                 color: color, fontWeight: FontWeight.w800, fontSize: 14),
           ),

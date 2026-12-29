@@ -4,7 +4,7 @@
 //
 // Wächter:
 //   · Einstellungen = Quelle (10 Fragen, 70 %, A1–C2), unbrauchbare ⇒ kein Test
-//   · jedes Niveau hat Fragen, nur aus Lektionen dieses Niveaus, ohne transform
+//   · jedes Niveau bis C1 hat Fragen, nur aus Lektionen dieses Niveaus, ohne transform
 //   · ein Durchgang zieht höchstens 10, keine doppelt; C2 hat nur 3
 //   · steht in Prüfungen › Prüfung › Grammatikprüfung, nicht in Grammatik,
 //     und trägt Schlagwörter (Lukas 2026-12-27)
@@ -69,6 +69,10 @@ void main() {
   }
   final niveauTest = GrammatikNiveauTest.ausJson(lies(grammatikNiveauTestDatei))!;
 
+  // Die beiden Bücher des Lehrgangs enden bei C1 (Lukas 2026-12-28): seit der
+  // Einordnung 2026-12-29 hat C2 keine Lektion und darum keinen Test.
+  final mitTest = [for (final n in niveauTest.niveaus) if (n != 'C2') n];
+
   final katalog =
       GrammatikKatalog.fromJson(lies('assets/data/grammatik_katalog.json'));
 
@@ -111,8 +115,8 @@ void main() {
   });
 
   group('Fragen', () {
-    test('jedes Niveau hat Fragen — nur passende Lektionen, ohne transform', () {
-      for (final n in niveauTest.niveaus) {
+    test('jedes Niveau bis C1 hat Fragen — nur passende Lektionen, ohne transform', () {
+      for (final n in mitTest) {
         final vorrat = niveauTest.vorrat(n, lektionen, uebungen);
         expect(vorrat, isNotEmpty, reason: n);
         for (final u in vorrat) {
@@ -149,7 +153,7 @@ void main() {
       // Goethe B2 (40), ÖSD B2 (38), ÖSD C1 (47) und 1010 (62), 2026-12-26;
       // seit 2026-12-27 mit mindestens 8 geschriebenen Übungen je Lektion.
       expect(groesse, {
-        'A1': 326, 'A2': 387, 'B1': 936, 'B2': 1033, 'C1': 473, 'C2': 10,
+        'A1': 326, 'A2': 327, 'B1': 659, 'B2': 1256, 'C1': 607, 'C2': 0,
       });
       expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 326,
           reason: 'Kleinschreibung aus der Route');
@@ -157,7 +161,7 @@ void main() {
     });
 
     test('mit Zufall: Beispiel-Übungen dazu, aber kein Satzbau daraus (G7c)', () {
-      for (final n in niveauTest.niveaus) {
+      for (final n in mitTest) {
         final fest = niveauTest.vorrat(n, lektionen, uebungen);
         final mit = niveauTest.vorrat(n, lektionen, uebungen, zufall: Random(3));
         final erzeugt = mit.where((u) => u.ausBeispiel).toList();
@@ -180,8 +184,8 @@ void main() {
       expect(eins.map((u) => u.schluessel).toSet().length, 10);
       expect(eins.map((u) => u.schluessel).toList(),
           isNot(zwei.map((u) => u.schluessel).toList()));
-      final c2 = niveauTest.ziehe(niveauTest.vorrat('C2', lektionen, uebungen), Random(1));
-      expect(c2.length, 10);
+      final c1 = niveauTest.ziehe(niveauTest.vorrat('C1', lektionen, uebungen), Random(1));
+      expect(c1.length, 10);
     });
   });
 
@@ -226,6 +230,7 @@ void main() {
       await tester.pumpWidget(app(
         const Scaffold(
           body: Column(children: [
+            NiveauTestKarte(level: 'c1'),
             NiveauTestKarte(level: 'c2'),
             NiveauTestKarte(level: 'x9'),
           ]),
@@ -234,9 +239,10 @@ void main() {
       ));
       await tester.pump();
       await tester.pump();
-      expect(find.text('Level test C2'), findsOneWidget);
+      expect(find.text('Level test C1'), findsOneWidget);
+      expect(find.text('Level test C2'), findsNothing);
       expect(find.text('Level test X9'), findsNothing);
-      expect(find.text('10 random questions from the C2 lessons — pass mark 70%'),
+      expect(find.text('10 random questions from the C1 lessons — pass mark 70%'),
           findsOneWidget);
     });
   });
@@ -248,9 +254,9 @@ void main() {
       return c.read(niveauPruefungenProvider.future);
     }
 
-    test('jeder der sechs Tests trägt alle Merkmale', () async {
+    test('jeder Test trägt alle Merkmale', () async {
       final p = await pruefungen();
-      expect(p.keys, katalogNiveaus);
+      expect(p.keys, [for (final n in mitTest) n.toLowerCase()]);
       final themen = {for (final s in katalog.schlagwoerter) s.id: s.de};
       for (final MapEntry(key: n, value: t) in p.entries) {
         final s = t.schlagwoerter;

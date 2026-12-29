@@ -146,7 +146,7 @@ class GrammatikPruefungScreen extends ConsumerWidget {
         ref.watch(pruefungsErgebnisseProvider).valueOrNull ?? const [])[slug];
     final theme = Theme.of(context);
     final l = p.lektion;
-    final ort = ref.watch(grammatikKatalogProvider).valueOrNull?.ortVon(l) ??
+    final ort = ref.watch(grammatikKatalogProvider).valueOrNull?.ordnerOrtVon(l) ??
         'Lektion ${l.nummer}';
     return Scaffold(
       appBar: AppBar(title: Text(titel)),

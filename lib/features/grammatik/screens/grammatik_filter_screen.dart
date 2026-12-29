@@ -38,9 +38,9 @@ class GrammatikFilterScreen extends ConsumerWidget {
   final String suche;
 
   static const _ansichten = {
+    GrammatikAnsicht.geruest: 'Niveau › Kapitel',
     GrammatikAnsicht.thema: 'Thema › Niveau',
     GrammatikAnsicht.niveau: 'Niveau › Thema',
-    GrammatikAnsicht.geruest: 'Niveau › Kapitel',
     GrammatikAnsicht.lektionen: 'Lektionen',
     GrammatikAnsicht.satzglieder: 'Satzglieder',
     GrammatikAnsicht.alphabetisch: 'A–Z',
@@ -66,7 +66,7 @@ class GrammatikFilterScreen extends ConsumerWidget {
           GrammatikBereich.thema => [for (final s in k.schlagwoerter) s.id],
           GrammatikBereich.lektion => [
               for (var i = 1;
-                  i <= k.eintraege.fold(0, (m, e) => e.nummer > m ? e.nummer : m);
+                  i <= k.eintraege.fold(0, (m, e) => e.lehrgangNummer > m ? e.lehrgangNummer : m);
                   i++)
                 '$i',
             ],

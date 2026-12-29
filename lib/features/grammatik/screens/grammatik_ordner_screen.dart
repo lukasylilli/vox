@@ -26,7 +26,9 @@ List<Widget> grammatikBereichZeilen(BuildContext context,
       context,
       katalog,
       ansichtInhalt(katalog, ansicht, pfad),
-      ortZeigen: !ansicht.ebenen.contains(OrdnerEbene.ordner),
+      ortZeigen: !ansicht.ebenenFuer(pfad).any(
+          (b) => b == OrdnerEbene.ordner || b == OrdnerEbene.kapitel),
+      nummerImOrdner: ansicht.ebenen.contains(OrdnerEbene.ordner),
       onOrdner: (o) => context
           .push(AppRoutes.grammatikOrdner(ansicht.name, [...pfad, o.id])),
     );

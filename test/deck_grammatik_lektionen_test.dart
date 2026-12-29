@@ -299,8 +299,8 @@ void main() {
   });
 
   for (final (deck, niveaus) in const [
-    ('modalverben', {'a1', 'a2', 'b1', 'b2', 'c1', 'c2'}),
-    ('positionsverben', {'a2', 'b1', 'b2'}),
+    ('modalverben', {'a1', 'a2', 'b1', 'b2', 'c1'}),
+    ('positionsverben', {'a2', 'b1', 'b2', 'c1'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {
     final alt = _lies('assets/data/${deck}_grammar.json');
@@ -421,12 +421,12 @@ void main() {
     ]) {
       expect(text, contains(x));
     }
-    expect({for (final e in hier) e.niveau}, {'a2', 'b1', 'b2', 'c1'});
+    expect({for (final e in hier) e.niveau}, {'b1', 'b2', 'c1'});
   });
 
   for (final (deck, datei, niveaus) in const [
     ('konnektoren', 'konnektoren', {'a2', 'b1', 'b2', 'c1'}),
-    ('nomen_verb_verbindungen', 'nvv', {'a2', 'b1', 'b2', 'c1'}),
+    ('nomen_verb_verbindungen', 'nvv', {'b2', 'c1'}),
   ]) {
     test('Alte Deck-Grammatik $deck: alles in den Lektionen', () {
     final alt = _lies('assets/data/${datei}_grammar.json');
@@ -622,7 +622,7 @@ void main() {
       }
 
       final hier = katalog.byDeck('dativ_akkusativ_verben');
-      for (final n in const ['a1', 'a2', 'b1', 'b2', 'c1']) {
+      for (final n in {for (final e in hier) e.niveau}) {
         keineUebungen();
         await tester.tap(find.byKey(ValueKey('ordner_$n')));
         await tester.pumpAndSettle();

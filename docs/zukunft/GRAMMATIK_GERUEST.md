@@ -1,12 +1,12 @@
 # GRAMMATIK_GERUEST — چیدن گرامر VOX بر اساس دو کتاب مرجع
 
-> **وضعیت (2026-12-28): مرحله‌ی ۱ (چارچوب) ساخته شد؛ مرحله‌ی ۲ برای کتاب A انجام شد، بقیه منتظر کتاب B (بند ۱۰).**
+> **وضعیت (2026-12-28): مرحله‌ی ۱ (چارچوب) ساخته شد؛ مرحله‌ی ۲ برای هر دو کتاب انجام شد (بند ۱۰، 2026-12-29). بعد: مرحله‌ی ۴، از فصل A1.**
 > مرجع سطح و ترتیب: کتاب **A** = Grammatik aktiv A1–B1 (۸۰ فصل) و کتاب **B** = Grammatik aktiv B2–C1 (۸۸ فصل)، Cornelsen.
 > جای مرحله‌ی ۷ در `STRUKTUR_GRAMMATIK_UEBUNGEN.md`. متن کامل پیام Lukas: سند خصوصی پروژه‌ی Claude، `claude/grammatik-geruest-auftrag.md`.
 
 ## فهرست
 
-۱. هدف · ۲. مرحله‌ها · ۳. قاعده‌های ثابت · ۴. روال هر فصل (مرحله‌ی ۴) · ۵. تصمیم‌های Lukas · ۶. فایل کتاب‌ها · ۷. یادآوری به Lukas · ۸. الان کجاییم · ۹. جدول فصل‌ها · ۱۰. مرحله‌ی ۲: کدام درس کجا رفت
+۱. هدف · ۲. مرحله‌ها · ۳. قاعده‌های ثابت · ۴. روال هر فصل (مرحله‌ی ۴) · ۵. تصمیم‌های Lukas · ۶. فایل کتاب‌ها · ۷. یادآوری به Lukas · ۸. الان کجاییم · ۹. جدول فصل‌ها · ۱۰. مرحله‌ی ۲: کدام درس کجا رفت · ۱۱. هدف حجم برای مرحله‌ی ۴
 
 ## ۱. هدف
 
@@ -18,8 +18,8 @@
 |---|---|---|
 | ۰ | ثبت نقشه و جدول ۱۶۸ فصل | ✅ 2026-12-28 |
 | ۱ | **فقط چارچوب:** پوشه‌ها، ترتیب و سطح‌ها از هر دو کتاب ساخته می‌شود. پوشه‌ی خالی اشکالی ندارد. هیچ درسی ساخته یا جابه‌جا نمی‌شود | ✅ 2026-12-28 |
-| ۲ | *(کتاب A ✅ 2026-12-28، بند ۱۰)* **درس‌های موجود** (۴۴۲) در همین چارچوب مرتب می‌شوند و سطح کتاب را می‌گیرند. اگر جای درسی روشن نیست: اول خود فصل کتاب دیده می‌شود، بعد از Lukas سؤال می‌شود، هرگز حدس. موضوع بیرون از کتاب ⇒ سؤال (بند ۵، تصمیم ۵) | [ ] |
-| ۳ | **قاعده‌ی همیشگی:** هر درس گرامر تازه، از هر منبعی، فقط در این چارچوب و با این سطح‌ها (REGELN ۳.۶) | از پایان مرحله‌ی ۲ نگهبان دارد |
+| ۲ | *(کتاب A ✅ 2026-12-28، کتاب B ✅ 2026-12-29، بند ۱۰)* **درس‌های موجود** (۴۴۲) در همین چارچوب مرتب می‌شوند و سطح کتاب را می‌گیرند. اگر جای درسی روشن نیست: اول خود فصل کتاب دیده می‌شود، بعد از Lukas سؤال می‌شود، هرگز حدس. موضوع بیرون از کتاب ⇒ سؤال (بند ۵، تصمیم ۵) | ✅ |
+| ۳ | **قاعده‌ی همیشگی:** هر درس گرامر تازه، از هر منبعی، فقط در این چارچوب و با این سطح‌ها (REGELN ۳.۶) | ✅ نگهبان دارد: درسِ بی‌فصل و بی‌دک تست را قرمز می‌کند (2026-12-29) |
 | ۴ | **محتوا، فصل به فصل:** از A1 تا A80، بعد B1 تا B88. توضیح، مثال و تمرین | [ ] |
 | ۵ | **منبع‌های بعدی** (جزوه‌ها، کتاب‌های دیگر) با همین روال و فقط در همین چارچوب | [ ] |
 
@@ -100,7 +100,11 @@
 - هشتگ‌ها در صفحه‌ی ورودی هر ۴۴۲ درس، خودکار از کاتالوگ (`grammatik_hashtags.dart`)؛ جست‌وجو آن‌ها را پیدا می‌کند، چندتایی هم: `#a2 #reflexiv`.
 - نگهبان: `test/grammatik_geruest_test.dart` (جدول بند ۹ = داده‌ی اپ).
 
-**مرحله‌ی ۲، کتاب A ✅ (2026-12-28):** همه‌ی صفحه‌های ۸ تا ۱۸۷ (فصل A1 تا A80) دیده شد؛ ۱۲۱ درس در ۶۶ فصل، ۴۲ درس سطح تازه گرفت. **باز:** ۱۱۷ درس منتظر کتاب B (بند ۱۰). جواب‌های Lukas همان شب اجرا شد: ۹ درس بیرون از کتاب در «موضوع‌های بیشتر» و سه درس تقسیم‌شده.
+**مرحله‌ی ۲، کتاب A ✅ (2026-12-28):** همه‌ی صفحه‌های ۸ تا ۱۸۷ (فصل A1 تا A80) دیده شد؛ ۱۲۱ درس در ۶۶ فصل، ۴۲ درس سطح تازه گرفت. جواب‌های Lukas همان شب اجرا شد: ۹ درس بیرون از کتاب در «موضوع‌های بیشتر» و سه درس تقسیم‌شده.
+
+**مرحله‌ی ۲، کتاب B ✅ (2026-12-29):** همه‌ی صفحه‌های ۱۰ تا ۲۳۱ (B1 تا B88) دیده شد؛ ۱۱۷ درس در ۶۳ فصل، ۷۱ درس سطح تازه، یک درس تقسیم شد (درس‌ها ۴۴۵، تمرین نوشته‌شده ۳٬۷۷۶). سطح C2 دیگر درسی ندارد (در کتاب‌ها نیست)، پس آزمون سطح C2 هم دیده نمی‌شود.
+
+**پایان مرحله‌ی ۲ ✅ (2026-12-29):** «Niveau › Kapitel» نمایش پیش‌فرض Grammatik است؛ مسیر بالای درس و شماره‌ی Lektion از فصل می‌آیند (`nummerImKapitel`، `wegVon`، `ortVon`)؛ نمایش‌های دیگر در صفحه‌ی فیلتر ماندند. **باز ⛔ (از Lukas پرسیده شود):** پوشه‌های گرامر در Prüfungen › Übungen و لایتنر هنوز بر اساس موضوع‌اند، نه فصل کتاب.
 
 **شرح مرحله‌ی ۲:** هر درس فیلد `kapitel` می‌گیرد (`KatalogEintrag.kapitel`) و سطحش سطح همان فصل می‌شود؛ موردهای مبهم و موضوع‌های بیرون از کتاب یک‌جا با پیشنهاد از Lukas پرسیده می‌شود (بند ۵، تصمیم ۵). درس‌هایی که فقط مال یک دک‌اند (Redemittel …) در پوشه‌ی Auswendiglernen می‌مانند. **در پایان مرحله‌ی ۲:** این نمایش پیش‌فرض Grammatik می‌شود (الان نه، چون فصل‌ها هنوز خالی‌اند و کاربرها درس‌ها را پیدا نمی‌کردند)، مسیر بالای درس و شماره‌ی Lektion از فصل می‌آیند، و تست هر درسِ بی‌فصل و بی‌دک را رد می‌کند (مرحله‌ی ۳).
 
@@ -262,159 +266,159 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B1 | Verbposition im einfachen Satz | B2·C1 | 10 | ✅ | [ ] | [ ] |
-| B2 | Verbposition in Satzverbindungen | B2 | 14 | ✅ | [ ] | [ ] |
-| B3 | Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 | ✅ | [ ] | [ ] |
-| B4 | Angaben: Reihenfolge | B2 | 18 | ✅ | [ ] | [ ] |
-| B5 | Ergänzungen dicht beim Verb | B2 | 20 | ✅ | [ ] | [ ] |
-| B6 | Position von nicht | B2 | 22 | ✅ | [ ] | [ ] |
-| B7 | Position von auch und Fokuspartikeln | C1 | 24 | ✅ | [ ] | [ ] |
-| B8 | Informationsverteilung im Satz | C1 | 26 | ✅ | [ ] | [ ] |
+| B1 | Verbposition im einfachen Satz | B2·C1 | 10 | ✅ | خالی | [ ] |
+| B2 | Verbposition in Satzverbindungen | B2 | 14 | ✅ | ✅ | [ ] |
+| B3 | Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 | ✅ | ✅ | [ ] |
+| B4 | Angaben: Reihenfolge | B2 | 18 | ✅ | ✅ | [ ] |
+| B5 | Ergänzungen dicht beim Verb | B2 | 20 | ✅ | ✅ | [ ] |
+| B6 | Position von nicht | B2 | 22 | ✅ | خالی | [ ] |
+| B7 | Position von auch und Fokuspartikeln | C1 | 24 | ✅ | خالی | [ ] |
+| B8 | Informationsverteilung im Satz | C1 | 26 | ✅ | خالی | [ ] |
 
 #### B-2. Konjunktiv 2
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B9 | Konjunktiv II Gegenwart: Formen | B2 | 30 | ✅ | [ ] | [ ] |
-| B10 | Konjunktiv II Vergangenheit: Formen | B2·C1 | 32 | ✅ | [ ] | [ ] |
-| B11 | Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 | ✅ | [ ] | [ ] |
-| B12 | Wünsche und irreale Bedingungen | B2·C1 | 36 | ✅ | [ ] | [ ] |
-| B13 | Irreale Vergleiche und Folgen | B2·C1 | 38 | ✅ | [ ] | [ ] |
+| B9 | Konjunktiv II Gegenwart: Formen | B2 | 30 | ✅ | ✅ | [ ] |
+| B10 | Konjunktiv II Vergangenheit: Formen | B2·C1 | 32 | ✅ | ✅ | [ ] |
+| B11 | Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 | ✅ | ✅ | [ ] |
+| B12 | Wünsche und irreale Bedingungen | B2·C1 | 36 | ✅ | ✅ | [ ] |
+| B13 | Irreale Vergleiche und Folgen | B2·C1 | 38 | ✅ | ✅ | [ ] |
 
 #### B-3. Passiv
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B14 | Passiv in allen Zeiten | B2·C1 | 42 | ✅ | [ ] | [ ] |
-| B15 | Passiv mit Modalverben in allen Zeiten | B2·C1 | 46 | ✅ | [ ] | [ ] |
-| B16 | Passiversatz | B2 | 50 | ✅ | [ ] | [ ] |
-| B17 | Weitere Formen mit passiver Bedeutung | C1 | 54 | ✅ | [ ] | [ ] |
-| B18 | Passiv ohne Subjekt | C1 | 56 | ✅ | [ ] | [ ] |
-| B19 | Wann ist ein Passiv möglich? | C1 | 58 | ✅ | [ ] | [ ] |
+| B14 | Passiv in allen Zeiten | B2·C1 | 42 | ✅ | ✅ | [ ] |
+| B15 | Passiv mit Modalverben in allen Zeiten | B2·C1 | 46 | ✅ | ✅ | [ ] |
+| B16 | Passiversatz | B2 | 50 | ✅ | ✅ | [ ] |
+| B17 | Weitere Formen mit passiver Bedeutung | C1 | 54 | ✅ | ✅ | [ ] |
+| B18 | Passiv ohne Subjekt | C1 | 56 | ✅ | ✅ | [ ] |
+| B19 | Wann ist ein Passiv möglich? | C1 | 58 | ✅ | ✅ | [ ] |
 
 #### B-4. Präpositionen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B20 | Wechselpräpositionen | B2 | 62 | ✅ | [ ] | [ ] |
-| B21 | Häufige lokale Präpositionen | B2 | 64 | ✅ | [ ] | [ ] |
-| B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | [ ] | [ ] |
-| B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | [ ] | [ ] |
-| B24 | Weitere temporale Präpositionen | B2 | 70 | ✅ | [ ] | [ ] |
-| B25 | Kausale Präpositionen | B2 | 72 | ✅ | [ ] | [ ] |
-| B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | [ ] | [ ] |
-| B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | [ ] | [ ] |
-| B28 | Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 | ✅ | [ ] | [ ] |
-| B29 | Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 | ✅ | [ ] | [ ] |
-| B30 | Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 | ✅ | [ ] | [ ] |
+| B20 | Wechselpräpositionen | B2 | 62 | ✅ | ✅ | [ ] |
+| B21 | Häufige lokale Präpositionen | B2 | 64 | ✅ | خالی | [ ] |
+| B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | خالی | [ ] |
+| B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | خالی | [ ] |
+| B24 | Weitere temporale Präpositionen | B2 | 70 | ✅ | خالی | [ ] |
+| B25 | Kausale Präpositionen | B2 | 72 | ✅ | ✅ | [ ] |
+| B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | خالی | [ ] |
+| B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | خالی | [ ] |
+| B28 | Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 | ✅ | خالی | [ ] |
+| B29 | Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 | ✅ | خالی | [ ] |
+| B30 | Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 | ✅ | خالی | [ ] |
 
 #### B-5. Verben, Adjektive, Nomen und ihre Ergänzungen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B31 | Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | 86 | ✅ | [ ] | [ ] |
-| B32 | Verben mit Genitiv | C1 | 88 | ✅ | [ ] | [ ] |
-| B33 | Verben, Nomen, Adjektive mit Präposition | B2 | 90 | ✅ | [ ] | [ ] |
-| B34 | Feste Präpositionen mit Akkusativ | B2 | 92 | ✅ | [ ] | [ ] |
-| B35 | Feste Präpositionen mit Dativ | B2 | 96 | ✅ | [ ] | [ ] |
+| B31 | Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | 86 | ✅ | ✅ | [ ] |
+| B32 | Verben mit Genitiv | C1 | 88 | ✅ | ✅ | [ ] |
+| B33 | Verben, Nomen, Adjektive mit Präposition | B2 | 90 | ✅ | ✅ | [ ] |
+| B34 | Feste Präpositionen mit Akkusativ | B2 | 92 | ✅ | ✅ | [ ] |
+| B35 | Feste Präpositionen mit Dativ | B2 | 96 | ✅ | ✅ | [ ] |
 
 #### B-6. Bildung der Zeiten
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B36 | Vergangenheitszeiten: Bildung | B2 | 98 | ✅ | [ ] | [ ] |
-| B37 | Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | 100 | ✅ | [ ] | [ ] |
-| B38 | Vergangenheitszeiten: Gebrauch | B2 | 102 | ✅ | [ ] | [ ] |
-| B39 | Futur: Vermutung und Zukunft | B2·C1 | 104 | ✅ | [ ] | [ ] |
-| B40 | Alle Zeiten im Überblick | C1 | 106 | ✅ | [ ] | [ ] |
+| B36 | Vergangenheitszeiten: Bildung | B2 | 98 | ✅ | ✅ | [ ] |
+| B37 | Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | 100 | ✅ | ✅ | [ ] |
+| B38 | Vergangenheitszeiten: Gebrauch | B2 | 102 | ✅ | ✅ | [ ] |
+| B39 | Futur: Vermutung und Zukunft | B2·C1 | 104 | ✅ | ✅ | [ ] |
+| B40 | Alle Zeiten im Überblick | C1 | 106 | ✅ | ✅ | [ ] |
 
 #### B-7. Modalverben, lassen und (un)trennbare Verben
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B41 | Modalverben: Grundbedeutung | B2 | 110 | ✅ | [ ] | [ ] |
-| B42 | Modalverben: Vermutung über jetzt | B2 | 114 | ✅ | [ ] | [ ] |
-| B43 | Modalverben: Vermutung über früher | C1 | 116 | ✅ | [ ] | [ ] |
-| B44 | Das Verb lassen | B2 | 118 | ✅ | [ ] | [ ] |
-| B45 | Trennbare und untrennbare Verben, Teil 1 | B2·C1 | 120 | ✅ | [ ] | [ ] |
-| B46 | Trennbare und untrennbare Verben, Teil 2 | C1 | 124 | ✅ | [ ] | [ ] |
+| B41 | Modalverben: Grundbedeutung | B2 | 110 | ✅ | ✅ | [ ] |
+| B42 | Modalverben: Vermutung über jetzt | B2 | 114 | ✅ | ✅ | [ ] |
+| B43 | Modalverben: Vermutung über früher | C1 | 116 | ✅ | ✅ | [ ] |
+| B44 | Das Verb lassen | B2 | 118 | ✅ | خالی | [ ] |
+| B45 | Trennbare und untrennbare Verben, Teil 1 | B2·C1 | 120 | ✅ | ✅ | [ ] |
+| B46 | Trennbare und untrennbare Verben, Teil 2 | C1 | 124 | ✅ | ✅ | [ ] |
 
 #### B-8. Nomen, Artikel und Pronomen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B47 | Genusregeln | B2 | 126 | ✅ | [ ] | [ ] |
-| B48 | Artikelgebrauch | B2 | 128 | ✅ | [ ] | [ ] |
-| B49 | Genitiv | B2·C1 | 130 | ✅ | [ ] | [ ] |
-| B50 | n-Deklination | B2 | 134 | ✅ | [ ] | [ ] |
-| B51 | Drei Deklinationen der Nomen | B2 | 136 | ✅ | [ ] | [ ] |
-| B52 | Indefinit- und Possessivpronomen: Deklination | B2 | 138 | ✅ | [ ] | [ ] |
-| B53 | Indefinitpronomen für Menschen | B2·C1 | 140 | ✅ | [ ] | [ ] |
-| B54 | Indefinitpronomen für Menschen und Dinge | B2 | 142 | ✅ | [ ] | [ ] |
+| B47 | Genusregeln | B2 | 126 | ✅ | ✅ | [ ] |
+| B48 | Artikelgebrauch | B2 | 128 | ✅ | ✅ | [ ] |
+| B49 | Genitiv | B2·C1 | 130 | ✅ | ✅ | [ ] |
+| B50 | n-Deklination | B2 | 134 | ✅ | ✅ | [ ] |
+| B51 | Drei Deklinationen der Nomen | B2 | 136 | ✅ | خالی | [ ] |
+| B52 | Indefinit- und Possessivpronomen: Deklination | B2 | 138 | ✅ | ✅ | [ ] |
+| B53 | Indefinitpronomen für Menschen | B2·C1 | 140 | ✅ | ✅ | [ ] |
+| B54 | Indefinitpronomen für Menschen und Dinge | B2 | 142 | ✅ | ✅ | [ ] |
 
 #### B-9. Adjektive
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B55 | Adjektivdeklination | B2 | 146 | ✅ | [ ] | [ ] |
-| B56 | Artikelwörter und Adjektivdeklination | C1 | 148 | ✅ | [ ] | [ ] |
-| B57 | Komparation | B2·C1 | 150 | ✅ | [ ] | [ ] |
-| B58 | Partizip I und II als Adjektiv | B2 | 154 | ✅ | [ ] | [ ] |
+| B55 | Adjektivdeklination | B2 | 146 | ✅ | ✅ | [ ] |
+| B56 | Artikelwörter und Adjektivdeklination | C1 | 148 | ✅ | ✅ | [ ] |
+| B57 | Komparation | B2·C1 | 150 | ✅ | ✅ | [ ] |
+| B58 | Partizip I und II als Adjektiv | B2 | 154 | ✅ | ✅ | [ ] |
 
 #### B-10. Indirekte Rede
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B59 | Indirekte Rede und Konjunktiv I | B2 | 158 | ✅ | [ ] | [ ] |
-| B60 | Indirekte Rede: Vergangenheit | B2 | 160 | ✅ | [ ] | [ ] |
-| B61 | Aufforderung, Gerücht, Selbstaussage wiedergeben | C1 | 162 | ✅ | [ ] | [ ] |
+| B59 | Indirekte Rede und Konjunktiv I | B2 | 158 | ✅ | ✅ | [ ] |
+| B60 | Indirekte Rede: Vergangenheit | B2 | 160 | ✅ | خالی | [ ] |
+| B61 | Aufforderung, Gerücht, Selbstaussage wiedergeben | C1 | 162 | ✅ | ✅ | [ ] |
 
 #### B-11. Nebensätze
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B62 | Temporalsätze | B2 | 164 | ✅ | [ ] | [ ] |
-| B63 | Kausal- und Konzessivsätze | B2·C1 | 166 | ✅ | [ ] | [ ] |
-| B64 | Konsekutivsätze | B2·C1 | 168 | ✅ | [ ] | [ ] |
-| B65 | Konditional- und Adversativsätze | B2·C1 | 170 | ✅ | [ ] | [ ] |
-| B66 | Modalsätze (Methode) | B2·C1 | 172 | ✅ | [ ] | [ ] |
-| B67 | Infinitiv mit und ohne zu | B2·C1 | 174 | ✅ | [ ] | [ ] |
-| B68 | dass-Satz oder Infinitiv mit zu | B2·C1 | 176 | ✅ | [ ] | [ ] |
-| B69 | Finale und modale Infinitiv- und Nebensätze | B2 | 178 | ✅ | [ ] | [ ] |
-| B70 | Relativpronomen: Nominativ, Akkusativ, Dativ | B2 | 180 | ✅ | [ ] | [ ] |
-| B71 | Relativpronomen: Genitiv | B2·C1 | 182 | ✅ | [ ] | [ ] |
-| B72 | Relativsätze mit w-Wörtern und als | B2·C1 | 184 | ✅ | [ ] | [ ] |
+| B62 | Temporalsätze | B2 | 164 | ✅ | ✅ | [ ] |
+| B63 | Kausal- und Konzessivsätze | B2·C1 | 166 | ✅ | ✅ | [ ] |
+| B64 | Konsekutivsätze | B2·C1 | 168 | ✅ | ✅ | [ ] |
+| B65 | Konditional- und Adversativsätze | B2·C1 | 170 | ✅ | ✅ | [ ] |
+| B66 | Modalsätze (Methode) | B2·C1 | 172 | ✅ | ✅ | [ ] |
+| B67 | Infinitiv mit und ohne zu | B2·C1 | 174 | ✅ | ✅ | [ ] |
+| B68 | dass-Satz oder Infinitiv mit zu | B2·C1 | 176 | ✅ | ✅ | [ ] |
+| B69 | Finale und modale Infinitiv- und Nebensätze | B2 | 178 | ✅ | ✅ | [ ] |
+| B70 | Relativpronomen: Nominativ, Akkusativ, Dativ | B2 | 180 | ✅ | ✅ | [ ] |
+| B71 | Relativpronomen: Genitiv | B2·C1 | 182 | ✅ | خالی | [ ] |
+| B72 | Relativsätze mit w-Wörtern und als | B2·C1 | 184 | ✅ | ✅ | [ ] |
 
 #### B-12. Besondere Wörter und Wortverbindungen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B73 | Zweiteilige Konnektoren | B2·C1 | 188 | ✅ | [ ] | [ ] |
-| B74 | Negationswörter | B2 | 190 | ✅ | [ ] | [ ] |
-| B75 | Wörter mit irgend- | B2 | 192 | ✅ | [ ] | [ ] |
-| B76 | Position und Richtung | B2 | 194 | ✅ | [ ] | [ ] |
-| B77 | Das Wort es | B2 | 196 | ✅ | [ ] | [ ] |
-| B78 | Funktionsverbgefüge, Teil 1 | B2 | 198 | ✅ | [ ] | [ ] |
-| B79 | Funktionsverbgefüge, Teil 2 | C1 | 200 | ✅ | [ ] | [ ] |
-| B80 | Wörter mit da- | B2 | 204 | ✅ | [ ] | [ ] |
-| B81 | Modalpartikeln | B2 | 208 | ✅ | [ ] | [ ] |
+| B73 | Zweiteilige Konnektoren | B2·C1 | 188 | ✅ | خالی | [ ] |
+| B74 | Negationswörter | B2 | 190 | ✅ | خالی | [ ] |
+| B75 | Wörter mit irgend- | B2 | 192 | ✅ | خالی | [ ] |
+| B76 | Position und Richtung | B2 | 194 | ✅ | ✅ | [ ] |
+| B77 | Das Wort es | B2 | 196 | ✅ | ✅ | [ ] |
+| B78 | Funktionsverbgefüge, Teil 1 | B2 | 198 | ✅ | ✅ | [ ] |
+| B79 | Funktionsverbgefüge, Teil 2 | C1 | 200 | ✅ | ✅ | [ ] |
+| B80 | Wörter mit da- | B2 | 204 | ✅ | خالی | [ ] |
+| B81 | Modalpartikeln | B2 | 208 | ✅ | ✅ | [ ] |
 
 #### B-13. Umformung von Sätzen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B82 | Nominalisierung | C1 | 212 | ✅ | [ ] | [ ] |
-| B83 | Links- und Rechtsattribute | C1 | 216 | ✅ | [ ] | [ ] |
-| B84 | Präposition, Adverb, Konnektor: temporal | C1 | 220 | ✅ | [ ] | [ ] |
-| B85 | Präposition, Adverb, Konnektor: kausal, konsekutiv, konzessiv, adversativ | C1 | 222 | ✅ | [ ] | [ ] |
-| B86 | Präposition, Adverb, Konnektor: modal, konditional, final | C1 | 224 | ✅ | [ ] | [ ] |
+| B82 | Nominalisierung | C1 | 212 | ✅ | ✅ | [ ] |
+| B83 | Links- und Rechtsattribute | C1 | 216 | ✅ | ✅ | [ ] |
+| B84 | Präposition, Adverb, Konnektor: temporal | C1 | 220 | ✅ | خالی | [ ] |
+| B85 | Präposition, Adverb, Konnektor: kausal, konsekutiv, konzessiv, adversativ | C1 | 222 | ✅ | ✅ | [ ] |
+| B86 | Präposition, Adverb, Konnektor: modal, konditional, final | C1 | 224 | ✅ | خالی | [ ] |
 
 #### B-14. Weitere Themen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B87 | Kommaregeln | B2 | 228 | ✅ | [ ] | [ ] |
-| B88 | Besonderheiten der gesprochenen Sprache | C1 | 230 | ✅ | [ ] | [ ] |
+| B87 | Kommaregeln | B2 | 228 | ✅ | خالی | [ ] |
+| B88 | Besonderheiten der gesprochenen Sprache | C1 | 230 | ✅ | خالی | [ ] |
 
 ### Z. موضوع‌های بیشتر (بیرون از هر دو کتاب، تصمیم Lukas 2026-12-28)
 
@@ -523,72 +527,95 @@
   - `perfekt` ⇒ فقط haben (A24، A1) · قسمت sein به `perfekt-haben-oder-sein` رفت (A25، A2)
 - `komposita-genauer` ⇒ A45 (A1) · `die-vier-faelle` ⇒ Z4 (A2) · A17 = A1 و A40 = A2، طبق فهرست کتاب (تأیید Lukas).
 
-### هنوز چیده نشده
+### کتاب B: چیده شد، همه‌ی صفحه‌های ۱۰ تا ۲۳۱ دیده شد (2026-12-29)
 
-**منتظر کتاب B** (صفحه‌هایش دیده نشده ⇒ چیده نمی‌شود؛ فصل فقط پیشنهاد از روی فهرست است):
+۱۱۷ درس در 63 فصل، از روی خود صفحه و علامت سطح کنار هر جدول و تمرین؛ ۷۱ درس سطح تازه گرفت. یک درس طبق «قاعده‌ی تقسیم» دو درس شد.
 
-| فصل پیشنهادی | سطح | درس‌ها |
-|---|---|---|
-| B2 Verbposition in Satzverbindungen | B2 | `drei-positionen` · `satzverbindende-adverbien` |
-| B3 Dativ- und Akkusativobjekt: Reihenfolge | B2 | `stellung-dativ-akkusativ` · `reflexiv-stellung` |
-| B4 Angaben: Reihenfolge | B2 | `angaben` · `angaben-genauer` |
-| B5 Ergänzungen dicht beim Verb | B2 | `verb-praep-satzstellung` |
-| B9 Konjunktiv II Gegenwart: Formen | B2 | `konjunktiv-2-formen` |
-| B10 Konjunktiv II Vergangenheit: Formen | B2·C1 | `konjunktiv-2-vergangenheit` · `haette-sollen` |
-| B12 Wünsche und irreale Bedingungen | B2·C1 | `wunschsaetze` · `wunschsaetze-genauer` · `irreale-bedingung-genauer` |
-| B13 Irreale Vergleiche und Folgen | B2·C1 | `irreale-vergleichssaetze` · `irreale-saetze-genauer` |
-| B14 Passiv in allen Zeiten | B2·C1 | `passiv-ueberblick` · `zustandspassiv` · `zustandspassiv-genauer` · `passiv-von-durch` |
-| B15 Passiv mit Modalverben in allen Zeiten | B2·C1 | `passiv-mit-modalverb` · `konjunktiv-2-passiv` |
-| B16 Passiversatz | B2 | `passiversatz` · `reflexiv-statt-passiv` |
-| B17 Weitere Formen mit passiver Bedeutung | C1 | `passiversatz-genauer` |
-| B18 Passiv ohne Subjekt | C1 | `passiv-ohne-subjekt` · `verb-praep-passiv` |
-| B19 Wann ist ein Passiv möglich? | C1 | `nicht-passivfaehige-verben` · `akkusativ-dativ-im-passiv` |
-| B20 Wechselpräpositionen | B2 | `wechselpraepositionen-sonderfaelle` |
-| B25 Kausale Präpositionen | B2 | `praepositionen-genitiv-genauer` |
-| B31 Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | `verbpaare-dativ-akkusativ` · `dativverben-mit-praefix` · `freier-dativ` · `zwei-akkusative` |
-| B32 Verben mit Genitiv | C1 | `reflexiv-gehoben` |
-| B33 Verben, Nomen, Adjektive mit Präposition | B2 | `adjektiv-praep-erste` · `nomen-praep-erste` · `adjektiv-praep-gruppen` · `nomen-praep-gruppen` · `wortfamilie-praep-gleich` · `wortfamilie-praep-anders` · `nomen-adjektiv-praep-dass` · `nomen-adjektiv-praep-fehler` · `adjektiv-praep-stellung` · `nomen-praep-objekt` · `nomen-praep-nominalstil` · `nomen-adjektiv-praep-gehoben` · `verb-praep-bedeutung` · `verb-praep-gehoben` |
-| B34 Feste Präpositionen mit Akkusativ | B2 | `verb-praep-gruppen-akkusativ` |
-| B35 Feste Präpositionen mit Dativ | B2 | `verb-praep-gruppen-dativ` |
-| B36 Vergangenheitszeiten: Bildung | B2 | `plusquamperfekt-genauer` · `perfekt-haben-und-sein` · `stark-oder-schwach` |
-| B37 Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | `modalverben-vertiefung` · `modalverben-verbalkomplex` |
-| B38 Vergangenheitszeiten: Gebrauch | B2 | `tempusformen-ueberblick` |
-| B39 Futur: Vermutung und Zukunft | B2·C1 | `futur-2` · `futur-2-genauer` |
-| B40 Alle Zeiten im Überblick | C1 | `tempusformen-genauer` |
-| B41 Modalverben: Grundbedeutung | B2 | `brauchen-statt-muessen` · `modalverben-ersatzformen` |
-| B43 Modalverben: Vermutung über früher | C1 | `modalverben-vermutung` |
-| B45 Trennbare und untrennbare Verben, Teil 1 | B2·C1 | `vorsilben-bedeutung-trennbar` · `vorsilben-bedeutung-untrennbar` · `wechselpraefixe` |
-| B46 Trennbare und untrennbare Verben, Teil 2 | C1 | `doppelte-vorsilben` |
-| B47 Genusregeln | B2 | `genus-ge-komposita` · `genus-zwei-artikel` |
-| B48 Artikelgebrauch | B2 | `nullartikel-genauer` |
-| B49 Genitiv | B2·C1 | `genitiv-genauer` |
-| B50 n-Deklination | B2 | `n-deklination-genauer` |
-| B52 Indefinit- und Possessivpronomen: Deklination | B2 | `indefinitpronomen-genauer` |
-| B53 Indefinitpronomen für Menschen | B2·C1 | `indefinitpronomen` |
-| B54 Indefinitpronomen für Menschen und Dinge | B2 | `indefinitartikel` · `indefinitartikel-genauer` |
-| B56 Artikelwörter und Adjektivdeklination | C1 | `derselbe-solcher-jener` |
-| B55 Adjektivdeklination | B2 | `adjektivdeklination-genauer` |
-| B57 Komparation | B2·C1 | `vergleiche-genauer` |
-| B58 Partizip I und II als Adjektiv | B2 | `partizipialattribute` |
-| B59 Indirekte Rede und Konjunktiv I | B2 | `konjunktiv-1` |
-| B61 Aufforderung, Gerücht, Selbstaussage wiedergeben | C1 | `modalverben-indirekte-rede` · `sollen-wollen-behauptung` |
-| B62 Temporalsätze | B2 | `solange-bis` |
-| B63 Kausal- und Konzessivsätze | B2·C1 | `konzessivsaetze` · `grund-vier-wege` |
-| B64 Konsekutivsätze | B2·C1 | `konsekutivsaetze` |
-| B65 Konditional- und Adversativsätze | B2·C1 | `falls-sofern-sonst` · `adversativsaetze` |
-| B66 Modalsätze (Methode) | B2·C1 | `modalsaetze` · `ohne-statt-zu` |
-| B67 Infinitiv mit und ohne zu | B2·C1 | `infinitivsaetze-genauer` |
-| B68 dass-Satz oder Infinitiv mit zu | B2·C1 | `dass-saetze-genauer` |
-| B70 Relativpronomen: Nominativ, Akkusativ, Dativ | B2 | `verb-praep-relativsatz` |
-| B72 Relativsätze mit w-Wörtern und als | B2·C1 | `relativsaetze-was-wer-wo` |
-| B76 Position und Richtung | B2 | `hin-her-ueberall` |
-| B77 Das Wort es | B2 | `pronomen-es` · `pronomen-es-genauer` |
-| B78 Funktionsverbgefüge, Teil 1 | B2 | `nvv-was-ist` · `nvv-haeufige-verben` · `nvv-artikel-negation` · `nvv-satzbau` · `nvv-falsches-verb` · `nvv-stehen-stellen` · `nvv-praepositionen` · `nvv-beginn-dauer` · `positionsverben-uebertragen` |
-| B79 Funktionsverbgefüge, Teil 2 | C1 | `nvv-passiv-bedeutung` · `nvv-nominalstil` · `nvv-typische-fehler` |
-| B81 Modalpartikeln | B2 | `partikeln-genauer` |
-| B82 Nominalisierung | C1 | `nominalisierung` · `nominalstil-umformen` |
-| B83 Links- und Rechtsattribute | C1 | `attribute` · `apposition` |
-| B85 Präposition, Adverb, Konnektor: kausal, konsekutiv, konzessiv, adversativ | C1 | `praepositionen-statt-nebensatz` · `konnektoren-schriftsprache` |
+| فصل | سطح | صفحه‌های دیده‌شده | درس‌ها |
+|---|---|---|---|
+| B2 Verbposition in Satzverbindungen | B2 | 14 تا 15 | `drei-positionen` (A2 ⇐ حالا B2) · `satzverbindende-adverbien` (B1 ⇐ حالا B2) |
+| B3 Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 تا 17 | `stellung-dativ-akkusativ` (B1 ⇐ حالا B2) · `reflexiv-stellung` (B1 ⇐ حالا B2) |
+| B4 Angaben: Reihenfolge | B2 | 18 تا 19 | `angaben` (B1 ⇐ حالا B2) · `angaben-genauer` |
+| B5 Ergänzungen dicht beim Verb | B2 | 20 تا 21 | `verb-praep-satzstellung` (B1 ⇐ حالا B2) |
+| B9 Konjunktiv II Gegenwart: Formen | B2 | 30 تا 31 | `konjunktiv-2-formen` |
+| B10 Konjunktiv II Vergangenheit: Formen | B2 | 32 تا 33 | `konjunktiv-2-vergangenheit` |
+| B11 Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 تا 35 | `haette-sollen` |
+| B12 Wünsche und irreale Bedingungen | B2 | 36 تا 37 | `wunschsaetze` (B1 ⇐ حالا B2) · `wunschsaetze-genauer` |
+| B12 Wünsche und irreale Bedingungen | C1 | 36 تا 37 | `irreale-bedingung-genauer` (B2 ⇐ حالا C1) |
+| B13 Irreale Vergleiche und Folgen | B2 | 38 تا 39 | `irreale-vergleichssaetze` |
+| B13 Irreale Vergleiche und Folgen | C1 | 38 تا 39 | `irreale-saetze-genauer` |
+| B14 Passiv in allen Zeiten | B2 | 42 تا 45 | `passiv-ueberblick` (B1 ⇐ حالا B2) · `passiv-von-durch` |
+| B14 Passiv in allen Zeiten | C1 | 42 تا 45 | `konjunktiv-2-passiv` |
+| B15 Passiv mit Modalverben in allen Zeiten | B2 | 46 تا 49 | `passiv-mit-modalverb` |
+| B16 Passiversatz | B2 | 50 تا 53 | `passiversatz` |
+| B17 Weitere Formen mit passiver Bedeutung | C1 | 54 تا 55 | `reflexiv-statt-passiv` (B2 ⇐ حالا C1) · `passiversatz-genauer` |
+| B18 Passiv ohne Subjekt | C1 | 56 تا 57 | `passiv-ohne-subjekt` (B2 ⇐ حالا C1) · `akkusativ-dativ-im-passiv` (B2 ⇐ حالا C1) · `verb-praep-passiv` (B2 ⇐ حالا C1) |
+| B19 Wann ist ein Passiv möglich? | C1 | 58 تا 59 | `nicht-passivfaehige-verben` (B2 ⇐ حالا C1) |
+| B20 Wechselpräpositionen | B2 | 62 تا 63 | `wechselpraepositionen-sonderfaelle` (B1 ⇐ حالا B2) |
+| B25 Kausale Präpositionen | B2 | 72 تا 73 | `praepositionen-genitiv-genauer` |
+| B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
+| B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
+| B32 Verben mit Genitiv | C1 | 88 تا 89 | `reflexiv-gehoben` |
+| B33 Verben, Nomen, Adjektive mit Präposition | B2 | 90 تا 91 | `adjektiv-praep-erste` (A2 ⇐ حالا B2) · `nomen-praep-erste` (A2 ⇐ حالا B2) · `adjektiv-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-dass` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-fehler` (B1 ⇐ حالا B2) · `adjektiv-praep-stellung` · `nomen-praep-objekt` · `verb-praep-gehoben` (C1 ⇐ حالا B2) · `nomen-adjektiv-praep-gehoben` (C1 ⇐ حالا B2) |
+| B34 Feste Präpositionen mit Akkusativ | B2 | 92 تا 95 | `verb-praep-gruppen-akkusativ` (B1 ⇐ حالا B2) · `verb-praep-bedeutung` · `wortfamilie-praep-gleich` (B1 ⇐ حالا B2) · `wortfamilie-praep-anders` (B1 ⇐ حالا B2) |
+| B35 Feste Präpositionen mit Dativ | B2 | 96 تا 97 | `verb-praep-gruppen-dativ` (B1 ⇐ حالا B2) |
+| B36 Vergangenheitszeiten: Bildung | B2 | 98 تا 99 | `perfekt-haben-und-sein` · `stark-oder-schwach` · `plusquamperfekt-genauer` |
+| B37 Perfekt mit Modalverben, sehen, hören, lassen | B2 | 100 تا 101 | `modalverben-vertiefung` (B1 ⇐ حالا B2) |
+| B37 Perfekt mit Modalverben, sehen, hören, lassen | C1 | 100 تا 101 | `modalverben-verbalkomplex` (C2 ⇐ حالا C1) |
+| B38 Vergangenheitszeiten: Gebrauch | B2 | 102 تا 103 | `tempusformen-ueberblick` (B1 ⇐ حالا B2) |
+| B39 Futur: Vermutung und Zukunft | C1 | 104 تا 105 | `futur-2` (B2 ⇐ حالا C1) · `futur-2-genauer` |
+| B40 Alle Zeiten im Überblick | C1 | 106 تا 107 | `tempusformen-genauer` (B2 ⇐ حالا C1) |
+| B41 Modalverben: Grundbedeutung | B2 | 110 تا 113 | `brauchen-statt-muessen` (B1 ⇐ حالا B2) · `modalverben-ersatzformen` (C1 ⇐ حالا B2) |
+| B42 Modalverben: Vermutung über jetzt | B2 | 114 تا 115 | `modalverben-vermutung` (C1 ⇐ حالا B2) |
+| B43 Modalverben: Vermutung über früher | C1 | 116 تا 117 | `modalverben-vermutung-vergangenheit` (تازه، نیمه‌ی دوم) |
+| B45 Trennbare und untrennbare Verben, Teil 1 | B2 | 120 تا 123 | `vorsilben-bedeutung-trennbar` (B1 ⇐ حالا B2) |
+| B45 Trennbare und untrennbare Verben, Teil 1 | C1 | 120 تا 123 | `vorsilben-bedeutung-untrennbar` (B2 ⇐ حالا C1) |
+| B46 Trennbare und untrennbare Verben, Teil 2 | C1 | 124 تا 125 | `wechselpraefixe` (B2 ⇐ حالا C1) · `doppelte-vorsilben` |
+| B47 Genusregeln | B2 | 126 تا 127 | `nominalisierung` · `genus-ge-komposita` (B1 ⇐ حالا B2) · `genus-zwei-artikel` |
+| B48 Artikelgebrauch | B2 | 128 تا 129 | `nullartikel-genauer` (B1 ⇐ حالا B2) |
+| B49 Genitiv | B2 | 130 تا 133 | `genitiv-genauer` |
+| B50 n-Deklination | B2 | 134 تا 135 | `n-deklination-genauer` |
+| B52 Indefinit- und Possessivpronomen: Deklination | B2 | 138 تا 139 | `indefinitpronomen-genauer` (B1 ⇐ حالا B2) |
+| B53 Indefinitpronomen für Menschen | B2 | 140 تا 141 | `indefinitpronomen` (A2 ⇐ حالا B2) |
+| B54 Indefinitpronomen für Menschen und Dinge | B2 | 142 تا 143 | `indefinitartikel` (A2 ⇐ حالا B2) |
+| B55 Adjektivdeklination | B2 | 146 تا 147 | `adjektivdeklination-genauer` |
+| B56 Artikelwörter und Adjektivdeklination | C1 | 148 تا 149 | `derselbe-solcher-jener` (B1 ⇐ حالا C1) · `indefinitartikel-genauer` (B1 ⇐ حالا C1) |
+| B57 Komparation | B2 | 150 تا 153 | `vergleiche-genauer` (B1 ⇐ حالا B2) |
+| B58 Partizip I und II als Adjektiv | B2 | 154 تا 155 | `partizipialattribute` · `zustandspassiv` (B1 ⇐ حالا B2) · `zustandspassiv-genauer` |
+| B59 Indirekte Rede und Konjunktiv I | B2 | 158 تا 159 | `konjunktiv-1` (C1 ⇐ حالا B2) |
+| B61 Aufforderung, Gerücht, Selbstaussage wiedergeben | C1 | 162 تا 163 | `modalverben-indirekte-rede` (B2 ⇐ حالا C1) · `sollen-wollen-behauptung` |
+| B62 Temporalsätze | B2 | 164 تا 165 | `solange-bis` (B1 ⇐ حالا B2) |
+| B63 Kausal- und Konzessivsätze | B2 | 166 تا 167 | `grund-vier-wege` (B1 ⇐ حالا B2) · `konzessivsaetze` (B1 ⇐ حالا B2) |
+| B64 Konsekutivsätze | B2 | 168 تا 169 | `konsekutivsaetze` |
+| B65 Konditional- und Adversativsätze | B2 | 170 تا 171 | `adversativsaetze` |
+| B65 Konditional- und Adversativsätze | C1 | 170 تا 171 | `falls-sofern-sonst` (B2 ⇐ حالا C1) |
+| B66 Modalsätze (Methode) | B2 | 172 تا 173 | `modalsaetze` |
+| B67 Infinitiv mit und ohne zu | B2 | 174 تا 175 | `infinitivsaetze-genauer` |
+| B68 dass-Satz oder Infinitiv mit zu | B2 | 176 تا 177 | `dass-saetze-genauer` (B1 ⇐ حالا B2) |
+| B69 Finale und modale Infinitiv- und Nebensätze | B2 | 178 تا 179 | `ohne-statt-zu` (B1 ⇐ حالا B2) |
+| B70 Relativpronomen: Nominativ, Akkusativ, Dativ | B2 | 180 تا 181 | `verb-praep-relativsatz` |
+| B72 Relativsätze mit w-Wörtern und als | B2 | 184 تا 185 | `relativsaetze-was-wer-wo` (B1 ⇐ حالا B2) |
+| B76 Position und Richtung | B2 | 194 تا 195 | `hin-her-ueberall` (A2 ⇐ حالا B2) |
+| B77 Das Wort es | B2 | 196 تا 197 | `pronomen-es` (B1 ⇐ حالا B2) · `pronomen-es-genauer` |
+| B78 Funktionsverbgefüge, Teil 1 | B2 | 198 تا 199 | `nvv-was-ist` (A2 ⇐ حالا B2) · `nvv-haeufige-verben` (A2 ⇐ حالا B2) · `nvv-artikel-negation` (B1 ⇐ حالا B2) · `nvv-satzbau` (B1 ⇐ حالا B2) · `nvv-falsches-verb` (B1 ⇐ حالا B2) · `nvv-praepositionen` |
+| B79 Funktionsverbgefüge, Teil 2 | C1 | 200 تا 203 | `nvv-beginn-dauer` (B2 ⇐ حالا C1) · `nvv-stehen-stellen` (B2 ⇐ حالا C1) · `positionsverben-uebertragen` (B2 ⇐ حالا C1) · `nvv-passiv-bedeutung` (B2 ⇐ حالا C1) · `nvv-nominalstil` · `nvv-typische-fehler` |
+| B81 Modalpartikeln | B2 | 208 تا 211 | `partikeln-genauer` |
+| B82 Nominalisierung | C1 | 212 تا 215 | `nominalstil-umformen` · `nomen-praep-nominalstil` (B2 ⇐ حالا C1) |
+| B83 Links- und Rechtsattribute | C1 | 216 تا 219 | `attribute` (B1 ⇐ حالا C1) · `apposition` (B2 ⇐ حالا C1) |
+| B85 Präposition, Adverb, Konnektor: kausal, konsekutiv, konzessiv, adversativ | C1 | 222 تا 223 | `praepositionen-statt-nebensatz` (B2 ⇐ حالا C1) · `konnektoren-schriftsprache` |
+
+**کجا صفحه‌ی کتاب پیشنهاد قبلی را عوض کرد، و چرا:**
+- `haette-sollen` ⇒ B11: سرزنش و افسوس آنجاست، B10 فقط شکل‌هاست.
+- `irreale-bedingung-genauer` (شرط بدون wenn) و `falls-sofern-sonst` (sofern، vorausgesetzt …) ⇒ C1، چون کتاب همین‌ها را C1 علامت زده.
+- `zustandspassiv` و `zustandspassiv-genauer` ⇒ B58: کتاب sein + Partizip II را فقط آنجا توضیح می‌دهد (در B14 نیست).
+- `reflexiv-statt-passiv` ⇒ B17 · `akkusativ-dativ-im-passiv` ⇒ B18 · `konjunktiv-2-passiv` ⇒ B14 (C1).
+- `wechselpraefixe` ⇒ B46 · `vorsilben-bedeutung-untrennbar` ⇒ C1 · `futur-2` ⇒ C1.
+- `wortfamilie-praep-*` و `verb-praep-bedeutung` ⇒ B34 · `nomen-praep-nominalstil` ⇒ B82.
+- `nominalisierung` (ساخت اسم با -ung، -heit، مصدر) ⇒ B47، چون B82 درباره‌ی تبدیل کل جمله است.
+- `indefinitartikel-genauer` ⇒ B56 · `ohne-statt-zu` ⇒ B69 · `nvv-stehen-stellen`، `nvv-beginn-dauer`، `positionsverben-uebertragen` ⇒ B79.
+- 🔀 `modalverben-vermutung` ⇒ حدس درباره‌ی الان (B42، B2) + درس تازه‌ی `modalverben-vermutung-vergangenheit` (B43، C1). تمرین‌های قبلی با همان کلید به نیمه‌ی خودشان رفتند؛ ۱۶ تمرین تازه.
+
+### بیرون از فصل‌ها
 
 **فقط در پوشه‌ی Auswendiglernen** (Lukas، 2026-12-28: سطح فعلی می‌ماند):
 
@@ -600,3 +627,107 @@
 | Satzkonnektoren | `konnektoren-fehler` |
 
 همه‌ی درس‌های Redemittel هم فقط در `Auswendiglernen › دک › سطح` هستند.
+
+## ۱۱. هدف حجم برای مرحله‌ی ۴ (Lukas، 2026-12-29)
+
+> «هم از نظر کیفیت و هم از نظر حجم مطالب آموزش گرامر و تمرین چیزی از کتاب کمتر نگذاری.»
+
+**قاعده:** هیچ فصلی در جدول بند ۹ تیک `م۴` نمی‌گیرد، تا وقتی:
+1. هر نکته‌ی گرامری فصل در درس‌های آن فصل توضیح و مثال دارد (یادداشت نکته‌ها: سند خصوصی پروژه‌ی Claude، `claude/buch-b-notizen.md`).
+2. هر **نوع** تمرین فصل در اپ یک هم‌هدف دارد.
+3. تعداد سؤال‌های اپ در آن فصل **دست‌کم برابر تعداد سؤال‌های کتاب** است. یک «تمرین» کتاب ۵ تا ۱۵ سؤال دارد، ولی یک تمرین اپ فقط یک سؤال است؛ پس «دست‌کم ۸ تمرین در هر درس» به‌تنهایی کافی نیست.
+
+**وضع امروز، کتاب B:** کتاب 499 تمرین با بیش از ۲٬۷۰۰ سؤال دارد؛ درس‌های چیده‌شده‌ی اپ 1023 سؤال. 25 فصل هنوز خالی است. (پیش از آن همین شمارش برای کتاب A وقتی به فصلش رسیدیم.)
+
+«سؤال کتاب» شمارش خودکار سطرهای شماره‌دار است، یعنی **حداقل**: جاهای خالی داخل متن‌ها در آن نیست. «؟» = خودکار شمرده نشد. عدد دقیق هر فصل هنگام ساختن همان فصل از روی صفحه شمرده می‌شود.
+
+| فصل | تمرین کتاب | سؤال کتاب (حداقل) | درس اپ | سؤال اپ |
+|---|---|---|---|---|
+| B1 | 10 | 61 | 0 | 0 |
+| B2 | 4 | 17 | 2 | 16 |
+| B3 | 6 | 46 | 2 | 16 |
+| B4 | 6 | 30 | 2 | 16 |
+| B5 | 6 | 32 | 1 | 10 |
+| B6 | 5 | 32 | 0 | 0 |
+| B7 | 6 | 28 | 0 | 0 |
+| B8 | 6 | 31 | 0 | 0 |
+| B9 | 5 | 19 | 1 | 8 |
+| B10 | 5 | 25 | 1 | 8 |
+| B11 | 5 | 36 | 1 | 8 |
+| B12 | 5 | 33 | 3 | 24 |
+| B13 | 5 | 29 | 2 | 16 |
+| B14 | 15 | 97 | 3 | 24 |
+| B15 | 11 | 62 | 1 | 8 |
+| B16 | 8 | 53 | 1 | 8 |
+| B17 | 6 | 36 | 2 | 16 |
+| B18 | 7 | 29 | 3 | 27 |
+| B19 | 6 | 55 | 1 | 8 |
+| B20 | 4 | 16 | 1 | 9 |
+| B21 | 4 | ؟ | 0 | 0 |
+| B22 | 4 | 33 | 0 | 0 |
+| B23 | 6 | 25 | 0 | 0 |
+| B24 | 6 | 16 | 0 | 0 |
+| B25 | 5 | 14 | 1 | 8 |
+| B26 | 4 | 32 | 0 | 0 |
+| B27 | 3 | 16 | 0 | 0 |
+| B28 | 5 | 10 | 0 | 0 |
+| B29 | 3 | 16 | 0 | 0 |
+| B30 | 3 | 11 | 0 | 0 |
+| B31 | 5 | 23 | 4 | 35 |
+| B32 | 5 | 25 | 1 | 9 |
+| B33 | 5 | 32 | 10 | 100 |
+| B34 | 10 | 57 | 4 | 42 |
+| B35 | 3 | 11 | 1 | 10 |
+| B36 | 5 | 31 | 3 | 26 |
+| B37 | 5 | 21 | 2 | 24 |
+| B38 | 5 | 10 | 1 | 8 |
+| B39 | 6 | 28 | 2 | 16 |
+| B40 | 2 | ؟ | 1 | 8 |
+| B41 | 7 | 57 | 2 | 18 |
+| B42 | 6 | 41 | 1 | 12 |
+| B43 | 6 | 24 | 1 | 13 |
+| B44 | 5 | 51 | 0 | 0 |
+| B45 | 12 | 62 | 2 | 18 |
+| B46 | 4 | 26 | 2 | 18 |
+| B47 | 5 | 33 | 3 | 26 |
+| B48 | 5 | ؟ | 1 | 8 |
+| B49 | 12 | 71 | 1 | 8 |
+| B50 | 5 | 24 | 1 | 8 |
+| B51 | 4 | 25 | 0 | 0 |
+| B52 | 6 | 31 | 1 | 8 |
+| B53 | 5 | 13 | 1 | 8 |
+| B54 | 5 | ؟ | 1 | 8 |
+| B55 | 3 | ؟ | 1 | 8 |
+| B56 | 5 | 21 | 2 | 16 |
+| B57 | 11 | 27 | 1 | 8 |
+| B58 | 7 | 56 | 3 | 24 |
+| B59 | 5 | 30 | 1 | 8 |
+| B60 | 4 | 10 | 0 | 0 |
+| B61 | 5 | 36 | 2 | 20 |
+| B62 | 5 | 24 | 1 | 8 |
+| B63 | 5 | 14 | 2 | 16 |
+| B64 | 7 | 29 | 1 | 8 |
+| B65 | 5 | 23 | 2 | 16 |
+| B66 | 5 | 30 | 1 | 8 |
+| B67 | 5 | 21 | 1 | 8 |
+| B68 | 6 | 52 | 1 | 8 |
+| B69 | 4 | 33 | 1 | 8 |
+| B70 | 4 | 30 | 1 | 10 |
+| B71 | 6 | 27 | 0 | 0 |
+| B72 | 6 | 40 | 1 | 8 |
+| B73 | 5 | 35 | 0 | 0 |
+| B74 | 4 | ؟ | 0 | 0 |
+| B75 | 5 | 20 | 0 | 0 |
+| B76 | 4 | 31 | 1 | 8 |
+| B77 | 5 | 24 | 2 | 16 |
+| B78 | 5 | 56 | 6 | 48 |
+| B79 | 8 | 63 | 6 | 50 |
+| B80 | 7 | 66 | 0 | 0 |
+| B81 | 6 | 18 | 1 | 8 |
+| B82 | 11 | 77 | 2 | 18 |
+| B83 | 6 | 46 | 2 | 16 |
+| B84 | 4 | 25 | 0 | 0 |
+| B85 | 4 | 30 | 2 | 16 |
+| B86 | 4 | 33 | 0 | 0 |
+| B87 | 6 | 20 | 0 | 0 |
+| B88 | 5 | 17 | 0 | 0 |

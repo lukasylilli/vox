@@ -33,7 +33,8 @@ enum GrammatikAnsicht {
           ? const [OrdnerEbene.bereich, OrdnerEbene.deck, OrdnerEbene.niveau]
           : ebenen;
 
-  static const standard = GrammatikAnsicht.thema;
+  /// Seit der Einordnung aller Lektionen (GRAMMATIK_GERUEST.md, Stufe 2).
+  static const standard = GrammatikAnsicht.geruest;
 }
 
 /// Ordner der Deck-Lektionen im Lehrgang.
@@ -150,7 +151,13 @@ OrdnerInhalt ordnerInhalt(
           pfad.indexed.every((p) => _werte(e, ebenen[p.$1]).contains(p.$2)))
         e,
   ];
-  if (pfad.length == ebenen.length) return (kinder: const [], lektionen: hier);
+  if (pfad.length == ebenen.length) {
+    // Im Kapitel zählt seine eigene Reihenfolge; sonst die des Katalogs.
+    if (ebenen.last == OrdnerEbene.kapitel) {
+      hier.sort((a, b) => a.nummerImKapitel.compareTo(b.nummerImKapitel));
+    }
+    return (kinder: const [], lektionen: hier);
+  }
   final b = ebenen[pfad.length];
   final zahl = <String, int>{};
   // Lehrgang: jedes Kapitel hat seinen Ordner, auch ohne Lektion.
@@ -165,7 +172,7 @@ OrdnerInhalt ordnerInhalt(
     }
   }
   for (final e in hier) {
-    // Noch nicht eingeordnete Lektionen fehlen im Lehrgang (Stufe 2).
+    // Reine Deck-Lektionen liegen nur unter Auswendiglernen.
     if (ebenen.contains(OrdnerEbene.kapitel) && e.kapitel.isEmpty) continue;
     for (final w in _werte(e, b)) {
       zahl.update(w, (n) => n + 1, ifAbsent: () => 1);

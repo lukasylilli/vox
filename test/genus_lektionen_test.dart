@@ -16,7 +16,7 @@ const _slugs = {
   'genusbestimmung': 'A1',
   'genus-endungen': 'A1',
   'genus-gruppen': 'A1',
-  'genus-ge-komposita': 'B1',
+  'genus-ge-komposita': 'B2',
   'genus-zwei-artikel': 'B2',
 };
 

@@ -65,7 +65,7 @@ void main() {
 
   test('Grammatik › Verben › Reflexive Verben › A2 › Lektion 1', () {
     const ebenen = [OrdnerEbene.thema, OrdnerEbene.ordner, OrdnerEbene.niveau];
-    expect(GrammatikAnsicht.standard.ebenen, ebenen);
+    expect(GrammatikAnsicht.thema.ebenen, ebenen);
     const pfad = ['verben', 'reflexive_verben'];
     expect(ordnerNamen(katalog, ebenen, [...pfad, 'a2']),
         ['Verben', 'Reflexive Verben', 'A2']);
@@ -142,12 +142,15 @@ void main() {
 
       // Keine Ansicht-Knöpfe mehr über der Liste.
       expect(find.byType(ChoiceChip), findsNothing);
-      for (final o in const ['verben', 'reflexive_verben', 'a2']) {
+      // Standard seit 2026-12-29: der Lehrgang, Niveau › Teil › Kapitel.
+      for (final o in const ['a2', 'verben_2', 'a29']) {
         await tippen('ordner_$o');
       }
-      expect(find.text('Verben › Reflexive Verben'), findsOneWidget);
+      expect(find.text('A2 › Verben 2'), findsOneWidget);
       await tippen('lektion_reflexive-verben');
-      expect(find.text('Verben › Reflexive Verben › A2 › Lektion 1'),
+      expect(
+          find.text('A2 › Verben 2 › Reflexive und reziproke Verben › '
+              'Lektion 1'),
           findsOneWidget);
       expect(find.byType(BereichZeile), findsNWidgets(3));
       expect(find.byIcon(Icons.lock_outline_rounded), findsNothing);
