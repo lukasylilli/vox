@@ -75,7 +75,19 @@
     "plural": "die Erkrankungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Erkrankung an + Dativ",
+        "beispiel": "Eine Erkrankung an Grippe kann gefährlich sein.",
+        "uebersetzung": {
+          "fa": "ابتلا به آنفلوانزا می‌تواند خطرناک باشد.",
+          "en": "Falling ill with flu can be dangerous."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -134,5 +146,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_erkranken"
 }

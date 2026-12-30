@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "adjektiv_immun_gegen",
+  "wort": "immun gegen",
+  "wortart": "adjektiv",
+  "uebersetzung": {
+    "fa": [
+      "ایمن در برابر (بیماری یا چیزی)"
+    ],
+    "en": [
+      "immune to"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Medizin",
+    "Gesundheit"
+  ],
+  "ipa": "ɪˈmuːn",
+  "anmerkung": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Nach der Impfung ist man immun gegen die Krankheit.",
+      "uebersetzung": {
+        "fa": "بعد از واکسن آدم در برابر بیماری ایمن است.",
+        "en": "After the vaccination you are immune to the disease."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Chef ist immun gegen Kritik, weil er nie richtig zuhört.",
+      "uebersetzung": {
+        "fa": "انتقاد روی رئیس اثری ندارد، چون هیچ‌وقت درست گوش نمی‌دهد.",
+        "en": "The boss is immune to criticism because he never really listens."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Nach der Impfung ist man immun gegen die Krankheit.",
+      "uebersetzung": {
+        "fa": "بعد از واکسن آدم در برابر بیماری ایمن است.",
+        "en": "After the vaccination you are immune to the disease."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "unempfindlich",
+      "uebersetzung": {
+        "fa": "بی‌تأثیر",
+        "en": "insensitive"
+      }
+    },
+    {
+      "wort": "geschützt",
+      "uebersetzung": {
+        "fa": "محافظت‌شده",
+        "en": "protected"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "anfällig",
+      "uebersetzung": {
+        "fa": "آسیب‌پذیر",
+        "en": "susceptible"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Immunität",
+      "uebersetzung": {
+        "fa": "ایمنی",
+        "en": "immunity"
+      }
+    },
+    {
+      "wort": "das Immunsystem",
+      "uebersetzung": {
+        "fa": "دستگاه ایمنی",
+        "en": "immune system"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "از لاتین immunis (معاف)",
+    "en": "from Latin immunis (exempt)"
+  },
+  "details": {
+    "steigerung": {
+      "positiv": "immun",
+      "komparativ": null,
+      "superlativ": null
+    },
+    "steigerung_regelmaessig": false,
+    "gebrauch": "beides",
+    "mit_praeposition": [
+      {
+        "muster": "immun gegen + Akkusativ",
+        "beispiel": "Nach der Impfung ist man immun gegen die Krankheit.",
+        "uebersetzung": {
+          "fa": "بعد از واکسن آدم در برابر بیماری ایمن است.",
+          "en": "After the vaccination you are immune to the disease."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "deklinationsbeispiele": [
+      "ein immuner Patient"
+    ],
+    "gegensatzpaar": "immun ↔ anfällig"
+  },
+  "wortnetz": {
+    "grundwort": "Immunität",
+    "woerter": [
+      {
+        "wort": "das Immunsystem",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دستگاه ایمنی",
+          "en": "immune system"
+        },
+        "id_ref": "nomen_immunsystem"
+      },
+      {
+        "wort": "die Impfung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "واکسیناسیون",
+          "en": "vaccination"
+        },
+        "id_ref": "nomen_impfung"
+      },
+      {
+        "wort": "der Schutz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "محافظت",
+          "en": "protection"
+        },
+        "id_ref": "nomen_schutz"
+      },
+      {
+        "wort": "anfällig",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "آسیب‌پذیر",
+          "en": "susceptible"
+        },
+        "id_ref": "adjektiv_anfaellig"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "disease"
+        },
+        "id_ref": "nomen_krankheit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "gegen",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "immun",
+    "frage_sache": "wogegen",
+    "frage_person": null
+  },
+  "mutter": "adjektiv_immun"
+}

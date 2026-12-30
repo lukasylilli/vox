@@ -1,0 +1,155 @@
+{
+  "schema": "3.0",
+  "id": "nomen_immunitaet_gegen",
+  "wort": "die Immunität gegen",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "ایمنی در برابر (بیماری)"
+    ],
+    "en": [
+      "immunity to"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Gesundheit",
+    "Medizin"
+  ],
+  "ipa": "ɪmuniˈtɛːt",
+  "anmerkung": "Plural selten",
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Immunität gegen das Virus hält lange.",
+      "uebersetzung": {
+        "fa": "ایمنی در برابر ویروس مدت زیادی می‌ماند.",
+        "en": "Immunity to the virus lasts a long time."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Durch die Impfung baut der Körper eine Immunität gegen die Krankheit auf.",
+      "uebersetzung": {
+        "fa": "بدن با واکسن در برابر بیماری ایمنی می‌سازد.",
+        "en": "Through the vaccination the body builds up immunity to the disease."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Immunität gegen das Virus hält lange.",
+      "uebersetzung": {
+        "fa": "ایمنی در برابر ویروس مدت زیادی می‌ماند.",
+        "en": "Immunity to the virus lasts a long time."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Resistenz",
+      "uebersetzung": {
+        "fa": "مقاومت",
+        "en": "resistance"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "immun (ایمن) + -ität",
+    "en": "immun (immune) + -ität"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Immunitäten",
+    "deklinationstyp": "normal",
+    "zaehlbar": false,
+    "mit_praeposition": [
+      {
+        "muster": "die Immunität gegen + Akkusativ",
+        "beispiel": "Die Immunität gegen das Virus hält lange.",
+        "uebersetzung": {
+          "fa": "ایمنی در برابر ویروس مدت زیادی می‌ماند.",
+          "en": "Immunity to the virus lasts a long time."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "immun",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مصون، ایمن (در برابر بیماری)",
+          "en": "immune"
+        },
+        "id_ref": "adjektiv_immun"
+      },
+      {
+        "wort": "die Impfung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "واکسیناسیون، واکسن زدن",
+          "en": "vaccination"
+        },
+        "id_ref": "nomen_impfung"
+      },
+      {
+        "wort": "der Impfstoff",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "واکسن",
+          "en": "vaccine"
+        },
+        "id_ref": "nomen_impfstoff"
+      },
+      {
+        "wort": "die Infektion",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "عفونت، سرایت",
+          "en": "infection"
+        },
+        "id_ref": "nomen_infektion"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "gegen",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "die Immunität",
+    "frage_sache": "wogegen",
+    "frage_person": null
+  },
+  "mutter": "adjektiv_immun"
+}

@@ -72,7 +72,7 @@
 | Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30) + 8 فعل با کارت تازه (2026-12-30)؛ دک حالا 252 فعل | ✅ هیچ |
 | Dativ und Akkusativ Verben | 16 فعل + گروه Doppelakkusativ با 6 فعل (abfragen, kosten, lehren, nennen, schimpfen, taufen)، 2026-12-30؛ دک حالا 132 فعل | ✅ هیچ |
 | Verben mit Präpositionen | دور ۱: 25، دور ۲: 28، دور ۳: 32، و 14 فعل از دک‌های دیگر (2026-12-30)؛ دک حالا 171 فعل | ✅ هیچ (als جدا) |
-| Nomen · Verb · Adjektiv + Präposition | 0 | 18 صفت و 94 اسم |
+| Nomen · Verb · Adjektiv + Präposition | دور ۱: همه‌ی صفت‌ها و 11 اسم (2026-12-30)؛ دک حالا 200 خانواده | 83 اسم |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
 - **17 فعل با کارت تازه (68 کارت، هر معنی Duden یک کارت، 2026-12-30):** aussteigen, betrügen, binden, brennen, dringen, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, überwinden, verderben, wegwerfen, weisen.
@@ -91,6 +91,10 @@
   - werden zu, wissen über.
   - **۹ فعل بی‌کارت، اول ۲۸ کارت با Duden (هر معنی یک کارت):** anregen ۳، befördern ۳، auseinandersetzen ۴، umstellen ۳ + ۱ جدانشدنی، vertragen ۴، verwandeln ۴ (Duden ۲+۴ یکی)، zusammensetzen ۳، verleiten ۱، verstoßen ۲ ⇒ anregen zu, befördern zu, sich auseinandersetzen mit, sich umstellen auf, sich vertragen mit, sich zusammensetzen aus, verleiten zu, verstoßen gegen.
   - راهنمای جلوی کارت برای ۱۲ کارت قدیمی که حالا کارت هم‌شکل دارند (مثلاً diskutieren über، wetten um، sich einigen auf).
+- **Nomen · Verb · Adjektiv + Präposition، دور ۱ (32 کارت، 2026-12-30):** befreundet mit + die Freundschaft mit · beliebt bei · bereit zu / für + die Bereitschaft zu · entsetzt über + das Entsetzen über · die Erkrankung an (خانواده‌ی erkranken) · fähig zu + die Fähigkeit zu · fertig mit · glücklich über / mit + das Glück über · immun gegen + die Immunität gegen · müde von · neugierig auf + die Neugier auf · schuldig an + die Schuld an · süchtig nach · verheiratet mit · verrückt nach · bekannt bei / mit · wütend über + die Wut auf / über · و برای کامل شدن تقسیم: enttäuscht über، ausrichten auf.
+  - erkrankt an ساخته نشد: Duden این صفت را ندارد؛ «ist erkrankt» همان Perfekt فعل erkranken an است که کارت دارد. bekannt als ⇒ گروه als.
+  - کارت تازه با Duden: befreundet، entsetzt، die Fähigkeit ۳، die Immunität ۲.
+  - **مانده:** اسم‌های بند ۲ (هر دو فهرست Nomen) جز همین ۱۱ تا.
 - **⇒ فهرست فعل‌های هر دو کتاب کامل است (جز als، پایین).** مانده: صفت‌ها و اسم‌ها (بند ۲) در دک Nomen · Verb · Adjektiv + Präposition.
 - **✅ تصمیم Lukas (2026-12-30): فعل با als** (arbeiten, dienen, gelten + Nominativ؛ ansehen, beschreiben, bezeichnen + Akkusativ) در این دک نمی‌آید و بعداً گروه کوچک جدا می‌گیرد. کارت als (`konjunktion_als_7`، «به‌عنوانِ») کامل شد: قاعده‌ی حالت و یک مثال برای هر فعل.
 - روال هر فعل: ردیف دک (`verb_praep_data.json`) + کارت حرف اضافه + همان جمله و نکته و `frage_sache`/`frage_person` روی کارت مادر + ۲ تا ۳ جمله‌ی تمرین (`verb_praep_uebungen.json`) + کارت خلاصه، ته کتاب.

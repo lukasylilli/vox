@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Seine Wut auf den Nachbarn ist groß.",
+      "uebersetzung": {
+        "fa": "خشم او نسبت به همسایه زیاد است.",
+        "en": "His rage at the neighbour is great."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [
     {
@@ -75,7 +85,10 @@
         "uebersetzung": {
           "fa": "خشم او از رئیس قابل‌درک بود.",
           "en": "Her anger at the boss was understandable."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "auf wen",
+        "register": "neutral"
       },
       {
         "muster": "vor Wut + Verb",
@@ -84,6 +97,17 @@
           "fa": "بچه از شدت خشم گریه کرد.",
           "en": "The child cried with rage."
         }
+      },
+      {
+        "muster": "die Wut über + Akkusativ",
+        "beispiel": "Die Wut über die hohen Preise wächst.",
+        "uebersetzung": {
+          "fa": "خشم از قیمت‌های بالا بیشتر می‌شود.",
+          "en": "The rage about the high prices is growing."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -153,5 +177,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "adjektiv_wuetend"
 }

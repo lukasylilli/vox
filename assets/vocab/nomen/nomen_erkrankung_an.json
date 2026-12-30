@@ -1,0 +1,164 @@
+{
+  "schema": "3.0",
+  "id": "nomen_erkrankung_an",
+  "wort": "die Erkrankung an",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "ابتلا به (بیماری‌ای)"
+    ],
+    "en": [
+      "illness with, case of"
+    ]
+  },
+  "bedeutungen": null,
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Medizin"
+  ],
+  "ipa": "ɛɐ̯ˈkraŋkʊŋ",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Eine Erkrankung an Grippe kann gefährlich sein.",
+      "uebersetzung": {
+        "fa": "ابتلا به آنفلوانزا می‌تواند خطرناک باشد.",
+        "en": "Falling ill with flu can be dangerous."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Seit die Kinder geimpft werden, ist die Erkrankung an Masern selten geworden.",
+      "uebersetzung": {
+        "fa": "از وقتی بچه‌ها واکسن می‌زنند، ابتلا به سرخک نادر شده است.",
+        "en": "Since children have been vaccinated, cases of measles have become rare."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Eine Erkrankung an Grippe kann gefährlich sein.",
+      "uebersetzung": {
+        "fa": "ابتلا به آنفلوانزا می‌تواند خطرناک باشد.",
+        "en": "Falling ill with flu can be dangerous."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Krankheit",
+      "uebersetzung": {
+        "fa": "بیماری",
+        "en": "illness"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "die Genesung",
+      "uebersetzung": {
+        "fa": "بهبودی",
+        "en": "recovery"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "erkranken (بیمار شدن) + -ung (پسوند اسم‌ساز)",
+    "en": "erkranken (to fall ill) + -ung (noun suffix)"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Erkrankungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Erkrankung an + Dativ",
+        "beispiel": "Eine Erkrankung an Grippe kann gefährlich sein.",
+        "uebersetzung": {
+          "fa": "ابتلا به آنفلوانزا می‌تواند خطرناک باشد.",
+          "en": "Falling ill with flu can be dangerous."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "erkranken",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "بیمار شدن",
+          "en": "to fall ill"
+        },
+        "id_ref": "verb_erkranken"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      },
+      {
+        "wort": "krank",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "ill"
+        },
+        "id_ref": "adjektiv_krank"
+      },
+      {
+        "wort": "die Behandlung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درمان",
+          "en": "treatment"
+        },
+        "id_ref": "nomen_behandlung"
+      },
+      {
+        "wort": "die Genesung",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "بهبودی",
+          "en": "recovery"
+        },
+        "id_ref": "nomen_genesung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "an",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Erkrankung",
+    "frage_sache": "woran",
+    "frage_person": null
+  },
+  "mutter": "verb_erkranken"
+}

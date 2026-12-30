@@ -37,6 +37,24 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir sind zu einem Gespräch bereit.",
+      "uebersetzung": {
+        "fa": "ما حاضر به گفت‌وگو هستیم.",
+        "en": "We are willing to have a talk."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich bin bereit für die Prüfung.",
+      "uebersetzung": {
+        "fa": "من برای امتحان آماده‌ام.",
+        "en": "I am ready for the exam."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "fertig",
@@ -79,7 +97,10 @@
         "uebersetzung": {
           "fa": "ما آماده‌ی مصالحه هستیم.",
           "en": "We are ready for a compromise."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "bereit für + Akkusativ",
@@ -87,7 +108,10 @@
         "uebersetzung": {
           "fa": "برای امتحان آماده‌ای؟",
           "en": "Are you ready for the exam?"
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "deklinationsbeispiele": [],

@@ -1277,6 +1277,20 @@
         "preposition": "für",
         "case": "akkusativ",
         "note": ""
+      },
+      {
+        "lemma": "bekannt",
+        "word_class": "adjective",
+        "preposition": "bei",
+        "case": "dativ",
+        "note": ""
+      },
+      {
+        "lemma": "bekannt",
+        "word_class": "adjective",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
       }
     ],
     "examples": [
@@ -1300,6 +1314,20 @@
         "de": "Die Stadt erlangte Berühmtheit für ihren Karneval.",
         "fa": "این شهر به‌خاطر کارناوالش شهرت یافت.",
         "en": "The city gained fame for its carnival."
+      },
+      {
+        "member_lemma": "bekannt",
+        "member_preposition": "bei",
+        "de": "Das Lokal ist bei jungen Leuten bekannt.",
+        "fa": "این رستوران بین جوان‌ها شناخته‌شده است.",
+        "en": "The restaurant is well known among young people."
+      },
+      {
+        "member_lemma": "bekannt",
+        "member_preposition": "mit",
+        "de": "Ich bin mit dem Direktor gut bekannt.",
+        "fa": "من با مدیر آشنایی خوبی دارم.",
+        "en": "I am well acquainted with the director."
       }
     ],
     "confusable_with": []
@@ -5197,6 +5225,13 @@
         "preposition": "über",
         "case": "akkusativ",
         "note": ""
+      },
+      {
+        "lemma": "enttäuscht",
+        "word_class": "adjective",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
       }
     ],
     "examples": [
@@ -5213,6 +5248,13 @@
         "de": "Die Enttäuschung über die Absage war groß.",
         "fa": "ناامیدی از رد شدن درخواست زیاد بود.",
         "en": "The disappointment about the rejection was great."
+      },
+      {
+        "member_lemma": "enttäuscht",
+        "member_preposition": "über",
+        "de": "Sie ist enttäuscht über das Ergebnis.",
+        "fa": "او از نتیجه ناامید است.",
+        "en": "She is disappointed about the result."
       }
     ],
     "confusable_with": [
@@ -5815,6 +5857,13 @@
         "preposition": "an",
         "case": "dativ",
         "note": ""
+      },
+      {
+        "lemma": "die Erkrankung",
+        "word_class": "noun",
+        "preposition": "an",
+        "case": "dativ",
+        "note": ""
       }
     ],
     "examples": [
@@ -5824,6 +5873,13 @@
         "de": "Er ist an einer schweren Grippe erkrankt.",
         "fa": "او به یک آنفلوانزای شدید مبتلا شده است.",
         "en": "He has fallen ill with a severe case of flu."
+      },
+      {
+        "member_lemma": "die Erkrankung",
+        "member_preposition": "an",
+        "de": "Eine Erkrankung an Grippe kann gefährlich sein.",
+        "fa": "ابتلا به آنفلوانزا می‌تواند خطرناک باشد.",
+        "en": "Falling ill with flu can be dangerous."
       }
     ],
     "confusable_with": [
@@ -7614,6 +7670,13 @@
         "preposition": "auf",
         "case": "akkusativ",
         "note": ""
+      },
+      {
+        "lemma": "ausrichten",
+        "word_class": "verb",
+        "preposition": "auf",
+        "case": "akkusativ",
+        "note": ""
       }
     ],
     "examples": [
@@ -7630,6 +7693,13 @@
         "de": "Der Kurs ist ganz auf die Prüfung ausgerichtet.",
         "fa": "این دوره کاملاً معطوف به امتحان است.",
         "en": "The course is entirely geared towards the exam."
+      },
+      {
+        "member_lemma": "ausrichten",
+        "member_preposition": "auf",
+        "de": "Die Schule richtet den Unterricht auf die Prüfung aus.",
+        "fa": "مدرسه درس را برای امتحان تنظیم می‌کند.",
+        "en": "The school gears its lessons towards the exam."
       }
     ],
     "confusable_with": [
@@ -7881,6 +7951,599 @@
     "confusable_with": [
       1,
       12
+    ]
+  },
+  {
+    "id": 186,
+    "cluster_id": "befreundet",
+    "meaning_fa": "دوست بودن / دوستی",
+    "meaning_en": "to be friends with / friendship",
+    "cefr_level": "A2",
+    "topic": "relationships",
+    "members": [
+      {
+        "lemma": "befreundet",
+        "word_class": "adjective",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Freundschaft",
+        "word_class": "noun",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "befreundet",
+        "member_preposition": "mit",
+        "de": "Ich bin mit meiner Nachbarin befreundet.",
+        "fa": "من با خانم همسایه‌ام دوستم.",
+        "en": "I am friends with my neighbour."
+      },
+      {
+        "member_lemma": "die Freundschaft",
+        "member_preposition": "mit",
+        "de": "Die Freundschaft mit Anna ist mir wichtig.",
+        "fa": "دوستی با آنا برایم مهم است.",
+        "en": "My friendship with Anna is important to me."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 187,
+    "cluster_id": "beliebt",
+    "meaning_fa": "محبوب بودن",
+    "meaning_en": "to be popular with",
+    "cefr_level": "A2",
+    "topic": "relationships",
+    "members": [
+      {
+        "lemma": "beliebt",
+        "word_class": "adjective",
+        "preposition": "bei",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "beliebt",
+        "member_preposition": "bei",
+        "de": "Der Lehrer ist bei den Kindern beliebt.",
+        "fa": "معلم بین بچه‌ها محبوب است.",
+        "en": "The teacher is popular with the children."
+      }
+    ],
+    "confusable_with": [
+      30
+    ]
+  },
+  {
+    "id": 188,
+    "cluster_id": "bereit",
+    "meaning_fa": "آماده بودن / آمادگی",
+    "meaning_en": "to be ready or willing / willingness",
+    "cefr_level": "B1",
+    "topic": "general",
+    "members": [
+      {
+        "lemma": "bereit",
+        "word_class": "adjective",
+        "preposition": "zu",
+        "case": "dativ",
+        "note": ""
+      },
+      {
+        "lemma": "bereit",
+        "word_class": "adjective",
+        "preposition": "für",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Bereitschaft",
+        "word_class": "noun",
+        "preposition": "zu",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "bereit",
+        "member_preposition": "zu",
+        "de": "Wir sind zu einem Gespräch bereit.",
+        "fa": "ما حاضر به گفت‌وگو هستیم.",
+        "en": "We are willing to have a talk."
+      },
+      {
+        "member_lemma": "bereit",
+        "member_preposition": "für",
+        "de": "Ich bin bereit für die Prüfung.",
+        "fa": "من برای امتحان آماده‌ام.",
+        "en": "I am ready for the exam."
+      },
+      {
+        "member_lemma": "die Bereitschaft",
+        "member_preposition": "zu",
+        "de": "Seine Bereitschaft zu dieser Arbeit ist groß.",
+        "fa": "تمایل او به این کار زیاد است.",
+        "en": "His willingness to do this work is great."
+      }
+    ],
+    "confusable_with": [
+      85
+    ]
+  },
+  {
+    "id": 189,
+    "cluster_id": "entsetzt",
+    "meaning_fa": "وحشت‌زده بودن / وحشت",
+    "meaning_en": "to be horrified at / horror",
+    "cefr_level": "B2",
+    "topic": "emotions",
+    "members": [
+      {
+        "lemma": "entsetzt",
+        "word_class": "adjective",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "das Entsetzen",
+        "word_class": "noun",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "entsetzt",
+        "member_preposition": "über",
+        "de": "Wir sind entsetzt über die Nachricht.",
+        "fa": "ما از این خبر وحشت‌زده‌ایم.",
+        "en": "We are horrified by the news."
+      },
+      {
+        "member_lemma": "das Entsetzen",
+        "member_preposition": "über",
+        "de": "Das Entsetzen über den Brand war groß.",
+        "fa": "وحشت از آتش‌سوزی زیاد بود.",
+        "en": "The horror at the fire was great."
+      }
+    ],
+    "confusable_with": [
+      20,
+      41
+    ]
+  },
+  {
+    "id": 190,
+    "cluster_id": "faehig",
+    "meaning_fa": "توانا بودن / توانایی",
+    "meaning_en": "to be capable of / ability",
+    "cefr_level": "B2",
+    "topic": "general",
+    "members": [
+      {
+        "lemma": "fähig",
+        "word_class": "adjective",
+        "preposition": "zu",
+        "case": "dativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Fähigkeit",
+        "word_class": "noun",
+        "preposition": "zu",
+        "case": "dativ",
+        "note": "خیلی وقت‌ها به‌جای اسم، جمله با zu می‌آید: die Fähigkeit, etwas zu tun."
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "fähig",
+        "member_preposition": "zu",
+        "de": "Er ist zu großen Leistungen fähig.",
+        "fa": "او قادر به کارهای بزرگ است.",
+        "en": "He is capable of great achievements."
+      },
+      {
+        "member_lemma": "die Fähigkeit",
+        "member_preposition": "zu",
+        "de": "Die Fähigkeit zu guter Planung ist wichtig.",
+        "fa": "توانایی برنامه‌ریزی خوب مهم است.",
+        "en": "The ability to plan well is important."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 191,
+    "cluster_id": "fertig",
+    "meaning_fa": "تمام کردن (کاری)",
+    "meaning_en": "to be finished with",
+    "cefr_level": "A2",
+    "topic": "daily-life",
+    "members": [
+      {
+        "lemma": "fertig",
+        "word_class": "adjective",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "fertig",
+        "member_preposition": "mit",
+        "de": "Ich bin mit den Hausaufgaben fertig.",
+        "fa": "تکلیف‌هایم را تمام کرده‌ام.",
+        "en": "I have finished my homework."
+      }
+    ],
+    "confusable_with": [
+      18
+    ]
+  },
+  {
+    "id": 192,
+    "cluster_id": "gluecklich",
+    "meaning_fa": "خوشحال و خوشبخت بودن / خوشحالی",
+    "meaning_en": "to be happy about / happiness",
+    "cefr_level": "A2",
+    "topic": "emotions",
+    "members": [
+      {
+        "lemma": "glücklich",
+        "word_class": "adjective",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "glücklich",
+        "word_class": "adjective",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
+      },
+      {
+        "lemma": "das Glück",
+        "word_class": "noun",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "glücklich",
+        "member_preposition": "über",
+        "de": "Sie ist glücklich über das Geschenk.",
+        "fa": "او از هدیه خیلی خوشحال است.",
+        "en": "She is happy about the present."
+      },
+      {
+        "member_lemma": "glücklich",
+        "member_preposition": "mit",
+        "de": "Er ist glücklich mit seinem neuen Beruf.",
+        "fa": "او با شغل جدیدش خوشبخت است.",
+        "en": "He is happy with his new profession."
+      },
+      {
+        "member_lemma": "das Glück",
+        "member_preposition": "über",
+        "de": "Ihr Glück über das Baby ist groß.",
+        "fa": "خوشحالی‌شان از نوزاد زیاد است.",
+        "en": "Their happiness about the baby is great."
+      }
+    ],
+    "confusable_with": [
+      63,
+      90
+    ]
+  },
+  {
+    "id": 193,
+    "cluster_id": "immun",
+    "meaning_fa": "مصون بودن / ایمنی",
+    "meaning_en": "to be immune to / immunity",
+    "cefr_level": "B2",
+    "topic": "health",
+    "members": [
+      {
+        "lemma": "immun",
+        "word_class": "adjective",
+        "preposition": "gegen",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Immunität",
+        "word_class": "noun",
+        "preposition": "gegen",
+        "case": "akkusativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "immun",
+        "member_preposition": "gegen",
+        "de": "Nach der Impfung ist man immun gegen die Krankheit.",
+        "fa": "بعد از واکسن آدم در برابر بیماری ایمن است.",
+        "en": "After the vaccination you are immune to the disease."
+      },
+      {
+        "member_lemma": "die Immunität",
+        "member_preposition": "gegen",
+        "de": "Die Immunität gegen das Virus hält lange.",
+        "fa": "ایمنی در برابر ویروس مدت زیادی می‌ماند.",
+        "en": "Immunity to the virus lasts a long time."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 194,
+    "cluster_id": "muede",
+    "meaning_fa": "خسته بودن",
+    "meaning_en": "to be tired from",
+    "cefr_level": "A2",
+    "topic": "health",
+    "members": [
+      {
+        "lemma": "müde",
+        "word_class": "adjective",
+        "preposition": "von",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "müde",
+        "member_preposition": "von",
+        "de": "Meine Augen sind müde von dem hellen Licht.",
+        "fa": "چشم‌هایم از نور زیاد خسته‌اند.",
+        "en": "My eyes are tired from the bright light."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 195,
+    "cluster_id": "neugierig",
+    "meaning_fa": "کنجکاو بودن / کنجکاوی",
+    "meaning_en": "to be curious about / curiosity",
+    "cefr_level": "A2",
+    "topic": "emotions",
+    "members": [
+      {
+        "lemma": "neugierig",
+        "word_class": "adjective",
+        "preposition": "auf",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Neugier",
+        "word_class": "noun",
+        "preposition": "auf",
+        "case": "akkusativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "neugierig",
+        "member_preposition": "auf",
+        "de": "Ich bin neugierig auf deine neue Wohnung.",
+        "fa": "کنجکاوم خانه‌ی جدیدت را ببینم.",
+        "en": "I am curious about your new flat."
+      },
+      {
+        "member_lemma": "die Neugier",
+        "member_preposition": "auf",
+        "de": "Ihre Neugier auf fremde Länder ist groß.",
+        "fa": "کنجکاوی او درباره‌ی کشورهای دیگر زیاد است.",
+        "en": "Her curiosity about foreign countries is great."
+      }
+    ],
+    "confusable_with": [
+      109
+    ]
+  },
+  {
+    "id": 196,
+    "cluster_id": "schuldig",
+    "meaning_fa": "مقصر بودن / تقصیر",
+    "meaning_en": "to be guilty of / fault",
+    "cefr_level": "B1",
+    "topic": "society",
+    "members": [
+      {
+        "lemma": "schuldig",
+        "word_class": "adjective",
+        "preposition": "an",
+        "case": "dativ",
+        "note": "در گفتار روزمره بیشتر schuld sein an می‌گویند."
+      },
+      {
+        "lemma": "die Schuld",
+        "word_class": "noun",
+        "preposition": "an",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "schuldig",
+        "member_preposition": "an",
+        "de": "Der Fahrer ist schuldig an dem Unfall.",
+        "fa": "راننده در تصادف مقصر است.",
+        "en": "The driver is to blame for the accident."
+      },
+      {
+        "member_lemma": "die Schuld",
+        "member_preposition": "an",
+        "de": "Er hat keine Schuld an dem Streit.",
+        "fa": "او در این دعوا تقصیری ندارد.",
+        "en": "He is not to blame for the quarrel."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 197,
+    "cluster_id": "suechtig",
+    "meaning_fa": "معتاد بودن",
+    "meaning_en": "to be addicted to",
+    "cefr_level": "B1",
+    "topic": "health",
+    "members": [
+      {
+        "lemma": "süchtig",
+        "word_class": "adjective",
+        "preposition": "nach",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "süchtig",
+        "member_preposition": "nach",
+        "de": "Mein Bruder ist süchtig nach Computerspielen.",
+        "fa": "برادرم معتاد بازی‌های کامپیوتری است.",
+        "en": "My brother is addicted to computer games."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 198,
+    "cluster_id": "verheiratet",
+    "meaning_fa": "متأهل بودن",
+    "meaning_en": "to be married to",
+    "cefr_level": "A2",
+    "topic": "relationships",
+    "members": [
+      {
+        "lemma": "verheiratet",
+        "word_class": "adjective",
+        "preposition": "mit",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "verheiratet",
+        "member_preposition": "mit",
+        "de": "Sie ist mit einem Arzt verheiratet.",
+        "fa": "او با یک پزشک ازدواج کرده است.",
+        "en": "She is married to a doctor."
+      }
+    ],
+    "confusable_with": []
+  },
+  {
+    "id": 199,
+    "cluster_id": "verrueckt",
+    "meaning_fa": "شیفته بودن",
+    "meaning_en": "to be crazy about",
+    "cefr_level": "B1",
+    "topic": "emotions",
+    "members": [
+      {
+        "lemma": "verrückt",
+        "word_class": "adjective",
+        "preposition": "nach",
+        "case": "dativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "verrückt",
+        "member_preposition": "nach",
+        "de": "Die Kinder sind verrückt nach Eis.",
+        "fa": "بچه‌ها دیوانه‌ی بستنی‌اند.",
+        "en": "The children are crazy about ice cream."
+      }
+    ],
+    "confusable_with": [
+      28,
+      145
+    ]
+  },
+  {
+    "id": 200,
+    "cluster_id": "wuetend",
+    "meaning_fa": "عصبانی بودن / خشم",
+    "meaning_en": "to be furious about / rage",
+    "cefr_level": "B1",
+    "topic": "emotions",
+    "members": [
+      {
+        "lemma": "wütend",
+        "word_class": "adjective",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": "auf فقط برای شخص است، über برای شخص و چیز."
+      },
+      {
+        "lemma": "die Wut",
+        "word_class": "noun",
+        "preposition": "auf",
+        "case": "akkusativ",
+        "note": ""
+      },
+      {
+        "lemma": "die Wut",
+        "word_class": "noun",
+        "preposition": "über",
+        "case": "akkusativ",
+        "note": ""
+      }
+    ],
+    "examples": [
+      {
+        "member_lemma": "wütend",
+        "member_preposition": "über",
+        "de": "Er ist wütend über den Fehler.",
+        "fa": "او از این اشتباه عصبانی است.",
+        "en": "He is furious about the mistake."
+      },
+      {
+        "member_lemma": "die Wut",
+        "member_preposition": "auf",
+        "de": "Seine Wut auf den Nachbarn ist groß.",
+        "fa": "خشم او نسبت به همسایه زیاد است.",
+        "en": "His rage at the neighbour is great."
+      },
+      {
+        "member_lemma": "die Wut",
+        "member_preposition": "über",
+        "de": "Die Wut über die hohen Preise wächst.",
+        "fa": "خشم از قیمت‌های بالا بیشتر می‌شود.",
+        "en": "The rage about the high prices is growing."
+      }
+    ],
+    "confusable_with": [
+      38,
+      16
     ]
   }
 ]

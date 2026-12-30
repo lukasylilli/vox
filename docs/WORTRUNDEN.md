@@ -6,6 +6,7 @@
 
 ## جلسه‌های تازه (از 2026-10-31؛ جدیدترین بالا)
 
+- **2026-12-30 · Nomen · Verb · Adjektiv + Präposition دور ۱ ✅ (+۷ کارت با Duden، +۳۲ کارت حرف اضافه، کارت‌های خلاصه):** befreundet · entsetzt · die Fähigkeit ۳ · die Immunität ۲. فهرست: `BUCHLISTEN.md` بند ۴.
 - **2026-12-30 · Verben mit Präpositionen دور ۳ ✅ (+۲۸ کارت فعل با Duden، +۳۲ کارت حرف اضافه، کارت‌های خلاصه):** anregen ۳ · befördern ۳ · auseinandersetzen ۴ · umstellen ۴ (معنی ۴ جدانشدنی «محاصره کردن») · vertragen ۴ · verwandeln ۴ (Duden ۲+۴ یکی) · zusammensetzen ۳ · verleiten ۱ · verstoßen ۲. فهرست: `BUCHLISTEN.md` بند ۴. Fehler 0 · Warnungen 0.
 - **2026-12-30 · Verben mit Präpositionen دور ۲ ✅ (+۲۸ کارت حرف اضافه، +۲۱ کارت خلاصه، از روی کارت مادر):** فهرست در `BUCHLISTEN.md` بند ۴ · `konjunktion_als_7` کامل شد.
 - **2026-12-30 · Dativ und Akkusativ (Doppelakkusativ) و Verben mit Präpositionen دور ۱ ✅ (+۲۱ کارت فعل):** schimpfen_2 (Duden ۲، gehoben) · ۲۰ کارت حرف اضافه از روی کارت مادر، Regel 28 (`verb_enden_mit` … فهرست: `BUCHLISTEN.md` بند ۴) · ۳۴ کارت جمله و خلاصه.

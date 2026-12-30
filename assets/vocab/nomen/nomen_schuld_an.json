@@ -1,0 +1,175 @@
+{
+  "schema": "3.0",
+  "id": "nomen_schuld_an",
+  "wort": "die Schuld an",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "تقصیر در (اتفاق بدی)"
+    ],
+    "en": [
+      "blame for"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Alltag",
+    "Gefühle"
+  ],
+  "ipa": "ʃʊlt",
+  "anmerkung": "ohne Plural; »schuld sein« (klein geschrieben) = verantwortlich sein: »Wer ist schuld?«",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Er hat keine Schuld an dem Streit.",
+      "uebersetzung": {
+        "fa": "او در این دعوا تقصیری ندارد.",
+        "en": "He is not to blame for the quarrel."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Polizei gibt dem Fahrer die Schuld an dem Unfall, weil er zu schnell war.",
+      "uebersetzung": {
+        "fa": "پلیس راننده را در تصادف مقصر می‌داند، چون سرعتش زیاد بود.",
+        "en": "The police blame the driver for the accident because he was going too fast."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er hat keine Schuld an dem Streit.",
+      "uebersetzung": {
+        "fa": "او در این دعوا تقصیری ندارد.",
+        "en": "He is not to blame for the quarrel."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Verantwortung",
+      "uebersetzung": {
+        "fa": "مسئولیت",
+        "en": "responsibility"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "die Unschuld",
+      "uebersetzung": {
+        "fa": "بی‌گناهی",
+        "en": "innocence"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Mitschuld",
+      "uebersetzung": {
+        "fa": "شریک‌بودن در تقصیر",
+        "en": "share of the blame"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "die",
+    "plural": null,
+    "deklinationstyp": "normal",
+    "zaehlbar": false,
+    "mit_praeposition": [
+      {
+        "muster": "die Schuld an + Dativ",
+        "beispiel": "Er hat keine Schuld an dem Streit.",
+        "uebersetzung": {
+          "fa": "او در این دعوا تقصیری ندارد.",
+          "en": "He is not to blame for the quarrel."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "jemandem die Schuld geben",
+        "beispiel": "Gib nicht immer anderen die Schuld!",
+        "uebersetzung": {
+          "fa": "همیشه تقصیر را گردن دیگران نینداز!",
+          "en": "Don't always blame others!"
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "verantwortlich",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسئول",
+          "en": "responsible"
+        },
+        "id_ref": "adjektiv_verantwortlich"
+      },
+      {
+        "wort": "beschuldigen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "متهم کردن",
+          "en": "to accuse, to blame"
+        },
+        "id_ref": "verb_beschuldigen"
+      },
+      {
+        "wort": "anlasten",
+        "wortart": "verb",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "(تقصیر، اتهام) به گردن کسی انداختن",
+          "en": "to blame for, to attribute to"
+        },
+        "id_ref": "verb_anlasten"
+      },
+      {
+        "wort": "der Buhmann",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مقصر قلمدادشده، سپر بلا",
+          "en": "scapegoat, bogeyman"
+        },
+        "id_ref": "nomen_buhmann"
+      },
+      {
+        "wort": "mitschuldig",
+        "wortart": "adjektiv",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "شریک جرم، هم‌تقصیر",
+          "en": "partly to blame, complicit"
+        },
+        "id_ref": "adjektiv_mitschuldig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "an",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Schuld",
+    "frage_sache": "woran",
+    "frage_person": null
+  },
+  "mutter": "adjektiv_schuldig"
+}

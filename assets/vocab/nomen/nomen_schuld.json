@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Er hat keine Schuld an dem Streit.",
+      "uebersetzung": {
+        "fa": "او در این دعوا تقصیری ندارد.",
+        "en": "He is not to blame for the quarrel."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Verantwortung",
@@ -83,7 +93,10 @@
         "uebersetzung": {
           "fa": "او برادرش را مقصر دعوا می‌داند.",
           "en": "He blames his brother for the argument."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -153,5 +166,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "adjektiv_schuldig"
 }

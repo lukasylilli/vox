@@ -59,19 +59,20 @@ final _praepMuster = RegExp(
 /// Karten mit mindestens zwei Präpositionen im Muster, von denen eine noch
 /// keine eigene Karte hat.
 Set<String> praepUngeteilt(Karten karten) {
+  // Schlüssel = Wort + Präposition, nicht die Mutterkarte: «die Wut» hat die
+  // Mutter wütend, ihre Karten «die Wut auf / über» ebenso (2026-12-30).
+  String wort(Object? w) => '$w'.replaceFirst('sich ', '');
   final geteilt = {
     for (final k in karten.values)
       if (k['praep_karte'] case final Map p)
-        '${k['mutter']}|${p['praeposition']}',
+        '${k['wortart']}|${wort(p['ohne_praeposition'])}|${p['praeposition']}',
   };
   return {
     for (final MapEntry(key: id, value: k) in karten.entries)
       if (_zaehlt(k))
         if (praepositionenDerKarte(k) case final ps when ps.length > 1)
           if (ps.any(
-            (p) => !geteilt.contains(
-              '${id.replaceFirst(RegExp(r'_\d+$'), '')}|$p',
-            ),
+            (p) => !geteilt.contains('${k['wortart']}|${wort(k['wort'])}|$p'),
           ))
             id,
   };

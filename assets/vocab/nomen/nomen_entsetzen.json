@@ -45,6 +45,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Entsetzen über den Brand war groß.",
+      "uebersetzung": {
+        "fa": "وحشت از آتش‌سوزی زیاد بود.",
+        "en": "The horror at the fire was great."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "der Schrecken",
@@ -76,7 +86,10 @@
         "uebersetzung": {
           "fa": "وحشت از این تصادف زیاد بود.",
           "en": "The horror at the accident was great."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -137,5 +150,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "adjektiv_entsetzt"
 }

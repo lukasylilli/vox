@@ -37,6 +37,24 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie ist glücklich über das Geschenk.",
+      "uebersetzung": {
+        "fa": "او از هدیه خیلی خوشحال است.",
+        "en": "She is happy about the present."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Er ist glücklich mit seinem neuen Beruf.",
+      "uebersetzung": {
+        "fa": "او با شغل جدیدش خوشبخت است.",
+        "en": "He is happy with his new profession."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "froh",
@@ -89,7 +107,10 @@
         "uebersetzung": {
           "fa": "از تولد دخترمان خوشحالیم.",
           "en": "We are happy about the birth of our daughter."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "glücklich mit + Dativ",
@@ -97,7 +118,10 @@
         "uebersetzung": {
           "fa": "از تصمیمت راضی هستی؟",
           "en": "Are you happy with your decision?"
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "deklinationsbeispiele": [

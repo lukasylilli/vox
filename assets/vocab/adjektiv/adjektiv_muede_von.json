@@ -1,0 +1,182 @@
+{
+  "schema": "3.0",
+  "id": "adjektiv_muede_von",
+  "wort": "müde von",
+  "wortart": "adjektiv",
+  "uebersetzung": {
+    "fa": [
+      "خسته از (کاری)"
+    ],
+    "en": [
+      "tired from"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Gesundheit",
+    "Gefühle"
+  ],
+  "ipa": "ˈmyːdə",
+  "anmerkung": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Meine Augen sind müde von dem hellen Licht.",
+      "uebersetzung": {
+        "fa": "چشم‌هایم از نور زیاد خسته‌اند.",
+        "en": "My eyes are tired from the bright light."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Die Kinder waren so müde von der langen Fahrt, dass sie sofort einschliefen.",
+      "uebersetzung": {
+        "fa": "بچه‌ها آن‌قدر از راه طولانی خسته بودند که فوراً خوابشان برد.",
+        "en": "The children were so tired from the long drive that they fell asleep at once."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Meine Augen sind müde von dem hellen Licht.",
+      "uebersetzung": {
+        "fa": "چشم‌هایم از نور زیاد خسته‌اند.",
+        "en": "My eyes are tired from the bright light."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "erschöpft",
+      "uebersetzung": {
+        "fa": "خیلی خسته",
+        "en": "exhausted"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "wach",
+      "uebersetzung": {
+        "fa": "بیدار",
+        "en": "awake"
+      }
+    },
+    {
+      "wort": "munter",
+      "uebersetzung": {
+        "fa": "سرحال",
+        "en": "lively"
+      }
+    },
+    {
+      "wort": "ausgeschlafen",
+      "uebersetzung": {
+        "fa": "سیرخواب",
+        "en": "well-rested"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Müdigkeit",
+      "uebersetzung": {
+        "fa": "خستگی",
+        "en": "tiredness"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "steigerung": {
+      "positiv": "müde",
+      "komparativ": "müder",
+      "superlativ": "am müdesten"
+    },
+    "steigerung_regelmaessig": true,
+    "gebrauch": "beides",
+    "mit_praeposition": [
+      {
+        "muster": "müde von + Dativ",
+        "beispiel": "Meine Augen sind müde von dem hellen Licht.",
+        "uebersetzung": {
+          "fa": "چشم‌هایم از نور زیاد خسته‌اند.",
+          "en": "My eyes are tired from the bright light."
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "deklinationsbeispiele": [
+      "ein müdes Gesicht"
+    ],
+    "gegensatzpaar": "müde ↔ wach"
+  },
+  "wortnetz": {
+    "grundwort": "Müdigkeit",
+    "woerter": [
+      {
+        "wort": "schlafen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خوابیدن",
+          "en": "to sleep"
+        },
+        "id_ref": "verb_schlafen"
+      },
+      {
+        "wort": "wach",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیدار",
+          "en": "awake"
+        },
+        "id_ref": "adjektiv_wach"
+      },
+      {
+        "wort": "erschöpft",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "فرسوده",
+          "en": "exhausted"
+        },
+        "id_ref": "adjektiv_erschoepft"
+      },
+      {
+        "wort": "die Müdigkeit",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خستگی",
+          "en": "tiredness"
+        },
+        "id_ref": "nomen_muedigkeit"
+      },
+      {
+        "wort": "schläfrig",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "خواب‌آلود",
+          "en": "sleepy"
+        },
+        "id_ref": "adjektiv_schlaefrig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "müde",
+    "frage_sache": "wovon",
+    "frage_person": null
+  },
+  "mutter": "adjektiv_muede"
+}

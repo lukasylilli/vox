@@ -75,7 +75,19 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "das Glück über + Akkusativ",
+        "beispiel": "Ihr Glück über das Baby ist groß.",
+        "uebersetzung": {
+          "fa": "خوشحالی‌شان از نوزاد زیاد است.",
+          "en": "Their happiness about the baby is great."
+        },
+        "frage_sache": "worüber",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -134,5 +146,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "adjektiv_gluecklich"
 }
