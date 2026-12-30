@@ -2,7 +2,8 @@
 // Roter Lauf ⇒ nichts wird veröffentlicht.
 //
 // Ablauf wie Lukas' Handtest (2026-09-24):
-//  1. online öffnen, warten bis VOX steht und vox_sw.js die Seite steuert
+//  1. online öffnen, warten bis VOX steht und vox_sw.js die Seite steuert;
+//     1b. noch online: ein Seitenaufruf muss wirklich AUS vox_sw.js kommen
 //  2. Netz AUS, neu laden            ⇒ VOX muss starten
 //  3. jede Datei des Vorab-Pakets    ⇒ muss offline kommen (auch nie geöffnete
 //     Seiten: Lerninhalte, Bilder …)
@@ -70,6 +71,29 @@ async function vox_steht(page, wo) {
   }
 }
 
+// 1b. «activated» heißt noch nicht, dass Chrome den nächsten Seitenaufruf durch
+// den Worker schickt: in den ersten Augenblicken danach lief er in etwa jedem
+// dritten Versuch am Worker vorbei ins Netz (gemessen 2026-12-30) ⇒ offline
+// ERR_INTERNET_DISCONNECTED und ein roter Deploy ohne Fehler in der App. Darum
+// nicht auf Zeit warten, sondern es nachweisen: Seite UND main.dart.js kommen
+// aus dem Worker. Kommt das nie, ist es ein echter Fehler ⇒ rot.
+async function aus_dem_worker(page) {
+  const versuche = 5;
+  for (let n = 1; n <= versuche; n++) {
+    const [app, seite] = await Promise.all([
+      page.waitForResponse((r) => r.url().endsWith('/main.dart.js'), { timeout: START_MS }),
+      page.goto(BASIS),
+    ]);
+    if (!(await vox_steht(page, `online, Aufruf ${n + 1}`))) return false;
+    if (seite.fromServiceWorker() && app.fromServiceWorker()) {
+      console.log('✅ Seite und App-Code kommen aus vox_sw.js');
+      return true;
+    }
+  }
+  fehler(`Seite kommt nach ${versuche} Aufrufen nicht aus vox_sw.js`);
+  return false;
+}
+
 // Öffnet BASIS+hash in einem neuen Fenster; VOX muss starten, die Adresse
 // danach `erwartet` erfüllen und go_router darf keinen „no routes"-Fehler melden.
 async function adresse_pruefen(context, hash, erwartet, wo) {
@@ -107,14 +131,14 @@ async function main() {
     const gesteuert = await page.waitForFunction(async () => {
       const reg = await navigator.serviceWorker.getRegistration();
       // «activated» abwarten: clientsClaim setzt controller schon während
-      // «activating» — wer dann offline geht, trifft den Worker zu früh
-      // (ERR_INTERNET_DISCONNECTED im Deploy vom 2026-12-30).
+      // «activating». Den Rest weist aus_dem_worker() nach.
       return !!(reg && reg.active && reg.active.state === 'activated'
         && navigator.serviceWorker.controller
         && navigator.serviceWorker.controller.scriptURL.endsWith('/vox_sw.js'));
     }, null, { timeout: START_MS, polling: 500 }).then(() => true, () => false);
     if (!gesteuert) return fehler('vox_sw.js wurde nicht aktiv bzw. steuert die Seite nicht');
     console.log('✅ vox_sw.js aktiv und steuert die Seite');
+    if (!(await aus_dem_worker(page))) return;
 
     // 2. offline neu laden — mit goto statt reload: page.reload() umgeht bei
     //    Playwrights Offline-Emulation den Service Worker (ERR_INTERNET_DISCONNECTED),
