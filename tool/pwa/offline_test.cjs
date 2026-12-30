@@ -106,7 +106,11 @@ async function main() {
     if (!(await vox_steht(page, 'online'))) return;
     const gesteuert = await page.waitForFunction(async () => {
       const reg = await navigator.serviceWorker.getRegistration();
-      return !!(reg && reg.active && navigator.serviceWorker.controller
+      // «activated» abwarten: clientsClaim setzt controller schon während
+      // «activating» — wer dann offline geht, trifft den Worker zu früh
+      // (ERR_INTERNET_DISCONNECTED im Deploy vom 2026-12-30).
+      return !!(reg && reg.active && reg.active.state === 'activated'
+        && navigator.serviceWorker.controller
         && navigator.serviceWorker.controller.scriptURL.endsWith('/vox_sw.js'));
     }, null, { timeout: START_MS, polling: 500 }).then(() => true, () => false);
     if (!gesteuert) return fehler('vox_sw.js wurde nicht aktiv bzw. steuert die Seite nicht');
