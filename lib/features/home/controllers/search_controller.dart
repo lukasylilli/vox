@@ -239,7 +239,7 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
             route: AppRoutes.vokabularWort(v.praepKartenIds.first),
             niveau: v.cefrLevel,
             formen: [
-              v.woCompound,
+              if (v.woCompound.isNotEmpty) v.woCompound,
               v.principalParts.praesens3sg,
               v.principalParts.praeteritum,
               v.principalParts.partizipIi,

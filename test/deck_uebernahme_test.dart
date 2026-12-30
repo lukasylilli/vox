@@ -84,7 +84,14 @@ void main() {
     final fehlt = <String>[];
     for (final j in daten.cast<Map<String, dynamic>>()) {
       final v = VerbPraep.fromJson(j);
-      final text = _familienText(v.vokabKartenId);
+      var text = _familienText(v.vokabKartenId);
+      // Mutterwort anderer Wortart (lustig): Inhalt steht nur auf der
+      // Präpositionskarte.
+      if (text != null && v.mutter != null) {
+        for (final id in v.praepKartenIds) {
+          text = '$text\n${_familienText(id)}';
+        }
+      }
       if (text == null) {
         fehlt.add('${v.vokabKartenId}: keine Karte');
         continue;
@@ -101,6 +108,8 @@ void main() {
         fehlt.add('${v.vokabKartenId}: Hinweis «${v.note}»');
       }
       for (final wo in v.woCompound.split('/')) {
+        // nur Person möglich (sich verloben mit) ⇒ kein wo-Wort
+        if (wo.trim().isEmpty) continue;
         if (!text.contains('"frage_sache": "${wo.trim()}"')) {
           fehlt.add('${v.vokabKartenId}: frage_sache «${wo.trim()}»');
         }
@@ -118,7 +127,7 @@ void main() {
         }
       }
     }
-    expect(daten, hasLength(125));
+    expect(daten, hasLength(139));
     expect(fehlt, isEmpty, reason: fehlt.join('\n'));
   });
 

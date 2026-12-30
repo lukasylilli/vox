@@ -57,6 +57,7 @@ class VerbPraep {
     required this.exampleEn,
     required this.note,
     this.noteEn = '',
+    this.mutter,
   });
 
   final int              id;
@@ -79,12 +80,18 @@ class VerbPraep {
   final String           note;   // FA-Hinweis
   final String           noteEn; // EN-Hinweis (فاز L: nur EINE Sprache wird gezeigt)
 
+  /// Mutterkarte, wenn sie nicht aus dem Infinitiv folgt; sonst null.
+  final String?          mutter;
+
   /// Anzeigeform des Verbs. Steht «sich» schon im Infinitiv (so bei allen
   /// reflexiven Einträgen in verb_praep_data.json), wird es nicht noch einmal
   /// vorangestellt — sonst erschien «sich sich ärgern» (Bug, Lukas 2026-11-15).
   /// Wortschatz 4c (Lukas 2026-12-06): Grund-id der Wortkarte (ohne «sich»);
   /// hat das Verb mehrere Bedeutungen, führt der Link zur Übersicht «الف».
+  /// Ausnahme: das Mutterwort heißt anders als das Verb («sich lustig
+  /// machen» ⇒ adjektiv_lustig) — dann steht es als `mutter` in den Daten.
   String get vokabKartenId {
+    if (mutter case final m?) return m;
     final v = verbInfinitive.trim();
     return vokabId('verb', v.toLowerCase().startsWith('sich ') ? v.substring(5).trim() : v);
   }
@@ -123,5 +130,6 @@ class VerbPraep {
         exampleEn  : j['example_en']  as String? ?? '',
         note       : j['note']        as String? ?? '',
         noteEn     : j['note_en']     as String? ?? '',
+        mutter     : j['mutter']      as String?,
       );
 }
