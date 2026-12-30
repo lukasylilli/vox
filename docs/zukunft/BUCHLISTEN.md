@@ -69,12 +69,13 @@
 
 | دک | انجام شد | مانده |
 |---|---|---|
-| Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30)؛ دک حالا 244 فعل | 8 فعل بی‌کارت |
-| Dativ und Akkusativ Verben | 0 | همه |
+| Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30) + 8 فعل با کارت تازه (2026-12-30)؛ دک حالا 252 فعل | ✅ هیچ |
+| Dativ und Akkusativ Verben | 16 فعل (2026-12-30)؛ دک حالا 126 فعل | 5 فعل با دو Akkusativ ⛔ (abfragen, kosten, lehren, schimpfen, taufen): دک این نوع را ندارد، اول ساختار با Lukas |
 | Verben mit Präpositionen / Nomen · Verb · Adjektiv + Präposition | 0 | همه |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
 - **17 فعل با کارت تازه (68 کارت، هر معنی Duden یک کارت، 2026-12-30):** aussteigen, betrügen, binden, brennen, dringen, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, überwinden, verderben, wegwerfen, weisen.
-- **8 فعل مانده (کارت کامل با Duden لازم است):** bergen, besinnen, erschrecken, schleifen, schwellen, spazieren gehen, übertragen, weichen.
+- **8 فعل آخر (33 کارت، 2026-12-30):** bergen, besinnen, erschrecken, schleifen, schwellen, spazieren gehen, übertragen, weichen. erschrecken، schleifen، schwellen، weichen: معنی قوی و ضعیف هر کدام کارت با صرف خودش.
+- **16 فعل دک Dativ und Akkusativ:** bezahlen, holen, renovieren, reparieren, sagen, schneiden, gehen (es geht mir gut), stehen (لباس), abraten, absagen, hinterherlaufen, missfallen, nachlaufen, reichen, trauen, sich zuwenden. معنی دک ⇒ `karte`: gehen_13، stehen_16، absagen_2.
 - معنی دک = همان معنی روزمره‌ی فهرست؛ در فعل‌های چندمعنایی فیلد `karte` به همان معنی وصل است (anfangen ⇒ «شروع شدن»، einziehen ⇒ «به خانه‌ی تازه رفتن»، wenden ⇒ sich wenden an، bewegen ⇒ bewog / bewogen).
 - اگر بازبینی Duden بعداً معنی دک را به کارت دیگری ببرد، فقط فیلد `karte` و کلید همان کارت در `unregelm_uebungen.json`، `buecher.json` و کارت‌های جمله عوض می‌شود.

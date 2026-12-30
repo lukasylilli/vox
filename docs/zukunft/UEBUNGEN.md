@@ -574,6 +574,8 @@
 | معنی جمله | `da_bedeutung` | جمله ⇐ ۴ ترجمه (زبان کاربر) |
 | «یکی داده شده، بقیه خواسته» | `da_satz` | فقط معنی + ریشه‌ها ⇐ همه‌ی Begleiterها، صفت‌ها و تکه‌های فعل تایپی |
 
+**گسترش (2026-12-30، فهرست دو کتاب، `BUCHLISTEN.md` بند ۴):** +۱۶ فعل ⇒ ۱۲۶ فعل، ۳۷۸ جمله؛ همان نوع‌ها، خودکار.
+
 پنج نوع قبلی دک (`kasus_typ`، `kasus_artikel`، `kasus_pronomen`، `kasus_stellung`، `stammformen`) می‌مانند. **یک جواب:** راهنمای Begleiter ریشه است نه شکل (آزمون 🚫)؛ در `da_rolle` جواب در جمله نیست؛ «Bescheid geben» ⇐ فقط «geben» پرسیده می‌شود؛ در Futur فقط werden جای خالی است و `da_wahl_verb` جمله‌ی Futur نمی‌گیرد. نگهبان: `test/da_fragen_test.dart` (هر ۹ نوع برای هر ۱۱۰ کارت، یک جواب، شکل ثابت، پایانه‌ها) + `test/uebung_offensichtlich_test.dart`.
 
 **چهار جا ✅:** همه از همان فهرست (`hatIrgendeineUebung` / `uebungenNeu`): Prüfungen::Übungen (موضوع `dativ_akkusativ_verben`)، دکمه‌ی 🏋 Auswendiglernen (`dativ_verben_list_screen.dart`)، دکمه‌ی «تمرین‌ها» گرامر (`dativ_grammar_screen.dart`)، لایتنر «Übungen › سطح › درس». هیچ صفحه‌ی جداگانه‌ای ساخته نشد.
@@ -797,7 +799,7 @@
 
 **گزارش (2026-12-21):** دک ⑥ — ۱۷۰ کلمه؛ دوازده نوع تازه = **۱٬۹۵۱ تمرین** (هر کدام از ۹ نوع ۱۷۰ + کدام درست است ۱۶۸ + جدول ۱۶۴ + امری ۱۲۹)، در کنار شش نوع قدیمی.
 
-**گسترش (Lukas، 2026-12-29، فهرست دو کتاب، `BUCHLISTEN.md` بند ۴):** +۷۴ فعل ⇒ ۲۴۴ ردیف، ۴۸۸ کارت جمله، ۱٬۹۵۲ جمله؛ همان هجده نوع تمرین، خودکار. دو شکل درست در یک معنی (sandte / sendete، gewandt / gewendet) هر دو قبول می‌شوند: `unregelmDoppelform`. شکل ضعیفی که در معنی دیگر درست است (schaffte، gewiegt، gehängt) هرگز گزینه‌ی غلط نیست: `_auchSchwach`. امری با -e («Verzeihe») بدون -e هم قبول است.
+**گسترش (Lukas، 2026-12-29، فهرست دو کتاب، `BUCHLISTEN.md` بند ۴):** +۸۲ فعل ⇒ ۲۵۲ ردیف، ۵۰۴ کارت جمله، ۲٬۰۱۶ جمله؛ همان هجده نوع تمرین، خودکار. دو شکل درست در یک معنی (sandte / sendete، gewandt / gewendet) هر دو قبول می‌شوند: `unregelmDoppelform`. شکل ضعیفی که در معنی دیگر درست است (schaffte، gewiegt، gehängt) هرگز گزینه‌ی غلط نیست: `_auchSchwach`. امری با -e («Verzeihe») بدون -e هم قبول است.
 
 #### 🪑 خواسته‌ی Lukas (2026-12-21): liegen/legen · sitzen/setzen · stehen/stellen · hängen/hängen — ✅ ساخته شد ⇒ دک ⑨ «۴ص»
 

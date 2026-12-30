@@ -54,6 +54,14 @@
           "die Rechnung"
         ]
       }
+    },
+    {
+      "satz": "Bezahlst du mir den Kaffee?",
+      "uebersetzung": {
+        "fa": "پول قهوه‌ی مرا می‌دهی؟",
+        "en": "Will you pay for my coffee?"
+      },
+      "quelle": "dativ_akkusativ"
     }
   ],
   "deck_hinweise": [
@@ -64,8 +72,23 @@
       },
       "quelle": "trennbar",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "jemandem etwas bezahlen: شخص در Dativ، چیزی که پولش داده می‌شود در Akkusativ.",
+        "en": "jemandem etwas bezahlen: the person is in the dative, the thing paid for is in the accusative."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "bezahlen + Dat + Akk"
     }
   ],
+  "kasus_karte": {
+    "typ": "dativ_akkusativ",
+    "fragen": [
+      "wem",
+      "was"
+    ]
+  },
   "synonyme": [
     {
       "wort": "zahlen",

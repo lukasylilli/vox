@@ -292,7 +292,7 @@ void main() {
       for (final e in byId.values)
         if (istDaKarte(e)) e,
     ];
-    expect(deck.length, 110);
+    expect(deck.length, 126);
     final zaehl = <String, int>{};
     final fehler = <String>[];
     for (final e in deck) {
@@ -327,7 +327,7 @@ void main() {
     expect(fehler.take(20), isEmpty);
     // Lukas: für jedes Wort ALLE Übungsarten des Decks.
     for (final u in uebungenDa) {
-      expect(zaehl[u], 110, reason: u);
+      expect(zaehl[u], 126, reason: u);
     }
   });
 }
