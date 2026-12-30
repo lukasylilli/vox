@@ -1,5 +1,5 @@
 // FILE: lib/features/verb_praep/models/verb_praep.dart
-// PURPOSE: Data model for Verben mit Präpositionen (72 verbs)
+// PURPOSE: Data model for Verben mit Präpositionen
 import '../../vokabular/data/vokab_schema.dart';
 
 enum PrepositionCase {

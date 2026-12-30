@@ -52,6 +52,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das bezieht sich nicht auf dich.",
+      "uebersetzung": {
+        "fa": "این حرف درباره‌ی تو نیست.",
+        "en": "That doesn't refer to you."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
   "synonyme": [
     {
       "wort": "überziehen",
@@ -88,7 +98,20 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "optional",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "sich auf + Akkusativ beziehen",
+        "bedeutung": "sich auf etwas berufen; jemanden, etwas betreffen",
+        "beispiel": "Meine Frage bezieht sich auf Ihre letzte E-Mail.",
+        "uebersetzung": {
+          "fa": "سؤالم به ایمیل آخر شما مربوط است.",
+          "en": "My question refers to your last email."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "formell"
+      }
+    ],
     "stammformen": {
       "infinitiv": "beziehen",
       "praeteritum": "bezog",

@@ -48,6 +48,24 @@
         "en": "Please call your brother!"
       },
       "quelle": "unregelm_verben"
+    },
+    {
+      "satz": "Das Kind ruft nach seiner Mutter.",
+      "uebersetzung": {
+        "fa": "بچه مادرش را صدا می‌زند.",
+        "en": "The child is calling for its mother."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "Akkusativ بدون حرف اضافه یعنی خبر کردن: den Arzt rufen.",
+        "en": "Akkusativ without a preposition means to send for someone: den Arzt rufen."
+      },
+      "quelle": "verb_praep",
+      "muster": "rufen nach + Dativ"
     }
   ],
   "synonyme": [
@@ -84,7 +102,9 @@
         "uebersetzung": {
           "fa": "بچه مامانش را صدا می‌زند.",
           "en": "The baby is calling for its mum."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem"
       },
       {
         "muster": "um + Akkusativ rufen",

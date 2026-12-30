@@ -53,6 +53,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich unterhalte mich gern mit meinen Nachbarn.",
+      "uebersetzung": {
+        "fa": "من با کمال میل با همسایه‌هایم گفت‌وگو می‌کنم.",
+        "en": "I like chatting with my neighbours."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
   "synonyme": [
     {
       "wort": "versorgen",
@@ -74,7 +84,20 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "sich mit + Dativ unterhalten",
+        "bedeutung": "mit jemandem sprechen",
+        "beispiel": "Ich unterhalte mich gern mit meinen Nachbarn.",
+        "uebersetzung": {
+          "fa": "دوست دارم با همسایه‌هایم گپ بزنم.",
+          "en": "I like chatting with my neighbours."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
     "stammformen": {
       "infinitiv": "unterhalten",
       "praeteritum": "unterhielt",

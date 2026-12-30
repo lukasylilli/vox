@@ -118,7 +118,7 @@ void main() {
         }
       }
     }
-    expect(daten, hasLength(72));
+    expect(daten, hasLength(97));
     expect(fehlt, isEmpty, reason: fehlt.join('\n'));
   });
 

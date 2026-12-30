@@ -44,6 +44,14 @@
         "en": "He died last year."
       },
       "quelle": "unregelm_verben"
+    },
+    {
+      "satz": "Viele Menschen sterben an Krebs.",
+      "uebersetzung": {
+        "fa": "آدم‌های زیادی از سرطان می‌میرند.",
+        "en": "Many people die of cancer."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -54,6 +62,14 @@
       },
       "quelle": "unregelm_verben",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "علت بیماری با an + Dativ. با فعل کمکی sein: ist gestorben. مجازی: vor Hunger sterben = از گرسنگی مردن.",
+        "en": "The illness takes an + Dativ. With the auxiliary sein: ist gestorben. Figurative: vor Hunger sterben = to be dying of hunger."
+      },
+      "quelle": "verb_praep",
+      "muster": "sterben an + Dativ"
     }
   ],
   "synonyme": [
@@ -97,7 +113,9 @@
         "uebersetzung": {
           "fa": "او بر اثر سرطان درگذشت.",
           "en": "He died of cancer."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null
       },
       {
         "muster": "vor + Dativ sterben",

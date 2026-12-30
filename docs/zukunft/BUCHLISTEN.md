@@ -70,8 +70,9 @@
 | دک | انجام شد | مانده |
 |---|---|---|
 | Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30) + 8 فعل با کارت تازه (2026-12-30)؛ دک حالا 252 فعل | ✅ هیچ |
-| Dativ und Akkusativ Verben | 16 فعل (2026-12-30)؛ دک حالا 126 فعل | 5 فعل با دو Akkusativ ⛔ (abfragen, kosten, lehren, schimpfen, taufen): دک این نوع را ندارد، اول ساختار با Lukas |
-| Verben mit Präpositionen / Nomen · Verb · Adjektiv + Präposition | 0 | همه |
+| Dativ und Akkusativ Verben | 16 فعل + گروه Doppelakkusativ با 6 فعل (abfragen, kosten, lehren, nennen, schimpfen, taufen)، 2026-12-30؛ دک حالا 132 فعل | ✅ هیچ |
+| Verben mit Präpositionen | دور ۱: 25 فعل (2026-12-30)؛ دک حالا 97 فعل | پایین «مانده» |
+| Nomen · Verb · Adjektiv + Präposition | 0 | 18 صفت و 94 اسم |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
 - **17 فعل با کارت تازه (68 کارت، هر معنی Duden یک کارت، 2026-12-30):** aussteigen, betrügen, binden, brennen, dringen, fliehen, fließen, frieren, gleichen, greifen, heben, kriechen, meiden, überwinden, verderben, wegwerfen, weisen.
@@ -79,3 +80,11 @@
 - **16 فعل دک Dativ und Akkusativ:** bezahlen, holen, renovieren, reparieren, sagen, schneiden, gehen (es geht mir gut), stehen (لباس), abraten, absagen, hinterherlaufen, missfallen, nachlaufen, reichen, trauen, sich zuwenden. معنی دک ⇒ `karte`: gehen_13، stehen_16، absagen_2.
 - معنی دک = همان معنی روزمره‌ی فهرست؛ در فعل‌های چندمعنایی فیلد `karte` به همان معنی وصل است (anfangen ⇒ «شروع شدن»، einziehen ⇒ «به خانه‌ی تازه رفتن»، wenden ⇒ sich wenden an، bewegen ⇒ bewog / bewogen).
 - اگر بازبینی Duden بعداً معنی دک را به کارت دیگری ببرد، فقط فیلد `karte` و کلید همان کارت در `unregelm_uebungen.json`، `buecher.json` و کارت‌های جمله عوض می‌شود.
+
+- **Verben mit Präpositionen، دور ۱ (25 فعل، 2026-12-30):** enden mit, entstehen aus, ernennen zu, beglückwünschen zu, erziehen zu, fliehen vor, flüchten vor, schießen auf, schützen vor, spotten über, staunen über, sterben an, stinken nach, weinen über, werben für, zielen auf, sich einigen auf, sich ekeln vor, rufen nach, kämpfen mit (کارت تازه) · schmecken nach, sich richten nach, sich beziehen auf, sich streiten mit, sich unterhalten mit (کارت از قبل بود).
+- **مانده، دور بعد:**
+  - کارت خود فعل هست: adressieren an, abbringen von, anrufen bei, auffordern zu, bringen zu, debattieren mit/über, dienen zu, erschrecken über/vor, gehen um, gliedern in, fußen auf, liegen an, schicken an, schreiben an, senden an, einigen mit, richten an, umstellen auf, unterscheiden in, versetzen in, verteidigen gegen, spielen mit/um, stimmen für/gegen, übersetzen aus/in, verlangen nach, wählen zu, werden zu, wetten mit/um, wissen von/über, zögern mit, bestehen in, diskutieren mit, erzählen über, handeln um/mit, reden mit, schimpfen auf, sich ängstigen um, sich beklagen bei, sich informieren bei, sich sorgen um, warten mit.
+  - **فقط شخص (بدون «wovon»):** fordern von, verlangen von, verheimlichen vor ⇒ دک الان همیشه یک کلمه‌ی wo- می‌خواهد؛ اول کد این حالت را بپذیرد.
+  - **با als:** ansehen als, beschreiben als, bezeichnen als, dienen als, arbeiten als ⇒ als حرف اضافه نیست و Kasus ثابت ندارد؛ در دک حرف اضافه نیاید مگر با ساختار جدا.
+  - **خود فعل کارت ندارد (اول کارت با Duden):** anregen, befördern, sich auseinandersetzen, sich vertragen, sich verwandeln, sich zusammensetzen, verleiten, verstoßen.
+- روال هر فعل: ردیف دک (`verb_praep_data.json`) + کارت حرف اضافه + همان جمله و نکته و `frage_sache`/`frage_person` روی کارت مادر + ۲ تا ۳ جمله‌ی تمرین (`verb_praep_uebungen.json`) + کارت خلاصه، ته کتاب.

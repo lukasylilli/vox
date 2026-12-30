@@ -86,6 +86,8 @@
 
 **حافظه‌ی مرورگر:** VOX و Root-in روی یک نشانی‌اند و حافظه‌ی مرورگر مشترک دارند ⇒ هر کلید تازه‌ی `SharedPreferences` با `vox_` شروع می‌شود؛ کلیدهای قدیمی هرگز عوض نمی‌شوند (نگهبان: `test/speicher_schluessel_test.dart`).
 
+- **نام حالت‌ها (Lukas، 2026-12-30):** همه‌جا فقط `Nominativ`، `Akkusativ`، `Dativ`، `Genitiv`، کامل و بدون اضافه؛ دو Akkusativ = `Doppelakkusativ`. نه Akk، نه «اکوزاتیو»، نه accusative (فقط ترجمه‌ی یک جمله یا کلمه‌ی آلمانی استثناست). تنها منبع در کد: `core/constants/kasus_namen.dart`؛ نگهبان: `test/kasus_namen_test.dart`.
+
 ## ۶. وقتی چیزی خراب شد
 
 | وضعیت | کار |

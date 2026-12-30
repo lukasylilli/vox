@@ -8,7 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/core/constants/kasus_namen.dart';
 
 final _verboten = RegExp(
-  r'(?<![\p{L}])(Akk|Dat)(?![\p{L}])|\+ ?Gen(?![\p{L}])|[آا]کوزاتیو|داتیو|'
+  r'(?<![\p{L}])(Akk|Dat)(?![\p{L}])|\+ ?(?:Gen|Nom)(?![\p{L}])|[آا]کوزاتیو|داتیو|'
   r'نومیناتیو|گنیتیو',
   unicode: true,
 );

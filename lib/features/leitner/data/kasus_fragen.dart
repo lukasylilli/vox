@@ -254,8 +254,8 @@ UebungFrage? kasusUebungFrage(
         frage: '$wort + ___',
         hinweis: _bedeutung(e),
         antwort: _typAntwort[typ]!,
-        // Erlaubt Duden zwei Muster (lehren: jemanden, auch jemandem), steht
-        // das andere nicht zur Wahl — genau EINE richtige Antwort.
+        // Erlaubt Duden auch andere Muster (lehren: jemandem etwas; etwas
+        // lehren), stehen sie nicht zur Wahl — genau EINE richtige Antwort.
         optionen: [
           for (final MapEntry(:key, :value) in _typAntwort.entries)
             if (!((e['kasus_karte'] as Map)['auch'] as List? ?? const [])

@@ -773,6 +773,11 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
       fehler.add('[$label] kasus_karte muss {typ: dativ | akkusativ | '
           'dativ_akkusativ | doppelakkusativ, fragen: [wem | wen | was | '
           'wie]} sein');
+    } else if (kk['auch'] != null &&
+        (kk['auch'] is! List ||
+            (kk['auch'] as List).any((t) =>
+                t == kk['typ'] || !vokabKasusKartenTypen.contains(t)))) {
+      fehler.add('[$label] kasus_karte.auch: Liste anderer Kasus-Typen');
     } else if (wortart != 'verb') {
       fehler.add('[$label] kasus_karte nur bei Verben');
     }
@@ -1003,7 +1008,7 @@ String _lueckenStamm(String wortart, String wort) {
 }
 
 final _kasusKurzRe = RegExp(
-  r'(?<![\p{L}])(Akk|Dat)(?![\p{L}])|\+ ?Gen(?![\p{L}])|[آا]کوزاتیو|داتیو',
+  r'(?<![\p{L}])(Akk|Dat)(?![\p{L}])|\+ ?(?:Gen|Nom)(?![\p{L}])|[آا]کوزاتیو|داتیو',
   unicode: true,
 );
 

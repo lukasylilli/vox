@@ -57,7 +57,7 @@
 | پوشه | تعداد فایل |
 |---|---|
 | `lib/core/backup/` | 8 |
-| `lib/core/constants/` | 9 |
+| `lib/core/constants/` | 10 |
 | `lib/core/content/` | 1 |
 | `lib/core/database/` | 13 |
 | `lib/core/grammatikon/` | 7 |
@@ -305,6 +305,7 @@ ein erfolgreicher Lauf mit mehreren tausend Wörtern bricht die laufende App. Gr
 - کد ظاهر badge‌ها → فقط در `core/widgets/vox_badge.dart`
 - کد ظاهر فیلترها → فقط در `core/widgets/filter_accordion.dart`
 - کد ظاهر صفحه‌ی ورودی بخش‌ها و دک‌ها (کارت بالا + ردیف‌های منو) → فقط در `core/widgets/bereich_menue.dart`
+- نام حالت‌ها (Akkusativ، Doppelakkusativ …) → فقط در `core/constants/kasus_namen.dart`
 - رنگ‌ها → فقط در `core/constants/app_colors.dart`
 - BoxDecoration‌های مشترک → فقط در `core/theme/app_decorations.dart`
 

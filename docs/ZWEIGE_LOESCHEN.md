@@ -183,3 +183,4 @@
 - `temp/deck6-erweiterung`
 - `temp/deck6-teil2`
 - `temp/deck6-teil3`
+- `temp/doppelakkusativ`

@@ -574,6 +574,8 @@
 | معنی جمله | `da_bedeutung` | جمله ⇐ ۴ ترجمه (زبان کاربر) |
 | «یکی داده شده، بقیه خواسته» | `da_satz` | فقط معنی + ریشه‌ها ⇐ همه‌ی Begleiterها، صفت‌ها و تکه‌های فعل تایپی |
 
+**گروه Doppelakkusativ (2026-12-30):** ۶ فعل، دک ۱۳۲ فعل. تمرین تازه‌ی `da_akk_frage` فقط برای همین گروه: یکی از دو Akkusativ علامت‌دار است ⇐ `Wen? · Wem? · Was? · Wie?`. در `kasus_typ` گزینه‌ی چهارم Doppelakkusativ؛ اگر Duden الگوی دیگری هم بپذیرد (`kasus_karte.auch`) آن گزینه نشان داده نمی‌شود. در جمله: `<A:m!|einen Lügner>` = پایانه تمرین می‌شود، ضمیر نه.
+
 **گسترش (2026-12-30، فهرست دو کتاب، `BUCHLISTEN.md` بند ۴):** +۱۶ فعل ⇒ ۱۲۶ فعل، ۳۷۸ جمله؛ همان نوع‌ها، خودکار.
 
 پنج نوع قبلی دک (`kasus_typ`، `kasus_artikel`، `kasus_pronomen`، `kasus_stellung`، `stammformen`) می‌مانند. **یک جواب:** راهنمای Begleiter ریشه است نه شکل (آزمون 🚫)؛ در `da_rolle` جواب در جمله نیست؛ «Bescheid geben» ⇐ فقط «geben» پرسیده می‌شود؛ در Futur فقط werden جای خالی است و `da_wahl_verb` جمله‌ی Futur نمی‌گیرد. نگهبان: `test/da_fragen_test.dart` (هر ۹ نوع برای هر ۱۱۰ کارت، یک جواب، شکل ثابت، پایانه‌ها) + `test/uebung_offensichtlich_test.dart`.

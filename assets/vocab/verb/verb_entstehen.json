@@ -45,6 +45,14 @@
         "en": "A new problem has arisen."
       },
       "quelle": "trennbar"
+    },
+    {
+      "satz": "Aus der kleinen Idee entstand eine große Firma.",
+      "uebersetzung": {
+        "fa": "از آن ایده‌ی کوچک یک شرکت بزرگ به وجود آمد.",
+        "en": "A big company developed from the small idea."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -55,6 +63,14 @@
       },
       "quelle": "trennbar",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "با فعل کمکی sein: ist entstanden.",
+        "en": "With the auxiliary sein: ist entstanden."
+      },
+      "quelle": "verb_praep",
+      "muster": "entstehen aus + Dativ"
     }
   ],
   "synonyme": [
@@ -108,7 +124,9 @@
         "uebersetzung": {
           "fa": "از آن ایده‌ی کوچک یک شرکت بزرگ پدید آمد.",
           "en": "A big company grew out of the small idea."
-        }
+        },
+        "frage_sache": "woraus",
+        "frage_person": null
       }
     ],
     "stammformen": {

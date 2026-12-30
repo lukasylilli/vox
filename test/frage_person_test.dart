@@ -35,6 +35,14 @@ const keinePerson = <String, List<String>>{
   'fühlen': ['nach'],
   'vorschlagen': ['für'],
   'entwickeln': ['zu'],
+  // Verben mit Präpositionen, Runde 1 der Buchlisten (2026-12-30)
+  'entstehen': ['aus'],
+  'ernennen': ['zu'],
+  'beglückwünschen': ['zu'],
+  'erziehen': ['zu'],
+  'sterben': ['an'],
+  'stinken': ['nach'],
+  'schmecken': ['nach'],
 };
 
 bool _verboten(String verbText, String? person) {

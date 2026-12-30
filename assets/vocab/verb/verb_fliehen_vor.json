@@ -1,0 +1,225 @@
+{
+  "schema": "3.0",
+  "id": "verb_fliehen_vor",
+  "wort": "fliehen vor",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "از دست (کسی یا چیزی) فرار کردن"
+    ],
+    "en": [
+      "to flee from"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Politik",
+    "Gesellschaft"
+  ],
+  "ipa": "ˈfliːən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Familie flieht vor dem Krieg.",
+      "uebersetzung": {
+        "fa": "خانواده از جنگ فرار می‌کند.",
+        "en": "The family is fleeing from the war."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Dieb floh vor den Polizisten, aber sie fanden ihn schnell.",
+      "uebersetzung": {
+        "fa": "دزد از دست پلیس‌ها فرار کرد، ولی آن‌ها زود پیدایش کردند.",
+        "en": "The thief fled from the police officers, but they found him quickly."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Familie flieht vor dem Krieg.",
+      "uebersetzung": {
+        "fa": "خانواده از جنگ فرار می‌کند.",
+        "en": "The family is fleeing from the war."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با فعل کمکی sein: ist geflohen.",
+        "en": "With the auxiliary sein: ist geflohen."
+      },
+      "quelle": "verb_praep",
+      "muster": "fliehen vor + Dativ"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "flüchten",
+      "uebersetzung": {
+        "fa": "گریختن",
+        "en": "to flee"
+      }
+    },
+    {
+      "wort": "weglaufen",
+      "uebersetzung": {
+        "fa": "فرار کردن",
+        "en": "to run away"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "bleiben",
+      "uebersetzung": {
+        "fa": "ماندن",
+        "en": "to stay"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "sein",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "fliehen vor + Dativ",
+        "bedeutung": "aus Angst vor etwas weglaufen",
+        "beispiel": "Die Familie flieht vor dem Krieg.",
+        "uebersetzung": {
+          "fa": "خانواده از جنگ فرار می‌کند.",
+          "en": "The family is fleeing from the war."
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "fliehen",
+      "praeteritum": "floh",
+      "partizip2": "geflohen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "fliehe",
+        "du": "fliehst",
+        "er_sie_es": "flieht",
+        "wir": "fliehen",
+        "ihr": "flieht",
+        "sie_Sie": "fliehen"
+      },
+      "praeteritum": {
+        "ich": "floh",
+        "du": "flohst",
+        "er_sie_es": "floh",
+        "wir": "flohen",
+        "ihr": "floht",
+        "sie_Sie": "flohen"
+      },
+      "konjunktiv1": {
+        "ich": "fliehe",
+        "du": "fliehest",
+        "er_sie_es": "fliehe",
+        "wir": "fliehen",
+        "ihr": "fliehet",
+        "sie_Sie": "fliehen"
+      },
+      "konjunktiv2": {
+        "ich": "flöhe",
+        "du": "flöhest",
+        "er_sie_es": "flöhe",
+        "wir": "flöhen",
+        "ihr": "flöhet",
+        "sie_Sie": "flöhen"
+      },
+      "imperativ": {
+        "du": "Flieh!",
+        "ihr": "Flieht!",
+        "Sie": "Fliehen Sie!"
+      }
+    },
+    "partizip1": "fliehend",
+    "nominalisierung": "die Flucht",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ie-o-o",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Flucht",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فرار",
+          "en": "escape"
+        },
+        "id_ref": "nomen_flucht"
+      },
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      },
+      {
+        "wort": "die Grenze",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "مرز",
+          "en": "border"
+        },
+        "id_ref": "nomen_grenze"
+      },
+      {
+        "wort": "die Gefahr",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خطر",
+          "en": "danger"
+        },
+        "id_ref": "nomen_gefahr"
+      },
+      {
+        "wort": "das Exil",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تبعید",
+          "en": "exile"
+        },
+        "id_ref": "nomen_exil"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "vor",
+    "kasus": "dativ",
+    "ohne_praeposition": "fliehen",
+    "frage_sache": "wovor",
+    "frage_person": "vor wem"
+  },
+  "mutter": "verb_fliehen"
+}
