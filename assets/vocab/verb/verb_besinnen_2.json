@@ -1,0 +1,220 @@
+{
+  "schema": "3.0",
+  "id": "verb_besinnen_2",
+  "wort": "besinnen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(sich besinnen auf) به یاد آوردن",
+      "(ادبی) به خود آمدن و به (چیزی) توجه کردن"
+    ],
+    "en": [
+      "(sich besinnen auf) to remember",
+      "to become aware of again"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Denken"
+  ],
+  "ipa": "bəˈzɪnən",
+  "anmerkung": "«sich bewusst werden» ist gehoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie besinnt sich auf seinen Namen.",
+      "uebersetzung": {
+        "fa": "او اسم آن مرد را به یاد می‌آورد.",
+        "en": "She remembers his name."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "In der Krise besann er sich darauf, was im Leben wirklich wichtig ist.",
+      "uebersetzung": {
+        "fa": "در بحران به خود آمد و فهمید چه چیزی در زندگی واقعاً مهم است.",
+        "en": "In the crisis he remembered what is really important in life."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich kann mich nicht auf seinen Namen besinnen.",
+      "uebersetzung": {
+        "fa": "اسمش را به یاد نمی‌آورم.",
+        "en": "I cannot remember his name."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "sich erinnern",
+      "uebersetzung": {
+        "fa": "به یاد آوردن",
+        "en": "to remember"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "vergessen",
+      "uebersetzung": {
+        "fa": "فراموش کردن",
+        "en": "to forget"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند فعل‌ساز) + sinnen (اندیشیدن)",
+    "en": "be- (verb prefix) + sinnen (to ponder)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "obligatorisch",
+    "rektion": [
+      {
+        "muster": "sich auf + Akk besinnen",
+        "bedeutung": "sich erinnern; sich bewusst werden",
+        "beispiel": "Er besinnt sich auf seine Kraft.",
+        "uebersetzung": {
+          "fa": "او به نیروی خود پی می‌برد.",
+          "en": "He becomes aware of his strength."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "besinnen",
+      "praeteritum": "besann",
+      "partizip2": "besonnen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "besinne",
+        "du": "besinnst",
+        "er_sie_es": "besinnt",
+        "wir": "besinnen",
+        "ihr": "besinnt",
+        "sie_Sie": "besinnen"
+      },
+      "praeteritum": {
+        "ich": "besann",
+        "du": "besannst",
+        "er_sie_es": "besann",
+        "wir": "besannen",
+        "ihr": "besannt",
+        "sie_Sie": "besannen"
+      },
+      "konjunktiv1": {
+        "ich": "besinne",
+        "du": "besinnest",
+        "er_sie_es": "besinne",
+        "wir": "besinnen",
+        "ihr": "besinnet",
+        "sie_Sie": "besinnen"
+      },
+      "konjunktiv2": {
+        "ich": "besänne",
+        "du": "besännest",
+        "er_sie_es": "besänne",
+        "wir": "besännen",
+        "ihr": "besännet",
+        "sie_Sie": "besännen"
+      },
+      "imperativ": {
+        "du": "Besinn!",
+        "ihr": "Besinnt!",
+        "Sie": "Besinnen Sie!"
+      }
+    },
+    "partizip1": "besinnend",
+    "nominalisierung": "die Besinnung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "sinnen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "stark",
+    "ablaut": "i-a-o",
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Erinnerung",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خاطره",
+          "en": "memory"
+        },
+        "id_ref": "nomen_erinnerung"
+      },
+      {
+        "wort": "vergessen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "فراموش کردن",
+          "en": "to forget"
+        },
+        "id_ref": "verb_vergessen"
+      },
+      {
+        "wort": "der Kopf",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سر",
+          "en": "head"
+        },
+        "id_ref": "nomen_kopf"
+      },
+      {
+        "wort": "der Name",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نام",
+          "en": "name"
+        },
+        "id_ref": "nomen_name"
+      },
+      {
+        "wort": "wichtig",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مهم",
+          "en": "important"
+        },
+        "id_ref": "adjektiv_wichtig"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

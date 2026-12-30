@@ -14669,6 +14669,486 @@
      "en": "He says a farmer showed them the way."
     }
    ]
+  },
+  "verb_bergen": {
+   "infinitiv": "bergen",
+   "saetze": [
+    {
+     "satz": "Die Feuerwehr [[V:birgt]] die Verletzten aus dem Haus.",
+     "zeit": "praesens",
+     "fa": "آتش‌نشانی مجروحان را از خانه بیرون می‌کشد.",
+     "en": "The fire brigade rescues the injured from the house.",
+     "kern": true
+    },
+    {
+     "satz": "Die Feuerwehr [[V:barg]] die Verletzten aus dem Haus.",
+     "zeit": "praeteritum",
+     "fa": "آتش‌نشانی مجروحان را از خانه بیرون کشید.",
+     "en": "The fire brigade rescued the injured from the house.",
+     "kern": true
+    },
+    {
+     "satz": "Die Feuerwehr [[H:hat]] die Verletzten aus dem Haus [[P:geborgen]].",
+     "zeit": "perfekt",
+     "fa": "آتش‌نشانی مجروحان را از خانه بیرون کشید.",
+     "en": "The fire brigade rescued the injured from the house.",
+     "kern": true
+    },
+    {
+     "satz": "Die Feuerwehr [[H:hatte]] die Verletzten aus dem Haus [[P:geborgen]].",
+     "zeit": "plusquam",
+     "fa": "آتش‌نشانی مجروحان را از خانه بیرون کشیده بود.",
+     "en": "The fire brigade had rescued the injured from the house.",
+     "kern": true
+    },
+    {
+     "satz": "Die Feuerwehr [[H:wird]] die Verletzten aus dem Haus [[I:bergen]].",
+     "zeit": "futur",
+     "fa": "آتش‌نشانی مجروحان را از خانه بیرون خواهد کشید.",
+     "en": "The fire brigade will rescue the injured from the house.",
+     "kern": true
+    },
+    {
+     "satz": "Der Bericht sagt, dass die Taucher das Boot [[P:geborgen]] [[H:haben]].",
+     "zeit": "perfekt",
+     "fa": "گزارش می‌گوید که غواص‌ها قایق را بیرون کشیده‌اند.",
+     "en": "The report says that the divers have recovered the boat.",
+     "bau": "neben",
+     "ordnen": "^Der Bericht sagt,|dass|die Taucher|das Boot|geborgen|haben"
+    },
+    {
+     "satz": "Ohne den Hubschrauber [[H:hätte]] man ihn zu spät [[P:geborgen]].",
+     "zeit": "k2",
+     "fa": "بدون هلیکوپتر او را خیلی دیر نجات می‌دادند.",
+     "en": "Without the helicopter they would have rescued him too late."
+    },
+    {
+     "satz": "Der Helfer sagt, er [[H:habe]] drei Menschen [[P:geborgen]].",
+     "zeit": "k1",
+     "fa": "امدادگر می‌گوید که سه نفر را نجات داده است.",
+     "en": "The rescuer says he rescued three people."
+    }
+   ]
+  },
+  "verb_besinnen_2": {
+   "infinitiv": "sich besinnen",
+   "saetze": [
+    {
+     "satz": "Ich [[V:besinne]] mich auf meine Stärken.",
+     "zeit": "praesens",
+     "fa": "من به نقطه‌های قوتم توجه می‌کنم.",
+     "en": "I focus on my strengths again.",
+     "kern": true
+    },
+    {
+     "satz": "Ich [[V:besann]] mich auf meine Stärken.",
+     "zeit": "praeteritum",
+     "fa": "من به نقطه‌های قوتم توجه کردم.",
+     "en": "I focused on my strengths again.",
+     "kern": true
+    },
+    {
+     "satz": "Ich [[H:habe]] mich auf meine Stärken [[P:besonnen]].",
+     "zeit": "perfekt",
+     "fa": "من به نقطه‌های قوتم توجه کردم.",
+     "en": "I focused on my strengths again.",
+     "kern": true
+    },
+    {
+     "satz": "Ich [[H:hatte]] mich auf meine Stärken [[P:besonnen]].",
+     "zeit": "plusquam",
+     "fa": "من به نقطه‌های قوتم توجه کرده بودم.",
+     "en": "I had focused on my strengths again.",
+     "kern": true
+    },
+    {
+     "satz": "Ich [[H:werde]] mich auf meine Stärken [[I:besinnen]].",
+     "zeit": "futur",
+     "fa": "من به نقطه‌های قوتم توجه خواهم کرد.",
+     "en": "I will focus on my strengths again.",
+     "kern": true
+    },
+    {
+     "satz": "Es ist schön, dass du dich auf deine Freunde [[P:besonnen]] [[H:hast]].",
+     "zeit": "perfekt",
+     "fa": "خوب است که دوباره به یاد دوستانت افتاده‌ای.",
+     "en": "It is nice that you have remembered your friends.",
+     "bau": "neben",
+     "ordnen": "^Es ist schön,|dass|du|dich auf deine Freunde|besonnen|hast"
+    },
+    {
+     "satz": "Mit mehr Ruhe [[H:hätten]] wir uns auf den Namen [[P:besonnen]].",
+     "zeit": "k2",
+     "fa": "اگر آرام‌تر بودیم، اسم را به یاد می‌آوردیم.",
+     "en": "With more calm we would have remembered the name."
+    },
+    {
+     "satz": "Die Zeugin sagt, sie [[H:habe]] sich auf ein rotes Auto [[P:besonnen]].",
+     "zeit": "k1",
+     "fa": "شاهد می‌گوید که یک ماشین قرمز را به یاد آورده است.",
+     "en": "The witness says she remembered a red car."
+    }
+   ]
+  },
+  "verb_erschrecken": {
+   "infinitiv": "erschrecken",
+   "saetze": [
+    {
+     "satz": "Die Katze [[V:erschrickt]] vor dem Staubsauger.",
+     "zeit": "praesens",
+     "fa": "گربه از جاروبرقی می‌ترسد.",
+     "en": "The cat is frightened by the vacuum cleaner.",
+     "kern": true
+    },
+    {
+     "satz": "Die Katze [[V:erschrak]] vor dem Staubsauger.",
+     "zeit": "praeteritum",
+     "fa": "گربه از جاروبرقی ترسید.",
+     "en": "The cat was frightened by the vacuum cleaner.",
+     "kern": true
+    },
+    {
+     "satz": "Die Katze [[H:ist]] vor dem Staubsauger [[P:erschrocken]].",
+     "zeit": "perfekt",
+     "fa": "گربه از جاروبرقی ترسید.",
+     "en": "The cat was frightened by the vacuum cleaner.",
+     "kern": true
+    },
+    {
+     "satz": "Die Katze [[H:war]] vor dem Staubsauger [[P:erschrocken]].",
+     "zeit": "plusquam",
+     "fa": "گربه از جاروبرقی ترسیده بود.",
+     "en": "The cat had been frightened by the vacuum cleaner.",
+     "kern": true
+    },
+    {
+     "satz": "Die Katze [[H:wird]] vor dem Staubsauger [[I:erschrecken]].",
+     "zeit": "futur",
+     "fa": "گربه از جاروبرقی خواهد ترسید.",
+     "en": "The cat will be frightened by the vacuum cleaner.",
+     "kern": true
+    },
+    {
+     "satz": "Man hat gesehen, wie sehr ihr über die Nachricht [[P:erschrocken]] [[H:seid]].",
+     "zeit": "perfekt",
+     "fa": "معلوم بود که شما چقدر از آن خبر یکه خورده‌اید.",
+     "en": "You could see how shocked you were at the news.",
+     "bau": "neben",
+     "ordnen": "^Man hat gesehen,|wie sehr|ihr|über die Nachricht|erschrocken|seid"
+    },
+    {
+     "satz": "Ohne deine Warnung [[H:wäre]] ich sehr [[P:erschrocken]].",
+     "zeit": "k2",
+     "fa": "بدون هشدار تو خیلی می‌ترسیدم.",
+     "en": "Without your warning I would have got a real fright."
+    },
+    {
+     "satz": "Sie sagt, das Baby [[H:sei]] vor dem lauten Knall [[P:erschrocken]].",
+     "zeit": "k1",
+     "fa": "او می‌گوید که نوزاد از صدای بلند ترسیده است.",
+     "en": "She says the baby was frightened by the loud bang."
+    }
+   ]
+  },
+  "verb_schleifen": {
+   "infinitiv": "schleifen",
+   "saetze": [
+    {
+     "satz": "Der Koch [[V:schleift]] die Messer jeden Tag.",
+     "zeit": "praesens",
+     "fa": "آشپز هر روز چاقوها را تیز می‌کند.",
+     "en": "The cook sharpens the knives every day.",
+     "kern": true
+    },
+    {
+     "satz": "Der Koch [[V:schliff]] die Messer jeden Tag.",
+     "zeit": "praeteritum",
+     "fa": "آشپز هر روز چاقوها را تیز می‌کرد.",
+     "en": "The cook sharpened the knives every day.",
+     "kern": true
+    },
+    {
+     "satz": "Der Koch [[H:hat]] die Messer jeden Tag [[P:geschliffen]].",
+     "zeit": "perfekt",
+     "fa": "آشپز هر روز چاقوها را تیز می‌کرد.",
+     "en": "The cook sharpened the knives every day.",
+     "kern": true
+    },
+    {
+     "satz": "Der Koch [[H:hatte]] die Messer jeden Tag [[P:geschliffen]].",
+     "zeit": "plusquam",
+     "fa": "آشپز هر روز چاقوها را تیز کرده بود.",
+     "en": "The cook had sharpened the knives every day.",
+     "kern": true
+    },
+    {
+     "satz": "Der Koch [[H:wird]] die Messer jeden Tag [[I:schleifen]].",
+     "zeit": "futur",
+     "fa": "آشپز هر روز چاقوها را تیز خواهد کرد.",
+     "en": "The cook will sharpen the knives every day.",
+     "kern": true
+    },
+    {
+     "satz": "Man fühlt, dass du das Holz sehr glatt [[P:geschliffen]] [[H:hast]].",
+     "zeit": "perfekt",
+     "fa": "حس می‌شود که چوب را خیلی صاف سنباده زده‌ای.",
+     "en": "You can feel that you have sanded the wood very smooth.",
+     "bau": "neben",
+     "ordnen": "^Man fühlt,|dass|du|das Holz sehr glatt|geschliffen|hast"
+    },
+    {
+     "satz": "Mit der Maschine [[H:hättet]] ihr den Boden schneller [[P:geschliffen]].",
+     "zeit": "k2",
+     "fa": "با دستگاه کف را سریع‌تر سنباده می‌زدید.",
+     "en": "With the machine you would have sanded the floor faster."
+    },
+    {
+     "satz": "Er sagt, sein Großvater [[H:habe]] Diamanten [[P:geschliffen]].",
+     "zeit": "k1",
+     "fa": "او می‌گوید که پدربزرگش الماس می‌تراشیده است.",
+     "en": "He says his grandfather cut diamonds."
+    }
+   ]
+  },
+  "verb_schwellen": {
+   "infinitiv": "schwellen",
+   "saetze": [
+    {
+     "satz": "Sein Knie [[V:schwillt]] nach dem Sturz.",
+     "zeit": "praesens",
+     "fa": "زانویش بعد از زمین خوردن ورم می‌کند.",
+     "en": "His knee swells after the fall.",
+     "kern": true
+    },
+    {
+     "satz": "Sein Knie [[V:schwoll]] nach dem Sturz.",
+     "zeit": "praeteritum",
+     "fa": "زانویش بعد از زمین خوردن ورم کرد.",
+     "en": "His knee swelled after the fall.",
+     "kern": true
+    },
+    {
+     "satz": "Sein Knie [[H:ist]] nach dem Sturz [[P:geschwollen]].",
+     "zeit": "perfekt",
+     "fa": "زانویش بعد از زمین خوردن ورم کرد.",
+     "en": "His knee swelled after the fall.",
+     "kern": true
+    },
+    {
+     "satz": "Sein Knie [[H:war]] nach dem Sturz [[P:geschwollen]].",
+     "zeit": "plusquam",
+     "fa": "زانویش بعد از زمین خوردن ورم کرده بود.",
+     "en": "His knee had swollen after the fall.",
+     "kern": true
+    },
+    {
+     "satz": "Sein Knie [[H:wird]] nach dem Sturz [[I:schwellen]].",
+     "zeit": "futur",
+     "fa": "زانویش بعد از زمین خوردن ورم خواهد کرد.",
+     "en": "His knee will swell after the fall.",
+     "kern": true
+    },
+    {
+     "satz": "Die Ärztin sieht, dass die Finger stark [[P:geschwollen]] [[H:sind]].",
+     "zeit": "perfekt",
+     "fa": "دکتر می‌بیند که انگشت‌ها خیلی ورم کرده‌اند.",
+     "en": "The doctor sees that the fingers have swollen badly.",
+     "bau": "neben",
+     "ordnen": "^Die Ärztin sieht,|dass|die Finger|stark|geschwollen|sind"
+    },
+    {
+     "satz": "Ohne Eis [[H:wäre]] das Auge noch mehr [[P:geschwollen]].",
+     "zeit": "k2",
+     "fa": "بدون یخ چشم بیشتر ورم می‌کرد.",
+     "en": "Without ice the eye would have swollen even more."
+    },
+    {
+     "satz": "Der Patient sagt, sein Fuß [[H:sei]] über Nacht [[P:geschwollen]].",
+     "zeit": "k1",
+     "fa": "بیمار می‌گوید که پایش یک‌شبه ورم کرده است.",
+     "en": "The patient says his foot swelled overnight."
+    }
+   ]
+  },
+  "verb_spazieren_gehen": {
+   "infinitiv": "spazieren gehen",
+   "saetze": [
+    {
+     "satz": "Wir [[V:gehen]] mit dem Hund [[T:spazieren]].",
+     "zeit": "praesens",
+     "fa": "ما با سگ قدم می‌زنیم.",
+     "en": "We go for a walk with the dog.",
+     "kern": true
+    },
+    {
+     "satz": "Wir [[V:gingen]] mit dem Hund [[T:spazieren]].",
+     "zeit": "praeteritum",
+     "fa": "ما با سگ قدم زدیم.",
+     "en": "We went for a walk with the dog.",
+     "kern": true
+    },
+    {
+     "satz": "Wir [[H:sind]] mit dem Hund [[P:spazieren gegangen]].",
+     "zeit": "perfekt",
+     "fa": "ما با سگ قدم زدیم.",
+     "en": "We went for a walk with the dog.",
+     "kern": true
+    },
+    {
+     "satz": "Wir [[H:waren]] mit dem Hund [[P:spazieren gegangen]].",
+     "zeit": "plusquam",
+     "fa": "ما با سگ قدم زده بودیم.",
+     "en": "We had gone for a walk with the dog.",
+     "kern": true
+    },
+    {
+     "satz": "Wir [[H:werden]] mit dem Hund [[I:spazieren gehen]].",
+     "zeit": "futur",
+     "fa": "ما با سگ قدم خواهیم زد.",
+     "en": "We will go for a walk with the dog.",
+     "kern": true
+    },
+    {
+     "satz": "Ich weiß, dass du gestern am See [[P:spazieren gegangen]] [[H:bist]].",
+     "zeit": "perfekt",
+     "fa": "می‌دانم که دیروز کنار دریاچه قدم زده‌ای.",
+     "en": "I know that you went for a walk by the lake yesterday.",
+     "bau": "neben",
+     "ordnen": "^Ich weiß,|dass|du|gestern am See|spazieren gegangen|bist"
+    },
+    {
+     "satz": "Bei Sonne [[H:wäre]] ich im Wald [[P:spazieren gegangen]].",
+     "zeit": "k2",
+     "fa": "اگر آفتاب بود، در جنگل قدم می‌زدم.",
+     "en": "In sunshine I would have gone for a walk in the forest."
+    },
+    {
+     "satz": "Sie sagt, ihr Opa [[H:sei]] jeden Tag [[P:spazieren gegangen]].",
+     "zeit": "k1",
+     "fa": "او می‌گوید که پدربزرگش هر روز قدم می‌زده است.",
+     "en": "She says her grandpa went for a walk every day."
+    }
+   ]
+  },
+  "verb_uebertragen_6": {
+   "infinitiv": "übertragen",
+   "saetze": [
+    {
+     "satz": "Diese Mücke [[V:überträgt]] eine gefährliche Krankheit.",
+     "zeit": "praesens",
+     "fa": "این پشه یک بیماری خطرناک منتقل می‌کند.",
+     "en": "This mosquito transmits a dangerous disease.",
+     "kern": true
+    },
+    {
+     "satz": "Diese Mücke [[V:übertrug]] eine gefährliche Krankheit.",
+     "zeit": "praeteritum",
+     "fa": "این پشه یک بیماری خطرناک منتقل کرد.",
+     "en": "This mosquito transmitted a dangerous disease.",
+     "kern": true
+    },
+    {
+     "satz": "Diese Mücke [[H:hat]] eine gefährliche Krankheit [[P:übertragen]].",
+     "zeit": "perfekt",
+     "fa": "این پشه یک بیماری خطرناک منتقل کرد.",
+     "en": "This mosquito transmitted a dangerous disease.",
+     "kern": true
+    },
+    {
+     "satz": "Diese Mücke [[H:hatte]] eine gefährliche Krankheit [[P:übertragen]].",
+     "zeit": "plusquam",
+     "fa": "این پشه یک بیماری خطرناک منتقل کرده بود.",
+     "en": "This mosquito had transmitted a dangerous disease.",
+     "kern": true
+    },
+    {
+     "satz": "Diese Mücke [[H:wird]] eine gefährliche Krankheit [[I:übertragen]].",
+     "zeit": "futur",
+     "fa": "این پشه یک بیماری خطرناک منتقل خواهد کرد.",
+     "en": "This mosquito will transmit a dangerous disease.",
+     "kern": true
+    },
+    {
+     "satz": "Der Arzt vermutet, dass die Tiere das Virus [[P:übertragen]] [[H:haben]].",
+     "zeit": "perfekt",
+     "fa": "دکتر حدس می‌زند که حیوان‌ها ویروس را منتقل کرده‌اند.",
+     "en": "The doctor suspects that the animals transmitted the virus.",
+     "bau": "neben",
+     "ordnen": "^Der Arzt vermutet,|dass|die Tiere|das Virus|übertragen|haben"
+    },
+    {
+     "satz": "Ohne Maske [[H:hätte]] ich die Grippe auf alle [[P:übertragen]].",
+     "zeit": "k2",
+     "fa": "بدون ماسک آنفلوآنزا را به همه منتقل می‌کردم.",
+     "en": "Without a mask I would have passed the flu on to everyone."
+    },
+    {
+     "satz": "Die Forscherin sagt, eine Fledermaus [[H:habe]] die Krankheit [[P:übertragen]].",
+     "zeit": "k1",
+     "fa": "پژوهشگر می‌گوید که یک خفاش بیماری را منتقل کرده است.",
+     "en": "The researcher says a bat transmitted the disease."
+    }
+   ]
+  },
+  "verb_weichen": {
+   "infinitiv": "weichen",
+   "saetze": [
+    {
+     "satz": "Der Hund [[V:weicht]] nicht von meiner Seite.",
+     "zeit": "praesens",
+     "fa": "سگ از کنارم دور نمی‌شود.",
+     "en": "The dog does not leave my side.",
+     "kern": true
+    },
+    {
+     "satz": "Der Hund [[V:wich]] nicht von meiner Seite.",
+     "zeit": "praeteritum",
+     "fa": "سگ از کنارم دور نشد.",
+     "en": "The dog did not leave my side.",
+     "kern": true
+    },
+    {
+     "satz": "Der Hund [[H:ist]] nicht von meiner Seite [[P:gewichen]].",
+     "zeit": "perfekt",
+     "fa": "سگ از کنارم دور نشد.",
+     "en": "The dog did not leave my side.",
+     "kern": true
+    },
+    {
+     "satz": "Der Hund [[H:war]] nicht von meiner Seite [[P:gewichen]].",
+     "zeit": "plusquam",
+     "fa": "سگ از کنارم دور نشده بود.",
+     "en": "The dog had not left my side.",
+     "kern": true
+    },
+    {
+     "satz": "Der Hund [[H:wird]] nicht von meiner Seite [[I:weichen]].",
+     "zeit": "futur",
+     "fa": "سگ از کنارم دور نخواهد شد.",
+     "en": "The dog will not leave my side.",
+     "kern": true
+    },
+    {
+     "satz": "Alle bewundern, dass du nie von seinem Bett [[P:gewichen]] [[H:bist]].",
+     "zeit": "perfekt",
+     "fa": "همه تحسین می‌کنند که هرگز از کنار تختش دور نشده‌ای.",
+     "en": "Everyone admires that you never left his bedside.",
+     "bau": "neben",
+     "ordnen": "^Alle bewundern,|dass|du|nie von seinem Bett|gewichen|bist"
+    },
+    {
+     "satz": "Im Notfall [[H:wären]] wir nicht von eurer Seite [[P:gewichen]].",
+     "zeit": "k2",
+     "fa": "در موقع اضطراری از کنار شما دور نمی‌شدیم.",
+     "en": "In an emergency we would not have left your side."
+    },
+    {
+     "satz": "Die Pflegerin sagt, der Vater [[H:sei]] nicht aus dem Zimmer [[P:gewichen]].",
+     "zeit": "k1",
+     "fa": "پرستار می‌گوید که پدر از اتاق بیرون نرفته است.",
+     "en": "The nurse says the father did not leave the room."
+    }
+   ]
   }
  }
 }

@@ -1,0 +1,211 @@
+{
+  "schema": "3.0",
+  "id": "verb_uebertragen_2",
+  "wort": "übertragen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(ادبی) ترجمه کردن (متن ادبی)",
+      "به شکلی دیگر درآوردن"
+    ],
+    "en": [
+      "to translate (literature)",
+      "to convert"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Sprache",
+    "Kunst"
+  ],
+  "ipa": "yːbɐˈtʁaːɡn̩",
+  "anmerkung": "bei literarischen Texten gehoben",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Sie überträgt das Gedicht ins Persische.",
+      "uebersetzung": {
+        "fa": "او شعر را به فارسی برمی‌گرداند.",
+        "en": "She is translating the poem into Persian."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Gedicht"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Es ist schwer, einen Roman so zu übertragen, dass er seinen Klang behält.",
+      "uebersetzung": {
+        "fa": "سخت است که رمانی را طوری ترجمه کنی که آهنگش بماند.",
+        "en": "It is hard to translate a novel so that it keeps its sound."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "einen Roman"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "übersetzen",
+      "uebersetzung": {
+        "fa": "ترجمه کردن",
+        "en": "to translate"
+      }
+    },
+    {
+      "wort": "umwandeln",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to convert"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "über- (پیشوند: از روی، به آن سو) + tragen (بردن)",
+    "en": "über- (prefix: over, across) + tragen (to carry)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas in + Akk übertragen",
+        "bedeutung": "in eine andere Sprache oder Form bringen",
+        "beispiel": "Er überträgt den Text ins Deutsche.",
+        "uebersetzung": {
+          "fa": "او متن را به آلمانی برمی‌گرداند.",
+          "en": "He translates the text into German."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "übertragen",
+      "praeteritum": "übertrug",
+      "partizip2": "übertragen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "übertrage",
+        "du": "überträgst",
+        "er_sie_es": "überträgt",
+        "wir": "übertragen",
+        "ihr": "übertragt",
+        "sie_Sie": "übertragen"
+      },
+      "praeteritum": {
+        "ich": "übertrug",
+        "du": "übertrugst",
+        "er_sie_es": "übertrug",
+        "wir": "übertrugen",
+        "ihr": "übertrugt",
+        "sie_Sie": "übertrugen"
+      },
+      "konjunktiv1": {
+        "ich": "übertrage",
+        "du": "übertragest",
+        "er_sie_es": "übertrage",
+        "wir": "übertragen",
+        "ihr": "übertraget",
+        "sie_Sie": "übertragen"
+      },
+      "konjunktiv2": {
+        "ich": "übertrüge",
+        "du": "übertrügest",
+        "er_sie_es": "übertrüge",
+        "wir": "übertrügen",
+        "ihr": "übertrüget",
+        "sie_Sie": "übertrügen"
+      },
+      "imperativ": {
+        "du": "Übertrag!",
+        "ihr": "Übertragt!",
+        "Sie": "Übertragen Sie!"
+      }
+    },
+    "partizip1": "übertragend",
+    "nominalisierung": "die Übertragung",
+    "praefix": {
+      "praefix": "über",
+      "grundverb": "tragen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "stark",
+    "ablaut": "a-u-a",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "übersetzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ترجمه کردن",
+          "en": "to translate"
+        },
+        "id_ref": "verb_uebersetzen"
+      },
+      {
+        "wort": "die Sprache",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "زبان",
+          "en": "language"
+        },
+        "id_ref": "nomen_sprache_4",
+        "homograph": "4"
+      },
+      {
+        "wort": "das Gedicht",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شعر",
+          "en": "poem"
+        },
+        "id_ref": "nomen_gedicht"
+      },
+      {
+        "wort": "der Roman",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رمان",
+          "en": "novel"
+        },
+        "id_ref": "nomen_roman"
+      },
+      {
+        "wort": "der Text",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "متن",
+          "en": "text"
+        },
+        "id_ref": "nomen_text"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

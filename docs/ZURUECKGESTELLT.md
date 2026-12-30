@@ -987,7 +987,7 @@
 | ۹۷۲ | erlaufen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | نادر — قاعده‌ی ۱۴/۱۶ | — |
 | ۹۷۳ | erlesen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | فعل ادبی؛ بیشتر به‌عنوان صفت «erlesen» — قاعده‌ی ۱۴/۱۶ | — |
 | ۹۷۴ | erlügen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | نادر — قاعده‌ی ۱۴/۱۶ | — |
-| ۹۷۵ | erschrecken | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | ناگذر بی‌قاعده (erschrak) و گذرا باقاعده (erschreckte) — یک کارت با یک نماد درست نیست — قاعده‌ی ۱۴/۱۶ | — |
+| ۹۷۵ | erschrecken | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | ناگذر بی‌قاعده (erschrak) و گذرا باقاعده (erschreckte) — یک کارت با یک نماد درست نیست — قاعده‌ی ۱۴/۱۶ — ✅ **حل شد 2026-12-30** (تصمیم Lukas 2026-12-29: فعل‌های بی‌قاعده‌ی دو کتاب اضافه شوند؛ قاعده‌ی ۱۹): هر معنی کارت با صرف خودش (erschrak ۱، erschreckte ۱) | ✅ |
 | ۹۷۶ | fahen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | منسوخ و نادر — قاعده‌ی ۱۴/۱۶ | — |
 | ۹۷۷ | fahrenlassen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | املای رسمی «fahren lassen» (جدا)؛ مدخل فهرست نامطمئن — قاعده‌ی ۱۴/۱۶ | — |
 | ۹۷۸ | fallenlassen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-11 | املا بین «fallen lassen» و «fallenlassen» نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
@@ -1232,7 +1232,7 @@
 | ۱۲۱۷ | schießenlassen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | املا بین «schießen lassen» و «schießenlassen» نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۱۸ | schinden | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | گذشته بین schindete/schund نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۱۹ | schlechtgehen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | بی‌شخص (مثل gutgehen)؛ املا نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
-| ۱۲۲۰ | schleifen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | دو صرف برای دو معنا (schliff «تیز کردن» ↔ schleifte «کشیدن») — قاعده‌ی ۱۴/۱۶ | — |
+| ۱۲۲۰ | schleifen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | دو صرف برای دو معنا (schliff «تیز کردن» ↔ schleifte «کشیدن») — قاعده‌ی ۱۴/۱۶ — ✅ **حل شد 2026-12-30** (تصمیم Lukas 2026-12-29: فعل‌های بی‌قاعده‌ی دو کتاب اضافه شوند؛ قاعده‌ی ۱۹): هر معنی کارت با صرف خودش (schliff ۳، schleifte ۳) | ✅ |
 | ۱۲۲۱ | schleifenlassen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | املا بین «schleifen lassen» و «schleifenlassen» نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۲۲ | schleißen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | نادر؛ گذشته بین schliss/schleißte نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۲۳ | schliefen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | خطای فهرست: گذشته‌ی schlafen است، نه مصدر — قاعده‌ی ۱۴/۱۶ | — |
@@ -1244,7 +1244,7 @@
 | ۱۲۲۹ | schwären | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | کهنه؛ گذشته بین schwor/schwärte نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۳۰ | schwarzbrennen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | نادر (اصطلاح خاص) — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۳۱ | schweifen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | ادبی/نادر — قاعده‌ی ۱۴/۱۶ | — |
-| ۱۲۳۲ | schwellen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | دو صرف برای دو معنا (schwoll ↔ schwellte) — قاعده‌ی ۱۴/۱۶ | — |
+| ۱۲۳۲ | schwellen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | دو صرف برای دو معنا (schwoll ↔ schwellte) — قاعده‌ی ۱۴/۱۶ — ✅ **حل شد 2026-12-30** (تصمیم Lukas 2026-12-29: فعل‌های بی‌قاعده‌ی دو کتاب اضافه شوند؛ قاعده‌ی ۱۹): هر معنی کارت با صرف خودش (schwoll ۲، schwellte ۳) | ✅ |
 | ۱۲۳۳ | schwerhalten | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | نادر؛ معنا/املا نامطمئن — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۳۴ | segelfliegen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | فقط به‌صورت مصدر رایج است (ناقص) — قاعده‌ی ۱۴/۱۶ | — |
 | ۱۲۳۵ | seinlassen | `Verben_unregelmaeßig_Infinitiv.txt` | 2026-10-13 | املا بین «sein lassen» و «seinlassen» نوسان دارد — قاعده‌ی ۱۴/۱۶ | — |

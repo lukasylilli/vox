@@ -1,0 +1,205 @@
+{
+  "schema": "3.0",
+  "id": "verb_schleifen",
+  "wort": "schleifen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "تیز کردن (چاقو)",
+      "(شیشه، الماس، چوب) تراشیدن، سنباده زدن"
+    ],
+    "en": [
+      "to sharpen",
+      "to grind",
+      "to sand",
+      "to cut (gems)"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Handwerk",
+    "Küche"
+  ],
+  "ipa": "ˈʃlaɪ̯fn̩",
+  "anmerkung": "stark: schliff, geschliffen",
+  "berufe": [
+    "technik",
+    "gastro_hotel"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Koch schleift sein Messer.",
+      "uebersetzung": {
+        "fa": "آشپز چاقویش را تیز می‌کند.",
+        "en": "The cook is sharpening his knife."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sein Messer"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bevor du den Tisch streichst, musst du das Holz schleifen.",
+      "uebersetzung": {
+        "fa": "پیش از رنگ زدن میز باید چوبش را سنباده بزنی.",
+        "en": "Before you paint the table you have to sand the wood."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Holz"
+        ]
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Dieses Messer muss man schleifen.",
+      "uebersetzung": {
+        "fa": "این چاقو را باید تیز کرد.",
+        "en": "This knife needs sharpening."
+      },
+      "quelle": "unregelm_verben"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "schärfen",
+      "uebersetzung": {
+        "fa": "تیز کردن",
+        "en": "to sharpen"
+      }
+    },
+    {
+      "wort": "wetzen",
+      "uebersetzung": {
+        "fa": "تیز کردن",
+        "en": "to whet"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": false,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "schleifen",
+      "praeteritum": "schliff",
+      "partizip2": "geschliffen"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schleife",
+        "du": "schleifst",
+        "er_sie_es": "schleift",
+        "wir": "schleifen",
+        "ihr": "schleift",
+        "sie_Sie": "schleifen"
+      },
+      "praeteritum": {
+        "ich": "schliff",
+        "du": "schliffst",
+        "er_sie_es": "schliff",
+        "wir": "schliffen",
+        "ihr": "schlifft",
+        "sie_Sie": "schliffen"
+      },
+      "konjunktiv1": {
+        "ich": "schleife",
+        "du": "schleifest",
+        "er_sie_es": "schleife",
+        "wir": "schleifen",
+        "ihr": "schleifet",
+        "sie_Sie": "schleifen"
+      },
+      "konjunktiv2": {
+        "ich": "schliffe",
+        "du": "schliffest",
+        "er_sie_es": "schliffe",
+        "wir": "schliffen",
+        "ihr": "schliffet",
+        "sie_Sie": "schliffen"
+      },
+      "imperativ": {
+        "du": "Schleif!",
+        "ihr": "Schleift!",
+        "Sie": "Schleifen Sie!"
+      }
+    },
+    "partizip1": "schleifend",
+    "nominalisierung": "der Schliff",
+    "praefix": null,
+    "verbklasse": "stark",
+    "ablaut": "ei-i-i",
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Klinge",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "تیغه",
+          "en": "blade"
+        },
+        "id_ref": "nomen_klinge"
+      },
+      {
+        "wort": "scharf",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "تیز",
+          "en": "sharp"
+        },
+        "id_ref": "adjektiv_scharf"
+      },
+      {
+        "wort": "das Holz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "چوب",
+          "en": "wood"
+        },
+        "id_ref": "nomen_holz"
+      },
+      {
+        "wort": "das Werkzeug",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "ابزار",
+          "en": "tool"
+        },
+        "id_ref": "nomen_werkzeug"
+      },
+      {
+        "wort": "glatt",
+        "wortart": "adjektiv",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "صاف، هموار",
+          "en": "smooth"
+        },
+        "id_ref": "adjektiv_glatt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}
