@@ -82,7 +82,19 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Erziehung zu + Dativ",
+        "beispiel": "Die Erziehung zu mehr Höflichkeit beginnt zu Hause.",
+        "uebersetzung": {
+          "fa": "تربیت برای ادب بیشتر از خانه شروع می‌شود.",
+          "en": "Teaching children to be more polite begins at home."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -141,5 +153,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_erziehen"
 }

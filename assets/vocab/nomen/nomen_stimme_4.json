@@ -40,6 +40,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Jede Stimme für unsere Partei ist wichtig.",
+      "uebersetzung": {
+        "fa": "هر رأی به حزب ما مهم است.",
+        "en": "Every vote for our party is important."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [
     {
@@ -86,7 +96,21 @@
         "uebersetzung": {
           "fa": "رأی من به آن نامزد نشانه‌ی اعتماد بود.",
           "en": "My vote for the candidate was a sign of trust."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Stimme gegen + Akkusativ",
+        "beispiel": "Es gab keine Stimme gegen den Plan.",
+        "uebersetzung": {
+          "fa": "هیچ رأی مخالفی به برنامه داده نشد.",
+          "en": "There was no vote against the plan."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -156,5 +180,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_stimmen"
 }

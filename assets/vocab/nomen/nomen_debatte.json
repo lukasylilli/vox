@@ -42,6 +42,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Debatte über den Klimaschutz dauert lange.",
+      "uebersetzung": {
+        "fa": "بحث درباره‌ی حفاظت از اقلیم طولانی است.",
+        "en": "The debate about climate protection is taking a long time."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Diskussion",
@@ -66,7 +76,21 @@
         "uebersetzung": {
           "fa": "بحث درباره‌ی قانون جدید ادامه دارد.",
           "en": "The debate about the new law continues."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Debatte mit + Dativ",
+        "beispiel": "Die Debatte mit den Studenten war interessant.",
+        "uebersetzung": {
+          "fa": "مناظره با دانشجوها جالب بود.",
+          "en": "The debate with the students was interesting."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -127,5 +151,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_debattieren"
 }

@@ -1,0 +1,163 @@
+{
+  "schema": "3.0",
+  "id": "nomen_leiden_2",
+  "wort": "das Leiden",
+  "homograph": "2",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "رنج، درد کشیدن"
+    ],
+    "en": [
+      "suffering"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gefühle",
+    "Leben"
+  ],
+  "ipa": "ˈlaɪ̯dn̩",
+  "anmerkung": "meist im Plural",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Leiden der Tiere ist groß.",
+      "uebersetzung": {
+        "fa": "رنج حیوان‌ها زیاد است.",
+        "en": "The suffering of the animals is great."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Roman erzählt vom Leiden der Menschen, die im Krieg alles verloren haben.",
+      "uebersetzung": {
+        "fa": "رمان از رنج آدم‌هایی می‌گوید که در جنگ همه‌چیزشان را از دست داده‌اند.",
+        "en": "The novel tells of the suffering of people who lost everything in the war."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Leid",
+      "uebersetzung": {
+        "fa": "رنج",
+        "en": "suffering"
+      }
+    },
+    {
+      "wort": "die Qual",
+      "uebersetzung": {
+        "fa": "عذاب",
+        "en": "torment"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "die Freude",
+      "uebersetzung": {
+        "fa": "شادی",
+        "en": "joy"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "leiden (رنج کشیدن) → اسم",
+    "en": "leiden (to suffer) → noun"
+  },
+  "details": {
+    "genus": "das",
+    "plural": "die Leiden",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "das Leiden unter + Dativ",
+        "beispiel": "Ihr Leiden unter der Einsamkeit ist groß.",
+        "uebersetzung": {
+          "fa": "رنج او از تنهایی زیاد است.",
+          "en": "Her suffering from loneliness is great."
+        },
+        "frage_sache": "worunter",
+        "frage_person": "unter wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "das Leiden an + Dativ",
+        "beispiel": "Das Leiden an Migräne beginnt oft früh.",
+        "uebersetzung": {
+          "fa": "رنج بردن از میگرن اغلب زود شروع می‌شود.",
+          "en": "Suffering from migraine often starts early."
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "leiden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رنج بردن، عذاب کشیدن",
+          "en": "to suffer"
+        },
+        "id_ref": "verb_leiden"
+      },
+      {
+        "wort": "das Leid",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "رنج",
+          "en": "suffering"
+        },
+        "id_ref": "nomen_leid"
+      },
+      {
+        "wort": "die Qual",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "عذاب",
+          "en": "torment"
+        },
+        "id_ref": "nomen_qual"
+      },
+      {
+        "wort": "der Kummer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "غصه",
+          "en": "grief"
+        },
+        "id_ref": "nomen_kummer"
+      },
+      {
+        "wort": "der Schmerz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "درد",
+          "en": "pain"
+        },
+        "id_ref": "nomen_schmerz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "mutter": "verb_leiden"
+}

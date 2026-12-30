@@ -84,7 +84,19 @@
     "plural": "die Verteidigungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Verteidigung gegen + Akkusativ",
+        "beispiel": "Die Verteidigung gegen den Angriff war stark.",
+        "uebersetzung": {
+          "fa": "دفاع در برابر حمله قوی بود.",
+          "en": "The defence against the attack was strong."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -143,5 +155,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_verteidigen"
 }

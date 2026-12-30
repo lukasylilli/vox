@@ -59,7 +59,19 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Sorge für + Akkusativ",
+        "beispiel": "Die Sorge für die alten Eltern kostet viel Zeit.",
+        "uebersetzung": {
+          "fa": "مراقبت از پدر و مادر پیر وقت زیادی می‌برد.",
+          "en": "Caring for elderly parents takes a lot of time."
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "Sorge tragen für + Akkusativ",

@@ -42,6 +42,24 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Einigung auf einen Preis war schwer.",
+      "uebersetzung": {
+        "fa": "توافق سر یک قیمت سخت بود.",
+        "en": "Agreeing on a price was difficult."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Es gibt noch keine Einigung über das Geld.",
+      "uebersetzung": {
+        "fa": "هنوز درباره‌ی پول توافقی نیست.",
+        "en": "There is no agreement about the money yet."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Übereinkunft",
@@ -99,7 +117,10 @@
         "uebersetzung": {
           "fa": "توافق بر سر قیمت دو ساعت طول کشید.",
           "en": "The agreement on the price took two hours."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "die Einigung auf + Akkusativ",
@@ -107,7 +128,21 @@
         "uebersetzung": {
           "fa": "بر سر یک زمان مشترک توافق شد.",
           "en": "They agreed on a common date."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Einigung mit + Dativ",
+        "beispiel": "Die Einigung mit dem Vermieter war einfach.",
+        "uebersetzung": {
+          "fa": "توافق با صاحب‌خانه آسان بود.",
+          "en": "Reaching an agreement with the landlord was easy."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -185,5 +220,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_einigen"
 }

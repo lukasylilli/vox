@@ -88,7 +88,10 @@
         "uebersetzung": {
           "fa": "خیلی از والدین در این برنامه شرکت کردند.",
           "en": "Many parents took part in the campaign."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "jemanden an + Dativ beteiligen",
@@ -97,7 +100,10 @@
         "uebersetzung": {
           "fa": "او برادرش را در هزینه‌ها شریک می‌کند.",
           "en": "He has his brother share the costs."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -209,7 +215,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "sich beteiligen"
+    "ohne_praeposition": "sich beteiligen",
+    "frage_sache": "woran",
+    "frage_person": null
   },
   "mutter": "verb_beteiligen"
 }

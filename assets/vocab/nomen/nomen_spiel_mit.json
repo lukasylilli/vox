@@ -1,0 +1,176 @@
+{
+  "schema": "3.0",
+  "id": "nomen_spiel_mit",
+  "wort": "das Spiel mit",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "بازی با (کسی یا چیزی)"
+    ],
+    "en": [
+      "game with, playing with"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Freizeit"
+  ],
+  "ipa": "ʃpiːl",
+  "anmerkung": "Wendungen: »etwas aufs Spiel setzen« = riskieren; »auf dem Spiel stehen« = in Gefahr sein; »mit jemandem ein Spiel treiben« = jemanden nicht ernst nehmen.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Spiel mit dem Ball macht Spaß.",
+      "uebersetzung": {
+        "fa": "بازی با توپ کیف می‌دهد.",
+        "en": "Playing with the ball is fun."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bei dem Spiel mit seinen Enkeln vergisst der Großvater die Zeit.",
+      "uebersetzung": {
+        "fa": "پدربزرگ هنگام بازی با نوه‌هایش زمان را فراموش می‌کند.",
+        "en": "While playing with his grandchildren the grandfather forgets the time."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Spiel mit dem Ball macht Spaß.",
+      "uebersetzung": {
+        "fa": "بازی با توپ کیف می‌دهد.",
+        "en": "Playing with the ball is fun."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "das Brettspiel",
+      "uebersetzung": {
+        "fa": "بازی صفحه‌ای",
+        "en": "board game"
+      }
+    },
+    {
+      "wort": "das Computerspiel",
+      "uebersetzung": {
+        "fa": "بازی رایانه‌ای",
+        "en": "computer game"
+      }
+    },
+    {
+      "wort": "das Gesellschaftsspiel",
+      "uebersetzung": {
+        "fa": "بازی گروهی",
+        "en": "party game"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "das",
+    "plural": "die Spiele",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "das Spiel mit + Dativ",
+        "beispiel": "Das Spiel mit dem Ball macht Spaß.",
+        "uebersetzung": {
+          "fa": "بازی با توپ کیف می‌دهد.",
+          "en": "Playing with the ball is fun."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "auf dem Spiel stehen",
+        "beispiel": "Bei dieser Entscheidung steht viel Geld auf dem Spiel.",
+        "uebersetzung": {
+          "fa": "در این تصمیم پول زیادی در خطر است.",
+          "en": "A lot of money is at stake in this decision."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "spielen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بازی کردن",
+          "en": "to play"
+        },
+        "id_ref": "verb_spielen"
+      },
+      {
+        "wort": "das Spielzeug",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اسباب‌بازی",
+          "en": "toy"
+        },
+        "id_ref": "nomen_spielzeug"
+      },
+      {
+        "wort": "die Regel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قاعده",
+          "en": "rule"
+        },
+        "id_ref": "nomen_regel"
+      },
+      {
+        "wort": "das Puzzle",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پازل",
+          "en": "puzzle"
+        },
+        "id_ref": "nomen_puzzle"
+      },
+      {
+        "wort": "das Computerspiel",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بازی رایانه‌ای",
+          "en": "computer game"
+        },
+        "id_ref": "nomen_computerspiel"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "mit",
+    "kasus": "dativ",
+    "ohne_praeposition": "das Spiel",
+    "frage_sache": "womit",
+    "frage_person": "mit wem"
+  },
+  "hinweis_vorne": {
+    "fa": "هم‌بازی یا اسباب‌بازی",
+    "en": "a playmate or a toy"
+  },
+  "mutter": "verb_spielen"
+}

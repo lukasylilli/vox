@@ -57,7 +57,10 @@
         "uebersetzung": {
           "fa": "واکنش به این پیشنهاد مثبت بود.",
           "en": "The reaction to the proposal was positive."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -131,7 +134,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Reaktion"
+    "ohne_praeposition": "die Reaktion",
+    "frage_sache": "worauf",
+    "frage_person": "auf wen"
   },
   "mutter": "verb_reagieren"
 }

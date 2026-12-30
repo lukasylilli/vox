@@ -43,6 +43,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Auseinandersetzung mit diesem Thema ist wichtig.",
+      "uebersetzung": {
+        "fa": "بررسی جدی این موضوع مهم است.",
+        "en": "Engaging with this topic is important."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "با شخص یعنی دعوا و مشاجره.",
+        "en": "With a person it means a dispute."
+      },
+      "quelle": "praepositionen",
+      "muster": "Auseinandersetzung mit + Dativ"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Beschäftigung",
@@ -70,7 +90,10 @@
         "uebersetzung": {
           "fa": "پرداختن به این متن دشوار بود.",
           "en": "Engaging with the text was demanding."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -131,5 +154,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_auseinandersetzen"
 }

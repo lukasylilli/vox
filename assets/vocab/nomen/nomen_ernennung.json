@@ -44,6 +44,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Seine Ernennung zu ihrem Nachfolger überraschte das ganze Team.",
+      "uebersetzung": {
+        "fa": "انتصاب او به جانشینی‌اش همه‌ی گروه را غافلگیر کرد.",
+        "en": "His appointment as her successor surprised the whole team."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -63,7 +73,10 @@
         "uebersetzung": {
           "fa": "انتصاب او به سمت مدیر دیروز اعلام شد.",
           "en": "His appointment as director was announced yesterday."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -126,5 +139,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_ernennen"
 }

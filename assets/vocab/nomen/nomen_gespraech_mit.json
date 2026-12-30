@@ -1,0 +1,171 @@
+{
+  "schema": "3.0",
+  "id": "nomen_gespraech_mit",
+  "wort": "das Gespräch mit",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "گفت‌وگو با (کسی)"
+    ],
+    "en": [
+      "conversation with"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ɡəˈʃpʁɛːç",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das Gespräch mit dem Arzt war gut.",
+      "uebersetzung": {
+        "fa": "گفت‌وگو با دکتر خوب بود.",
+        "en": "The conversation with the doctor went well."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach einem langen Gespräch mit seiner Frau nahm er die Stelle an.",
+      "uebersetzung": {
+        "fa": "بعد از گفت‌وگوی طولانی با زنش، شغل را قبول کرد.",
+        "en": "After a long conversation with his wife he accepted the job."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das Gespräch mit dem Arzt war gut.",
+      "uebersetzung": {
+        "fa": "گفت‌وگو با دکتر خوب بود.",
+        "en": "The conversation with the doctor went well."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Unterhaltung",
+      "uebersetzung": {
+        "fa": "گفت‌وگو",
+        "en": "conversation"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "das Vorstellungsgespräch",
+      "uebersetzung": {
+        "fa": "مصاحبه‌ی شغلی",
+        "en": "job interview"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "das",
+    "plural": "die Gespräche",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "das Gespräch mit + Dativ",
+        "beispiel": "Das Gespräch mit dem Arzt war gut.",
+        "uebersetzung": {
+          "fa": "گفت‌وگو با دکتر خوب بود.",
+          "en": "The conversation with the doctor went well."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "ein Gespräch führen",
+        "beispiel": "Wir haben gestern ein ernstes Gespräch geführt.",
+        "uebersetzung": {
+          "fa": "دیروز یک صحبت جدی کردیم.",
+          "en": "We had a serious talk yesterday."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Diskussion",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "بحث، گفت‌وگو",
+          "en": "discussion"
+        },
+        "id_ref": "nomen_diskussion"
+      },
+      {
+        "wort": "plaudern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "گپ زدن، گفت‌وگوی دوستانه کردن",
+          "en": "to chat"
+        },
+        "id_ref": "verb_plaudern"
+      },
+      {
+        "wort": "diskutieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بحث کردن",
+          "en": "to discuss"
+        },
+        "id_ref": "verb_diskutieren"
+      },
+      {
+        "wort": "vertraulich",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "محرمانه",
+          "en": "confidential"
+        },
+        "id_ref": "adjektiv_vertraulich"
+      },
+      {
+        "wort": "die Frage",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "سؤال",
+          "en": "question"
+        },
+        "id_ref": "nomen_frage"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "mit",
+    "kasus": "dativ",
+    "ohne_praeposition": "das Gespräch",
+    "frage_person": "mit wem"
+  },
+  "hinweis_vorne": {
+    "fa": "طرف گفت‌وگو",
+    "en": "the conversation partner"
+  },
+  "mutter": "verb_sprechen"
+}

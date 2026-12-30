@@ -67,7 +67,10 @@
         "uebersetzung": {
           "fa": "بحث درباره‌ی برنامه‌ی شیفت‌های جدید طولانی شد.",
           "en": "The discussion about the new rosters took a long time."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -141,7 +144,17 @@
   "praep_karte": {
     "praeposition": "über",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Diskussion"
+    "ohne_praeposition": "die Diskussion",
+    "frage_sache": "worüber",
+    "frage_person": "über wen",
+    "auch_richtig": [
+      "um",
+      "zu"
+    ]
   },
-  "mutter": "verb_diskutieren"
+  "mutter": "verb_diskutieren",
+  "hinweis_vorne": {
+    "fa": "موضوع بحث",
+    "en": "the topic of the discussion"
+  }
 }

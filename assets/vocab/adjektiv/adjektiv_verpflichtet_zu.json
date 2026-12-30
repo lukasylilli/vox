@@ -67,7 +67,10 @@
         "uebersetzung": {
           "fa": "شرکت موظف به پرداخت است.",
           "en": "The company is obligated to pay."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "deklinationsbeispiele": [],
@@ -133,7 +136,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "verpflichtet"
+    "ohne_praeposition": "verpflichtet",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_verpflichten"
 }

@@ -68,7 +68,19 @@
     "plural": "die Düfte",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Duft nach + Dativ",
+        "beispiel": "Der Duft nach frischem Brot ist herrlich.",
+        "uebersetzung": {
+          "fa": "بوی نان تازه عالی است.",
+          "en": "The smell of fresh bread is wonderful."
+        },
+        "frage_sache": "wonach",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -128,5 +140,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_duften"
 }

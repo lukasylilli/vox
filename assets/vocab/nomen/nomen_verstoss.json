@@ -1,0 +1,137 @@
+{
+  "schema": "3.0",
+  "id": "nomen_verstoss",
+  "wort": "der Verstoß",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "تخلف، نقض (قانون یا قاعده)"
+    ],
+    "en": [
+      "violation, breach"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Gesellschaft"
+  ],
+  "ipa": "fɛɐ̯ˈʃtoːs",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Das war ein schwerer Verstoß.",
+      "uebersetzung": {
+        "fa": "این تخلف سنگینی بود.",
+        "en": "That was a serious violation."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bei jedem Verstoß muss der Mieter mit einer Kündigung rechnen.",
+      "uebersetzung": {
+        "fa": "مستأجر با هر تخلف باید منتظر فسخ قرارداد باشد.",
+        "en": "With every breach the tenant must expect notice to quit."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Delikt",
+      "uebersetzung": {
+        "fa": "جرم، تخلف",
+        "en": "offence"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "verstoßen (نقض کردن) → اسم",
+    "en": "verstoßen (to violate) → noun"
+  },
+  "details": {
+    "genus": "der",
+    "plural": "die Verstöße",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Verstoß gegen + Akkusativ",
+        "beispiel": "Das ist ein Verstoß gegen das Gesetz.",
+        "uebersetzung": {
+          "fa": "این نقض قانون است.",
+          "en": "That is a violation of the law."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Vorschrift",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقررات، دستورالعمل",
+          "en": "regulation"
+        },
+        "id_ref": "nomen_vorschrift"
+      },
+      {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
+        "wort": "das Delikt",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "جرم، تخلف",
+          "en": "offence"
+        },
+        "id_ref": "nomen_delikt"
+      },
+      {
+        "wort": "missachten",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(قانون، دستور) رعایت نکردن، نادیده گرفتن",
+          "en": "to disregard"
+        },
+        "id_ref": "verb_missachten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "mutter": "verb_verstossen"
+}

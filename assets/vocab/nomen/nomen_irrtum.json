@@ -69,7 +69,19 @@
     "plural": "die Irrtümer",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Irrtum in + Dativ",
+        "beispiel": "Der Irrtum in diesem Punkt war teuer.",
+        "uebersetzung": {
+          "fa": "اشتباه در این مورد گران تمام شد.",
+          "en": "The error on this point was expensive."
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "im Irrtum sein",
@@ -145,5 +157,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_irren"
 }

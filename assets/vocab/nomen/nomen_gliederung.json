@@ -75,7 +75,19 @@
     "plural": "die Gliederungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Gliederung in + Akkusativ",
+        "beispiel": "Die Gliederung in drei Teile ist klar.",
+        "uebersetzung": {
+          "fa": "تقسیم به سه بخش روشن است.",
+          "en": "The division into three parts is clear."
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -135,5 +147,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_gliedern"
 }

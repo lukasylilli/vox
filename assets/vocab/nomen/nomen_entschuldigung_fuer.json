@@ -69,7 +69,10 @@
         "uebersetzung": {
           "fa": "عذرخواهی بابت تأخیر خیلی دیر انجام شد.",
           "en": "The apology for the delay came too late."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -143,7 +146,13 @@
   "praep_karte": {
     "praeposition": "für",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Entschuldigung"
+    "ohne_praeposition": "die Entschuldigung",
+    "frage_sache": "wofür",
+    "frage_person": null
   },
-  "mutter": "verb_entschuldigen"
+  "mutter": "verb_entschuldigen",
+  "hinweis_vorne": {
+    "fa": "اشتباهی که کرده‌ایم",
+    "en": "the mistake you made"
+  }
 }

@@ -56,7 +56,19 @@
     "plural": "die Zusammensetzungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Zusammensetzung aus + Dativ",
+        "beispiel": "Die Zusammensetzung aus alten und jungen Spielern ist gut.",
+        "uebersetzung": {
+          "fa": "ترکیب بازیکن‌های قدیمی و جوان خوب است.",
+          "en": "The mix of old and young players is good."
+        },
+        "frage_sache": "woraus",
+        "frage_person": "aus wem",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -115,5 +127,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_zusammensetzen"
 }

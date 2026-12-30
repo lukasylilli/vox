@@ -100,7 +100,10 @@
         "uebersetzung": {
           "fa": "پروژه به خاطر پول شکست خورد.",
           "en": "The project failed due to lack of money."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "neutral"
       },
       {
         "muster": "mit + Dativ scheitern",
@@ -217,7 +220,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "scheitern"
+    "ohne_praeposition": "scheitern",
+    "frage_sache": "woran",
+    "frage_person": "an wem"
   },
   "mutter": "verb_scheitern"
 }

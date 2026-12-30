@@ -261,11 +261,13 @@ String? _praepLueckeSatz(Map<String, dynamic> e) {
 }
 
 /// Präpositionen, die ebenfalls richtig wären: die der Schwesterkarten mit
-/// derselben Vorderseite (das Interesse an / für) — nie Ablenker.
+/// derselben Vorderseite (das Interesse an / für) und die aus
+/// «auch_richtig» (der Geruch nach / von) — nie Ablenker.
 Set<String> _gleicheVorderseite(
     Map<String, dynamic> e, Map<String, Map<String, dynamic>> byId) {
   final ohne = _pk(e)?['ohne_praeposition'];
   return {
+    for (final p in (_pk(e)?['auch_richtig'] as List?) ?? const []) '$p',
     for (final g in byId.values)
       if (_pk(g) case final p?)
         if (p['ohne_praeposition'] == ohne && g['id'] != e['id'])

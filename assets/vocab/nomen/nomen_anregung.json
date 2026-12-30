@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Anregung zu diesem Projekt kam von ihr.",
+      "uebersetzung": {
+        "fa": "ایده‌ی این پروژه از او بود.",
+        "en": "The idea for this project came from her."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "der Vorschlag",
@@ -77,7 +87,10 @@
         "uebersetzung": {
           "fa": "این گفت‌وگو الهام‌بخش او برای پروژه‌ای تازه شد.",
           "en": "The conversation gave her the inspiration for a new project."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -147,5 +160,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_anregen"
 }

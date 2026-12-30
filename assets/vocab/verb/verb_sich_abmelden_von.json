@@ -85,7 +85,10 @@
         "uebersetzung": {
           "fa": "او باید به دلیل بیماری از کنفرانس انصراف می‌داد.",
           "en": "She had to cancel her conference registration because she got sick."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "jemanden/etwas abmelden (+ Akkusativ)",
@@ -212,7 +215,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "sich abmelden"
+    "ohne_praeposition": "sich abmelden",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_abmelden"
 }

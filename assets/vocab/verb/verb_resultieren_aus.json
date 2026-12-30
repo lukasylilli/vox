@@ -88,7 +88,10 @@
         "uebersetzung": {
           "fa": "تصادف از یک نقص فنی ناشی شد.",
           "en": "The accident resulted from a technical fault."
-        }
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "resultieren in + Dativ",
@@ -204,7 +207,9 @@
   "praep_karte": {
     "praeposition": "aus",
     "kasus": "dativ",
-    "ohne_praeposition": "resultieren"
+    "ohne_praeposition": "resultieren",
+    "frage_sache": "woraus",
+    "frage_person": null
   },
   "mutter": "verb_resultieren"
 }

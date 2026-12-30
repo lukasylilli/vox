@@ -104,7 +104,10 @@
         "uebersetzung": {
           "fa": "شهر به سرعت به مرکز فناوری توسعه می‌یابد.",
           "en": "The city is quickly developing into a technology hub."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -223,7 +226,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "sich entwickeln"
+    "ohne_praeposition": "sich entwickeln",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_entwickeln"
 }

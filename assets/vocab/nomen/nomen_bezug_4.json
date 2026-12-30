@@ -47,6 +47,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Sie hat keinen Bezug zu dieser Musik.",
+      "uebersetzung": {
+        "fa": "او با این موسیقی ارتباطی ندارد.",
+        "en": "She has no connection to this music."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "ترکیب ثابت: in Bezug auf یعنی «در رابطه با».",
+        "en": "Fixed phrase: in Bezug auf means \"with regard to\"."
+      },
+      "quelle": "praepositionen",
+      "muster": "der Bezug auf + Akkusativ"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Bezugnahme",
@@ -111,7 +131,21 @@
         "uebersetzung": {
           "fa": "او پیوند نزدیکی با شهر زادگاهش دارد.",
           "en": "She has a close connection to her home town."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": "zu wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "der Bezug auf + Akkusativ",
+        "beispiel": "Der Bezug auf das Gesetz fehlt in dem Brief.",
+        "uebersetzung": {
+          "fa": "اشاره به قانون در نامه نیست.",
+          "en": "The reference to the law is missing in the letter."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -181,5 +215,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_beziehen"
 }

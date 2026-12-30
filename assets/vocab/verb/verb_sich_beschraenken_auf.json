@@ -95,7 +95,10 @@
         "uebersetzung": {
           "fa": "شهر پارک کردن را به دو ساعت محدود می‌کند.",
           "en": "The city limits parking to two hours."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "sich auf + Akkusativ beschränken",
@@ -104,7 +107,10 @@
         "uebersetzung": {
           "fa": "فقط به مهم‌ترین چیزها اکتفا می‌کنم.",
           "en": "I will confine myself to the most important things."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -217,7 +223,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "sich beschränken"
+    "ohne_praeposition": "sich beschränken",
+    "frage_sache": "worauf",
+    "frage_person": null
   },
   "mutter": "verb_beschraenken"
 }

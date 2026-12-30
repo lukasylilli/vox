@@ -1,0 +1,168 @@
+{
+  "schema": "3.0",
+  "id": "nomen_anruf_bei",
+  "wort": "der Anruf bei",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "تماس تلفنی با (جایی یا خانه‌ی کسی)"
+    ],
+    "en": [
+      "call to (an office, a home)"
+    ]
+  },
+  "bedeutungen": null,
+  "niveau": "A2",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "ˈanˌʁuːf",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ein Anruf bei deiner Mutter dauert nur fünf Minuten.",
+      "uebersetzung": {
+        "fa": "زنگ زدن به مادرت فقط پنج دقیقه طول می‌کشد.",
+        "en": "A call to your mother only takes five minutes."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Nach einem Anruf bei der Versicherung wusste sie endlich, was sie tun musste.",
+      "uebersetzung": {
+        "fa": "بعد از تماس با بیمه بالاخره فهمید چه باید بکند.",
+        "en": "After a call to the insurance company she finally knew what she had to do."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ein Anruf bei deiner Mutter dauert nur fünf Minuten.",
+      "uebersetzung": {
+        "fa": "زنگ زدن به مادرت فقط پنج دقیقه طول می‌کشد.",
+        "en": "A call to your mother only takes five minutes."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Telefonat",
+      "uebersetzung": {
+        "fa": "تماس تلفنی",
+        "en": "phone call"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "der Notruf",
+      "uebersetzung": {
+        "fa": "تماس اضطراری",
+        "en": "emergency call"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "der",
+    "plural": "die Anrufe",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Anruf bei + Dativ",
+        "beispiel": "Ein Anruf bei deiner Mutter dauert nur fünf Minuten.",
+        "uebersetzung": {
+          "fa": "زنگ زدن به مادرت فقط پنج دقیقه طول می‌کشد.",
+          "en": "A call to your mother only takes five minutes."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "einen Anruf bekommen",
+        "beispiel": "Gestern habe ich einen Anruf von meiner Schwester bekommen.",
+        "uebersetzung": {
+          "fa": "دیروز خواهرم به من زنگ زد.",
+          "en": "Yesterday I got a call from my sister."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "anrufen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "زنگ زدن",
+          "en": "to call"
+        },
+        "id_ref": "verb_anrufen"
+      },
+      {
+        "wort": "das Telefon",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "تلفن",
+          "en": "telephone"
+        },
+        "id_ref": "nomen_telefon"
+      },
+      {
+        "wort": "das Handy",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موبایل",
+          "en": "mobile phone"
+        },
+        "id_ref": "nomen_handy"
+      },
+      {
+        "wort": "der Anrufer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "تماس‌گیرنده",
+          "en": "caller"
+        },
+        "id_ref": "nomen_anrufer"
+      },
+      {
+        "wort": "der Anrufbeantworter",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پیغام‌گیر",
+          "en": "answering machine"
+        },
+        "id_ref": "nomen_anrufbeantworter"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "bei",
+    "kasus": "dativ",
+    "ohne_praeposition": "der Anruf",
+    "frage_person": "bei wem"
+  },
+  "mutter": "verb_anrufen"
+}

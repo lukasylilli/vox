@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "nomen_wahl_zu",
+  "wort": "die Wahl zu",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "انتخاب به (سمتی)"
+    ],
+    "en": [
+      "election as"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Politik"
+  ],
+  "ipa": "vaːl",
+  "anmerkung": "Auch das Gewähltwerden: «seine Wahl gilt als sicher», «sich zur Wahl stellen».",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ihre Wahl zu unserer Sprecherin freut alle.",
+      "uebersetzung": {
+        "fa": "انتخاب او به نمایندگی ما همه را خوشحال می‌کند.",
+        "en": "Everyone is pleased about her election as our representative."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach seiner Wahl zu einem der Vorsitzenden hielt er eine kurze Rede.",
+      "uebersetzung": {
+        "fa": "بعد از انتخابش به یکی از سمت‌های ریاست، سخنرانی کوتاهی کرد.",
+        "en": "After his election as one of the chairmen he gave a short speech."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ihre Wahl zu unserer Sprecherin freut alle.",
+      "uebersetzung": {
+        "fa": "انتخاب او به نمایندگی ما همه را خوشحال می‌کند.",
+        "en": "Everyone is pleased about her election as our representative."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Abstimmung",
+      "uebersetzung": {
+        "fa": "رأی‌گیری",
+        "en": "vote"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "der Wahlkampf",
+      "uebersetzung": {
+        "fa": "مبارزه‌ی انتخاباتی",
+        "en": "election campaign"
+      }
+    },
+    {
+      "wort": "das Wahlergebnis",
+      "uebersetzung": {
+        "fa": "نتیجه‌ی انتخابات",
+        "en": "election result"
+      }
+    },
+    {
+      "wort": "die Wahlbeteiligung",
+      "uebersetzung": {
+        "fa": "میزان مشارکت در انتخابات",
+        "en": "turnout"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "wählen (رأی دادن، برگزیدن)",
+    "en": "wählen (to vote, to elect)"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Wahlen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Wahl zu + Dativ",
+        "beispiel": "Ihre Wahl zu unserer Sprecherin freut alle.",
+        "uebersetzung": {
+          "fa": "انتخاب او به نمایندگی ما همه را خوشحال می‌کند.",
+          "en": "Everyone is pleased about her election as our representative."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "sich zur Wahl stellen",
+        "beispiel": "Sie stellt sich zur Wahl als Bürgermeisterin.",
+        "uebersetzung": {
+          "fa": "او برای شهرداری نامزد انتخابات می‌شود.",
+          "en": "She is standing for election as mayor."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "die Stimme",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رأی",
+          "en": "vote"
+        },
+        "homograph": "4",
+        "id_ref": "nomen_stimme_4"
+      },
+      {
+        "wort": "die Partei",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "حزب",
+          "en": "(political) party"
+        },
+        "id_ref": "nomen_partei"
+      },
+      {
+        "wort": "die Abstimmung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رأی‌گیری",
+          "en": "vote"
+        },
+        "id_ref": "nomen_abstimmung"
+      },
+      {
+        "wort": "der Wahlkampf",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مبارزه‌ی انتخاباتی",
+          "en": "election campaign"
+        },
+        "id_ref": "nomen_wahlkampf"
+      },
+      {
+        "wort": "wahlberechtigt",
+        "wortart": "adjektiv",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دارای حق رأی",
+          "en": "eligible to vote"
+        },
+        "id_ref": "adjektiv_wahlberechtigt"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "zu",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Wahl",
+    "frage_sache": "wozu",
+    "frage_person": null
+  },
+  "mutter": "verb_waehlen"
+}

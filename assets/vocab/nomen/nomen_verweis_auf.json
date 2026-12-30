@@ -111,7 +111,10 @@
         "uebersetzung": {
           "fa": "متن یک ارجاع به فصل دیگری دارد.",
           "en": "The text contains a reference to another chapter."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -176,7 +179,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "der Verweis"
+    "ohne_praeposition": "der Verweis",
+    "frage_sache": "worauf",
+    "frage_person": "auf wen"
   },
   "mutter": "verb_verweisen"
 }

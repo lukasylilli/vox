@@ -51,6 +51,14 @@
         "en": "Trust in the government has declined."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Das Vertrauen zu meinem Arzt ist groß.",
+      "uebersetzung": {
+        "fa": "اعتمادم به دکترم زیاد است.",
+        "en": "My trust in my doctor is great."
+      },
+      "quelle": "praepositionen"
     }
   ],
   "synonyme": [],
@@ -80,7 +88,10 @@
         "uebersetzung": {
           "fa": "اعتماد به پزشکان زیاد است.",
           "en": "Trust in the doctors is high."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "zu wem",
+        "register": "neutral"
       },
       {
         "muster": "das Vertrauen in + Akkusativ",
@@ -88,7 +99,21 @@
         "uebersetzung": {
           "fa": "خیلی‌ها اعتمادشان را به سیاست از دست داده‌اند.",
           "en": "Many have lost confidence in politics."
-        }
+        },
+        "frage_sache": "worein",
+        "frage_person": "in wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "das Vertrauen auf + Akkusativ",
+        "beispiel": "Ihr Vertrauen auf Gott hilft ihr.",
+        "uebersetzung": {
+          "fa": "توکل به خدا به او کمک می‌کند.",
+          "en": "Her trust in God helps her."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [

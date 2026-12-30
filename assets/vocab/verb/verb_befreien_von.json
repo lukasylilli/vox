@@ -78,7 +78,10 @@
         "uebersetzung": {
           "fa": "سربازان روستا را از حمله‌کنندگان آزاد کردند.",
           "en": "The soldiers freed the village from the attackers."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -192,7 +195,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "befreien"
+    "ohne_praeposition": "befreien",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
   "mutter": "verb_befreien"
 }

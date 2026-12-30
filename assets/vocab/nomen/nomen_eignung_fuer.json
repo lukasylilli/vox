@@ -82,7 +82,10 @@
         "uebersetzung": {
           "fa": "این آزمون صلاحیت برای حرفه‌ی پرستاری را می‌سنجد.",
           "en": "The test checks suitability for the nursing profession."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -147,7 +150,13 @@
   "praep_karte": {
     "praeposition": "für",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Eignung"
+    "ohne_praeposition": "die Eignung",
+    "frage_sache": "wofür",
+    "frage_person": null
   },
-  "mutter": "verb_eignen"
+  "mutter": "verb_eignen",
+  "hinweis_vorne": {
+    "fa": "یک کار یا وظیفه‌ی مشخص",
+    "en": "a specific job or task"
+  }
 }

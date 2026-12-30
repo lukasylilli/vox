@@ -76,7 +76,10 @@
         "uebersetzung": {
           "fa": "جلسه با مشتری‌ها به دوشنبه موکول شد.",
           "en": "The meeting with the clients has been postponed to Monday."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -141,7 +144,8 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "das Treffen"
+    "ohne_praeposition": "das Treffen",
+    "frage_person": "mit wem"
   },
   "mutter": "verb_treffen"
 }

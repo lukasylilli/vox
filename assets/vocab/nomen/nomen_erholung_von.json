@@ -88,7 +88,10 @@
         "uebersetzung": {
           "fa": "بهبودی از بیماری زمان می‌برد.",
           "en": "Recovery from the illness takes time."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -153,7 +156,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Erholung"
+    "ohne_praeposition": "die Erholung",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_erholen"
 }

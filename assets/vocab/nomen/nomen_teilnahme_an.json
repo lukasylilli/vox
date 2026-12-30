@@ -86,7 +86,10 @@
         "uebersetzung": {
           "fa": "شرکت در آزمون فقط با کارت شناسایی ممکن است.",
           "en": "Participation in the exam is only possible with ID."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -151,7 +154,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "die Teilnahme"
+    "ohne_praeposition": "die Teilnahme",
+    "frage_sache": "woran",
+    "frage_person": null
   },
   "mutter": "verb_teilnehmen"
 }

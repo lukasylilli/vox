@@ -105,7 +105,10 @@
         "uebersetzung": {
           "fa": "پزشک به همه‌ی نگرانی‌هایم رسیدگی کرد.",
           "en": "The doctor addressed all my worries."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -216,7 +219,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "eingehen"
+    "ohne_praeposition": "eingehen",
+    "frage_sache": "worauf",
+    "frage_person": "auf wen"
   },
   "mutter": "verb_eingehen"
 }

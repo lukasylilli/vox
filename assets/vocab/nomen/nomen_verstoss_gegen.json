@@ -1,0 +1,153 @@
+{
+  "schema": "3.0",
+  "id": "nomen_verstoss_gegen",
+  "wort": "der Verstoß gegen",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "نقضِ (قانون یا قاعده)"
+    ],
+    "en": [
+      "violation of"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Recht",
+    "Gesellschaft"
+  ],
+  "ipa": "fɛɐ̯ˈʃtoːs",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Das ist ein Verstoß gegen das Gesetz.",
+      "uebersetzung": {
+        "fa": "این نقض قانون است.",
+        "en": "That is a violation of the law."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Schon ein kleiner Verstoß gegen die Regeln kann in diesem Spiel teuer werden.",
+      "uebersetzung": {
+        "fa": "در این بازی حتی یک تخلف کوچک از قواعد می‌تواند گران تمام شود.",
+        "en": "In this game even a small breach of the rules can be costly."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das ist ein Verstoß gegen das Gesetz.",
+      "uebersetzung": {
+        "fa": "این نقض قانون است.",
+        "en": "That is a violation of the law."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Delikt",
+      "uebersetzung": {
+        "fa": "جرم، تخلف",
+        "en": "offence"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "verstoßen (نقض کردن) → اسم",
+    "en": "verstoßen (to violate) → noun"
+  },
+  "details": {
+    "genus": "der",
+    "plural": "die Verstöße",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Verstoß gegen + Akkusativ",
+        "beispiel": "Das ist ein Verstoß gegen das Gesetz.",
+        "uebersetzung": {
+          "fa": "این نقض قانون است.",
+          "en": "That is a violation of the law."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Vorschrift",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مقررات، دستورالعمل",
+          "en": "regulation"
+        },
+        "id_ref": "nomen_vorschrift"
+      },
+      {
+        "wort": "die Strafe",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مجازات؛ جریمه",
+          "en": "punishment; penalty"
+        },
+        "id_ref": "nomen_strafe"
+      },
+      {
+        "wort": "das Delikt",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "جرم، تخلف",
+          "en": "offence"
+        },
+        "id_ref": "nomen_delikt"
+      },
+      {
+        "wort": "missachten",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(قانون، دستور) رعایت نکردن، نادیده گرفتن",
+          "en": "to disregard"
+        },
+        "id_ref": "verb_missachten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "gegen",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "der Verstoß",
+    "frage_sache": "wogegen",
+    "frage_person": null
+  },
+  "mutter": "verb_verstossen"
+}

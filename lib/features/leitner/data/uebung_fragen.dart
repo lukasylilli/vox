@@ -999,9 +999,13 @@ UebungFrage? uebungFrage(
   final praep = pk['praeposition'] as String;
   final hinweis = _bedeutungHinweis(e);
 
-  // Präpositionen der Schwesterkarten mit gleicher Vorderseite wären
-  // ebenfalls «richtig» — nie als Ablenker.
+  // Präpositionen der Schwesterkarten mit gleicher Vorderseite und die aus
+  // «auch_richtig» wären ebenfalls «richtig» — nie als Ablenker.
+  final auchRichtig = [
+    for (final p in (pk['auch_richtig'] as List?) ?? const []) '$p',
+  ];
   Set<String> gleicheVorderseite() => {
+        ...auchRichtig,
         for (final g in byId.values)
           if (_pk(g) case final p?)
             if (p['ohne_praeposition'] == ohne && g['id'] != id)
@@ -1045,6 +1049,11 @@ UebungFrage? uebungFrage(
           if (_pk(g) case final p?)
             if (p['ohne_praeposition'] == ohne && g['id'] != id)
               if (p[feld] case final String w) w,
+        for (final p in auchRichtig)
+          for (final g in byId.values)
+            if (_pk(g) case final q?)
+              if (q['praeposition'] == p)
+                if (q[feld] case final String w) w,
       };
       final alle = {
         for (final g in byId.values)

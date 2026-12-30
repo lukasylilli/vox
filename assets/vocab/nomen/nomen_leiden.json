@@ -1,0 +1,127 @@
+{
+  "schema": "3.0",
+  "id": "nomen_leiden",
+  "wort": "das Leiden",
+  "homograph": null,
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "بیماری طولانی، ناراحتی مزمن"
+    ],
+    "en": [
+      "ailment, chronic illness"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Medizin"
+  ],
+  "ipa": "ˈlaɪ̯dn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Sein Leiden ist alt.",
+      "uebersetzung": {
+        "fa": "بیماری او قدیمی است.",
+        "en": "His ailment is an old one."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Der Arzt sagt, dass ihr Leiden nicht heilbar ist, aber gut behandelt werden kann.",
+      "uebersetzung": {
+        "fa": "دکتر می‌گوید بیماری او درمان قطعی ندارد، ولی می‌شود خوب کنترلش کرد.",
+        "en": "The doctor says that her ailment cannot be cured but can be treated well."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Krankheit",
+      "uebersetzung": {
+        "fa": "بیماری",
+        "en": "illness"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "leiden (رنج کشیدن) → اسم",
+    "en": "leiden (to suffer) → noun"
+  },
+  "details": {
+    "genus": "das",
+    "plural": "die Leiden",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "leiden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رنج بردن، عذاب کشیدن",
+          "en": "to suffer"
+        },
+        "id_ref": "verb_leiden"
+      },
+      {
+        "wort": "die Krankheit",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بیماری",
+          "en": "illness"
+        },
+        "id_ref": "nomen_krankheit"
+      },
+      {
+        "wort": "der Patient",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بیمار",
+          "en": "patient"
+        },
+        "id_ref": "nomen_patient"
+      },
+      {
+        "wort": "die Therapie",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "درمان",
+          "en": "therapy"
+        },
+        "id_ref": "nomen_therapie"
+      },
+      {
+        "wort": "der Schmerz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "درد",
+          "en": "pain"
+        },
+        "id_ref": "nomen_schmerz"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "mutter": "verb_leiden"
+}

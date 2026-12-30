@@ -72,7 +72,10 @@
         "uebersetzung": {
           "fa": "توصیه‌ی او به صبر بیشتر به من کمک کرد.",
           "en": "His advice to be more patient helped me."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -154,7 +157,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "der Rat"
+    "ohne_praeposition": "der Rat",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_raten"
 }

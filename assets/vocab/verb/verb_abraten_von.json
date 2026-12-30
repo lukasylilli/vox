@@ -81,7 +81,10 @@
         "uebersetzung": {
           "fa": "پزشک او را از فعالیت‌های فیزیکی سنگین منصرف کرد.",
           "en": "The doctor advised him against heavy physical exertion."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -199,7 +202,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "abraten"
+    "ohne_praeposition": "abraten",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_abraten"
 }

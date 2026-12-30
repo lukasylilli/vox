@@ -62,7 +62,19 @@
     "plural": "die Geschmäcke",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Geschmack nach + Dativ",
+        "beispiel": "Der Tee hat einen Geschmack nach Zitrone.",
+        "uebersetzung": {
+          "fa": "چای مزه‌ی لیمو می‌دهد.",
+          "en": "The tea has a taste of lemon."
+        },
+        "frage_sache": "wonach",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -122,5 +134,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_schmecken"
 }

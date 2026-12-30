@@ -76,7 +76,10 @@
         "uebersetzung": {
           "fa": "من به عنوان جایگزین شیر، شیر سویا می‌نوشم.",
           "en": "As an alternative to milk, I drink soy milk."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": "zu wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -141,7 +144,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "die Alternative"
+    "ohne_praeposition": "die Alternative",
+    "frage_sache": "wozu",
+    "frage_person": "zu wem"
   },
   "mutter": "nomen_alternative"
 }

@@ -87,7 +87,10 @@
         "uebersetzung": {
           "fa": "او درخواست کمک فرستاد.",
           "en": "She sent a request for help."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -161,7 +164,9 @@
   "praep_karte": {
     "praeposition": "um",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Bitte"
+    "ohne_praeposition": "die Bitte",
+    "frage_sache": "worum",
+    "frage_person": null
   },
   "mutter": "verb_bitten"
 }

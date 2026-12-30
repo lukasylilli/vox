@@ -263,7 +263,9 @@ TEIL 0 — GLOBALE REGELN
     festen Präposition bekommt zusätzlich
     · "frage_sache": das Fragewort für eine Sache, klein, ohne «?»
       (warten auf ⇒ "worauf", sich interessieren für ⇒ "wofür",
-      gehören in ⇒ "worein");
+      gehören in ⇒ "worein"); null, wenn dort nur eine Person steht
+      (anrufen bei) oder das Fragewort unnatürlich wäre (übersetzen in ⇒
+      «in welche Sprache»);
     · "frage_person": Präposition + Fragepronomen für eine Person, klein,
       ohne «?» (warten auf ⇒ "auf wen", gehören zu ⇒ "zu wem"); null, wenn
       eine Person dort nicht stehen kann (Lukas 2026-12-13: danken für ⇒
@@ -306,6 +308,10 @@ TEIL 0 — GLOBALE REGELN
                      "ohne_praeposition": "sich freuen" }
     — die Lernkarte zeigt vorne NUR "ohne_praeposition"; Präposition,
     Kasus, Bedeutung und die anderen Wortarten stehen hinten.
+    Dazu "frage_sache" (weglassen, wenn es keins gibt) und "frage_person"
+    (oder null) wie in Regel 25 — auf JEDER Präpositionskarte. Passt noch
+    eine andere Präposition, die keine eigene Karte hat (der Geruch nach /
+    von): "auch_richtig": ["von"]; sonst weglassen.
     "hinweis_vorne": { "fa": "<...>", "en": "<...>" } — NUR wenn zwei oder
     mehr Karten vorne gleich aussähen (sich freuen auf / über): eine kurze
     Situation, KEINE Übersetzung und nie die Präposition

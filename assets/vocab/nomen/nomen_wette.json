@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Seine Wette auf das weiße Pferd war richtig.",
+      "uebersetzung": {
+        "fa": "شرط‌بندی او روی اسب سفید درست بود.",
+        "en": "His bet on the white horse was right."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -59,7 +69,32 @@
         "uebersetzung": {
           "fa": "او روی پیروزی باشگاهش شرط بسته است.",
           "en": "He placed a bet on his club winning."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Wette mit + Dativ",
+        "beispiel": "Die Wette mit meinem Bruder habe ich gewonnen.",
+        "uebersetzung": {
+          "fa": "شرط‌بندی با برادرم را بردم.",
+          "en": "I won the bet with my brother."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Wette um + Akkusativ",
+        "beispiel": "Es war eine Wette um zehn Euro.",
+        "uebersetzung": {
+          "fa": "شرط‌بندی سر ده یورو بود.",
+          "en": "It was a bet for ten euros."
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -129,5 +164,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_wetten"
 }

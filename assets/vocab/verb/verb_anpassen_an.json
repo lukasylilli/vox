@@ -84,7 +84,10 @@
         "uebersetzung": {
           "fa": "لباس به طور کامل به اندازه او تنظیم شد.",
           "en": "The dress was perfectly adjusted to her size."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
       },
       {
         "muster": "sich an + Akkusativ anpassen",
@@ -93,7 +96,10 @@
         "uebersetzung": {
           "fa": "بچه‌ها زود با مدرسه‌ی جدید سازگار شدند.",
           "en": "The children quickly adapted to the new school."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -211,7 +217,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "akkusativ",
-    "ohne_praeposition": "anpassen"
+    "ohne_praeposition": "anpassen",
+    "frage_sache": "woran",
+    "frage_person": "an wen"
   },
   "mutter": "verb_anpassen"
 }

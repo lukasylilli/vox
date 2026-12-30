@@ -72,7 +72,19 @@
     "plural": "die Spiele",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "das Spiel mit + Dativ",
+        "beispiel": "Das Spiel mit dem Ball macht Spaß.",
+        "uebersetzung": {
+          "fa": "بازی با توپ کیف می‌دهد.",
+          "en": "Playing with the ball is fun."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "auf dem Spiel stehen",
@@ -140,5 +152,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_spielen"
 }

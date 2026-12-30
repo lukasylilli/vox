@@ -45,6 +45,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Verwandlung in einen Schmetterling dauert viele Tage.",
+      "uebersetzung": {
+        "fa": "تبدیل به پروانه روزهای زیادی طول می‌کشد.",
+        "en": "The transformation into a butterfly takes many days."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Veränderung",
@@ -72,7 +82,10 @@
         "uebersetzung": {
           "fa": "تبدیل قورباغه به شاهزاده را هر کودکی می‌شناسد.",
           "en": "Every child knows the transformation of the frog into a prince."
-        }
+        },
+        "frage_sache": "worein",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -133,5 +146,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_verwandeln"
 }

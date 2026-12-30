@@ -77,7 +77,10 @@
         "uebersetzung": {
           "fa": "این جواب سؤال توست.",
           "en": "That is the answer to your question."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -151,7 +154,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Antwort"
+    "ohne_praeposition": "die Antwort",
+    "frage_sache": "worauf",
+    "frage_person": null
   },
   "mutter": "verb_antworten"
 }

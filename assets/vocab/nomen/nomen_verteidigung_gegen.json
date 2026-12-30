@@ -1,0 +1,179 @@
+{
+  "schema": "3.0",
+  "id": "nomen_verteidigung_gegen",
+  "wort": "die Verteidigung gegen",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "دفاع در برابر (حمله یا کسی)"
+    ],
+    "en": [
+      "defence against"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Sicherheit",
+    "Politik"
+  ],
+  "ipa": "fɛɐ̯ˈtaɪ̯dɪɡʊŋ",
+  "anmerkung": "das Verteidigen, Sichverteidigen gegen einen Angriff: »die Verteidigung der Stadt«.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Verteidigung gegen den Angriff war stark.",
+      "uebersetzung": {
+        "fa": "دفاع در برابر حمله قوی بود.",
+        "en": "The defence against the attack was strong."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Eine gute Verteidigung gegen falsche Vorwürfe braucht klare Beweise.",
+      "uebersetzung": {
+        "fa": "دفاع خوب در برابر اتهام‌های دروغ به مدرک روشن نیاز دارد.",
+        "en": "A good defence against false accusations needs clear evidence."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Verteidigung gegen den Angriff war stark.",
+      "uebersetzung": {
+        "fa": "دفاع در برابر حمله قوی بود.",
+        "en": "The defence against the attack was strong."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Abwehr",
+      "uebersetzung": {
+        "fa": "دفاع، دفع",
+        "en": "defence"
+      }
+    },
+    {
+      "wort": "die Gegenwehr",
+      "uebersetzung": {
+        "fa": "مقاومت",
+        "en": "resistance"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "der Angriff",
+      "uebersetzung": {
+        "fa": "حمله",
+        "en": "attack"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Selbstverteidigung",
+      "uebersetzung": {
+        "fa": "دفاع شخصی",
+        "en": "self-defence"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "verteidigen (دفاع کردن) + -ung",
+    "en": "verteidigen (to defend) + -ung"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Verteidigungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Verteidigung gegen + Akkusativ",
+        "beispiel": "Die Verteidigung gegen den Angriff war stark.",
+        "uebersetzung": {
+          "fa": "دفاع در برابر حمله قوی بود.",
+          "en": "The defence against the attack was strong."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Schutz",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حفاظت",
+          "en": "protection"
+        },
+        "id_ref": "nomen_schutz"
+      },
+      {
+        "wort": "der Angriff",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "حمله",
+          "en": "attack"
+        },
+        "id_ref": "nomen_angriff"
+      },
+      {
+        "wort": "der Gegenangriff",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "ضدحمله",
+          "en": "counterattack"
+        },
+        "id_ref": "nomen_gegenangriff"
+      },
+      {
+        "wort": "die Gegenwehr",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "مقاومت",
+          "en": "resistance"
+        },
+        "id_ref": "nomen_gegenwehr"
+      },
+      {
+        "wort": "das Bollwerk",
+        "wortart": "nomen",
+        "niveau": "C2",
+        "uebersetzung": {
+          "fa": "سنگر",
+          "en": "bulwark"
+        },
+        "id_ref": "nomen_bollwerk"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "gegen",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "die Verteidigung",
+    "frage_sache": "wogegen",
+    "frage_person": "gegen wen",
+    "auch_richtig": [
+      "gegenüber"
+    ]
+  },
+  "mutter": "verb_verteidigen"
+}

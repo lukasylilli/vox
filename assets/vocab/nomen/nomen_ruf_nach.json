@@ -1,0 +1,157 @@
+{
+  "schema": "3.0",
+  "id": "nomen_ruf_nach",
+  "wort": "der Ruf nach",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "درخواست همگانی برای (چیزی)"
+    ],
+    "en": [
+      "call for"
+    ]
+  },
+  "niveau": "C1",
+  "themen": [
+    "Politik",
+    "Gesellschaft"
+  ],
+  "ipa": "ʁuːf",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Ruf nach besseren Schulen wird lauter.",
+      "uebersetzung": {
+        "fa": "درخواست برای مدرسه‌های بهتر بلندتر می‌شود.",
+        "en": "The call for better schools is getting louder."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Seit dem Unfall wurde der Ruf nach strengeren Regeln immer lauter.",
+      "uebersetzung": {
+        "fa": "از زمان حادثه، درخواست برای قانون‌های سخت‌تر مدام بلندتر شد.",
+        "en": "Since the accident the call for stricter rules has grown louder and louder."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Ruf nach besseren Schulen wird lauter.",
+      "uebersetzung": {
+        "fa": "درخواست برای مدرسه‌های بهتر بلندتر می‌شود.",
+        "en": "The call for better schools is getting louder."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "die Forderung",
+      "uebersetzung": {
+        "fa": "مطالبه",
+        "en": "demand"
+      }
+    },
+    {
+      "wort": "der Appell",
+      "uebersetzung": {
+        "fa": "ندا، فراخوان",
+        "en": "appeal"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "genus": "der",
+    "plural": null,
+    "deklinationstyp": "normal",
+    "zaehlbar": false,
+    "mit_praeposition": [
+      {
+        "muster": "der Ruf nach + Dativ",
+        "beispiel": "Der Ruf nach besseren Schulen wird lauter.",
+        "uebersetzung": {
+          "fa": "درخواست برای مدرسه‌های بهتر بلندتر می‌شود.",
+          "en": "The call for better schools is getting louder."
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "fordern",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مطالبه کردن",
+          "en": "to demand"
+        },
+        "id_ref": "verb_fordern"
+      },
+      {
+        "wort": "die Forderung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مطالبه",
+          "en": "demand"
+        },
+        "id_ref": "nomen_forderung"
+      },
+      {
+        "wort": "die Bevölkerung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مردم، جمعیت",
+          "en": "population"
+        },
+        "id_ref": "nomen_bevoelkerung"
+      },
+      {
+        "wort": "der Protest",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "اعتراض",
+          "en": "protest"
+        },
+        "id_ref": "nomen_protest"
+      },
+      {
+        "wort": "der Appell",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "فراخوان",
+          "en": "appeal"
+        },
+        "id_ref": "nomen_appell"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "nach",
+    "kasus": "dativ",
+    "ohne_praeposition": "der Ruf",
+    "frage_sache": "wonach",
+    "frage_person": "nach wem"
+  },
+  "mutter": "verb_rufen"
+}

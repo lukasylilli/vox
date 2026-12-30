@@ -81,7 +81,10 @@
         "uebersetzung": {
           "fa": "این حکم بر واقعیت‌ها استوار است.",
           "en": "The verdict is based on facts."
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -193,7 +196,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "dativ",
-    "ohne_praeposition": "basieren"
+    "ohne_praeposition": "basieren",
+    "frage_sache": "worauf",
+    "frage_person": null
   },
   "mutter": "verb_basieren"
 }

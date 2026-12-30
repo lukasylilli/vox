@@ -81,7 +81,10 @@
         "uebersetzung": {
           "fa": "موزه در مرکز شهر واقع شده است.",
           "en": "The museum is located in the city center."
-        }
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -194,7 +197,9 @@
   "praep_karte": {
     "praeposition": "in",
     "kasus": "dativ",
-    "ohne_praeposition": "sich befinden"
+    "ohne_praeposition": "sich befinden",
+    "frage_sache": "worin",
+    "frage_person": null
   },
   "mutter": "verb_befinden"
 }

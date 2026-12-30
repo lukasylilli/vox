@@ -1,0 +1,155 @@
+{
+  "schema": "3.0",
+  "id": "nomen_uebersetzung_aus",
+  "wort": "die Übersetzung aus",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "ترجمه از (زبانی)"
+    ],
+    "en": [
+      "translation from"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Sprache",
+    "Arbeit"
+  ],
+  "ipa": "yːbɐˈzɛt͡sʊŋ",
+  "anmerkung": null,
+  "berufe": [
+    "buero"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Übersetzung aus dem Arabischen ist gut.",
+      "uebersetzung": {
+        "fa": "ترجمه از عربی خوب است.",
+        "en": "The translation from Arabic is good."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Für die Übersetzung aus dem Chinesischen brauchte der Verlag zwei Jahre.",
+      "uebersetzung": {
+        "fa": "ناشر برای ترجمه از چینی دو سال وقت لازم داشت.",
+        "en": "The publisher needed two years for the translation from Chinese."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Übersetzung aus dem Arabischen ist gut.",
+      "uebersetzung": {
+        "fa": "ترجمه از عربی خوب است.",
+        "en": "The translation from Arabic is good."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "übersetzen (ترجمه کردن) + -ung",
+    "en": "übersetzen (to translate) + -ung"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Übersetzungen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Übersetzung aus + Dativ",
+        "beispiel": "Die Übersetzung aus dem Arabischen ist gut.",
+        "uebersetzung": {
+          "fa": "ترجمه از عربی خوب است.",
+          "en": "The translation from Arabic is good."
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "übersetzen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ترجمه کردن",
+          "en": "to translate"
+        },
+        "id_ref": "verb_uebersetzen"
+      },
+      {
+        "wort": "der Dolmetscher",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مترجم شفاهی",
+          "en": "interpreter"
+        },
+        "id_ref": "nomen_dolmetscher"
+      },
+      {
+        "wort": "der Text",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "متن",
+          "en": "text"
+        },
+        "id_ref": "nomen_text"
+      },
+      {
+        "wort": "der Roman",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "رمان",
+          "en": "novel"
+        },
+        "id_ref": "nomen_roman"
+      },
+      {
+        "wort": "die Sprache",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "زبان",
+          "en": "language"
+        },
+        "id_ref": "nomen_sprache_4",
+        "homograph": "4"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "aus",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Übersetzung",
+    "frage_sache": "woraus",
+    "frage_person": null,
+    "auch_richtig": [
+      "von"
+    ]
+  },
+  "hinweis_vorne": {
+    "fa": "زبان اصلی متن",
+    "en": "the original language"
+  },
+  "mutter": "verb_uebersetzen"
+}

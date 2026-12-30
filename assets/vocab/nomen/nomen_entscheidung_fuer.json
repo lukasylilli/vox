@@ -109,7 +109,10 @@
         "uebersetzung": {
           "fa": "تصمیم به انتخاب این آپارتمان درست بود.",
           "en": "The decision in favour of this flat was right."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -184,7 +187,13 @@
   "praep_karte": {
     "praeposition": "für",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Entscheidung"
+    "ohne_praeposition": "die Entscheidung",
+    "frage_sache": "wofür",
+    "frage_person": "für wen"
   },
-  "mutter": "verb_entscheiden"
+  "mutter": "verb_entscheiden",
+  "hinweis_vorne": {
+    "fa": "چیزی که انتخاب می‌کنیم",
+    "en": "something you choose"
+  }
 }

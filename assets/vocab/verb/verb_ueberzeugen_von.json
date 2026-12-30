@@ -81,7 +81,10 @@
         "uebersetzung": {
           "fa": "او توانست همه را به ایده‌اش متقاعد کند.",
           "en": "He was able to convince everyone of his idea."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -199,7 +202,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "überzeugen"
+    "ohne_praeposition": "überzeugen",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_ueberzeugen"
 }

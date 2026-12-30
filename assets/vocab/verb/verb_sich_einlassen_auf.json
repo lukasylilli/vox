@@ -87,7 +87,10 @@
         "uebersetzung": {
           "fa": "خودت را درگیر چنین دعوایی نکن!",
           "en": "Don't get involved in a quarrel like that!"
-        }
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -199,7 +202,9 @@
   "praep_karte": {
     "praeposition": "auf",
     "kasus": "akkusativ",
-    "ohne_praeposition": "sich einlassen"
+    "ohne_praeposition": "sich einlassen",
+    "frage_sache": "worauf",
+    "frage_person": "auf wen"
   },
   "mutter": "verb_einlassen"
 }

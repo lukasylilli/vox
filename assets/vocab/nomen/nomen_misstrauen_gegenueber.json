@@ -98,7 +98,10 @@
         "uebersetzung": {
           "fa": "بی‌اعتمادی به دولت زیاد است.",
           "en": "Distrust of the government is great."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "gegenüber wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -163,7 +166,8 @@
   "praep_karte": {
     "praeposition": "gegenüber",
     "kasus": "dativ",
-    "ohne_praeposition": "das Misstrauen"
+    "ohne_praeposition": "das Misstrauen",
+    "frage_person": "gegenüber wem"
   },
   "mutter": "nomen_misstrauen"
 }

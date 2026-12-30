@@ -98,7 +98,10 @@
         "uebersetzung": {
           "fa": "این نقل‌قول از یک کتاب قدیمی است.",
           "en": "The quotation comes from an old book."
-        }
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "stammen von + Dativ",
@@ -219,7 +222,9 @@
   "praep_karte": {
     "praeposition": "aus",
     "kasus": "dativ",
-    "ohne_praeposition": "stammen"
+    "ohne_praeposition": "stammen",
+    "frage_sache": "woraus",
+    "frage_person": null
   },
   "mutter": "verb_stammen"
 }

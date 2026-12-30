@@ -45,6 +45,24 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Frage nach dem Preis ist normal.",
+      "uebersetzung": {
+        "fa": "سؤال درباره‌ی قیمت طبیعی است.",
+        "en": "Asking about the price is normal."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Ich habe eine Frage an den Lehrer.",
+      "uebersetzung": {
+        "fa": "من یک سؤال از معلم دارم.",
+        "en": "I have a question for the teacher."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [
     {
@@ -84,7 +102,10 @@
         "uebersetzung": {
           "fa": "از شما سؤالی دارم.",
           "en": "I have a question for you."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
       },
       {
         "muster": "die Frage nach + Dativ",
@@ -92,7 +113,10 @@
         "uebersetzung": {
           "fa": "پرسش درباره‌ی معنای زندگی خیلی قدیمی است.",
           "en": "The question of the meaning of life is very old."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [

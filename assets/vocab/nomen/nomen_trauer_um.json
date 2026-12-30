@@ -72,7 +72,10 @@
         "uebersetzung": {
           "fa": "سوگ برای درگذشته عمیق بود.",
           "en": "The mourning for the deceased was profound."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": "um wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -146,7 +149,13 @@
   "praep_karte": {
     "praeposition": "um",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Trauer"
+    "ohne_praeposition": "die Trauer",
+    "frage_sache": "worum",
+    "frage_person": "um wen"
   },
-  "mutter": "verb_trauern"
+  "mutter": "verb_trauern",
+  "hinweis_vorne": {
+    "fa": "کسی که از دست رفته",
+    "en": "someone who has died"
+  }
 }

@@ -75,7 +75,10 @@
         "uebersetzung": {
           "fa": "تصمیم به اسباب‌کشی برایش آسان نبود.",
           "en": "The decision to move was not easy for him."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -149,7 +152,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "der Entschluss"
+    "ohne_praeposition": "der Entschluss",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_entschliessen"
 }

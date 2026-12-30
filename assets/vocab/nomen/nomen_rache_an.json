@@ -76,7 +76,10 @@
         "uebersetzung": {
           "fa": "او قسم خورد از مردانی که روستایش را ویران کرده بودند انتقام بگیرد.",
           "en": "He swore revenge on the men who had destroyed his village."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "an wem",
+        "register": "neutral"
       },
       {
         "muster": "die Rache für + Akkusativ",
@@ -158,7 +161,12 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "die Rache"
+    "ohne_praeposition": "die Rache",
+    "frage_person": "an wem"
   },
-  "mutter": "verb_raechen"
+  "mutter": "verb_raechen",
+  "hinweis_vorne": {
+    "fa": "کسی که از او انتقام می‌گیریم",
+    "en": "the person you take revenge on"
+  }
 }

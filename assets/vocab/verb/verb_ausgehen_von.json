@@ -129,7 +129,10 @@
         "uebersetzung": {
           "fa": "ما فرض را بر موفقیت می‌گذاریم.",
           "en": "We are assuming success."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "jemandem ausgehen (mit Dativ)",
@@ -250,7 +253,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "ausgehen"
+    "ohne_praeposition": "ausgehen",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_ausgehen"
 }

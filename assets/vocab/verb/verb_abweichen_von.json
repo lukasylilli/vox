@@ -74,7 +74,10 @@
         "uebersetzung": {
           "fa": "این نتیجه به شدت از انتظار ما منحرف می‌شود.",
           "en": "This result deviates significantly from our expectation."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -192,7 +195,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "abweichen"
+    "ohne_praeposition": "abweichen",
+    "frage_sache": "wovon",
+    "frage_person": null
   },
   "mutter": "verb_abweichen"
 }

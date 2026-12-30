@@ -81,7 +81,10 @@
         "uebersetzung": {
           "fa": "اینجا بوی قهوه می‌آید.",
           "en": "It smells of coffee here."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "an + Dativ riechen",
@@ -202,7 +205,9 @@
   "praep_karte": {
     "praeposition": "nach",
     "kasus": "dativ",
-    "ohne_praeposition": "riechen"
+    "ohne_praeposition": "riechen",
+    "frage_sache": "wonach",
+    "frage_person": null
   },
   "mutter": "verb_riechen"
 }

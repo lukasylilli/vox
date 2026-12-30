@@ -760,6 +760,18 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         .endsWith(' ${pk['praeposition']}')) {
       warnungen.add('[$label] praep_karte: «wort» endet nicht auf die Präposition');
     }
+    // Weitere richtige Präpositionen ohne eigene Karte (der Geruch nach /
+    // von): die Übungen zeigen sie nie als falsche Antwort.
+    if (pk is Map && pk['auch_richtig'] != null) {
+      final auch = pk['auch_richtig'];
+      if (auch is! List ||
+          auch.isEmpty ||
+          auch.any((p) =>
+              p is! String || p.trim().isEmpty || p == pk['praeposition'])) {
+        fehler.add('[$label] praep_karte.auch_richtig: Liste anderer '
+            'Präpositionen');
+      }
+    }
   }
   // Regel 30 (Deck ③, Lukas 2026-12-07): Kasus des Verbs + Fragewörter.
   final kk = karte['kasus_karte'];

@@ -1,0 +1,184 @@
+{
+  "schema": "3.0",
+  "id": "nomen_stimme_fuer",
+  "wort": "die Stimme für",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "رأی موافق به (کسی یا چیزی)"
+    ],
+    "en": [
+      "vote for"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Politik"
+  ],
+  "ipa": "ˈʃtɪmə",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Jede Stimme für unsere Partei ist wichtig.",
+      "uebersetzung": {
+        "fa": "هر رأی به حزب ما مهم است.",
+        "en": "Every vote for our party is important."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Weil es nur eine Stimme für den Vorschlag gab, war die Sache schnell entschieden.",
+      "uebersetzung": {
+        "fa": "چون فقط یک رأی به پیشنهاد داده شد، موضوع زود روشن شد.",
+        "en": "Because there was only one vote for the proposal, the matter was quickly decided."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Jede Stimme für unsere Partei ist wichtig.",
+      "uebersetzung": {
+        "fa": "هر رأی به حزب ما مهم است.",
+        "en": "Every vote for our party is important."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "die Gegenstimme",
+      "uebersetzung": {
+        "fa": "رأی مخالف",
+        "en": "vote against"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Erststimme",
+      "uebersetzung": {
+        "fa": "رأی اول",
+        "en": "first vote"
+      }
+    },
+    {
+      "wort": "der Stimmzettel",
+      "uebersetzung": {
+        "fa": "برگه‌ی رأی",
+        "en": "ballot paper"
+      }
+    },
+    {
+      "wort": "die Stimmenthaltung",
+      "uebersetzung": {
+        "fa": "رأی ممتنع",
+        "en": "abstention"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "die",
+    "plural": "die Stimmen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Stimme für + Akkusativ",
+        "beispiel": "Jede Stimme für unsere Partei ist wichtig.",
+        "uebersetzung": {
+          "fa": "هر رأی به حزب ما مهم است.",
+          "en": "Every vote for our party is important."
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "seine Stimme abgeben",
+        "beispiel": "Am Sonntag gebe ich meine Stimme ab.",
+        "uebersetzung": {
+          "fa": "یکشنبه رأی‌ام را می‌دهم.",
+          "en": "On Sunday I'll cast my vote."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "wählen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انتخاب کردن",
+          "en": "to choose"
+        },
+        "id_ref": "verb_waehlen"
+      },
+      {
+        "wort": "die Mehrheit",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "اکثریت",
+          "en": "majority"
+        },
+        "id_ref": "nomen_mehrheit"
+      },
+      {
+        "wort": "die Abstimmung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "رأی‌گیری",
+          "en": "vote"
+        },
+        "id_ref": "nomen_abstimmung"
+      },
+      {
+        "wort": "der Stimmzettel",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "برگه‌ی رأی",
+          "en": "ballot paper"
+        },
+        "id_ref": "nomen_stimmzettel"
+      },
+      {
+        "wort": "die Erststimme",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "رأی اول",
+          "en": "first vote"
+        },
+        "id_ref": "nomen_erststimme"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "für",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "die Stimme",
+    "frage_sache": "wofür",
+    "frage_person": "für wen"
+  },
+  "hinweis_vorne": {
+    "fa": "وقتی موافقیم",
+    "en": "when you agree"
+  },
+  "mutter": "verb_stimmen"
+}

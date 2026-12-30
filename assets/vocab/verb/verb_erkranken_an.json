@@ -90,7 +90,10 @@
         "uebersetzung": {
           "fa": "او به سرطان مبتلا شده است.",
           "en": "She has fallen ill with cancer."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -201,7 +204,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "erkranken"
+    "ohne_praeposition": "erkranken",
+    "frage_sache": "woran",
+    "frage_person": null
   },
   "mutter": "verb_erkranken"
 }

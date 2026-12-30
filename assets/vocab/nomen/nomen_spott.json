@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Spott über seine Kleidung tut ihm weh.",
+      "uebersetzung": {
+        "fa": "تمسخر لباسش او را می‌رنجاند.",
+        "en": "The mockery of his clothes hurts him."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "der Hohn",
@@ -67,7 +77,10 @@
         "uebersetzung": {
           "fa": "تمسخر مدل موهایش او را رنجاند.",
           "en": "The mockery of his hairstyle hurt him."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -137,5 +150,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_spotten"
 }

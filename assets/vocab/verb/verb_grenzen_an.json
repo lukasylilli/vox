@@ -70,7 +70,10 @@
         "uebersetzung": {
           "fa": "باغ ما به جنگل می‌رسد.",
           "en": "Our garden borders on the forest."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -181,7 +184,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "akkusativ",
-    "ohne_praeposition": "grenzen"
+    "ohne_praeposition": "grenzen",
+    "frage_sache": "woran",
+    "frage_person": null
   },
   "mutter": "verb_grenzen"
 }

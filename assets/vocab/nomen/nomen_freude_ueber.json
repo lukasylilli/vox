@@ -134,7 +134,10 @@
         "uebersetzung": {
           "fa": "شادی از پیروزی خیلی بزرگ بود.",
           "en": "The joy about the victory was enormous."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -209,7 +212,13 @@
   "praep_karte": {
     "praeposition": "über",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Freude"
+    "ohne_praeposition": "die Freude",
+    "frage_sache": "worüber",
+    "frage_person": "über wen"
   },
-  "mutter": "verb_freuen"
+  "mutter": "verb_freuen",
+  "hinweis_vorne": {
+    "fa": "چیزی که اتفاق افتاده",
+    "en": "something that has happened"
+  }
 }

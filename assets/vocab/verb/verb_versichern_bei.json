@@ -96,7 +96,10 @@
         "uebersetzung": {
           "fa": "من نزد یک صندوق بیمه‌ی درمانی بزرگ بیمه هستم.",
           "en": "I'm insured with a large health insurance fund."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -214,7 +217,8 @@
   "praep_karte": {
     "praeposition": "bei",
     "kasus": "dativ",
-    "ohne_praeposition": "versichern"
+    "ohne_praeposition": "versichern",
+    "frage_person": "bei wem"
   },
   "hinweis_vorne": {
     "fa": "نزد یک شرکت",

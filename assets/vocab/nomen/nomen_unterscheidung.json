@@ -44,6 +44,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Unterscheidung zwischen den Zwillingen ist schwer.",
+      "uebersetzung": {
+        "fa": "فرق گذاشتن میان دوقلوها سخت است.",
+        "en": "Telling the twins apart is difficult."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -63,7 +73,10 @@
         "uebersetzung": {
           "fa": "تمایز گذاشتن میان مهم و بی‌اهمیت برایش سخت است.",
           "en": "Distinguishing between what is important and unimportant is hard for him."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -133,5 +146,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_unterscheiden"
 }

@@ -43,6 +43,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ihr Wissen über Pflanzen ist groß.",
+      "uebersetzung": {
+        "fa": "دانش او درباره‌ی گیاهان زیاد است.",
+        "en": "Her knowledge about plants is great."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -62,7 +72,21 @@
         "uebersetzung": {
           "fa": "دانش او درباره‌ی گیاهان شگفت‌انگیز است.",
           "en": "Her knowledge about plants is amazing."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "das Wissen von + Dativ",
+        "beispiel": "Sein Wissen von dem Plan ist gefährlich.",
+        "uebersetzung": {
+          "fa": "خبر داشتن او از نقشه خطرناک است.",
+          "en": "His knowledge of the plan is dangerous."
+        },
+        "frage_sache": "wovon",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -123,5 +147,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_wissen"
 }

@@ -90,7 +90,10 @@
         "uebersetzung": {
           "fa": "درخواستش برای این شغل موفق بود.",
           "en": "Her application for the position was successful."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "die Bewerbung als + Nominativ",
@@ -99,6 +102,17 @@
           "fa": "او درخواستی برای کار آشپزی می‌فرستد.",
           "en": "He is sending an application as a cook."
         }
+      },
+      {
+        "muster": "die Bewerbung bei + Dativ",
+        "beispiel": "Meine Bewerbung bei der Firma war erfolgreich.",
+        "uebersetzung": {
+          "fa": "درخواست کارم در شرکت موفق بود.",
+          "en": "My application to the company was successful."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []

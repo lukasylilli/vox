@@ -84,7 +84,19 @@
     "plural": "die Wahlen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Wahl zu + Dativ",
+        "beispiel": "Ihre Wahl zu unserer Sprecherin freut alle.",
+        "uebersetzung": {
+          "fa": "انتخاب او به نمایندگی ما همه را خوشحال می‌کند.",
+          "en": "Everyone is pleased about her election as our representative."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "sich zur Wahl stellen",
@@ -153,5 +165,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_waehlen"
 }

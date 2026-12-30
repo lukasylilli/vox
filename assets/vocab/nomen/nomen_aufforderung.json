@@ -45,6 +45,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das ist eine Aufforderung zu mehr Ruhe.",
+      "uebersetzung": {
+        "fa": "این درخواستی برای سکوت بیشتر است.",
+        "en": "That is a request for more quiet."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -64,7 +74,10 @@
         "uebersetzung": {
           "fa": "آن اعلامیه فرمانی برای ترک ساختمان بود.",
           "en": "The announcement was a request to leave the building."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -125,5 +138,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_auffordern"
 }

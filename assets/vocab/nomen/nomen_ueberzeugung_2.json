@@ -78,7 +78,19 @@
     "plural": "die Überzeugungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Überzeugung von + Dativ",
+        "beispiel": "Seine Überzeugung von dieser Idee ist stark.",
+        "uebersetzung": {
+          "fa": "باور او به این فکر قوی است.",
+          "en": "His belief in this idea is strong."
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "zu der Überzeugung kommen / gelangen",
@@ -147,5 +159,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_ueberzeugen"
 }

@@ -73,7 +73,19 @@
     "plural": "die Entstehungen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Entstehung aus + Dativ",
+        "beispiel": "Der Film zeigt die Entstehung des Weins aus Trauben.",
+        "uebersetzung": {
+          "fa": "فیلم به وجود آمدن شراب از انگور را نشان می‌دهد.",
+          "en": "The film shows how wine is made from grapes."
+        },
+        "frage_sache": "woraus",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -132,5 +144,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_entstehen"
 }

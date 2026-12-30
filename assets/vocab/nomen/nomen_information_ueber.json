@@ -105,7 +105,10 @@
         "uebersetzung": {
           "fa": "درباره‌ی هتل اطلاعاتی دارید؟",
           "en": "Do you have any information about the hotel?"
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -170,7 +173,9 @@
   "praep_karte": {
     "praeposition": "über",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Information"
+    "ohne_praeposition": "die Information",
+    "frage_sache": "worüber",
+    "frage_person": "über wen"
   },
   "mutter": "verb_informieren"
 }

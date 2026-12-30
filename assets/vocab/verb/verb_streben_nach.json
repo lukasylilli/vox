@@ -89,7 +89,10 @@
         "uebersetzung": {
           "fa": "همه‌ی انسان‌ها در پی خوشبختی‌اند.",
           "en": "All people strive for happiness."
-        }
+        },
+        "frage_sache": "wonach",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -201,7 +204,9 @@
   "praep_karte": {
     "praeposition": "nach",
     "kasus": "dativ",
-    "ohne_praeposition": "streben"
+    "ohne_praeposition": "streben",
+    "frage_sache": "wonach",
+    "frage_person": null
   },
   "mutter": "verb_streben"
 }

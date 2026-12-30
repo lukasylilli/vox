@@ -85,7 +85,10 @@
         "uebersetzung": {
           "fa": "کار روی پروژه‌ی جدید برایم لذت‌بخش است.",
           "en": "Working on the new project is fun for me."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -159,7 +162,13 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "die Arbeit"
+    "ohne_praeposition": "die Arbeit",
+    "frage_sache": "woran",
+    "frage_person": null
   },
-  "mutter": "verb_arbeiten"
+  "mutter": "verb_arbeiten",
+  "hinweis_vorne": {
+    "fa": "چیزی که رویش کار می‌کنیم",
+    "en": "the thing you are working on"
+  }
 }

@@ -45,6 +45,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Werbung für das neue Auto ist lustig.",
+      "uebersetzung": {
+        "fa": "تبلیغ ماشین جدید بامزه است.",
+        "en": "The advert for the new car is funny."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [
     {
       "wort": "die Reklame",
@@ -87,7 +97,10 @@
         "uebersetzung": {
           "fa": "همه‌جا تبلیغ گوشی جدید دیده می‌شود.",
           "en": "You see advertising for the new phone everywhere."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -157,5 +170,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_werben"
 }

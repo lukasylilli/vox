@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "nomen_frage_nach",
+  "wort": "die Frage nach",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "سؤال درباره‌ی (چیزی)"
+    ],
+    "en": [
+      "question about"
+    ]
+  },
+  "bedeutungen": null,
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation",
+    "Alltag"
+  ],
+  "ipa": "ˈfʁaːɡə",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Frage nach dem Preis ist normal.",
+      "uebersetzung": {
+        "fa": "سؤال درباره‌ی قیمت طبیعی است.",
+        "en": "Asking about the price is normal."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Auf die Frage nach seinem Alter antwortet er nie.",
+      "uebersetzung": {
+        "fa": "به سؤال درباره‌ی سنش هیچ‌وقت جواب نمی‌دهد.",
+        "en": "He never answers the question about his age."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Frage nach dem Preis ist normal.",
+      "uebersetzung": {
+        "fa": "سؤال درباره‌ی قیمت طبیعی است.",
+        "en": "Asking about the price is normal."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [
+    {
+      "wort": "die Antwort",
+      "uebersetzung": {
+        "fa": "جواب",
+        "en": "answer"
+      }
+    }
+  ],
+  "komposita": [
+    {
+      "wort": "die Gegenfrage",
+      "uebersetzung": {
+        "fa": "سؤال متقابل",
+        "en": "counter-question"
+      }
+    },
+    {
+      "wort": "die Prüfungsfrage",
+      "uebersetzung": {
+        "fa": "سؤال امتحان",
+        "en": "exam question"
+      }
+    }
+  ],
+  "etymologie": null,
+  "details": {
+    "genus": "die",
+    "plural": "die Fragen",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Frage nach + Dativ",
+        "beispiel": "Die Frage nach dem Preis ist normal.",
+        "uebersetzung": {
+          "fa": "سؤال درباره‌ی قیمت طبیعی است.",
+          "en": "Asking about the price is normal."
+        },
+        "frage_sache": "wonach",
+        "frage_person": "nach wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "eine Frage stellen",
+        "beispiel": "Darf ich Ihnen eine Frage stellen?",
+        "uebersetzung": {
+          "fa": "اجازه هست سؤالی از شما بپرسم؟",
+          "en": "May I ask you a question?"
+        }
+      },
+      {
+        "verbindung": "in Frage kommen",
+        "beispiel": "Dieser Termin kommt für mich nicht in Frage.",
+        "uebersetzung": {
+          "fa": "این وقت برای من مناسب نیست.",
+          "en": "This date is out of the question for me."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "fragen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "پرسیدن",
+          "en": "to ask"
+        },
+        "id_ref": "verb_fragen"
+      },
+      {
+        "wort": "die Antwort",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "جواب",
+          "en": "answer"
+        },
+        "id_ref": "nomen_antwort"
+      },
+      {
+        "wort": "das Problem",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "مشکل",
+          "en": "problem"
+        },
+        "id_ref": "nomen_problem"
+      },
+      {
+        "wort": "das Fragezeichen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "علامت سؤال",
+          "en": "question mark"
+        },
+        "id_ref": "nomen_fragezeichen"
+      },
+      {
+        "wort": "beantworten",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "پاسخ دادن",
+          "en": "to answer"
+        },
+        "id_ref": "verb_beantworten"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "nach",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Frage",
+    "frage_sache": "wonach",
+    "frage_person": "nach wem"
+  },
+  "hinweis_vorne": {
+    "fa": "چیزی که می‌خواهیم بدانیم",
+    "en": "what you want to know"
+  },
+  "mutter": "verb_fragen"
+}

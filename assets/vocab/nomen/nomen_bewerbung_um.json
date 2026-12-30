@@ -90,7 +90,10 @@
         "uebersetzung": {
           "fa": "درخواستش برای این شغل موفق بود.",
           "en": "Her application for the position was successful."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
       },
       {
         "muster": "die Bewerbung als + Nominativ",
@@ -164,7 +167,13 @@
   "praep_karte": {
     "praeposition": "um",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Bewerbung"
+    "ohne_praeposition": "die Bewerbung",
+    "frage_sache": "worum",
+    "frage_person": null
   },
-  "mutter": "verb_bewerben"
+  "mutter": "verb_bewerben",
+  "hinweis_vorne": {
+    "fa": "شغلی که می‌خواهیم",
+    "en": "the job you want"
+  }
 }

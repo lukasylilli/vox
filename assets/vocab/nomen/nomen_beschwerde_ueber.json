@@ -120,7 +120,10 @@
         "uebersetzung": {
           "fa": "شکایت‌های زیادی درباره‌ی سروصدا بود.",
           "en": "There were many complaints about the noise."
-        }
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
       },
       {
         "muster": "die Beschwerde gegen + Akkusativ",
@@ -211,7 +214,13 @@
   "praep_karte": {
     "praeposition": "über",
     "kasus": "akkusativ",
-    "ohne_praeposition": "die Beschwerde"
+    "ohne_praeposition": "die Beschwerde",
+    "frage_sache": "worüber",
+    "frage_person": "über wen"
   },
-  "mutter": "verb_beschweren"
+  "mutter": "verb_beschweren",
+  "hinweis_vorne": {
+    "fa": "دلیل شکایت",
+    "en": "the reason for the complaint"
+  }
 }

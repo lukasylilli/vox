@@ -92,7 +92,10 @@
         "uebersetzung": {
           "fa": "تبدیل شدن به یک شهر مدرن ده‌ها سال طول کشید.",
           "en": "The development into a modern city took decades."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -157,7 +160,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "die Entwicklung"
+    "ohne_praeposition": "die Entwicklung",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_entwickeln"
 }

@@ -69,7 +69,10 @@
         "uebersetzung": {
           "fa": "وابستگی به والدین با افزایش سن کم می‌شود.",
           "en": "Dependence on one's parents decreases with age."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -134,7 +137,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Abhängigkeit"
+    "ohne_praeposition": "die Abhängigkeit",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
   "mutter": "verb_abhaengen"
 }

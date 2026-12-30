@@ -73,7 +73,19 @@
     "plural": "die Spiele",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "das Spiel um + Akkusativ",
+        "beispiel": "Das Spiel um den ersten Platz ist morgen.",
+        "uebersetzung": {
+          "fa": "مسابقه برای مقام اول فرداست.",
+          "en": "The game for first place is tomorrow."
+        },
+        "frage_sache": "worum",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -132,5 +144,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_spielen"
 }

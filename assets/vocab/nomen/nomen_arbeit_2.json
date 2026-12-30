@@ -63,7 +63,19 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Arbeit bei + Dativ",
+        "beispiel": "Die Arbeit bei der Post gefällt mir.",
+        "uebersetzung": {
+          "fa": "از کار در اداره‌ی پست خوشم می‌آید.",
+          "en": "I like working for the post office."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "Arbeit suchen",

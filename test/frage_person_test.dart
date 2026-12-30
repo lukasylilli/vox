@@ -64,6 +64,7 @@ const keinePerson = <String, List<String>>{
   'versetzen': ['in'],
   'verwandeln': ['in'],
   'unterscheiden': ['in'],
+  'auszeichnen': ['durch'],
 };
 
 bool _verboten(String verbText, String? person) {
@@ -112,6 +113,40 @@ void main() {
             r['preposition_with_person'] as String?))
           '${r['id']} ${r['verb_infinitive']}: ${r['preposition_with_person']}',
     ];
+    expect(fehler, isEmpty, reason: fehler.join('\n'));
+  });
+
+  // Lukas 2026-12-30 («کل اپ یک شکل»): jede Präpositionskarte trägt ihre
+  // Fragewörter, und sie passen zur eigenen Präposition (Regel 25 und 28).
+  test('Jede Präpositionskarte: Fragewörter vorhanden und passend', () {
+    final fehler = <String>[];
+    var anzahl = 0;
+    for (final o in ['verb', 'nomen', 'adjektiv']) {
+      for (final f in Directory('assets/vocab/$o').listSync().whereType<File>()) {
+        final text = f.readAsStringSync();
+        if (!text.contains('"praep_karte"')) continue;
+        final c = jsonDecode(text) as Map<String, dynamic>;
+        final pk = c['praep_karte'] as Map;
+        final p = pk['praeposition'] as String;
+        anzahl++;
+        if (!pk.containsKey('frage_person')) {
+          fehler.add('${c['id']}: frage_person fehlt (null, wenn keine Person)');
+        }
+        final wo = p == 'in' && pk['kasus'] == 'akkusativ'
+            ? 'worein'
+            : 'wo${'aeiouäöü'.contains(p[0]) ? 'r' : ''}$p';
+        final sache = pk['frage_sache'];
+        if (sache != null && sache != wo) fehler.add('${c['id']}: $sache ≠ $wo');
+        final person = pk['frage_person'] as String?;
+        if (person != null && !person.startsWith('$p we')) {
+          fehler.add('${c['id']}: «$person» passt nicht zu «$p»');
+        }
+        if (_verboten('${pk['ohne_praeposition']}', person)) {
+          fehler.add('${c['id']}: nach «$p» steht keine Person');
+        }
+      }
+    }
+    expect(anzahl, greaterThan(600));
     expect(fehler, isEmpty, reason: fehler.join('\n'));
   });
 }

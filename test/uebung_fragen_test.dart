@@ -64,6 +64,24 @@ void main() {
     expect(f.antwort, 'Akkusativ');
   });
 
+  // Lukas 2026-12-07/17: genau eine richtige Antwort — «der Geruch nach /
+  // von» sind beide richtig, also steht «von» nie zur Auswahl.
+  test('auch_richtig: weitere richtige Präposition nie als Ablenker', () {
+    final e = {
+      ...auf,
+      'praep_karte': {
+        ...(auf['praep_karte'] as Map),
+        'auch_richtig': ['von', 'mit'],
+      },
+    };
+    for (var s = 0; s < 60; s++) {
+      final f = uebungFrage(uebungPraeposition, e, byId,
+          schreiben: false, zufall: Random(s))!;
+      expect(f.optionen, contains('auf'));
+      expect(f.optionen.any((o) => o == 'von' || o == 'mit'), isFalse);
+    }
+  });
+
   test('Fragewort: Sache oder Person aus den Daten', () {
     final antworten = {
       for (var s = 0; s < 20; s++)

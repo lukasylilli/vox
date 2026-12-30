@@ -77,7 +77,10 @@
         "uebersetzung": {
           "fa": "او به تشخیص شک دارد و نظر دوم می‌خواهد.",
           "en": "He has doubts about the diagnosis and wants a second opinion."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": "an wem",
+        "register": "neutral"
       },
       {
         "muster": "ohne Zweifel",
@@ -159,7 +162,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "der Zweifel"
+    "ohne_praeposition": "der Zweifel",
+    "frage_sache": "woran",
+    "frage_person": "an wem"
   },
   "mutter": "verb_zweifeln"
 }

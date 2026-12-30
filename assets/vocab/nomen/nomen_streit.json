@@ -42,6 +42,16 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Streit mit dem Nachbarn ist vorbei.",
+      "uebersetzung": {
+        "fa": "دعوا با همسایه تمام شده است.",
+        "en": "The argument with the neighbour is over."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -58,7 +68,10 @@
         "uebersetzung": {
           "fa": "او اغلب با رئیسش دعوا دارد.",
           "en": "She often argues with her boss."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "der Streit um + Akkusativ / über + Akkusativ",
@@ -67,6 +80,28 @@
           "fa": "بر سر ارث دعوا شد.",
           "en": "There was a dispute over the inheritance."
         }
+      },
+      {
+        "muster": "der Streit über + Akkusativ",
+        "beispiel": "Der Streit über das Essen war dumm.",
+        "uebersetzung": {
+          "fa": "دعوا درباره‌ی غذا احمقانه بود.",
+          "en": "The argument about the food was silly."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "der Streit um + Akkusativ",
+        "beispiel": "Der Streit um das Haus dauert schon Jahre.",
+        "uebersetzung": {
+          "fa": "دعوا سر خانه سال‌هاست ادامه دارد.",
+          "en": "The dispute over the house has been going on for years."
+        },
+        "frage_sache": "worum",
+        "frage_person": "um wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [

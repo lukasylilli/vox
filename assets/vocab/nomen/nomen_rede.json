@@ -73,7 +73,19 @@
     "plural": "die Reden",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Rede über + Akkusativ",
+        "beispiel": "Die Rede über den Klimawandel war kurz.",
+        "uebersetzung": {
+          "fa": "سخنرانی درباره‌ی تغییر اقلیم کوتاه بود.",
+          "en": "The speech about climate change was short."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "eine Rede halten",

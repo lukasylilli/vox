@@ -88,7 +88,10 @@
         "uebersetzung": {
           "fa": "خیلی‌ها اعتمادشان را به سیاست از دست داده‌اند.",
           "en": "Many have lost confidence in politics."
-        }
+        },
+        "frage_sache": "worein",
+        "frage_person": "in wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -162,7 +165,13 @@
   "praep_karte": {
     "praeposition": "in",
     "kasus": "akkusativ",
-    "ohne_praeposition": "das Vertrauen"
+    "ohne_praeposition": "das Vertrauen",
+    "frage_sache": "worein",
+    "frage_person": "in wen"
   },
-  "mutter": "verb_vertrauen"
+  "mutter": "verb_vertrauen",
+  "hinweis_vorne": {
+    "fa": "توانایی کسی یا چیزی",
+    "en": "the abilities of someone or something"
+  }
 }

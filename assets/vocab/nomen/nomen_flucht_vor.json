@@ -1,0 +1,173 @@
+{
+  "schema": "3.0",
+  "id": "nomen_flucht_vor",
+  "wort": "die Flucht vor",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "فرار از (خطر یا کسی)"
+    ],
+    "en": [
+      "flight from (danger)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Politik",
+    "Kriminalität"
+  ],
+  "ipa": "flʊxt",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Die Flucht vor dem Krieg war gefährlich.",
+      "uebersetzung": {
+        "fa": "فرار از جنگ خطرناک بود.",
+        "en": "Fleeing from the war was dangerous."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Auf der Flucht vor der Polizei ließ der Dieb seine Tasche liegen.",
+      "uebersetzung": {
+        "fa": "دزد هنگام فرار از دست پلیس کیفش را جا گذاشت.",
+        "en": "While fleeing from the police the thief left his bag behind."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Flucht vor dem Krieg war gefährlich.",
+      "uebersetzung": {
+        "fa": "فرار از جنگ خطرناک بود.",
+        "en": "Fleeing from the war was dangerous."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [
+    {
+      "wort": "der Fluchtweg",
+      "uebersetzung": {
+        "fa": "راه فرار",
+        "en": "escape route"
+      }
+    },
+    {
+      "wort": "die Fahrerflucht",
+      "uebersetzung": {
+        "fa": "فرار از صحنه‌ی تصادف",
+        "en": "hit-and-run"
+      }
+    }
+  ],
+  "etymologie": {
+    "fa": "fliehen (فرار کردن) → Flucht",
+    "en": "fliehen (to flee) → Flucht"
+  },
+  "details": {
+    "genus": "die",
+    "plural": "die Fluchten",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "die Flucht vor + Dativ",
+        "beispiel": "Die Flucht vor dem Krieg war gefährlich.",
+        "uebersetzung": {
+          "fa": "فرار از جنگ خطرناک بود.",
+          "en": "Fleeing from the war was dangerous."
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": [
+      {
+        "verbindung": "die Flucht ergreifen",
+        "beispiel": "Als der Hund bellte, ergriff die Katze die Flucht.",
+        "uebersetzung": {
+          "fa": "وقتی سگ پارس کرد، گربه پا به فرار گذاشت.",
+          "en": "When the dog barked, the cat took flight."
+        }
+      }
+    ]
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "flüchten",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "فرار کردن",
+          "en": "to flee"
+        },
+        "id_ref": "verb_fluechten"
+      },
+      {
+        "wort": "entkommen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "(از دست کسی یا از جایی) فرار کردن، جان به در بردن",
+          "en": "to escape, to get away"
+        },
+        "id_ref": "verb_entkommen"
+      },
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      },
+      {
+        "wort": "das Versteck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مخفیگاه",
+          "en": "hiding place"
+        },
+        "id_ref": "nomen_versteck"
+      },
+      {
+        "wort": "die Panik",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "وحشت",
+          "en": "panic"
+        },
+        "id_ref": "nomen_panik"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "vor",
+    "kasus": "dativ",
+    "ohne_praeposition": "die Flucht",
+    "frage_sache": "wovor",
+    "frage_person": "vor wem"
+  },
+  "hinweis_vorne": {
+    "fa": "خطر یا کسی که دنبال ماست",
+    "en": "the danger or the person chasing you"
+  },
+  "mutter": "verb_fliehen"
+}

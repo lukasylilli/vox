@@ -86,7 +86,10 @@
         "uebersetzung": {
           "fa": "ترس از یک جنگ تازه زیاد است.",
           "en": "The fear of a new war is great."
-        }
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -151,7 +154,9 @@
   "praep_karte": {
     "praeposition": "vor",
     "kasus": "dativ",
-    "ohne_praeposition": "die Furcht"
+    "ohne_praeposition": "die Furcht",
+    "frage_sache": "wovor",
+    "frage_person": "vor wem"
   },
   "mutter": "verb_fuerchten"
 }

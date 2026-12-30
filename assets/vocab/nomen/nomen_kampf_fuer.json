@@ -113,7 +113,10 @@
         "uebersetzung": {
           "fa": "مبارزه برای حقوق برابر ادامه دارد.",
           "en": "The fight for equal rights continues."
-        }
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -187,7 +190,13 @@
   "praep_karte": {
     "praeposition": "für",
     "kasus": "akkusativ",
-    "ohne_praeposition": "der Kampf"
+    "ohne_praeposition": "der Kampf",
+    "frage_sache": "wofür",
+    "frage_person": "für wen"
   },
-  "mutter": "verb_kaempfen"
+  "mutter": "verb_kaempfen",
+  "hinweis_vorne": {
+    "fa": "هدفی که می‌خواهیم به آن برسیم",
+    "en": "a goal you want to reach"
+  }
 }

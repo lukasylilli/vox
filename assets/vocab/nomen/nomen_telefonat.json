@@ -74,7 +74,19 @@
     "plural": "die Telefonate",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "das Telefonat mit + Dativ",
+        "beispiel": "Das Telefonat mit der Bank war kurz.",
+        "uebersetzung": {
+          "fa": "گفت‌وگوی تلفنی با بانک کوتاه بود.",
+          "en": "The phone call with the bank was short."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": [
       {
         "verbindung": "ein Telefonat führen",
@@ -142,5 +154,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_telefonieren"
 }

@@ -101,7 +101,10 @@
         "uebersetzung": {
           "fa": "او از این الزام معاف شد.",
           "en": "He received an exemption from the obligation."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -166,7 +169,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Befreiung"
+    "ohne_praeposition": "die Befreiung",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
   "mutter": "verb_befreien"
 }

@@ -71,7 +71,19 @@
     "plural": null,
     "deklinationstyp": "normal",
     "zaehlbar": false,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Spannung auf + Akkusativ",
+        "beispiel": "Die Spannung auf das Ergebnis ist groß.",
+        "uebersetzung": {
+          "fa": "هیجان برای نتیجه زیاد است.",
+          "en": "The suspense about the result is great."
+        },
+        "frage_sache": "worauf",
+        "frage_person": "auf wen",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -130,5 +142,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "adjektiv_gespannt"
 }

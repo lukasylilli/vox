@@ -80,7 +80,10 @@
         "uebersetzung": {
           "fa": "لطفاً با صبحانه عجله کن، وقت نداریم.",
           "en": "Please hurry up with breakfast, we don't have time."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -198,7 +201,9 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "sich beeilen"
+    "ohne_praeposition": "sich beeilen",
+    "frage_sache": "womit",
+    "frage_person": null
   },
   "mutter": "verb_beeilen"
 }

@@ -79,7 +79,10 @@
         "uebersetzung": {
           "fa": "در این مقاله صحبت از افزایش قیمت‌هاست.",
           "en": "The article talks about rising prices."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -161,7 +164,13 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Rede"
+    "ohne_praeposition": "die Rede",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
-  "mutter": "verb_reden"
+  "mutter": "verb_reden",
+  "hinweis_vorne": {
+    "fa": "حرفی که از چیزی زده می‌شود",
+    "en": "something being talked about"
+  }
 }

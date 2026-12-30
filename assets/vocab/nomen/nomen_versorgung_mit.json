@@ -103,7 +103,10 @@
         "uebersetzung": {
           "fa": "تأمین مواد غذایی تضمین شده است.",
           "en": "The food supply is secured."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -168,7 +171,9 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "die Versorgung"
+    "ohne_praeposition": "die Versorgung",
+    "frage_sache": "womit",
+    "frage_person": null
   },
   "mutter": "verb_versorgen"
 }

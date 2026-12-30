@@ -80,7 +80,10 @@
         "uebersetzung": {
           "fa": "در صورت داشتن سؤال لطفاً با خدمات مشتریان ما تماس بگیرید.",
           "en": "For questions please turn to our customer service."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
       },
       {
         "muster": "sich gegen + Akkusativ wenden",
@@ -203,7 +206,8 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "akkusativ",
-    "ohne_praeposition": "sich wenden"
+    "ohne_praeposition": "sich wenden",
+    "frage_person": "an wen"
   },
   "mutter": "verb_wenden"
 }

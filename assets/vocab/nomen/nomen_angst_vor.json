@@ -108,7 +108,10 @@
         "uebersetzung": {
           "fa": "او از امتحان می‌ترسد.",
           "en": "He is afraid of the exam."
-        }
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -191,7 +194,13 @@
   "praep_karte": {
     "praeposition": "vor",
     "kasus": "dativ",
-    "ohne_praeposition": "die Angst"
+    "ohne_praeposition": "die Angst",
+    "frage_sache": "wovor",
+    "frage_person": "vor wem"
   },
-  "mutter": "verb_aengstigen"
+  "mutter": "verb_aengstigen",
+  "hinweis_vorne": {
+    "fa": "چیزی خطرناک یا ترسناک",
+    "en": "something dangerous or frightening"
+  }
 }

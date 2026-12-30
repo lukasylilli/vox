@@ -1,0 +1,169 @@
+{
+  "schema": "3.0",
+  "id": "nomen_kampf_mit",
+  "wort": "der Kampf mit",
+  "wortart": "nomen",
+  "uebersetzung": {
+    "fa": [
+      "درگیری با (حریف یا مشکلی)"
+    ],
+    "en": [
+      "fight with"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Militär",
+    "Gesellschaft"
+  ],
+  "ipa": "kampf",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Der Kampf mit dem Bären dauerte nicht lange.",
+      "uebersetzung": {
+        "fa": "درگیری با خرس زیاد طول نکشید.",
+        "en": "The fight with the bear did not last long."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach dem langen Kampf mit der Krankheit sieht er das Leben anders.",
+      "uebersetzung": {
+        "fa": "بعد از مبارزه‌ی طولانی با بیماری، زندگی را جور دیگری می‌بیند.",
+        "en": "After the long fight with the illness he sees life differently."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Kampf mit dem Bären dauerte nicht lange.",
+      "uebersetzung": {
+        "fa": "درگیری با خرس زیاد طول نکشید.",
+        "en": "The fight with the bear did not last long."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "das Gefecht",
+      "uebersetzung": {
+        "fa": "نبرد",
+        "en": "battle"
+      }
+    },
+    {
+      "wort": "die Schlacht",
+      "uebersetzung": {
+        "fa": "جنگ، نبرد بزرگ",
+        "en": "battle"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "der Frieden",
+      "uebersetzung": {
+        "fa": "صلح",
+        "en": "peace"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "genus": "der",
+    "plural": "die Kämpfe",
+    "deklinationstyp": "normal",
+    "zaehlbar": true,
+    "mit_praeposition": [
+      {
+        "muster": "der Kampf mit + Dativ",
+        "beispiel": "Der Kampf mit dem Bären dauerte nicht lange.",
+        "uebersetzung": {
+          "fa": "درگیری با خرس زیاد طول نکشید.",
+          "en": "The fight with the bear did not last long."
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
+    "nomen_verb_verbindungen": []
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Krieg",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جنگ",
+          "en": "war"
+        },
+        "id_ref": "nomen_krieg"
+      },
+      {
+        "wort": "der Soldat",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "سرباز",
+          "en": "soldier"
+        },
+        "id_ref": "nomen_soldat"
+      },
+      {
+        "wort": "kämpfen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جنگیدن",
+          "en": "to fight"
+        },
+        "id_ref": "verb_kaempfen"
+      },
+      {
+        "wort": "das Gefecht",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "نبرد",
+          "en": "battle"
+        },
+        "id_ref": "nomen_gefecht"
+      },
+      {
+        "wort": "das Feuergefecht",
+        "wortart": "nomen",
+        "niveau": "C1",
+        "uebersetzung": {
+          "fa": "تیراندازی متقابل",
+          "en": "firefight"
+        },
+        "id_ref": "nomen_feuergefecht"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "mit",
+    "kasus": "dativ",
+    "ohne_praeposition": "der Kampf",
+    "frage_sache": "womit",
+    "frage_person": "mit wem"
+  },
+  "hinweis_vorne": {
+    "fa": "حریفی که روبه‌روی ماست",
+    "en": "the opponent facing you"
+  },
+  "mutter": "verb_kaempfen"
+}

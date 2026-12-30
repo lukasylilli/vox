@@ -94,7 +94,10 @@
         "uebersetzung": {
           "fa": "در فاصله‌ی دو کیلومتری یک دریاچه قرار دارد.",
           "en": "A lake lies at a distance of two kilometres."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -159,7 +162,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Entfernung"
+    "ohne_praeposition": "die Entfernung",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
   "mutter": "verb_entfernen"
 }

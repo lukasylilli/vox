@@ -71,7 +71,10 @@
         "uebersetzung": {
           "fa": "جدایی از خانواده دردناک بود.",
           "en": "The separation from the family was painful."
-        }
+        },
+        "frage_sache": "wovon",
+        "frage_person": "von wem",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -137,7 +140,9 @@
   "praep_karte": {
     "praeposition": "von",
     "kasus": "dativ",
-    "ohne_praeposition": "die Trennung"
+    "ohne_praeposition": "die Trennung",
+    "frage_sache": "wovon",
+    "frage_person": "von wem"
   },
   "mutter": "verb_trennen"
 }

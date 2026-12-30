@@ -105,7 +105,10 @@
         "uebersetzung": {
           "fa": "ماشین ارزشش کم شده است.",
           "en": "The car has lost value."
-        }
+        },
+        "frage_sache": "woran",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -216,7 +219,9 @@
   "praep_karte": {
     "praeposition": "an",
     "kasus": "dativ",
-    "ohne_praeposition": "verlieren"
+    "ohne_praeposition": "verlieren",
+    "frage_sache": "woran",
+    "frage_person": null
   },
   "mutter": "verb_verlieren"
 }

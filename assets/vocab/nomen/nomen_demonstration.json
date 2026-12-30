@@ -78,7 +78,30 @@
     "plural": "die Demonstrationen",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "die Demonstration für + Akkusativ",
+        "beispiel": "Morgen gibt es eine Demonstration für den Frieden.",
+        "uebersetzung": {
+          "fa": "فردا تظاهراتی برای صلح برگزار می‌شود.",
+          "en": "Tomorrow there is a demonstration for peace."
+        },
+        "frage_sache": "wofür",
+        "frage_person": "für wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "die Demonstration gegen + Akkusativ",
+        "beispiel": "Die Demonstration gegen den Krieg war friedlich.",
+        "uebersetzung": {
+          "fa": "تظاهرات علیه جنگ آرام بود.",
+          "en": "The demonstration against the war was peaceful."
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {

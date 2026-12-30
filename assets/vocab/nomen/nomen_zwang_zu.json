@@ -92,7 +92,10 @@
         "uebersetzung": {
           "fa": "الزام به وقت‌شناسی جزو این شغل است.",
           "en": "The obligation to be punctual is part of this job."
-        }
+        },
+        "frage_sache": "wozu",
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": []
@@ -157,7 +160,9 @@
   "praep_karte": {
     "praeposition": "zu",
     "kasus": "dativ",
-    "ohne_praeposition": "der Zwang"
+    "ohne_praeposition": "der Zwang",
+    "frage_sache": "wozu",
+    "frage_person": null
   },
   "mutter": "verb_zwingen"
 }

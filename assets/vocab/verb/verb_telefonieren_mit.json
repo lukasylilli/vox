@@ -78,7 +78,10 @@
         "uebersetzung": {
           "fa": "با دکتر تلفنی صحبت کرده‌ای؟",
           "en": "Have you spoken to the doctor on the phone yet?"
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {
@@ -189,7 +192,8 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "telefonieren"
+    "ohne_praeposition": "telefonieren",
+    "frage_person": "mit wem"
   },
   "mutter": "verb_telefonieren"
 }

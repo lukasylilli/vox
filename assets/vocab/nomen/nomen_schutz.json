@@ -45,6 +45,24 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Der Baum bietet Schutz vor der Sonne.",
+      "uebersetzung": {
+        "fa": "درخت در برابر آفتاب پناه می‌دهد.",
+        "en": "The tree offers protection from the sun."
+      },
+      "quelle": "praepositionen"
+    },
+    {
+      "satz": "Die Impfung ist ein Schutz gegen die Grippe.",
+      "uebersetzung": {
+        "fa": "واکسن محافظی در برابر آنفلوانزاست.",
+        "en": "The vaccination is a protection against flu."
+      },
+      "quelle": "praepositionen"
+    }
+  ],
   "synonyme": [],
   "antonyme": [],
   "komposita": [],
@@ -61,7 +79,10 @@
         "uebersetzung": {
           "fa": "کرم ضدآفتاب در برابر آفتاب‌سوختگی محافظت می‌کند.",
           "en": "Sun cream offers protection against sunburn."
-        }
+        },
+        "frage_sache": "wovor",
+        "frage_person": "vor wem",
+        "register": "neutral"
       },
       {
         "muster": "der Schutz gegen + Akkusativ",
@@ -69,7 +90,10 @@
         "uebersetzung": {
           "fa": "واکسن محافظت مؤثری در برابر آنفلوانزاست.",
           "en": "The vaccination is effective protection against flu."
-        }
+        },
+        "frage_sache": "wogegen",
+        "frage_person": "gegen wen",
+        "register": "neutral"
       }
     ],
     "nomen_verb_verbindungen": [
@@ -139,5 +163,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_schuetzen"
 }

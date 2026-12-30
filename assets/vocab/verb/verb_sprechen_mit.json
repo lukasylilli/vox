@@ -115,7 +115,10 @@
         "uebersetzung": {
           "fa": "باید با تو صحبت کنم.",
           "en": "I need to talk to you."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "über + Akkusativ sprechen",
@@ -249,7 +252,8 @@
   "praep_karte": {
     "praeposition": "mit",
     "kasus": "dativ",
-    "ohne_praeposition": "sprechen"
+    "ohne_praeposition": "sprechen",
+    "frage_person": "mit wem"
   },
   "hinweis_vorne": {
     "fa": "یک شخص",

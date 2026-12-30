@@ -62,7 +62,19 @@
     "plural": "die Gerüche",
     "deklinationstyp": "normal",
     "zaehlbar": true,
-    "mit_praeposition": [],
+    "mit_praeposition": [
+      {
+        "muster": "der Geruch nach + Dativ",
+        "beispiel": "Der Geruch nach altem Fisch ist schlimm.",
+        "uebersetzung": {
+          "fa": "بوی ماهی کهنه بد است.",
+          "en": "The smell of old fish is awful."
+        },
+        "frage_sache": "wonach",
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
     "nomen_verb_verbindungen": []
   },
   "wortnetz": {
@@ -121,5 +133,6 @@
     ]
   },
   "box": 1,
-  "nextReviewDate": null
+  "nextReviewDate": null,
+  "mutter": "verb_riechen"
 }
