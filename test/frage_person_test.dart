@@ -64,7 +64,6 @@ const keinePerson = <String, List<String>>{
   'versetzen': ['in'],
   'verwandeln': ['in'],
   'unterscheiden': ['in'],
-  'auszeichnen': ['durch'],
 };
 
 bool _verboten(String verbText, String? person) {

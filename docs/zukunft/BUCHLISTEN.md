@@ -100,6 +100,7 @@
   - کارت تازه با Duden: der Ekel ۲، das Ekel، die Übersetzung ۲، das Leiden ۲، der Verstoß، die Zugehörigkeit، das Bemühen، die Überredung.
   - **ساخته نشد، چون نامطمئن بود:** Unterscheidung in (به‌جایش Unterscheidung zwischen)، Erwartung von، Täuschung in. اسم‌های با als ⇒ گروه als.
   - **همه‌ی کارت‌های این دک حالا کلمه‌ی سؤالی دارند** (Regel 25)؛ `auch_richtig` = حرف اضافه‌ی دیگری که هم درست است و کارت ندارد (der Geruch nach / von).
+  - ⛔ **منتظر Lukas (متن دک، فقط با اجازه‌ی او پاک می‌شود):** در دک Verben mit Präpositionen برای sich bedanken bei سؤال «wobei» و برای sich auszeichnen durch سؤال «durch wen» آمده؛ هر دو غیرطبیعی‌اند. پیشنهاد: هر دو برداشته شوند.
   - 🔎 چند جمله‌ی قدیمی دک حرف اضافه را نشان نمی‌دهند (sich erholen، reden über، sich verabreden، raten zu، sich trennen، vergleichen، ausweichen) ⇒ بازبینی نهایی کلمه‌ها.
 - **⇒ فهرست فعل‌های هر دو کتاب کامل است (جز als، پایین).** فهرست صفت‌ها و اسم‌ها هم کامل است (جز als).
 - **✅ تصمیم Lukas (2026-12-30): فعل با als** (arbeiten, dienen, gelten + Nominativ؛ ansehen, beschreiben, bezeichnen + Akkusativ) در این دک نمی‌آید و بعداً گروه کوچک جدا می‌گیرد. کارت als (`konjunktion_als_7`، «به‌عنوانِ») کامل شد: قاعده‌ی حالت و یک مثال برای هر فعل.
