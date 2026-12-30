@@ -6,7 +6,7 @@
 
 **از 2026-12-09:** شاخه‌های موقتی که Claude می‌سازد با پیشوند `temp/` نام‌گذاری می‌شوند (مثلاً `temp/deck6-code`) ⇒ هر شاخه‌ی `temp/…` بعد از نشستن روی main برای پاک کردن است. Claude بعد از هر ادغام شاخه را به این فهرست اضافه می‌کند. وقتی Lukas شاخه‌ها را پاک کرد، فهرست خالی می‌شود.
 
-## فهرست (123 شاخه)
+## فهرست (124 شاخه)
 
 - `audit/paket-8-v5`
 - `buchdeck-mutter`
@@ -186,3 +186,4 @@
 - `temp/doppelakkusativ`
 - `temp/verb-praep-2`
 - `temp/praep-familien`
+- `temp/mehrdeutig-offen`

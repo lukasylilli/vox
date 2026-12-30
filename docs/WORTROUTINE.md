@@ -16,6 +16,7 @@
 > 5. **ارجاع‌ها:** `grep '"id_ref": "<id قدیمی>"'` در `assets/vocab` ⇒ اگر به معنی دیگری اشاره دارد، به `_2`/`_3` وصل کن (+ `homograph`).
 > 6. **ورود:** `bash tool/wort_runde.sh --teil daten /tmp/batch.json --update` (dry-run باید «Fehler: 0 · Warnungen: 0» باشد).
 > 7. **علامت زدن:** `dart tool/pruefung_adj_verb.dart --erledigt geteilt <idها>` و `--erledigt ok <idها>` (و `kein_duden`).
+> 7b. **نگهبان (Lukas، 2026-12-30):** `dart tool/offene_teilung.dart` نباید ⛔ نشان بدهد (کارت چندمعنایی یا چند حرف اضافه‌ای تقسیم‌نشده).
 > 8. **ثبت:** یک بند در `docs/WORTRUNDEN.md` (بالا)، یک خط در `docs/VERLAUF.md`، «الان کجاییم» و قدم ۲ در `PLAN.md` (شماره‌ی دور، تعداد کارت آرشیو).
 > 9. **commit ⇒ push روی main ⇒ GitHub Actions سبز** (قرمز ⇒ فوراً درست کن).
 > 10. **گزارش به Lukas فقط یک خط:** همان عددی که ابزار در خط «Für Lukas» چاپ می‌کند: «<عدد> کل کلمات باقی مانده» (= صفت/فعل بازبینی‌نشده + کلمه‌های باز کنار گذاشته؛ تصمیم Lukas 2026-12-03). سؤال فقط اگر ⛔ یا تصمیم تازه لازم باشد.

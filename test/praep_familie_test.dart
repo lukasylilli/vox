@@ -1,6 +1,7 @@
 // Lukas 2026-12-06 und 2026-12-30: Ein Wort mit fester Präposition hat je
 // Präposition eine EIGENE Karte, dazu eine Mutterkarte, und alle stehen im
-// passenden Auswendiglernen-Deck. Wächter für alle Karten (REGELN §5).
+// passenden Auswendiglernen-Deck. Wächter für alle Karten (REGELN §5). Noch
+// ungeteilte alte Karten: test/offene_teilung_test.dart.
 import 'dart:convert';
 import 'dart:io';
 
@@ -11,16 +12,6 @@ const _decks = {
   'verben_mit_praepositionen': 'verb_praep',
   'nomen_verb_adjektiv_praeposition': 'praepositionen',
 };
-
-/// Karten mit mehreren Präpositionen, die noch nicht aufgeteilt sind. Die
-/// Liste darf nur kürzer werden; eine neue Karte muss gleich geteilt sein.
-const _offenDatei = 'tool/daten/praep_offen.json';
-
-final _muster = RegExp(
-  r'(?<![\p{L}])(an|auf|aus|bei|durch|für|gegen|in|mit|nach|über|um|unter|'
-  r'von|vor|zu|zwischen)(?=(?:/\p{L}+)? \+ (?:Akkusativ|Dativ))',
-  unicode: true,
-);
 
 Map<String, Map<String, dynamic>> _karten() => {
   for (final o in ['verb', 'nomen', 'adjektiv', 'zusammenfassung'])
@@ -78,50 +69,5 @@ void main() {
             if (praep[id]!['hinweis_vorne'] is! Map) id,
     ];
     expect(fehler, isEmpty);
-  });
-
-  test('mehrere Präpositionen ⇒ geteilt (offene Liste wird nur kürzer)', () {
-    final geteilt = {
-      for (final k in praep.values)
-        '${k['mutter']}|${(k['praep_karte'] as Map)['praeposition']}',
-    };
-    final offen = <String>{};
-    for (final MapEntry(key: id, value: k) in karten.entries) {
-      if (praep.containsKey(id) || k['wortart'] == 'zusammenfassung') continue;
-      final d = k['details'] as Map;
-      final ps = <String>{
-        for (final feld in ['rektion', 'mit_praeposition'])
-          for (final m in (d[feld] as List?) ?? const [])
-            if (m is Map)
-              for (final t in _muster.allMatches('${m['muster']}')) t[1]!,
-      };
-      if (ps.length < 2) continue;
-      final grund = id.replaceFirst(RegExp(r'_\d+$'), '');
-      if (ps.any((p) => !geteilt.contains('$grund|$p'))) offen.add(id);
-    }
-    final datei = File(_offenDatei);
-    if (Platform.environment['PRAEP_OFFEN'] == 'schreiben') {
-      datei.writeAsStringSync(
-        '${const JsonEncoder.withIndent(' ').convert({
-          'hinweis': 'Karten mit mehreren Präpositionen, noch nicht geteilt. '
-              'Darf nur kürzer werden (test/praep_familie_test.dart).',
-          'offen': offen.toList()..sort(),
-        })}\n',
-      );
-    }
-    final bekannt = {
-      for (final x in (jsonDecode(datei.readAsStringSync()) as Map)['offen'])
-        x as String,
-    };
-    expect(
-      offen.difference(bekannt),
-      isEmpty,
-      reason: 'je Präposition eine eigene Karte + Mutter + Deck (Regel 28)',
-    );
-    expect(
-      bekannt.difference(offen),
-      isEmpty,
-      reason: 'schon geteilt ⇒ aus $_offenDatei streichen',
-    );
   });
 }

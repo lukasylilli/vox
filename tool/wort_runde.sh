@@ -54,6 +54,10 @@ daten_schritte() {
   dart tool/naechste_woerter.dart --abhaken
   # Tabelle der zurückgestellten Wörter aus der JSON-Quelle (Audit 2026-11-11)
   dart tool/zurueckgestellt.dart
+  # Mehrere Bedeutungen/Präpositionen (Lukas 2026-12-30): Erledigtes aus den
+  # Listen streichen; neue ungeteilte Karten melden — vor dem Commit teilen
+  # oder nach Duden vermerken, sonst ist test/offene_teilung_test.dart rot.
+  dart tool/offene_teilung.dart --kuerzen || echo "⚠️ Vor dem Commit erledigen (siehe ⛔ oben)."
 }
 
 teil_1() {

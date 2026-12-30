@@ -12,6 +12,8 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'offene_teilung.dart' show kuerzeListen, ladeKarten;
+
 const _standDatei = 'tool/daten/pruefung_adj_verb.json';
 const _ergebnisse = {'ok', 'geteilt', 'kein_duden'};
 
@@ -66,7 +68,10 @@ void main(List<String> args) {
       stderr.writeln('Aufruf: --erledigt <ok|geteilt|kein_duden> <id> …');
       exit(2);
     }
-    final ids = {for (final k in _ladeKarten()) k['id'] as String};
+    // Alle Wortarten: auch Nomen werden hier vermerkt (Lukas 2026-12-30,
+    // Endprüfung mehrdeutiger Karten, tool/offene_teilung.dart).
+    final alle = ladeKarten();
+    final ids = alle.keys.toSet();
     for (final id in args.skip(2)) {
       if (!ids.contains(id)) {
         stderr.writeln('⛔ unbekannte id: $id');
@@ -75,11 +80,12 @@ void main(List<String> args) {
       stand[id] = args[1];
     }
     _speichereStand(stand);
+    kuerzeListen(alle);
     stdout.writeln('${args.length - 2} als «${args[1]}» markiert.');
   }
   final karten = _ladeKarten();
   final offen = karten.where((k) => !stand.containsKey(k['id'])).toList();
-  final geteilt = stand.values.where((v) => v == 'geteilt').length;
+  final geteilt = karten.where((k) => stand[k['id']] == 'geteilt').length;
   stdout.writeln(
     'Adjektive + Verben: ${karten.length} · geprüft: '
     '${karten.length - offen.length} (geteilt: $geteilt) · offen: ${offen.length}',
