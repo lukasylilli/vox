@@ -5,10 +5,18 @@
 import 'package:flutter_test/flutter_test.dart';
 
 import '../tool/offene_teilung.dart';
+import '../tool/pruefung_woerter.dart' show keinWort, pruefListe;
 
 Map<String, dynamic> _k(List<String> fa, List<String> en) => {
   'uebersetzung': {'fa': fa, 'en': en},
 };
+
+/// Wort ohne Artikel, klein (der See / die See, der Pin / die PIN = ein
+/// Eintrag der Prüfliste).
+String _ohne(Map<String, dynamic> k) => '${k['wort']}'.toLowerCase().replaceFirst(
+  RegExp(r'^((der|die|das)(/(der|die|das))*) '),
+  '',
+);
 
 void main() {
   test('mehrdeutig: eine, deutlich mehrere, zu prüfen', () {
@@ -37,6 +45,25 @@ void main() {
     );
   });
 
+  test('Endprüfung: JEDES Wort ist in der Prüfliste (alle Wortarten)', () {
+    // Lukas 2026-12-30: «هم اسم، هم صفت، هم فعل … همه کلمات».
+    final karten = ladeKarten();
+    final liste = pruefListe(karten);
+    final ids = {for (final k in liste) k['id']};
+    expect(ids.length, liste.length, reason: 'kein Wort doppelt');
+    final woerter = {for (final k in liste) '${k['wortart']}|${_ohne(k)}'};
+    final fehlt = [
+      for (final k in karten.values)
+        if (!keinWort(k) && !woerter.contains('${k['wortart']}|${_ohne(k)}'))
+          k['id'],
+    ];
+    expect(fehlt, isEmpty);
+    expect(
+      {for (final k in liste) k['wortart']},
+      containsAll(['nomen', 'verb', 'adjektiv', 'adverb', 'praeposition']),
+    );
+  });
+
   test('keine neue ungeteilte Karte; Listen ohne Erledigtes', () {
     final karten = ladeKarten();
     expect(karten.length, greaterThan(30000));
@@ -53,7 +80,7 @@ void main() {
       isEmpty,
       reason:
           'Mehrere Übersetzungen: nach Duden teilen (Regel 19) oder '
-          'dart tool/pruefung_adj_verb.dart --erledigt ok <id>',
+          'dart tool/pruefung_woerter.dart --erledigt ok <id>',
     );
     expect(
       {...p.erledigt, ...m.erledigt},

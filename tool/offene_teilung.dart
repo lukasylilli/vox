@@ -12,8 +12,8 @@
 //    verschiedene BEDEUTUNGEN oder nur Synonyme sind, sagt erst Duden.
 //    `deutlich` = Zeichen für verschiedene Bedeutungen ⇒ zuerst prüfen;
 //    `pruefen` = der Rest.
-//    Geprüft wird nur an EINER Stelle vermerkt: pruefung_adj_verb.json
-//    (dart tool/pruefung_adj_verb.dart --erledigt ok|geteilt|kein_duden <id>).
+//    Geprüft wird nur an EINER Stelle vermerkt: pruefung_woerter.json
+//    (dart tool/pruefung_woerter.dart --erledigt ok|geteilt|kein_duden <id>).
 //
 //   dart tool/offene_teilung.dart            prüfen (wie der Test) + Zahlen
 //   dart tool/offene_teilung.dart --kuerzen  Erledigtes aus den Listen streichen
@@ -25,7 +25,7 @@ import 'dart:io';
 
 const praepOffenDatei = 'tool/daten/praep_offen.json';
 const mehrdeutigDatei = 'tool/daten/mehrdeutig_offen.json';
-const geprueftDatei = 'tool/daten/pruefung_adj_verb.json';
+const geprueftDatei = 'tool/daten/pruefung_woerter.json';
 
 typedef Karten = Map<String, Map<String, dynamic>>;
 
@@ -145,7 +145,7 @@ void _schreibe(String pfad, Map<String, dynamic> d) => File(
   pfad,
 ).writeAsStringSync('${const JsonEncoder.withIndent(' ').convert(d)}\n');
 
-/// Streicht Erledigtes aus beiden Listen (auch von pruefung_adj_verb.dart
+/// Streicht Erledigtes aus beiden Listen (auch von pruefung_woerter.dart
 /// nach jedem --erledigt aufgerufen). Neues wird nie aufgenommen.
 void kuerzeListen(Karten karten) {
   for (final (pfad, weg) in [
@@ -188,7 +188,7 @@ void main(List<String> args) {
   for (final x in m.neu) {
     stdout.writeln(
       '⛔ $x: mehrere Bedeutungen? Duden ⇒ teilen (Regel 19) oder '
-      'dart tool/pruefung_adj_verb.dart --erledigt ok $x',
+      'dart tool/pruefung_woerter.dart --erledigt ok $x',
     );
   }
   if (p.neu.isNotEmpty || m.neu.isNotEmpty) exit(1);

@@ -18,7 +18,7 @@
 |---|---|
 | هر چت VOX | `PLAN.md` · `PROJECT_MAP.md` · `docs/REGELN.md` |
 | کلمه‌ها | + `docs/WORTROUTINE.md` · `tool/daten/zurueckgestellt.json` (تنها منبع کلمه‌های کنار گذاشته) · `old files Lukasalmani/Wort prompt` · `lib/features/vokabular/data/vokab_schema.dart` · `docs/zukunft/VIER_FAELLE.md` |
-| «کلمات جدید وارد کن» / «ادامه بده» (از 2026-12-03) | = یک دور بازبینی صفت/فعل؛ روال کامل ده‌مرحله‌ای: `docs/WORTROUTINE.md` بخش «⭐ روال فعلی» · ابزار `tool/pruefung_adj_verb.dart` |
+| «کلمات جدید وارد کن» / «ادامه بده» (از 2026-12-03) | = یک دور بازبینی همه‌ی کلمه‌ها (اسم، فعل، صفت و بقیه؛ Lukas 2026-12-30)؛ روال کامل ده‌مرحله‌ای: `docs/WORTROUTINE.md` بخش «⭐ روال فعلی» · ابزار `tool/pruefung_woerter.dart` |
 | تمرین‌ها (ساخت، نمایش، هر دک Auswendiglernen) | + `docs/zukunft/UEBUNGEN.md` (به‌ویژه بخش «🗂️ قوانین Lukas (2026-12-17)»، تصمیم ۸ و قاعده‌ی 🚫) |
 | ظاهر کلمه (رنگ، شکل) | + `docs/zukunft/SYMBOLE.md` و فایل‌های `lib/core/grammatikon/` (فهرست در `PROJECT_MAP.md` ⇒ Grammatikon) |
 | داده‌ی کاربر، پشتیبان، حساب | + `docs/NUTZERDATEN.md` |
@@ -87,7 +87,7 @@
 **حافظه‌ی مرورگر:** VOX و Root-in روی یک نشانی‌اند و حافظه‌ی مرورگر مشترک دارند ⇒ هر کلید تازه‌ی `SharedPreferences` با `vox_` شروع می‌شود؛ کلیدهای قدیمی هرگز عوض نمی‌شوند (نگهبان: `test/speicher_schluessel_test.dart`).
 
 - **کلمه با حرف اضافه‌ی ثابت (Lukas، 2026-12-06 و 2026-12-30: «همیشه تبدیل به چند کارت بشن، همراه یک کارت مادر. در دک مربوطه در Auswendiglernen هم اضافه بشن»):** فعل، اسم یا صفتی که با چند حرف اضافه می‌آید همیشه این‌ها را دارد: (۱) یک کارت مادر؛ (۲) برای هر حرف اضافه یک کارت جدا؛ (۳) همه‌ی این کارت‌ها با کارت خلاصه در دک مربوط (فعل ⇒ Verben mit Präpositionen؛ اسم و صفت ⇒ Nomen · Verb · Adjektiv + Präposition)؛ (۴) اگر جلوی دو کارت یکی است، راهنمای کوتاه روی هر دو. ساخت: پرامپت Regel 27 تا 29. نگهبان: `test/praep_familie_test.dart`؛ کلمه‌ی تازه‌ای که تقسیم نشده باشد منتشر نمی‌شود. کارت‌های قدیمی تقسیم‌نشده: `tool/daten/praep_offen.json`، برای بازبینی نهایی.
-- **کلمه با چند معنی (Lukas، 2026-11-15 و 2026-12-30):** هر معنی Duden یک کارت جدا دارد (پرامپت Regel 19) و اپ کارت مادر را خودش می‌سازد. کارت تازه با چند ترجمه همیشه همان موقع با Duden کنترل می‌شود: تقسیم، یا `dart tool/pruefung_adj_verb.dart --erledigt ok <id>`. کارت‌های قدیمی: `tool/daten/mehrdeutig_offen.json`، برای بازبینی نهایی (PLAN «📚»). هر دو فهرست فقط کوتاه‌تر می‌شوند؛ نگهبان: `test/offene_teilung_test.dart`.
+- **کلمه با چند معنی (Lukas، 2026-11-15 و 2026-12-30):** هر معنی Duden یک کارت جدا دارد (پرامپت Regel 19) و اپ کارت مادر را خودش می‌سازد. کارت تازه با چند ترجمه همیشه همان موقع با Duden کنترل می‌شود: تقسیم، یا `dart tool/pruefung_woerter.dart --erledigt ok <id>`. کارت‌های قدیمی: `tool/daten/mehrdeutig_offen.json`، برای بازبینی نهایی (PLAN «📚»). هر دو فهرست فقط کوتاه‌تر می‌شوند؛ نگهبان: `test/offene_teilung_test.dart`.
 - **نام حالت‌ها (Lukas، 2026-12-30):** همه‌جا فقط `Nominativ`، `Akkusativ`، `Dativ`، `Genitiv`، کامل و بدون اضافه؛ دو Akkusativ = `Doppelakkusativ`. نه Akk، نه «اکوزاتیو»، نه accusative (فقط ترجمه‌ی یک جمله یا کلمه‌ی آلمانی استثناست). تنها منبع در کد: `core/constants/kasus_namen.dart`؛ نگهبان: `test/kasus_namen_test.dart`.
 
 ## ۶. وقتی چیزی خراب شد
