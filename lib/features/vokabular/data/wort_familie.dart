@@ -6,6 +6,7 @@
 //          · hinten Bedeutung, Präposition + Kasus und die anderen
 //            Wortarten derselben Mutterkarte (Verb ⇒ Nomen + Adjektiv …).
 //          Nur aus Index-Einträgen (keine volle Karte). test/wort_familie_test.dart
+import '../../../core/constants/kasus_namen.dart';
 import 'vokab_index.dart' show vokabIstUebersicht;
 
 /// Text vorne auf der Lernkarte: bei einer Präpositionskarte das Wort ohne
@@ -18,18 +19,11 @@ String vorderseitenWort(Map<String, dynamic> eintrag) {
   return eintrag['wort'] as String? ?? '';
 }
 
-const _kasusKurz = {
-  'akkusativ': 'Akk',
-  'dativ': 'Dat',
-  'genitiv': 'Gen',
-  'nominativ': 'Nom',
-};
-
-/// «auf + Akk» einer Präpositionskarte, sonst null.
+/// «auf + Akkusativ» einer Präpositionskarte, sonst null.
 String? praepMuster(Map<String, dynamic> eintrag) {
   final pk = eintrag['praep_karte'];
   if (pk is! Map || pk['praeposition'] is! String) return null;
-  final k = _kasusKurz[pk['kasus']];
+  final k = kasusNamen[pk['kasus']];
   return k == null ? pk['praeposition'] as String : '${pk['praeposition']} + $k';
 }
 

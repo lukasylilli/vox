@@ -122,8 +122,8 @@ const _zustandKarte = {
 const _sich = {'verb_setzen'};
 
 const _woWohin = {
-  true: {'fa': 'حالت — Wo? + Dativ', 'en': 'state — Wo? + dative'},
-  false: {'fa': 'تغییر حالت — Wohin? + Akkusativ', 'en': 'change — Wohin? + accusative'},
+  true: {'fa': 'حالت — Wo? + Dativ', 'en': 'state — Wo? + Dativ'},
+  false: {'fa': 'تغییر حالت — Wohin? + Akkusativ', 'en': 'change — Wohin? + Akkusativ'},
 };
 
 class ZvTeil {

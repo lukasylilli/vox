@@ -258,7 +258,7 @@ void main() {
               <String, dynamic>{'wort': 'der Abschied', 'wortart': 'nomen', 'id_ref': 'nomen_abschied'},
               <String, dynamic>{'wort': 'nehmen', 'wortart': 'verb', 'id_ref': 'falsch'},
             ],
-            'praeposition': 'von + Dat',
+            'praeposition': 'von + Dativ',
             'verb_synonym': 'sich verabschieden',
             'woertlich': null,
             'funktion': null,
@@ -360,7 +360,7 @@ void main() {
           'details': <String, dynamic>{
             'trennbar': false,
             'rektion': [
-              {'muster': 'warten auf + Akk', ...?muster}
+              {'muster': 'warten auf + Akkusativ', ...?muster}
             ],
           },
           if (hinweise != null) 'deck_hinweise': hinweise,
@@ -398,7 +398,7 @@ void main() {
         {
           'text': {'fa': 'نکته', 'en': 'note'},
           'quelle': 'verb_praep',
-          'muster': 'warten auf + Akk',
+          'muster': 'warten auf + Akkusativ',
         }
       ]));
       expect(r.ok, isTrue);

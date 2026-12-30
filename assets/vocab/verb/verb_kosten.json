@@ -44,6 +44,36 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Das kostet mich viel Zeit.",
+      "uebersetzung": {
+        "fa": "این کار وقت زیادی از من می‌گیرد.",
+        "en": "That costs me a lot of time."
+      },
+      "quelle": "dativ_akkusativ"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "شخص و مقدار هر دو در Akkusativ: Das kostet mich viel Geld. گاهی شخص در Dativ هم دیده می‌شود، ولی با Akkusativ همیشه درست است.",
+        "en": "The person and the amount are both in the Akkusativ: Das kostet mich viel Geld. You sometimes see the person in the Dativ, but the Akkusativ is always correct."
+      },
+      "quelle": "dativ_akkusativ",
+      "muster": "kosten + Doppelakkusativ"
+    }
+  ],
+  "kasus_karte": {
+    "typ": "doppelakkusativ",
+    "fragen": [
+      "wen",
+      "was"
+    ],
+    "auch": [
+      "dativ_akkusativ"
+    ]
+  },
   "synonyme": [
     {
       "wort": "probieren",
@@ -64,7 +94,7 @@
     "reflexiv": "nein",
     "rektion": [
       {
-        "muster": "kosten von + Dat",
+        "muster": "kosten von + Dativ",
         "bedeutung": "ein wenig von einer Speise probieren",
         "beispiel": "Darf ich von der Suppe kosten?",
         "uebersetzung": {

@@ -57,9 +57,11 @@ TEIL 0 — GLOBALE REGELN
     Hat das Wort eine feste Präposition/Rektion, MUSS sie zwingend
     angegeben werden — "rektion" (Verb) bzw. "mit_praeposition"
     (Nomen/Adjektiv) darf dann NIEMALS null, leer oder ohne Präposition
-    sein. Immer die Präposition MIT genauem Kasus (Akk/Dat) im Muster
-    nennen (z. B. warten auf + Akk · die Angst vor + Dat · stolz auf
-    + Akk) + 1 klarer Beispielsatz, der genau dieses Muster zeigt, mit
+    sein. Immer die Präposition MIT genauem Kasus (Akkusativ/Dativ) im Muster
+    nennen (z. B. warten auf + Akkusativ · die Angst vor + Dativ · stolz auf
+    + Akkusativ; der Kasus steht IMMER ausgeschrieben: Akkusativ, Dativ,
+    Genitiv — nie Akk/Dat/Gen, nie persisch oder englisch umgeschrieben,
+    Lukas 2026-12-30) + 1 klarer Beispielsatz, der genau dieses Muster zeigt, mit
     Übersetzung { "fa": ..., "en": ... }. Nur wenn wirklich KEINE feste
     Präposition existiert: [] (leere Liste).
 16. VERBEN (Entscheidung Lukas, 2026-10-11):
@@ -275,7 +277,7 @@ TEIL 0 — GLOBALE REGELN
     · "register": "formell" | "neutral" | "umgangssprachlich".
     Steht es im Auswendiglernen-Deck, WÖRTLICH von dort übernehmen
     (Deck «formal» ⇒ "formell", «colloquial» ⇒ "umgangssprachlich").
-    Muster ohne Präposition (helfen + Dat) ⇒ diese Felder weglassen.
+    Muster ohne Präposition (helfen + Dativ) ⇒ diese Felder weglassen.
 26. HINWEISE AUS AUSWENDIGLERNEN (Entscheidung Lukas 2026-12-06): Hat ein
     Deck einen Hinweis zum Wort (Unterschied, Struktur, häufiger Fehler),
     wird er WÖRTLICH übernommen — nichts kürzen:
@@ -434,10 +436,15 @@ TEIL 0 — GLOBALE REGELN
     vorhandene steht in beiden Büchern (Fortschritt bleibt einer).
 30. KASUSKARTE (Entscheidung Lukas 2026-12-07, Deck ③): Ein Verb aus dem
     Deck «Dativ und Akkusativ Verben» bekommt
-    "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ",
-                     "fragen": ["wem"] | ["wen"] | ["wem", "was"] }
+    "kasus_karte": { "typ": "dativ" | "akkusativ" | "dativ_akkusativ"
+                            | "doppelakkusativ",
+                     "fragen": ["wem"] | ["wen"] | ["wem", "was"]
+                               | ["wen", "was"] | ["wen", "wie"] }
     — aus dem Deck (dativ_only ⇒ dativ; dativ_akkusativ ⇒ dativ_akkusativ;
-    akkusativ_only_confusable ⇒ akkusativ). Die Lernkarte zeigt hinten
+    akkusativ_only_confusable ⇒ akkusativ; doppelakkusativ ⇒
+    doppelakkusativ, Lukas 2026-12-30: jemanden etwas lehren ⇒ wen + was,
+    jemanden einen Lügner nennen ⇒ wen + wie; erlaubt Duden daneben auch
+    jemandem + etwas, kommt "auch": ["dativ_akkusativ"] dazu). Die Lernkarte zeigt hinten
     «+ Dativ · Wem?»; die Übungen «welcher Kasus», «Artikel», «Pronomen»,
     «Reihenfolge» und «Stammformen» lesen dieses Feld und die
     "kasus_rollen" der Sätze (Regel 22). Hat das Verb mehrere Bedeutungen,
@@ -483,14 +490,14 @@ TEIL 1 — BASISOBJEKT (Feldreihenfolge beibehalten)
     { "niveau": "<A1|A2>", "satz": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } },
     { "niveau": "<B1|B2>", "satz": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } }
   ],
-  (Regel 22: bei Verben mit Dat/Akk-Objekt je Beispiel zusätzlich
+  (Regel 22: bei Verben mit Dativ-/Akkusativ-Objekt je Beispiel zusätzlich
    "kasus_rollen": { "dativ": ["<...>"], "akkusativ": ["<...>"] })
   "weitere_beispiele": [ { "satz": "<Deck-Satz wörtlich>", "uebersetzung": { "fa": "<...>", "en": "<...>" }, "quelle": "<Deck-Schlüssel, Regel 24>" } ],  (Regel 24: nur wenn das Deck Sätze hat, sonst weglassen)
   "deck_hinweise": [ { "text": { "fa": "<Deck-Hinweis wörtlich>", "en": "<...>" }, "quelle": "<Deck-Schlüssel>", "muster": "<Muster | null>" } ],  (Regel 26: nur wenn das Deck Hinweise hat, sonst weglassen)
   "mutter": "<Regel 27: Grund-id des Mutterworts, z. B. verb_freuen>",  (nur bei Familienkarten, sonst weglassen)
   "praep_karte": { "praeposition": "<auf>", "kasus": "<akkusativ | dativ | genitiv | nominativ>", "ohne_praeposition": "<sich freuen>" },  (Regel 28: nur bei Präpositionskarten)
   "hinweis_vorne": { "fa": "<...>", "en": "<...>" },  (Regel 28: nur wenn Vorderseiten sonst gleich wären)
-  "kasus_karte": { "typ": "<dativ | akkusativ | dativ_akkusativ>", "fragen": ["<wem | wen | was>"] },  (Regel 30: nur Verben aus Deck ③)
+  "kasus_karte": { "typ": "<dativ | akkusativ | dativ_akkusativ | doppelakkusativ>", "fragen": ["<wem | wen | was | wie>"] },  (Regel 30: nur Verben aus Deck ③)
   "synonyme": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "antonyme": [ { "wort": "<Gegenteil-Wort — ohne Beispiel/Erklärung>", "uebersetzung": { "fa": "<معنی>", "en": "<meaning>" } } ],
   "komposita": [ { "wort": "<...>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
@@ -511,7 +518,7 @@ TEIL 2 — DETAILS je WORTART
   "plural": "<die Tische | null>",
   "deklinationstyp": "<normal | n-deklination | adjektivisch (Regel 21)>",
   "zaehlbar": <true | false>,
-  "mit_praeposition": [ { "muster": "<Nomen + Präposition + Kasus, z. B. die Angst vor + Dat — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: wovor>", "frage_person": "<Regel 25: vor wem | null>", "register": "<Regel 25>" } ],
+  "mit_praeposition": [ { "muster": "<Nomen + Präposition + Kasus, z. B. die Angst vor + Dativ — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: wovor>", "frage_person": "<Regel 25: vor wem | null>", "register": "<Regel 25>" } ],
   "nomen_verb_verbindungen": [ { "verbindung": "<den Tisch decken>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ]
 }
 
@@ -529,7 +536,7 @@ TEIL 2 — DETAILS je WORTART
   "modalverb": <true | false — true NUR bei dürfen, können, mögen, müssen, sollen, wollen>,
   "hilfsverb": "<haben | sein>",
   "reflexiv": "<nein | optional | obligatorisch>",
-  "rektion": [ { "muster": "<Verb + Akk / + Dat / + Präposition + Kasus, z. B. warten auf + Akk — Regel 15: feste Präposition PFLICHT wenn vorhanden>", "bedeutung": "<...>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
+  "rektion": [ { "muster": "<Verb + Akkusativ / + Dativ / + Präposition + Kasus, z. B. warten auf + Akkusativ — Regel 15: feste Präposition PFLICHT wenn vorhanden>", "bedeutung": "<...>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
   "stammformen": { "infinitiv": "<...>", "praeteritum": "<...>", "partizip2": "<...>" },
   "konjugation": {
     "praesens":    { "ich": "", "du": "", "er_sie_es": "", "wir": "", "ihr": "", "sie_Sie": "" },
@@ -551,7 +558,7 @@ TEIL 2 — DETAILS je WORTART
   "steigerung": { "positiv": "<...>", "komparativ": "<...>", "superlativ": "<am ...sten>" },
   "steigerung_regelmaessig": <true | false>,
   "gebrauch": "<attributiv | praedikativ | beides>",
-  "mit_praeposition": [ { "muster": "<Adjektiv + Präposition + Kasus, z. B. stolz auf + Akk — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
+  "mit_praeposition": [ { "muster": "<Adjektiv + Präposition + Kasus, z. B. stolz auf + Akkusativ — Regel 15: PFLICHT wenn vorhanden>", "beispiel": "<klarer Satz, der genau dieses Muster zeigt>", "uebersetzung": { "fa": "<ترجمه جمله نمونه>", "en": "<sentence translation>" }, "frage_sache": "<Regel 25: worauf>", "frage_person": "<Regel 25: auf wen | null>", "register": "<Regel 25>" } ],
   "deklinationsbeispiele": ["<ein schöner Tag>", "<der schöne Tag>"],
   "gegensatzpaar": "<schön ↔ hässlich | null>"
 }
@@ -592,7 +599,7 @@ TEIL 2 — DETAILS je WORTART
   "kasus": "<akkusativ | dativ | genitiv | wechsel>",
   "bedeutungen": [ { "kategorie": "<lokal | temporal | kausal | modal>", "bedeutung": "<...>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "wechsel_beispielpaar": { "wohin_akk": "<...>", "wo_dat": "<...>" },
-  "feste_verbindungen": [ { "verbindung": "<warten auf + Akk>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
+  "feste_verbindungen": [ { "verbindung": "<warten auf + Akkusativ>", "beispiel": "<Satz>", "uebersetzung": { "fa": "<...>", "en": "<...>" } } ],
   "verschmelzungen": ["<aufs>", "<ans>"],
   "kontrast": "<typische Verwechslung | null>",
   "register": "<Regel 22: formell | neutral | umgangssprachlich>"
@@ -632,7 +639,7 @@ TEIL 2 — DETAILS je WORTART
 {
   "typ": "<nomen_verb_verbindung | redewendung | redemittel>",
   "bestandteile": [ { "wort": "<der Abschied — mit Artikel bei Nomen>", "wortart": "<nomen | verb | …>", "id_ref": "<wortart_lemma — ID-Regel 5>" } ],
-  "praeposition": "<von + Dat — feste Präposition MIT Kasus | null>",
+  "praeposition": "<von + Dativ — feste Präposition MIT Kasus | null>",
   "verb_synonym": "<nur NVV: gleichbedeutendes einfaches Verb, z. B. sich verabschieden | null>",
   "woertlich": <nur Redewendung: wörtliche Bedeutung { "fa": "<...>", "en": "<...>" } | null>,
   "funktion": "<nur Redemittel: Sprechabsicht, z. B. Meinung äußern | null>",

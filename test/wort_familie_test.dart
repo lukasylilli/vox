@@ -46,7 +46,7 @@ void main() {
   });
 
   test('hinten: Präposition + Kasus', () {
-    expect(praepMuster(auf), 'auf + Akk');
+    expect(praepMuster(auf), 'auf + Akkusativ');
     expect(praepMuster(byId['verb_freuen']!), isNull);
   });
 

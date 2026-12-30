@@ -1,7 +1,8 @@
 // FILE: lib/features/leitner/data/kasus_fragen.dart
 // PHASE: Wortschatz 4د — Deck ③ Dativ und Akkusativ Verben (Lukas 2026-12-07)
 // PURPOSE: Die fünf Übungen des Decks, nur aus Index-Daten (Prinzip 7):
-//          · kasus_typ       «helfen + ___» ⇒ Dativ / Akkusativ / Dativ + Akkusativ
+//          · kasus_typ       «helfen + ___» ⇒ Dativ / Akkusativ / Dativ + Akkusativ /
+//                            Doppelakkusativ
 //          · kasus_artikel   Artikel/Begleiter im Satz (der·die·das·Plural,
 //                            Dativ UND Akkusativ — Lukas: alles üben)
 //          · kasus_pronomen  ihm oder ihn? (Pronomen im Satz)
@@ -12,6 +13,8 @@
 //          liegt auf der Verbkarte. Rein — test/kasus_fragen_test.dart.
 import 'dart:math';
 
+import '../../../core/constants/kasus_namen.dart';
+import '../../vokabular/data/vokab_schema.dart' show vokabKasusKartenTypen;
 import 'uebung_fragen.dart';
 
 const uebungenKasus = {
@@ -22,10 +25,9 @@ const uebungenKasus = {
   uebungStammformen,
 };
 
-const _typAntwort = {
-  'dativ': 'Dativ',
-  'akkusativ': 'Akkusativ',
-  'dativ_akkusativ': 'Dativ + Akkusativ',
+/// Antworten von `kasus_typ` in fester Reihenfolge (Name: kasus_namen.dart).
+final _typAntwort = {
+  for (final t in vokabKasusKartenTypen) t: kasusTypNamen[t]!,
 };
 
 // ── Begleiter (Artikelwörter) und ihre Formen ──────────────────────────
@@ -166,13 +168,14 @@ List<({String satz, int pos, String wort})> _pronomenLuecken(
               (satz: s.satz, pos: p, wort: teil),
     ];
 
-/// Sätze mit genau einem Dativ- und einem Akkusativ-Teil direkt
-/// nebeneinander ⇒ (Satz mit «___ ___», Teile in richtiger Reihenfolge).
+/// Sätze mit genau einem Dativ- und einem Akkusativ-Teil — oder zwei
+/// Akkusativen (Doppelakkusativ: zuerst die Person) — direkt nebeneinander ⇒ (Satz mit «___ ___», Teile in richtiger Reihenfolge).
 List<({String satz, List<String> teile})> _stellungen(List<KasusSatz> saetze) {
   final aus = <({String satz, List<String> teile})>[];
   for (final s in saetze) {
-    if (s.dativ.length != 1 || s.akkusativ.length != 1) continue;
-    final d = s.dativ.single, a = s.akkusativ.single;
+    final beide = [...s.dativ, ...s.akkusativ];
+    if (beide.length != 2 || s.akkusativ.isEmpty) continue;
+    final d = beide.first, a = beide.last;
     for (final teile in [
       [d, a],
       [a, d],
@@ -251,7 +254,14 @@ UebungFrage? kasusUebungFrage(
         frage: '$wort + ___',
         hinweis: _bedeutung(e),
         antwort: _typAntwort[typ]!,
-        optionen: const ['Dativ', 'Akkusativ', 'Dativ + Akkusativ'],
+        // Erlaubt Duden zwei Muster (lehren: jemanden, auch jemandem), steht
+        // das andere nicht zur Wahl — genau EINE richtige Antwort.
+        optionen: [
+          for (final MapEntry(:key, :value) in _typAntwort.entries)
+            if (!((e['kasus_karte'] as Map)['auch'] as List? ?? const [])
+                .contains(key))
+              value,
+        ],
       );
     case uebungKasusArtikel:
       final l = _artikelLuecken(kasusSaetze(e, byId));

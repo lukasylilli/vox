@@ -60,12 +60,14 @@ void main() {
   };
   final r = Random(3);
 
-  test('kasus_typ: drei Antworten, die richtige aus kasus_karte', () {
+  test('kasus_typ: vier Antworten, die richtige aus kasus_karte', () {
     final f = uebungFrage(uebungKasusTyp, helfen, byId,
         schreiben: false, zufall: r)!;
     expect(f.frage, 'helfen + ___');
     expect(f.antwort, 'Dativ');
-    expect(f.optionen, ['Dativ', 'Akkusativ', 'Dativ + Akkusativ']);
+    expect(f.optionen, [
+      'Dativ', 'Akkusativ', 'Dativ + Akkusativ', 'Doppelakkusativ', //
+    ]);
   });
 
   test('kasus_artikel: Lücke im Begleiter, Ablenker aus derselben Familie', () {

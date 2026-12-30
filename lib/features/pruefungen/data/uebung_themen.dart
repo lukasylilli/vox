@@ -57,6 +57,7 @@ const uebungArtThemen = <String, List<String>>{
   'da_wahl_verb': [],
   'da_bedeutung': [],
   'da_satz': ['artikel', 'adjektive'],
+  'da_akk_frage': ['akkusativ', 'fragen'],
   // Reflexivverben
   'refl_pronomen': ['reflexiv', 'pronomen'],
   'refl_kasus': ['reflexiv', 'pronomen', ..._alleKasus],

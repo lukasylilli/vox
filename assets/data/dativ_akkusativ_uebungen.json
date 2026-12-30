@@ -1,5 +1,5 @@
 {
- "_info": "Deck ③ Dativ und Akkusativ Verben — Übungssätze (Lukas 2026-12-19/20, docs/zukunft/UEBUNGEN.md «۴ن»). Je Karte Sätze mit verschiedenen Pronomen, Zeiten und Begleitern. [[…]] = Teile des Verbs der Karte. <R:g|…> = Satzteil mit Kasusrolle R (N Nominativ · D Dativ · A Akkusativ) und Genus/Numerus g (m · f · n · p = Plural); ohne g = Pronomen/Name ohne Übung zu Endungen. Ein Satzteil ist [Begleiter] [Adjektive] Nomen. Endungen von Begleiter und Adjektiv rechnet der Code aus der Grammatik und prüft sie gegen den Satz (test/da_fragen_test.dart) — nie raten.",
+ "_info": "Deck ③ Dativ und Akkusativ Verben — Übungssätze (Lukas 2026-12-19/20, docs/zukunft/UEBUNGEN.md «۴ن»). Je Karte Sätze mit verschiedenen Pronomen, Zeiten und Begleitern. [[…]] = Teile des Verbs der Karte. <R:g|…> = Satzteil mit Kasusrolle R (N Nominativ · D Dativ · An Akkusativ) und Genus/Numerus g (m · f · n · p = Plural); ohne g = Pronomen/Name ohne Übung zu Endungen. Ein Satzteil ist [Begleiter] [Adjektive] Nomen. Endungen von Begleiter und Adjektiv rechnet der Code aus der Grammatik und prüft sie gegen den Satz (test/da_fragen_test.dart) — nie raten.",
  "saetze": {
   "verb_empfehlen": [
    {
@@ -2519,6 +2519,126 @@
     "zeit": "praeteritum",
     "fa": "مادر جوان به بچه‌ی گریانش رو کرد.",
     "en": "The young mother turned towards her crying child."
+   }
+  ],
+  "verb_abfragen": [
+   {
+    "satz": "<N:f|Die strenge Lehrerin> [[fragt]] <A:m|den neuen Schüler> <A:p|die unregelmäßigen Verben> [[ab]].",
+    "zeit": "praesens",
+    "fa": "معلم سخت‌گیر فعل‌های بی‌قاعده را از شاگرد جدید می‌پرسد.",
+    "en": "The strict teacher tests the new pupil on the irregular verbs."
+   },
+   {
+    "satz": "<N:m|Mein großer Bruder> [[hat]] <A|mich> <A:n|das ganze Gedicht> [[abgefragt]].",
+    "zeit": "perfekt",
+    "fa": "برادر بزرگم تمام شعر را از من پرسید.",
+    "en": "My big brother tested me on the whole poem."
+   },
+   {
+    "satz": "<N|Wir> [[fragten]] <A:p|unsere kleinen Kinder> <A:f|die wichtigste Regel> [[ab]].",
+    "zeit": "praeteritum",
+    "fa": "ما مهم‌ترین قاعده را از بچه‌های کوچکمان پرسیدیم.",
+    "en": "We tested our little children on the most important rule."
+   }
+  ],
+  "verb_kosten": [
+   {
+    "satz": "<N:f|Die lange Reise> [[kostet]] <A:m|den jungen Studenten> <A:m!|einen ganzen Monatslohn>.",
+    "zeit": "praesens",
+    "fa": "سفر طولانی برای دانشجوی جوان به اندازه‌ی یک ماه حقوق خرج برمی‌دارد.",
+    "en": "The long journey costs the young student a whole month's wages."
+   },
+   {
+    "satz": "<N:m|Dieser kleine Fehler> [[hat]] <A|sie> <A:m!|den sicheren Sieg> [[gekostet]].",
+    "zeit": "perfekt",
+    "fa": "این اشتباه کوچک به قیمت پیروزی قطعی‌شان تمام شد.",
+    "en": "This small mistake cost them certain victory."
+   },
+   {
+    "satz": "<N:n|Das alte Haus> [[kostete]] <A:p|meine armen Eltern> <A:p!|alle freien Wochenenden>.",
+    "zeit": "praeteritum",
+    "fa": "خانه‌ی قدیمی همه‌ی آخر هفته‌های آزاد پدر و مادر بیچاره‌ام را گرفت.",
+    "en": "The old house cost my poor parents all their free weekends."
+   }
+  ],
+  "verb_lehren": [
+   {
+    "satz": "<N:m|Der erfahrene Meister> [[lehrt]] <A:m|den jungen Lehrling> <A:n|das alte Handwerk>.",
+    "zeit": "praesens",
+    "fa": "استاد باتجربه پیشه‌ی قدیمی را به شاگرد جوان می‌آموزد.",
+    "en": "The experienced master teaches the young apprentice the old craft."
+   },
+   {
+    "satz": "<N:f|Diese schwere Zeit> [[hat]] <A|uns> <A:f|eine wichtige Lektion> [[gelehrt]].",
+    "zeit": "perfekt",
+    "fa": "این دوران سخت درس مهمی به ما آموخته است.",
+    "en": "This hard time has taught us an important lesson."
+   },
+   {
+    "satz": "<N:f|Unsere geduldige Großmutter> [[lehrte]] <A:p|die kleinen Kinder> <A:n|ein schönes Lied>.",
+    "zeit": "praeteritum",
+    "fa": "مادربزرگ صبورمان ترانه‌ی زیبایی به بچه‌های کوچک یاد داد.",
+    "en": "Our patient grandmother taught the little children a beautiful song."
+   }
+  ],
+  "verb_nennen": [
+   {
+    "satz": "<N:m|Der stolze Trainer> [[nennt]] <A:m|den jungen Spieler> <A:n!|ein großes Talent>.",
+    "zeit": "praesens",
+    "fa": "مربی مغرور بازیکن جوان را یک استعداد بزرگ می‌نامد.",
+    "en": "The proud coach calls the young player a great talent."
+   },
+   {
+    "satz": "<N|Du> [[hast]] <A|mich> <A:m!|einen schlechten Freund> [[genannt]].",
+    "zeit": "perfekt",
+    "fa": "تو مرا دوست بد نامیدی.",
+    "en": "You called me a bad friend."
+   },
+   {
+    "satz": "<N:p|Die alten Nachbarn> [[nannten]] <A:n|das ruhige Mädchen> <A:f!|eine kleine Maus>.",
+    "zeit": "praeteritum",
+    "fa": "همسایه‌های پیر دختر آرام را موش کوچولو صدا می‌زدند.",
+    "en": "The old neighbours called the quiet girl a little mouse."
+   }
+  ],
+  "verb_schimpfen_2": [
+   {
+    "satz": "<N:m|Der wütende Kunde> [[schimpft]] <A:m|den höflichen Verkäufer> <A:m!|einen frechen Betrüger>.",
+    "zeit": "praesens",
+    "fa": "مشتری عصبانی فروشنده‌ی باادب را کلاهبردار پررو می‌خواند.",
+    "en": "The furious customer calls the polite salesman a brazen cheat."
+   },
+   {
+    "satz": "<N|Er> [[hat]] <A|mich> <A:m!|einen alten Esel> [[geschimpft]].",
+    "zeit": "perfekt",
+    "fa": "او مرا خر پیر خواند.",
+    "en": "He called me an old ass."
+   },
+   {
+    "satz": "<N:p|Die enttäuschten Fans> [[schimpften]] <A:m|den reichen Trainer> <A:m!|einen faulen Hund>.",
+    "zeit": "praeteritum",
+    "fa": "هواداران ناامید مربی ثروتمند را سگ تنبل خواندند.",
+    "en": "The disappointed fans called the rich coach a lazy dog."
+   }
+  ],
+  "verb_taufen": [
+   {
+    "satz": "<N:n|Das kleine Mädchen> [[tauft]] <A:m|den braunen Hund> <A|Bruno>.",
+    "zeit": "praesens",
+    "fa": "دختر کوچک اسم سگ قهوه‌ای را برونو می‌گذارد.",
+    "en": "The little girl names the brown dog Bruno."
+   },
+   {
+    "satz": "<N|Wir> [[haben]] <A:f|unsere neue Katze> <A|Mimi> [[getauft]].",
+    "zeit": "perfekt",
+    "fa": "ما اسم گربه‌ی جدیدمان را میمی گذاشته‌ایم.",
+    "en": "We have named our new cat Mimi."
+   },
+   {
+    "satz": "<N:p|Meine lustigen Freunde> [[tauften]] <A:m|den dicken Kater> <A|Garfield>.",
+    "zeit": "praeteritum",
+    "fa": "دوست‌های شوخ من اسم گربه‌ی نر چاق را گارفیلد گذاشتند.",
+    "en": "My funny friends named the fat tomcat Garfield."
    }
   ]
  }

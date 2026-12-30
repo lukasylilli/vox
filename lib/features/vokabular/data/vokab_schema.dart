@@ -216,7 +216,12 @@ const vokabRegister = ['formell', 'neutral', 'umgangssprachlich'];
 const vokabKasusRollen = ['nominativ', 'akkusativ', 'dativ', 'genitiv'];
 
 /// Regel 30 (Lukas 2026-12-07): `kasus_karte.typ` — Objekte des Verbs.
-const vokabKasusKartenTypen = ['dativ', 'akkusativ', 'dativ_akkusativ'];
+const vokabKasusKartenTypen = [
+  'dativ',
+  'akkusativ',
+  'dativ_akkusativ',
+  'doppelakkusativ', // jemanden etwas lehren (Lukas 2026-12-30)
+];
 
 /// Ablaut-Muster: Vokale Infinitiv–Präteritum–Partizip II, z. B. «i-a-u».
 final vokabAblautMuster = RegExp(r'^[a-zäöüie]{1,3}(-[a-zäöüie]{1,3}){2}$');
@@ -764,12 +769,19 @@ VokabPruefung vokabPruefeKarte(Map<String, dynamic> roh) {
         !vokabKasusKartenTypen.contains(kk['typ']) ||
         fragen is! List ||
         fragen.isEmpty ||
-        fragen.any((f) => !const ['wem', 'wen', 'was'].contains(f))) {
+        fragen.any((f) => !const ['wem', 'wen', 'was', 'wie'].contains(f))) {
       fehler.add('[$label] kasus_karte muss {typ: dativ | akkusativ | '
-          'dativ_akkusativ, fragen: [wem | wen | was]} sein');
+          'dativ_akkusativ | doppelakkusativ, fragen: [wem | wen | was | '
+          'wie]} sein');
     } else if (wortart != 'verb') {
       fehler.add('[$label] kasus_karte nur bei Verben');
     }
+  }
+  // Kasusnamen immer ausgeschrieben (Lukas 2026-12-30, kasus_namen.dart).
+  final kurz = _kasusKurz(karte);
+  if (kurz != null) {
+    fehler.add('[$label] Kasus abgekürzt oder umgeschrieben: «$kurz» — immer '
+        'Akkusativ · Dativ · Genitiv · Nominativ');
   }
   final hv = karte['hinweis_vorne'];
   if (hv != null &&
@@ -988,4 +1000,23 @@ String _lueckenStamm(String wortart, String wort) {
     }
   }
   return lemma;
+}
+
+final _kasusKurzRe = RegExp(
+  r'(?<![\p{L}])(Akk|Dat)(?![\p{L}])|\+ ?Gen(?![\p{L}])|[آا]کوزاتیو|داتیو',
+  unicode: true,
+);
+
+/// Erster Text der Karte mit abgekürztem/umgeschriebenem Kasusnamen.
+String? _kasusKurz(Object? x) {
+  if (x is String) return _kasusKurzRe.hasMatch(x) ? x : null;
+  final kinder = x is Map
+      ? x.values
+      : x is List
+      ? x
+      : const [];
+  for (final k in kinder) {
+    if (_kasusKurz(k) case final t?) return t;
+  }
+  return null;
 }

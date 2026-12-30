@@ -19,6 +19,9 @@
 //          · da_bedeutung  Bedeutung des Satzes (Auswahl)
 //          · da_satz       nur Bedeutung + Grundformen gegeben ⇒ alle
 //                          Begleiter, Adjektive und Verbteile tippen
+//          · da_akk_frage  nur Doppelakkusativ (Lukas 2026-12-30): ein Akkusativ
+//                          ist markiert ⇒ Wen? · Was? · Wie? (jemanden etwas
+//                          lehren, jemanden einen Lügner nennen)
 //          Die fünf älteren Übungen des Decks (kasus_fragen.dart) bleiben.
 //          EINE richtige Antwort (Lukas 2026-12-07/17): Endungen rechnet der
 //          Code aus der Grammatik (Kasus + Genus + Begleiter), die Sätze
@@ -38,6 +41,8 @@ const uebungDaWahlVerb = 'da_wahl_verb';
 const uebungDaBedeutung = 'da_bedeutung';
 const uebungDaSatz = 'da_satz';
 
+const uebungDaAkkFrage = 'da_akk_frage';
+
 const uebungenDa = {
   uebungDaBegleiter,
   uebungDaAdjektiv,
@@ -48,6 +53,7 @@ const uebungenDa = {
   uebungDaWahlVerb,
   uebungDaBedeutung,
   uebungDaSatz,
+  uebungDaAkkFrage,
 };
 
 const _zeitName = {
@@ -170,14 +176,27 @@ String daAdjektivEndung(DaBegleiter? b, String k, String g) {
 
 /// Ein Stück eines Satzes: Text, Verbteil oder Satzteil mit Rolle.
 class DaTeil {
-  DaTeil.text(this.text) : art = 0, rolle = null, genus = null;
-  DaTeil.verb(this.text) : art = 1, rolle = null, genus = null;
-  DaTeil.rolle(this.text, this.rolle, this.genus) : art = 2;
+  DaTeil.text(this.text)
+    : art = 0,
+      rolle = null,
+      genus = null,
+      ohnePronomen = true;
+  DaTeil.verb(this.text)
+    : art = 1,
+      rolle = null,
+      genus = null,
+      ohnePronomen = true;
+  DaTeil.rolle(this.text, this.rolle, this.genus, {this.ohnePronomen = false})
+    : art = 2;
 
   final String text;
   final int art; // 0 Text · 1 Verb · 2 Rolle
   final String? rolle; // N · D · A
   final String? genus; // m · f · n · p, null = Pronomen/ohne Übung
+
+  /// «<A:m!|einen Lügner>»: Endungen üben, aber kein Pronomen — nach nennen,
+  /// taufen … und bei Maßangaben (kosten) passt «ihn/es» nicht.
+  final bool ohnePronomen;
 
   List<String> get woerter => text.split(' ');
 
@@ -221,7 +240,7 @@ class DaTeil {
 
 typedef DaSatz = ({List<DaTeil> teile, String zeit, Map<String, String> ueb});
 
-final _re = RegExp(r'\[\[(.+?)\]\]|<([NDA])(?::([mfnp]))?\|([^>]+)>');
+final _re = RegExp(r'\[\[(.+?)\]\]|<([NDA])(?::([mfnp])(!)?)?\|([^>]+)>');
 
 List<DaTeil> daTeile(String satz) {
   final out = <DaTeil>[];
@@ -231,7 +250,12 @@ List<DaTeil> daTeile(String satz) {
     out.add(
       m.group(1) != null
           ? DaTeil.verb(m.group(1)!)
-          : DaTeil.rolle(m.group(4)!, m.group(2), m.group(3)),
+          : DaTeil.rolle(
+              m.group(5)!,
+              m.group(2),
+              m.group(3),
+              ohnePronomen: m.group(4) != null,
+            ),
     );
     pos = m.end;
   }
@@ -280,6 +304,20 @@ String _text(DaSatz s, String? Function(DaTeil t, int i) luecke) {
 
 String _sauber(DaSatz s) => _text(s, (_, _) => null);
 
+/// Satz, in dem nur [ziel] mit «…» markiert ist.
+String _markiert(DaSatz s, DaTeil ziel) => _text(s, (t, i) {
+  if (!identical(t, ziel)) return null;
+  final w = t.woerter;
+  if (w.length == 1) return '«${w.single}»';
+  return i == 0
+      ? '«${w[i]}'
+      : i == w.length - 1
+      ? '${w[i]}»'
+      : null;
+});
+
+const _frageWort = {'wen': 'Wen?', 'wem': 'Wem?', 'was': 'Was?', 'wie': 'Wie?'};
+
 /// Wort am Satzanfang groß wie im Satz (Lemma «der» ⇒ «Der»).
 String _wieIm(String vorbild, String w) =>
     vorbild.isNotEmpty && vorbild[0] != vorbild[0].toLowerCase() && w.isNotEmpty
@@ -289,6 +327,19 @@ String _wieIm(String vorbild, String w) =>
 Iterable<DaTeil> _rollen(DaSatz s) => s.teile.where((t) => t.art == 2);
 Iterable<DaTeil> _mitGenus(DaSatz s) =>
     _rollen(s).where((t) => t.genus != null);
+
+/// Teile, für die ein Pronomen stehen kann (da_pronomen).
+Iterable<DaTeil> _mitPronomen(DaSatz s) =>
+    _mitGenus(s).where((t) => !t.ohnePronomen);
+
+/// Die zwei Akkusative eines Satzes (Person zuerst), sonst leer.
+List<DaTeil> _zweiAkkusative(DaSatz s) {
+  final a = [
+    for (final t in _rollen(s))
+      if (t.rolle == 'A') t,
+  ];
+  return a.length == 2 ? a : const [];
+}
 
 int _begleiterZahl(DaSatz s) =>
     _mitGenus(s).where((t) => t.begleiter != null).length;
@@ -307,12 +358,13 @@ List<DaTeil> _formTeile(DaSatz s) => [
       t,
 ];
 
-/// Rollen eines Satzes mit verschiedenem Text (da_rolle).
+/// Satzteile mit verschiedenem Text und mindestens zwei Rollen (da_rolle);
+/// zwei Akkusative im Satz sind erlaubt (Doppelakkusativ).
 bool _rollenEindeutig(DaSatz s) {
   final r = _rollen(s).toList();
   return r.length >= 2 &&
       {for (final t in r) t.text.toLowerCase()}.length == r.length &&
-      {for (final t in r) t.rolle}.length == r.length;
+      {for (final t in r) t.rolle}.length >= 2;
 }
 
 int _satzFelder(DaSatz s) =>
@@ -333,7 +385,7 @@ List<DaSatz> _passend(String uebung, Map<String, dynamic> e) {
     ],
     uebungDaPronomen => [
       for (final s in alle)
-        if (_mitGenus(s).isNotEmpty) s,
+        if (_mitPronomen(s).isNotEmpty) s,
     ],
     uebungDaRolle => [
       for (final s in alle)
@@ -356,6 +408,11 @@ List<DaSatz> _passend(String uebung, Map<String, dynamic> e) {
     uebungDaSatz => [
       for (final s in alle)
         if (_satzFelder(s) >= 3) s,
+    ],
+    uebungDaAkkFrage => [
+      if (_typ(e) == 'doppelakkusativ' && _fragen(e).length == 2)
+        for (final s in alle)
+          if (_zweiAkkusative(s).isNotEmpty) s,
     ],
     _ => const [],
   };
@@ -423,6 +480,12 @@ bool _aehnlich(Map<String, dynamic> a, Map<String, dynamic> b) =>
 
 /// Das Verb der Karte («Bescheid geben» ⇒ «geben»).
 String _verbWort(Map<String, dynamic> e) => '${e['wort']}'.split(' ').last;
+
+/// Fragewörter der beiden Akkusative (Regel 30): [wen, was] · [wen, wie].
+List<String> _fragen(Map<String, dynamic> e) => [
+  for (final f in ((e['kasus_karte'] as Map?)?['fragen'] as List?) ?? const [])
+    '$f',
+];
 
 String _typ(Map<String, dynamic> e) => '${(e['kasus_karte'] as Map?)?['typ']}';
 
@@ -553,7 +616,7 @@ UebungFrage? daUebungFrage(
       );
     case uebungDaPronomen:
       final felder = <String>[], teile = <String>[];
-      for (final t in _mitGenus(s)) {
+      for (final t in _mitPronomen(s)) {
         felder.add('${t.text} ⇒');
         teile.add(_pronomen[t.rolle]![t.genus]!);
       }
@@ -581,19 +644,21 @@ UebungFrage? daUebungFrage(
       return UebungFrage(
         wortId: id,
         uebung: uebung,
-        frage: _text(s, (t, i) {
-          if (!identical(t, ziel)) return null;
-          final w = t.woerter;
-          if (w.length == 1) return '«${w.single}»';
-          return i == 0
-              ? '«${w[i]}'
-              : i == w.length - 1
-              ? '${w[i]}»'
-              : null;
-        }),
+        frage: _markiert(s, ziel),
         hinweis: s.ueb,
         antwort: _kasusName[ziel.rolle]!,
         optionen: const ['Nominativ', 'Dativ', 'Akkusativ'],
+      );
+    case uebungDaAkkFrage:
+      final zwei = _zweiAkkusative(s);
+      final nr = r.nextInt(2);
+      return UebungFrage(
+        wortId: id,
+        uebung: uebung,
+        frage: _markiert(s, zwei[nr]),
+        hinweis: s.ueb,
+        antwort: _frageWort[_fragen(e)[nr]]!,
+        optionen: _frageWort.values.toList(),
       );
     case uebungDaWahlForm:
       final ft = _formTeile(s);

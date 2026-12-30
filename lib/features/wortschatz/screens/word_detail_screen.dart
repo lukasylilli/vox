@@ -12,6 +12,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/constants/app_sizes.dart';
+import '../../../core/constants/kasus_namen.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/models/word_model.dart';
 import '../../../core/widgets/article_badge.dart';
@@ -177,7 +178,7 @@ class _WordDetailView extends StatelessWidget {
             ),
 
           // ── Grammar note ────────────────────────────────────────────────
-          if (model.grammarNote != null)
+          if (grammatikNotizText(model.grammarNote) case final notiz?)
             _Section(
               title: AppL10n.t(context, 'grammar_note'),
               child: Container(
@@ -186,7 +187,7 @@ class _WordDetailView extends StatelessWidget {
                   color       : scheme.primary.withValues(alpha: 0.06),
                   borderRadius: BorderRadius.circular(AppSizes.radiusMd),
                 ),
-                child: Text(model.grammarNote!, style: theme.textTheme.bodyMedium),
+                child: Text(notiz, style: theme.textTheme.bodyMedium),
               ),
             ),
 

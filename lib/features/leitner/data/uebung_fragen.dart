@@ -163,7 +163,8 @@ export 'da_fragen.dart'
         uebungDaWahlForm,
         uebungDaWahlVerb,
         uebungDaBedeutung,
-        uebungDaSatz;
+        uebungDaSatz,
+        uebungDaAkkFrage;
 export 'refl_satz_fragen.dart'
     show
         uebungenRefl2,
@@ -460,6 +461,8 @@ const uebungenNeu = [
   uebungDaWahlVerb,
   uebungDaBedeutung,
   uebungDaSatz,
+  // Doppelakkusativ (Lukas 2026-12-30).
+  uebungDaAkkFrage,
   uebungReflPronomen,
   uebungReflKasus,
   uebungReflMitOhne,

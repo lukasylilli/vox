@@ -117,9 +117,9 @@ const rmStrukturText = <String, Map<String, String>>{
     'fa': 'zu + مصدر در آخر جمله',
     'en': 'zu + infinitive at the end',
   },
-  'akk': {'fa': 'اسم در حالت Akkusativ', 'en': 'a noun in the accusative'},
-  'nom': {'fa': 'اسم در حالت Nominativ', 'en': 'a noun in the nominative'},
-  'dat': {'fa': 'اسم در حالت Dativ', 'en': 'a noun in the dative'},
+  'akk': {'fa': 'اسم در حالت Akkusativ', 'en': 'a noun in the Akkusativ'},
+  'nom': {'fa': 'اسم در حالت Nominativ', 'en': 'a noun in the Nominativ'},
+  'dat': {'fa': 'اسم در حالت Dativ', 'en': 'a noun in the Dativ'},
   'adj': {
     'fa': 'صفت بدون پسوند (مثل ruhig)',
     'en': 'an adjective without ending (like ruhig)',
@@ -134,7 +134,7 @@ const rmStrukturText = <String, Map<String, String>>{
   },
   'datinv': {
     'fa': 'اسم در حالت Dativ، بعد فوراً فعل صرف‌شده',
-    'en': 'a noun in the dative, then directly the conjugated verb',
+    'en': 'a noun in the Dativ, then directly the conjugated verb',
   },
   'verb2': {
     'fa': 'فعل صرف‌شده (جمع)',
@@ -173,7 +173,7 @@ const rmStrukturText = <String, Map<String, String>>{
     'fa': 'مصدر بدون zu در آخر جمله',
     'en': 'the infinitive without zu at the end',
   },
-  'gen': {'fa': 'اسم در حالت Genitiv', 'en': 'a noun in the genitive'},
+  'gen': {'fa': 'اسم در حالت Genitiv', 'en': 'a noun in the Genitiv'},
 };
 
 /// Falsche Strukturen je Typ — nur solche, die sicher falsch sind (nach

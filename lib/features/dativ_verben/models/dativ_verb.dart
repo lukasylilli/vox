@@ -1,28 +1,28 @@
 // FILE: lib/features/dativ_verben/models/dativ_verb.dart
 import 'package:flutter/foundation.dart';
 
+import '../../../core/constants/kasus_namen.dart';
+
 enum CaseType {
   datumOnly,
   dativAkkusativ,
-  akkusativOnlyConfusable;
+  akkusativOnlyConfusable,
+  doppelakkusativ;
 
   static CaseType fromJson(String v) => switch (v) {
         'dativ_only'                 => datumOnly,
         'dativ_akkusativ'            => dativAkkusativ,
         'akkusativ_only_confusable'  => akkusativOnlyConfusable,
+        'doppelakkusativ'            => doppelakkusativ,
         _                            => datumOnly,
       };
 
+  /// Name — einzige Quelle: core/constants/kasus_namen.dart.
   String get labelDe => switch (this) {
-        datumOnly                  => 'Dativ',
-        dativAkkusativ             => 'Dativ + Akkusativ',
-        akkusativOnlyConfusable    => 'Akkusativ (!)',
-      };
-
-  String get labelFa => switch (this) {
-        datumOnly                  => 'case_dativ_only',
-        dativAkkusativ             => 'Dativ + Akkusativ',
-        akkusativOnlyConfusable    => 'case_akk_common',
+        datumOnly                  => kasusTypNamen['dativ']!,
+        dativAkkusativ             => kasusTypNamen['dativ_akkusativ']!,
+        akkusativOnlyConfusable    => kasusTypNamen['akkusativ']!,
+        doppelakkusativ            => kasusTypNamen['doppelakkusativ']!,
       };
 }
 

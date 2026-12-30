@@ -207,6 +207,43 @@ void main() {
     });
   });
 
+  group('Doppelakkusativ (Lukas 2026-12-30)', () {
+    final byId = {
+      ..._deck(),
+      'nennen': {
+        ..._verb(
+          'nennen',
+          'nennen',
+          'doppelakkusativ',
+          fa: 'نامیدن',
+          en: 'to call',
+          saetze: ['<N:f|Die Frau> [[nennt]] <A|ihn> <A:m!|einen Lügner>.'],
+        ),
+        'kasus_karte': {
+          'typ': 'doppelakkusativ',
+          'fragen': ['wen', 'wie'],
+        },
+      },
+    };
+    test('da_akk_frage: Wen? für die Person, Wie? für den Namen', () {
+      final f = uebungKarte(uebungDaAkkFrage, byId['nennen']!, byId)!;
+      expect(
+        f.antwort,
+        f.frage.contains('«ihn»') ? 'Wen?' : 'Wie?',
+        reason: f.frage,
+      );
+      expect(f.optionen, ['Wen?', 'Wem?', 'Was?', 'Wie?']);
+      expect(uebungPasst(uebungDaAkkFrage, byId['geben']!, byId), isFalse);
+    });
+    test('kein Pronomen für den Namen, aber Endung und Rolle', () {
+      final p = uebungKarte(uebungDaPronomen, byId['nennen']!, byId)!;
+      expect(p.teilAntworten, ['sie']);
+      final b = uebungKarte(uebungDaBegleiter, byId['nennen']!, byId)!;
+      expect(b.teilAntworten, ['Die', 'einen']);
+      expect(uebungPasst(uebungDaRolle, byId['nennen']!, byId), isTrue);
+    });
+  });
+
   test('Daten: Endungen stimmen mit der Grammatik, Rollen passen zum Verb', () {
     final d = jsonDecode(File(vokabDaDatei).readAsStringSync()) as Map;
     final deck =
@@ -235,11 +272,19 @@ void main() {
         if (!teile.any((t) => t.art == 1)) fehler.add('kein Verb: $satz');
         if (!rollen.contains('N')) fehler.add('kein Nominativ: $satz');
         final ct = typ[key];
-        if (ct != 'akkusativ_only_confusable' && !rollen.contains('D')) {
+        if (!const {
+              'akkusativ_only_confusable',
+              'doppelakkusativ',
+            }.contains(ct) &&
+            !rollen.contains('D')) {
           fehler.add('kein Dativ: $satz');
         }
         if (ct != 'dativ_only' && !rollen.contains('A')) {
           fehler.add('kein Akkusativ: $satz');
+        }
+        if (ct == 'doppelakkusativ' &&
+            teile.where((t) => t.rolle == 'A').length != 2) {
+          fehler.add('nicht zwei Akkusative: $satz');
         }
         for (final t in teile) {
           if (t.art != 2 || t.genus == null) continue;
@@ -292,12 +337,18 @@ void main() {
       for (final e in byId.values)
         if (istDaKarte(e)) e,
     ];
-    expect(deck.length, 126);
+    expect(deck.length, 132);
     final zaehl = <String, int>{};
     final fehler = <String>[];
     for (final e in deck) {
       for (final u in uebungenDa) {
         final f = uebungKarte(u, e, byId);
+        // «Wen? Was? Wie?» gibt es nur beim Doppelakkusativ.
+        if (u == uebungDaAkkFrage &&
+            (e['kasus_karte'] as Map)['typ'] != 'doppelakkusativ') {
+          if (f != null) fehler.add('$u ohne Doppelakkusativ ${e['id']}');
+          continue;
+        }
         if (f == null) {
           fehler.add('$u fehlt ${e['id']}');
           continue;
@@ -327,7 +378,7 @@ void main() {
     expect(fehler.take(20), isEmpty);
     // Lukas: für jedes Wort ALLE Übungsarten des Decks.
     for (final u in uebungenDa) {
-      expect(zaehl[u], 126, reason: u);
+      expect(zaehl[u], u == uebungDaAkkFrage ? 6 : 132, reason: u);
     }
   });
 }

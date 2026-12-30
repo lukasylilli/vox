@@ -17,6 +17,7 @@ import 'package:drift/drift.dart' show Value, DoUpdate;
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../constants/kasus_namen.dart';
 import '../database/app_database.dart';
 import 'seed_wortschluessel.dart';
 
@@ -104,7 +105,7 @@ class DataSeedService {
         level          : Value(j['cefr_level'] as String?),
         examplesJson   : Value(jsonEncode([j['example_de']])),
         conjugationJson: Value(conjugationJson),
-        grammarNote    : Value(j['case_type'] as String?),
+        grammarNote    : Value(grammatikNotizText(j['case_type'] as String?)),
       );
       woerter.add(companion);
     }
@@ -128,7 +129,7 @@ class DataSeedService {
         meaningEn   : Value(j['meaning_en'] as String?),
         level       : Value(j['cefr_level'] as String?),
         examplesJson: Value(jsonEncode([j['example_de']])),
-        grammarNote : Value(j['connector_type'] as String?),
+        grammarNote : Value(grammatikNotizText(j['connector_type'] as String?)),
       );
       woerter.add(companion);
     }
@@ -193,7 +194,7 @@ class DataSeedService {
           examplesJson: Value(
             memberExamples.isEmpty ? null : jsonEncode(memberExamples),
           ),
-          grammarNote : Value('$prep + ${m['case'] ?? ''}'),
+          grammarNote : Value(grammatikNotizText('$prep + ${m['case'] ?? ''}')),
         );
         woerter.add(companion);
       }

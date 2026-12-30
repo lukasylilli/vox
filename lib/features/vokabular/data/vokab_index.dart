@@ -30,6 +30,7 @@
 // Leitner-Stand und keine Listen — die liegen in drift (فاز S).
 import 'dart:convert';
 
+import '../../../core/constants/kasus_namen.dart' show kasusTypNamen;
 import '../../../core/grammatikon/wortgruppen.dart'
     show hatUntrennbareVorsilbe, istGemischtesVerb, keinPartizip, keinVerbAlsNomen;
 import '../../../core/wort/wort_form.dart' show ohneNomenArtikel;
@@ -322,13 +323,9 @@ Map<String, String>? vokabFormen3(Map<String, dynamic> karte) {
 String? vokabKasusMuster(Map<String, dynamic> eintrag) {
   final kk = eintrag['kasus_karte'];
   if (kk is! Map) return null;
-  final kasus = switch (kk['typ']) {
-    'dativ' => '+ Dativ',
-    'akkusativ' => '+ Akkusativ',
-    'dativ_akkusativ' => '+ Dativ + Akkusativ',
-    _ => null,
-  };
-  if (kasus == null) return null;
+  final name = kasusTypNamen[kk['typ']];
+  if (name == null) return null;
+  final kasus = '+ $name';
   final fragen = [
     for (final f in (kk['fragen'] as List?) ?? const [])
       if (f is String && f.isNotEmpty) '${f[0].toUpperCase()}${f.substring(1)}?',

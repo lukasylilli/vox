@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/constants/article_colors.dart';
+import '../../../core/constants/kasus_namen.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/models/word_model.dart';
 import '../../../core/widgets/article_badge.dart';
@@ -171,9 +172,9 @@ class _BackFace extends StatelessWidget {
             ],
 
             // Grammar note
-            if (model.grammarNote != null) ...[
+            if (grammatikNotizText(model.grammarNote) case final notiz?) ...[
               const SizedBox(height: 8),
-              Text(model.grammarNote!,
+              Text(notiz,
                 style: theme.textTheme.bodySmall?.copyWith(
                   color: scheme.primary,
                   fontStyle: FontStyle.italic,
