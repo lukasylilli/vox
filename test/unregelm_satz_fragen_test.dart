@@ -145,9 +145,9 @@ void main() {
   group('Übungen', () {
     final ausnahmen = {
       // Keine Präteritum-Tabelle: Verben nur in der 3. Person.
-      uebungUnr2Tabelle: 14,
+      uebungUnr2Tabelle: 15,
       // Kein Imperativ: Modalverben und Verben ohne sinnvollen Imperativ.
-      uebungUnr2Imperativ: 58,
+      uebungUnr2Imperativ: 60,
       // Zu wenige sichere falsche Formen.
       uebungUnr2Falle: 4,
     };
@@ -310,6 +310,10 @@ void main() {
         ('verb_wiegen_2', ['wiegte', 'gewiegt']),
         ('verb_haengen', ['hängte', 'gehängt']),
         ('verb_bewegen_3', ['bewegte']),
+        ('verb_erschrecken', ['erschreckte', 'erschreckt']),
+        ('verb_schleifen', ['schleifte', 'geschleift']),
+        ('verb_schwellen', ['schwellte', 'geschwellt']),
+        ('verb_weichen', ['weichte', 'geweicht']),
       ]) {
         for (final form in const ['praeteritum', 'partizip2']) {
           final f = urFalle(byId[id]!, form);
@@ -318,6 +322,17 @@ void main() {
                 reason: '$id $x');
           }
         }
+      }
+    });
+
+    test('zweiteiliges Verb (spazieren gehen): falsche Formen behalten die '
+        'Form «ging spazieren» / «spazieren gegangen»', () {
+      final e = byId['verb_spazieren_gehen']!;
+      for (final x in urFalle(e, 'praeteritum')!.falsch) {
+        expect(x, matches(r'^\S+ spazieren$'));
+      }
+      for (final x in urFalle(e, 'partizip2')!.falsch) {
+        expect(x, matches(r'^spazieren \S+$'));
       }
     });
 

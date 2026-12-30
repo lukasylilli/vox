@@ -226,7 +226,7 @@ void main() {
     expect(vokabUnregelmEintrag(ohne), isNull);
   });
 
-  test('Wächter: alle 244 Deck-Karten haben Formen, Hilfsverb und Satz', () {
+  test('Wächter: alle 252 Deck-Karten haben Formen, Hilfsverb und Satz', () {
     final idx = <String, Map<String, dynamic>>{};
     for (final f in Directory(
       'assets/vocab_index',
@@ -247,7 +247,7 @@ void main() {
                 )
                 as List)
             .cast<Map<String, dynamic>>();
-    expect(deck.length, 244);
+    expect(deck.length, 252);
     var ablaut = 0;
     for (final z in deck) {
       final e = idx[z['karte']];

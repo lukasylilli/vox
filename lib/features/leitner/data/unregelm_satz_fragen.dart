@@ -196,7 +196,16 @@ Map<String, String> urTabelle(Map<String, dynamic> e, String zeit) {
 String urInfinitiv(Map<String, dynamic> e) => '${_ur(e)?['infinitiv'] ?? ''}';
 bool _sich(Map<String, dynamic> e) => _ur(e)?['sich'] == true;
 bool _modal(Map<String, dynamic> e) => _ur(e)?['modal'] == true;
-String? _praefix(Map<String, dynamic> e) => _ur(e)?['praefix'] as String?;
+
+/// Trennbarer Teil: Präfix der Karte oder das erste Wort eines
+/// zweiteiligen Verbs («spazieren gehen» ⇒ «spazieren », mit Leerzeichen).
+String? _praefix(Map<String, dynamic> e) {
+  final p = _ur(e)?['praefix'] as String?;
+  if (p != null) return p;
+  final inf = urInfinitiv(e);
+  final i = inf.indexOf(' ');
+  return i > 0 ? inf.substring(0, i + 1) : null;
+}
 String? _untrennbar(Map<String, dynamic> e) =>
     _ur(e)?['untrennbar'] as String?;
 
@@ -414,6 +423,7 @@ const _nurDrittePerson = {
   'verb_dringen',
   'verb_fliessen',
   'verb_verderben',
+  'verb_schwellen',
 };
 
 /// Verben dieser Bedeutung ohne sinnvollen Imperativ (Dinge, Vorgänge,
@@ -431,7 +441,7 @@ const _keinImperativ = {
   'verb_sinken', 'verb_aussehen', 'verb_klingen_2', 'verb_anfangen_3',
   'verb_abfliegen', 'verb_zurechtkommen', 'verb_bewegen_3',
   'verb_brennen', 'verb_dringen', 'verb_fliessen', 'verb_verderben',
-  'verb_frieren', 'verb_gleichen',
+  'verb_frieren', 'verb_gleichen', 'verb_schwellen', 'verb_uebertragen_6',
 };
 
 /// Personen von unr2_person: Form ≠ Infinitiv (sonst stünde die Antwort in
@@ -459,6 +469,10 @@ const _auchSchwach = {
   'verb_schaffen',
   'verb_wiegen_2',
   'verb_bewegen_3',
+  'verb_erschrecken',
+  'verb_schleifen',
+  'verb_schwellen',
+  'verb_weichen',
 };
 
 String _ohnePraefix(String w, String? p) =>
@@ -519,7 +533,7 @@ _grund(Map<String, dynamic> e) {
     if (g.p == null) return basis;
     if (g.trennbar) {
       // Partizip: ab + gefahren; Präteritum: «fuhr ab».
-      return partizip ? '${g.p}$basis' : '$basis ${g.p}';
+      return partizip ? '${g.p}$basis' : '$basis ${g.p!.trim()}';
     }
     return '${g.p}$basis';
   }
