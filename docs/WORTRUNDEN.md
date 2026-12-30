@@ -6,7 +6,7 @@
 
 ## جلسه‌های تازه (از 2026-10-31؛ جدیدترین بالا)
 
-- **2026-12-30 · Dativ und Akkusativ (Doppelakkusativ) و Verben mit Präpositionen دور ۱ ✅ (+۲۱ کارت فعل، Duden):** schimpfen_2 (Duden ۲، gehoben) · ۲۰ کارت حرف اضافه (`verb_enden_mit` … فهرست: `BUCHLISTEN.md` بند ۴) · ۳۴ کارت جمله و خلاصه.
+- **2026-12-30 · Dativ und Akkusativ (Doppelakkusativ) و Verben mit Präpositionen دور ۱ ✅ (+۲۱ کارت فعل):** schimpfen_2 (Duden ۲، gehoben) · ۲۰ کارت حرف اضافه از روی کارت مادر، Regel 28 (`verb_enden_mit` … فهرست: `BUCHLISTEN.md` بند ۴) · ۳۴ کارت جمله و خلاصه.
 - **2026-12-30 · deck Unregelmäßige Verben، ۸ فعل آخر ✅ (+۳۳ کارت، Duden):** bergen ۳ · besinnen ۳ · erschrecken ۲ («sich erschrecken» در anmerkung) · schleifen ۳ قوی + ۳ ضعیف · schwellen ۲ + ۳ · spazieren gehen ۱ · übertragen ۸ · weichen ۳ + ۲. Fehler 0 · Warnungen 0.
 - **2026-12-30 · deck Unregelmäßige Verben، فعل‌های بی‌کارت ✅ (+۶۸ کارت، ۱۷ فعل، Duden):** aussteigen ۲ · betrügen ۳ · binden ۳ (Duden ۱+۳+۴ یکی) · brennen ۱۰ (۲+۵ یکی) · dringen ۳ · fliehen ۲ · fließen ۳ · frieren ۳ (es friert / یخ بستن با sein جدا) · gleichen ۱ · greifen ۸ · heben ۷ (۵+۶ یکی) · kriechen ۵ (۱+۲ یکی) · meiden ۱ · überwinden ۴ · verderben ۶ · wegwerfen ۳ · weisen ۴. Fehler 0 · Warnungen 0.
 - **2026-12-24 · deck Goethe B2 Redemittel، کلمه‌های بی‌کارت ✅ (+۱۸ کارت، ۶ کلمه، Duden):** جزئیات ⇒ `docs/zukunft/UEBUNGEN.md` «۴خ» (ج). Fehler 0 · Warnungen 0.
