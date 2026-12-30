@@ -1,0 +1,187 @@
+{
+  "schema": "3.0",
+  "id": "verb_umstellen",
+  "wort": "umstellen",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "جابه‌جا کردن، جای (چیزی را) عوض کردن"
+    ],
+    "en": [
+      "to move, to rearrange"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Wohnen"
+  ],
+  "ipa": "ˈʊmˌʃtɛlən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Wir stellen heute das Sofa um.",
+      "uebersetzung": {
+        "fa": "امروز جای کاناپه را عوض می‌کنیم.",
+        "en": "We are moving the sofa today."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Sofa"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Wenn du die Sätze im zweiten Absatz umstellst, klingt der Text besser.",
+      "uebersetzung": {
+        "fa": "اگر جمله‌های پاراگراف دوم را جابه‌جا کنی، متن بهتر به گوش می‌رسد.",
+        "en": "If you rearrange the sentences in the second paragraph, the text sounds better."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "die Sätze"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "verrücken",
+      "uebersetzung": {
+        "fa": "جابه‌جا کردن",
+        "en": "to shift"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "um- (تغییر) + stellen (گذاشتن)",
+    "en": "um- (change) + stellen (to put)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "umstellen",
+      "praeteritum": "stellte um",
+      "partizip2": "umgestellt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "stelle um",
+        "du": "stellst um",
+        "er_sie_es": "stellt um",
+        "wir": "stellen um",
+        "ihr": "stellt um",
+        "sie_Sie": "stellen um"
+      },
+      "praeteritum": {
+        "ich": "stellte um",
+        "du": "stelltest um",
+        "er_sie_es": "stellte um",
+        "wir": "stellten um",
+        "ihr": "stelltet um",
+        "sie_Sie": "stellten um"
+      },
+      "konjunktiv1": {
+        "ich": "stelle um",
+        "du": "stellest um",
+        "er_sie_es": "stelle um",
+        "wir": "stellen um",
+        "ihr": "stellet um",
+        "sie_Sie": "stellen um"
+      },
+      "konjunktiv2": {
+        "ich": "stellte um",
+        "du": "stelltest um",
+        "er_sie_es": "stellte um",
+        "wir": "stellten um",
+        "ihr": "stelltet um",
+        "sie_Sie": "stellten um"
+      },
+      "imperativ": {
+        "du": "Stell um!",
+        "ihr": "Stellt um!",
+        "Sie": "Stellen Sie um!"
+      }
+    },
+    "partizip1": "umstellend",
+    "nominalisierung": "die Umstellung",
+    "praefix": {
+      "praefix": "um",
+      "grundverb": "stellen",
+      "wechselpraefix": true
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Sofa",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "کاناپه",
+          "en": "sofa"
+        },
+        "id_ref": "nomen_sofa"
+      },
+      {
+        "wort": "der Tisch",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "میز",
+          "en": "table"
+        },
+        "id_ref": "nomen_tisch"
+      },
+      {
+        "wort": "die Wohnung",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "آپارتمان",
+          "en": "flat"
+        },
+        "id_ref": "nomen_wohnung"
+      },
+      {
+        "wort": "das Zimmer",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "اتاق",
+          "en": "room"
+        },
+        "id_ref": "nomen_zimmer"
+      },
+      {
+        "wort": "der Stuhl",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "صندلی",
+          "en": "chair"
+        },
+        "id_ref": "nomen_stuhl"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

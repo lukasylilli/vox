@@ -37,6 +37,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich adressiere den Brief an Frau Berger.",
+      "uebersetzung": {
+        "fa": "نشانی خانم برگر را روی نامه می‌نویسم.",
+        "en": "I am addressing the letter to Ms Berger."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "خیلی وقت‌ها با sein: Der Brief ist an dich adressiert.",
+        "en": "Often with sein: Der Brief ist an dich adressiert."
+      },
+      "quelle": "verb_praep",
+      "muster": "etwas an + Akkusativ adressieren"
+    }
+  ],
   "synonyme": [
     {
       "wort": "ansprechen",
@@ -66,7 +86,10 @@
         "uebersetzung": {
           "fa": "بسته به نشانی همسایه‌ام است.",
           "en": "The parcel is addressed to my neighbour."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {

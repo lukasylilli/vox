@@ -59,6 +59,14 @@
         "en": "This product differs greatly from the others."
       },
       "quelle": "reflexiv"
+    },
+    {
+      "satz": "Die beiden Handys unterscheiden sich in der Größe.",
+      "uebersetzung": {
+        "fa": "فرق این دو گوشی در اندازه است.",
+        "en": "The two phones differ in size."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -69,6 +77,14 @@
       },
       "quelle": "reflexiv",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "von می‌گوید چیزی با چه چیز دیگری فرق دارد، in می‌گوید در چه ویژگی‌ای. اینجا in + Dativ است.",
+        "en": "von says what something differs from, in says in which feature. Here in takes the Dativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich in + Dativ unterscheiden"
     }
   ],
   "synonyme": [
@@ -125,6 +141,18 @@
         },
         "frage_sache": "wovon",
         "frage_person": "von wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "sich in + Dativ unterscheiden",
+        "bedeutung": "in einem bestimmten Punkt verschieden sein",
+        "beispiel": "Die beiden Handys unterscheiden sich in der Größe.",
+        "uebersetzung": {
+          "fa": "فرق این دو گوشی در اندازه است.",
+          "en": "The two phones differ in size."
+        },
+        "frage_sache": "worin",
+        "frage_person": null,
         "register": "neutral"
       }
     ],

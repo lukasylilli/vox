@@ -1,0 +1,179 @@
+{
+  "schema": "3.0",
+  "id": "verb_auseinandersetzen_3",
+  "wort": "auseinandersetzen",
+  "homograph": "3",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(ارث یا مال مشترک را از راه قانونی) تقسیم کردن"
+    ],
+    "en": [
+      "to partition (joint property, an estate)"
+    ]
+  },
+  "niveau": "C2",
+  "themen": [
+    "Recht"
+  ],
+  "ipa": "aʊ̯sʔaɪ̯ˈnandɐˌzɛt͡sn̩",
+  "anmerkung": "Rechtssprache; über ein Erbe reflexiv: Die Erben setzen sich auseinander.",
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Geschwister setzen das Eigentum auseinander.",
+      "uebersetzung": {
+        "fa": "خواهر و برادرها دارایی را قانونی تقسیم می‌کنند.",
+        "en": "The siblings are partitioning the property."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "das Eigentum"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Nach dem Tod des Vaters haben sich die Kinder beim Notar auseinandergesetzt.",
+      "uebersetzung": {
+        "fa": "بعد از مرگ پدر، بچه‌ها ارث را نزد دفتردار بین خود تقسیم کردند.",
+        "en": "After their father died, the children settled the estate with the notary."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "sich"
+        ]
+      }
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "auseinander (از هم جدا) + setzen (گذاشتن، نشاندن)",
+    "en": "auseinander (apart) + setzen (to set)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "optional",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "auseinandersetzen",
+      "praeteritum": "setzte auseinander",
+      "partizip2": "auseinandergesetzt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "setze auseinander",
+        "du": "setzt auseinander",
+        "er_sie_es": "setzt auseinander",
+        "wir": "setzen auseinander",
+        "ihr": "setzt auseinander",
+        "sie_Sie": "setzen auseinander"
+      },
+      "praeteritum": {
+        "ich": "setzte auseinander",
+        "du": "setztest auseinander",
+        "er_sie_es": "setzte auseinander",
+        "wir": "setzten auseinander",
+        "ihr": "setztet auseinander",
+        "sie_Sie": "setzten auseinander"
+      },
+      "konjunktiv1": {
+        "ich": "setze auseinander",
+        "du": "setzest auseinander",
+        "er_sie_es": "setze auseinander",
+        "wir": "setzen auseinander",
+        "ihr": "setzet auseinander",
+        "sie_Sie": "setzen auseinander"
+      },
+      "konjunktiv2": {
+        "ich": "setzte auseinander",
+        "du": "setztest auseinander",
+        "er_sie_es": "setzte auseinander",
+        "wir": "setzten auseinander",
+        "ihr": "setztet auseinander",
+        "sie_Sie": "setzten auseinander"
+      },
+      "imperativ": {
+        "du": "Setz auseinander!",
+        "ihr": "Setzt auseinander!",
+        "Sie": "Setzen Sie auseinander!"
+      }
+    },
+    "partizip1": "auseinandersetzend",
+    "nominalisierung": "die Auseinandersetzung",
+    "praefix": {
+      "praefix": "auseinander",
+      "grundverb": "setzen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": "akkusativ"
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "das Eigentum",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "مالکیت",
+          "en": "property"
+        },
+        "id_ref": "nomen_eigentum"
+      },
+      {
+        "wort": "der Notar",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "دفتردار اسناد رسمی",
+          "en": "notary"
+        },
+        "id_ref": "nomen_notar"
+      },
+      {
+        "wort": "die Scheidung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "طلاق",
+          "en": "divorce"
+        },
+        "id_ref": "nomen_scheidung"
+      },
+      {
+        "wort": "das Gesetz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "قانون",
+          "en": "law"
+        },
+        "id_ref": "nomen_gesetz"
+      },
+      {
+        "wort": "die Familie",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خانواده",
+          "en": "family"
+        },
+        "id_ref": "nomen_familie"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

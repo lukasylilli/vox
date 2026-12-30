@@ -57,6 +57,14 @@
         "en": "We need to talk about this problem."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich rede morgen mit dem Arzt.",
+      "uebersetzung": {
+        "fa": "فردا با دکتر حرف می‌زنم.",
+        "en": "I will talk to the doctor tomorrow."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -75,6 +83,14 @@
       },
       "quelle": "praepositionen",
       "muster": "reden von + Dativ"
+    },
+    {
+      "text": {
+        "fa": "شخص با mit + Dativ، موضوع با über + Akkusativ.",
+        "en": "The person takes mit + Dativ, the topic über + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "reden mit + Dativ"
     }
   ],
   "synonyme": [
@@ -118,7 +134,10 @@
         "uebersetzung": {
           "fa": "با رئیست صحبت کرده‌ای؟",
           "en": "Have you talked to your boss yet?"
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "reden über + Akkusativ",

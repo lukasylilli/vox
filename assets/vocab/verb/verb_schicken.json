@@ -45,6 +45,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich schicke das Paket an meine Eltern.",
+      "uebersetzung": {
+        "fa": "بسته را برای پدر و مادرم می‌فرستم.",
+        "en": "I am sending the parcel to my parents."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "بدون an شخص در Dativ می‌آید (jemandem etwas schicken)، با an در Akkusativ.",
+        "en": "Without an the person is in the Dativ (jemandem etwas schicken), with an in the Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "etwas an + Akkusativ schicken"
+    }
+  ],
   "kasus_karte": {
     "typ": "dativ_akkusativ",
     "fragen": [
@@ -94,6 +114,18 @@
           "fa": "برایت یک کارت‌پستال می‌فرستم.",
           "en": "I'll send you a postcard."
         }
+      },
+      {
+        "muster": "etwas an + Akkusativ schicken",
+        "bedeutung": "etwas zu einem Empfänger bringen lassen",
+        "beispiel": "Ich schicke das Paket an meine Eltern.",
+        "uebersetzung": {
+          "fa": "بسته را برای پدر و مادرم می‌فرستم.",
+          "en": "I am sending the parcel to my parents."
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {

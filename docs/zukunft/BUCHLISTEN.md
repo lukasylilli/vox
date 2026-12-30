@@ -71,7 +71,7 @@
 |---|---|---|
 | Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30) + 8 فعل با کارت تازه (2026-12-30)؛ دک حالا 252 فعل | ✅ هیچ |
 | Dativ und Akkusativ Verben | 16 فعل + گروه Doppelakkusativ با 6 فعل (abfragen, kosten, lehren, nennen, schimpfen, taufen)، 2026-12-30؛ دک حالا 132 فعل | ✅ هیچ |
-| Verben mit Präpositionen | دور ۱: 25 فعل، دور ۲: 28 فعل، 14 فعل از دک‌های دیگر (2026-12-30)؛ دک حالا 139 فعل | پایین «مانده» |
+| Verben mit Präpositionen | دور ۱: 25، دور ۲: 28، دور ۳: 32، و 14 فعل از دک‌های دیگر (2026-12-30)؛ دک حالا 171 فعل | ✅ هیچ (als جدا) |
 | Nomen · Verb · Adjektiv + Präposition | 0 | 18 صفت و 94 اسم |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
@@ -84,10 +84,13 @@
 - **Verben mit Präpositionen، دور ۱ (25 فعل، 2026-12-30):** enden mit, entstehen aus, ernennen zu, beglückwünschen zu, erziehen zu, fliehen vor, flüchten vor, schießen auf, schützen vor, spotten über, staunen über, sterben an, stinken nach, weinen über, werben für, zielen auf, sich einigen auf, sich ekeln vor, rufen nach, kämpfen mit (کارت تازه) · schmecken nach, sich richten nach, sich beziehen auf, sich streiten mit, sich unterhalten mit (کارت از قبل بود).
 - **دور ۲ (28 فعل، 2026-12-30):** abbringen von, auffordern zu, bringen zu, debattieren über, dienen zu, erschrecken über, erschrecken vor, gehen um, fußen auf, liegen an, verteidigen gegen, spielen um, stimmen für, stimmen gegen, übersetzen aus, verlangen nach, wählen zu, wetten um, wissen von, zögern mit, bestehen in, erzählen über, handeln mit, sich handeln um, schimpfen auf, sich ängstigen um, sich sorgen um, warten mit. کارت حرف اضافه از معنی درست فعل ساخته شد (مثلاً gehen_14، liegen_8، bringen_8).
 - **14 فعل که کارتشان فقط در دک دیگری یا هیچ دکی بود (2026-12-30):** sich einbringen in, sich einarbeiten in, sich auszeichnen durch, hinweisen auf, sich äußern zu, sich unterscheiden von, mitmachen bei, zusammenarbeiten mit, sich scheiden lassen von, sich verloben mit, sich lustig machen über, sich zurückziehen aus, sich einfügen in, sich auswirken auf.
-- **مانده، دور ۳:**
-  - **فقط شخص:** diskutieren mit, reden mit, debattieren mit, wetten mit, sich einigen mit, spielen mit, fordern von, verlangen von, verheimlichen vor, schicken an, schreiben an, senden an, adressieren an, richten an, anrufen bei, sich beklagen bei, sich informieren bei ⇒ کد آماده است (2026-12-30): `wo_compound` خالی، بدون `frage_sache`.
-  - **in + Akkusativ:** gliedern in, versetzen in, unterscheiden in, übersetzen in ⇒ همان حالت بدون wo- (worein قدیمی است).
+- **دور ۳ (32 فعل، 2026-12-30):**
+  - **فقط شخص (بدون wo-):** diskutieren mit, reden mit, debattieren mit, wetten mit, sich einigen mit, fordern von, verlangen von, verheimlichen vor, schicken an, schreiben an, senden an, adressieren an, sich richten an, anrufen bei, sich beklagen bei, sich informieren bei. **شخص و چیز:** spielen mit.
+  - **in + Akkusativ (بدون wo-):** gliedern in, sich versetzen in, übersetzen in, sich verwandeln in.
+  - **in + Dativ (worin):** sich unterscheiden in. قبلاً اینجا اشتباه Akkusativ نوشته شده بود؛ فهرست کتاب B ص ۲۵۱: Dativ.
   - werden zu, wissen über.
-  - **خود فعل کارت ندارد (اول کارت با Duden):** anregen, befördern, sich auseinandersetzen, umstellen, sich vertragen, sich verwandeln, sich zusammensetzen, verleiten, verstoßen.
+  - **۹ فعل بی‌کارت، اول ۲۸ کارت با Duden (هر معنی یک کارت):** anregen ۳، befördern ۳، auseinandersetzen ۴، umstellen ۳ + ۱ جدانشدنی، vertragen ۴، verwandeln ۴ (Duden ۲+۴ یکی)، zusammensetzen ۳، verleiten ۱، verstoßen ۲ ⇒ anregen zu, befördern zu, sich auseinandersetzen mit, sich umstellen auf, sich vertragen mit, sich zusammensetzen aus, verleiten zu, verstoßen gegen.
+  - راهنمای جلوی کارت برای ۱۲ کارت قدیمی که حالا کارت هم‌شکل دارند (مثلاً diskutieren über، wetten um، sich einigen auf).
+- **⇒ فهرست فعل‌های هر دو کتاب کامل است (جز als، پایین).** مانده: صفت‌ها و اسم‌ها (بند ۲) در دک Nomen · Verb · Adjektiv + Präposition.
 - **✅ تصمیم Lukas (2026-12-30): فعل با als** (arbeiten, dienen, gelten + Nominativ؛ ansehen, beschreiben, bezeichnen + Akkusativ) در این دک نمی‌آید و بعداً گروه کوچک جدا می‌گیرد. کارت als (`konjunktion_als_7`، «به‌عنوانِ») کامل شد: قاعده‌ی حالت و یک مثال برای هر فعل.
 - روال هر فعل: ردیف دک (`verb_praep_data.json`) + کارت حرف اضافه + همان جمله و نکته و `frage_sache`/`frage_person` روی کارت مادر + ۲ تا ۳ جمله‌ی تمرین (`verb_praep_uebungen.json`) + کارت خلاصه، ته کتاب.

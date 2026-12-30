@@ -1,0 +1,185 @@
+{
+  "schema": "3.0",
+  "id": "verb_befoerdern",
+  "wort": "befördern",
+  "homograph": null,
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(کالا یا مسافر) حمل کردن، جابه‌جا کردن"
+    ],
+    "en": [
+      "to transport, to carry"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Verkehr",
+    "Arbeit"
+  ],
+  "ipa": "bəˈfœʁdɐn",
+  "anmerkung": null,
+  "berufe": [
+    "logistik"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Bus befördert viele Menschen.",
+      "uebersetzung": {
+        "fa": "اتوبوس آدم‌های زیادی را جابه‌جا می‌کند.",
+        "en": "The bus carries many people."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "viele Menschen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Seit die neue Bahnlinie fertig ist, werden mehr Güter auf der Schiene befördert.",
+      "uebersetzung": {
+        "fa": "از وقتی خط آهن جدید تمام شده، کالای بیشتری با قطار حمل می‌شود.",
+        "en": "Since the new railway line was finished, more goods have been transported by rail."
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "transportieren",
+      "uebersetzung": {
+        "fa": "حمل کردن",
+        "en": "to transport"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "be- (پیشوند) + fördern (پیش بردن)",
+    "en": "be- (prefix) + fördern (to further)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "befördern",
+      "praeteritum": "beförderte",
+      "partizip2": "befördert"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "befördere",
+        "du": "beförderst",
+        "er_sie_es": "befördert",
+        "wir": "befördern",
+        "ihr": "befördert",
+        "sie_Sie": "befördern"
+      },
+      "praeteritum": {
+        "ich": "beförderte",
+        "du": "befördertest",
+        "er_sie_es": "beförderte",
+        "wir": "beförderten",
+        "ihr": "befördertet",
+        "sie_Sie": "beförderten"
+      },
+      "konjunktiv1": {
+        "ich": "befördere",
+        "du": "beförderst",
+        "er_sie_es": "befördere",
+        "wir": "befördern",
+        "ihr": "befördert",
+        "sie_Sie": "befördern"
+      },
+      "konjunktiv2": {
+        "ich": "beförderte",
+        "du": "befördertest",
+        "er_sie_es": "beförderte",
+        "wir": "beförderten",
+        "ihr": "befördertet",
+        "sie_Sie": "beförderten"
+      },
+      "imperativ": {
+        "du": "Befördere!",
+        "ihr": "Befördert!",
+        "Sie": "Befördern Sie!"
+      }
+    },
+    "partizip1": "befördernd",
+    "nominalisierung": "die Beförderung",
+    "praefix": {
+      "praefix": "be",
+      "grundverb": "fördern",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "transportieren",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمل کردن",
+          "en": "to transport"
+        },
+        "id_ref": "verb_transportieren"
+      },
+      {
+        "wort": "der Transport",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حمل‌ونقل",
+          "en": "transport"
+        },
+        "id_ref": "nomen_transport"
+      },
+      {
+        "wort": "der Fahrgast",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "مسافر",
+          "en": "passenger"
+        },
+        "id_ref": "nomen_fahrgast"
+      },
+      {
+        "wort": "das Paket",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بسته",
+          "en": "parcel"
+        },
+        "id_ref": "nomen_paket"
+      },
+      {
+        "wort": "der Bahnhof",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایستگاه قطار",
+          "en": "railway station"
+        },
+        "id_ref": "nomen_bahnhof"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

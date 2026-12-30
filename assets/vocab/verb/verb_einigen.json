@@ -50,6 +50,14 @@
         "en": "We agree on an appointment."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Wir einigen uns mit dem Vermieter.",
+      "uebersetzung": {
+        "fa": "ما با صاحب‌خانه به توافق می‌رسیم.",
+        "en": "We reach an agreement with the landlord."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -60,6 +68,14 @@
       },
       "quelle": "verb_praep",
       "muster": "sich auf + Akkusativ einigen"
+    },
+    {
+      "text": {
+        "fa": "شخص با mit + Dativ، نتیجه‌ی توافق با auf + Akkusativ.",
+        "en": "The person takes mit + Dativ, the result of the agreement auf + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich mit + Dativ einigen"
     }
   ],
   "synonyme": [
@@ -110,7 +126,10 @@
         "uebersetzung": {
           "fa": "با صاحب‌خانه به توافق رسید.",
           "en": "He reached an agreement with the landlord."
-        }
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {

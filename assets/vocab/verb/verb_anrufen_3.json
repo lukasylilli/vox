@@ -74,6 +74,14 @@
         "en": "I'll call you tomorrow."
       },
       "quelle": "unregelm_verben"
+    },
+    {
+      "satz": "Ich rufe bei meinen Eltern an.",
+      "uebersetzung": {
+        "fa": "به خانه‌ی پدر و مادرم زنگ می‌زنم.",
+        "en": "I am calling my parents’ home."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -100,6 +108,14 @@
       },
       "quelle": "unregelm_verben",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "خود شخص در Akkusativ: jemanden anrufen. اداره، شرکت یا خانه‌ی کسی با bei + Dativ.",
+        "en": "The person is in the Akkusativ: jemanden anrufen. An office, a company or someone’s home takes bei + Dativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "anrufen bei + Dativ"
     }
   ],
   "kasus_karte": {
@@ -138,6 +154,18 @@
           "fa": "فردا به تو زنگ می‌زنم.",
           "en": "I'll call you tomorrow."
         }
+      },
+      {
+        "muster": "anrufen bei + Dativ",
+        "bedeutung": "mit einer Firma, einem Amt oder einem Haushalt telefonieren",
+        "beispiel": "Ich rufe bei meinen Eltern an.",
+        "uebersetzung": {
+          "fa": "به خانه‌ی پدر و مادرم زنگ می‌زنم.",
+          "en": "I am calling my parents’ home."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {

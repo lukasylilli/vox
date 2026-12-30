@@ -1,0 +1,207 @@
+{
+  "schema": "3.0",
+  "id": "verb_wetten_mit",
+  "wort": "wetten mit",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "با (کسی) شرط بستن"
+    ],
+    "en": [
+      "to bet with (sb)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Freizeit",
+    "Sport"
+  ],
+  "ipa": "ˈvɛtn̩",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Ich wette mit dir, dass es morgen regnet.",
+      "uebersetzung": {
+        "fa": "با تو شرط می‌بندم که فردا باران می‌آید.",
+        "en": "I bet you that it will rain tomorrow."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Mein Vater wettete mit seinem Kollegen, dass er den Marathon schaffen würde.",
+      "uebersetzung": {
+        "fa": "پدرم با همکارش شرط بست که ماراتن را تمام می‌کند.",
+        "en": "My father bet his colleague that he would finish the marathon."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich wette mit dir, dass es morgen regnet.",
+      "uebersetzung": {
+        "fa": "با تو شرط می‌بندم که فردا باران می‌آید.",
+        "en": "I bet you that it will rain tomorrow."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "شخص با mit + Dativ، چیزی که سر آن شرط می‌بندند با um + Akkusativ.",
+        "en": "The person takes mit + Dativ, the stake um + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "wetten mit + Dativ"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "از die Wette (شرط)",
+    "en": "from die Wette (bet)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "wetten mit + Dativ",
+        "bedeutung": "mit jemandem eine Wette machen",
+        "beispiel": "Ich wette mit dir, dass es morgen regnet.",
+        "uebersetzung": {
+          "fa": "با تو شرط می‌بندم که فردا باران می‌آید.",
+          "en": "I bet you that it will rain tomorrow."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "wetten",
+      "praeteritum": "wettete",
+      "partizip2": "gewettet"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "wette",
+        "du": "wettest",
+        "er_sie_es": "wettet",
+        "wir": "wetten",
+        "ihr": "wettet",
+        "sie_Sie": "wetten"
+      },
+      "praeteritum": {
+        "ich": "wettete",
+        "du": "wettetest",
+        "er_sie_es": "wettete",
+        "wir": "wetteten",
+        "ihr": "wettetet",
+        "sie_Sie": "wetteten"
+      },
+      "konjunktiv1": {
+        "ich": "wette",
+        "du": "wettest",
+        "er_sie_es": "wette",
+        "wir": "wetten",
+        "ihr": "wettet",
+        "sie_Sie": "wetten"
+      },
+      "konjunktiv2": {
+        "ich": "wettete",
+        "du": "wettetest",
+        "er_sie_es": "wettete",
+        "wir": "wetteten",
+        "ihr": "wettetet",
+        "sie_Sie": "wetteten"
+      },
+      "imperativ": {
+        "du": "Wette!",
+        "ihr": "Wettet!",
+        "Sie": "Wetten Sie!"
+      }
+    },
+    "partizip1": "wettend",
+    "nominalisierung": "die Wette"
+  },
+  "wortnetz": {
+    "grundwort": "Wette",
+    "woerter": [
+      {
+        "wort": "die Wette",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "شرط",
+          "en": "bet"
+        },
+        "id_ref": "nomen_wette"
+      },
+      {
+        "wort": "gewinnen",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "بردن",
+          "en": "to win"
+        },
+        "id_ref": "verb_gewinnen"
+      },
+      {
+        "wort": "verlieren",
+        "wortart": "verb",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "باختن",
+          "en": "to lose (a game, a bet)"
+        },
+        "homograph": "6",
+        "id_ref": "verb_verlieren_6"
+      },
+      {
+        "wort": "das Glück",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شانس",
+          "en": "luck"
+        },
+        "id_ref": "nomen_glueck"
+      },
+      {
+        "wort": "das Spiel",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "بازی",
+          "en": "game"
+        },
+        "homograph": "2",
+        "id_ref": "nomen_spiel_2"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "mit",
+    "kasus": "dativ",
+    "ohne_praeposition": "wetten",
+    "frage_person": "mit wem"
+  },
+  "hinweis_vorne": {
+    "fa": "طرف شرط‌بندی",
+    "en": "the other person in the bet"
+  },
+  "mutter": "verb_wetten"
+}

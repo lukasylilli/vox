@@ -63,6 +63,14 @@
         "en": "She often complains about work."
       },
       "quelle": "reflexiv"
+    },
+    {
+      "satz": "Der Gast beklagt sich bei der Kellnerin.",
+      "uebersetzung": {
+        "fa": "مهمان پیش گارسون شکایت می‌کند.",
+        "en": "The guest complains to the waitress."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -73,6 +81,14 @@
       },
       "quelle": "reflexiv",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "شخص با bei + Dativ، موضوع با über + Akkusativ.",
+        "en": "The person takes bei + Dativ, the topic über + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bei + Dativ beklagen"
     }
   ],
   "synonyme": [
@@ -124,7 +140,7 @@
           "fa": "او پیش رئیس شکایت کرد.",
           "en": "She complained to the boss."
         },
-        "frage_sache": "wobei",
+        "frage_sache": null,
         "frage_person": "bei wem",
         "register": "neutral"
       }

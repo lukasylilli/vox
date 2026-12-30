@@ -48,6 +48,14 @@
         "en": "We bet a bottle of wine."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich wette mit dir, dass es morgen regnet.",
+      "uebersetzung": {
+        "fa": "با تو شرط می‌بندم که فردا باران می‌آید.",
+        "en": "I bet you that it will rain tomorrow."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -58,6 +66,14 @@
       },
       "quelle": "verb_praep",
       "muster": "wetten um + Akkusativ"
+    },
+    {
+      "text": {
+        "fa": "شخص با mit + Dativ، چیزی که سر آن شرط می‌بندند با um + Akkusativ.",
+        "en": "The person takes mit + Dativ, the stake um + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "wetten mit + Dativ"
     }
   ],
   "synonyme": [
@@ -101,6 +117,18 @@
           "fa": "همیشه روی همان اسب شرط می‌بندد.",
           "en": "He always bets on the same horse."
         }
+      },
+      {
+        "muster": "wetten mit + Dativ",
+        "bedeutung": "mit jemandem eine Wette machen",
+        "beispiel": "Ich wette mit dir, dass es morgen regnet.",
+        "uebersetzung": {
+          "fa": "با تو شرط می‌بندم که فردا باران می‌آید.",
+          "en": "I bet you that it will rain tomorrow."
+        },
+        "frage_sache": null,
+        "frage_person": "mit wem",
+        "register": "neutral"
       }
     ],
     "stammformen": {

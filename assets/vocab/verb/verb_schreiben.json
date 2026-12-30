@@ -52,6 +52,24 @@
         "en": "I'll write you an email tomorrow."
       },
       "quelle": "unregelm_verben"
+    },
+    {
+      "satz": "Sie schreibt einen Brief an ihre Freundin.",
+      "uebersetzung": {
+        "fa": "او نامه‌ای به دوستش می‌نویسد.",
+        "en": "She is writing a letter to her friend."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "بدون an شخص در Dativ می‌آید (jemandem etwas schreiben)، با an در Akkusativ. بی‌قاعده: schrieb / geschrieben.",
+        "en": "Without an the person is in the Dativ (jemandem etwas schreiben), with an in the Akkusativ. Irregular: schrieb / geschrieben."
+      },
+      "quelle": "verb_praep",
+      "muster": "etwas an + Akkusativ schreiben"
     }
   ],
   "kasus_karte": {
@@ -95,6 +113,18 @@
           "fa": "او برای مادربزرگش یک نامه می‌نویسد.",
           "en": "She writes her grandma a letter."
         }
+      },
+      {
+        "muster": "etwas an + Akkusativ schreiben",
+        "bedeutung": "einen Brief oder eine Nachricht für jemanden verfassen",
+        "beispiel": "Sie schreibt einen Brief an ihre Freundin.",
+        "uebersetzung": {
+          "fa": "او نامه‌ای به دوستش می‌نویسد.",
+          "en": "She is writing a letter to her friend."
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
       }
     ],
     "stammformen": {

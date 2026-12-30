@@ -54,6 +54,14 @@
         "en": "Please send me your documents."
       },
       "quelle": "unregelm_verben"
+    },
+    {
+      "satz": "Bitte senden Sie das Formular an meine Kollegin.",
+      "uebersetzung": {
+        "fa": "لطفاً فرم را برای همکارم ارسال کنید.",
+        "en": "Please send the form to my colleague."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -64,6 +72,14 @@
       },
       "quelle": "dativ_akkusativ",
       "muster": "senden + Dativ + Akkusativ"
+    },
+    {
+      "text": {
+        "fa": "رسمی‌تر از schicken. بدون an شخص در Dativ می‌آید (jemandem etwas senden).",
+        "en": "More formal than schicken. Without an the person is in the Dativ (jemandem etwas senden)."
+      },
+      "quelle": "verb_praep",
+      "muster": "etwas an + Akkusativ senden"
     }
   ],
   "kasus_karte": {
@@ -115,6 +131,18 @@
           "fa": "صورت‌حساب را با پست برایتان می‌فرستم.",
           "en": "I'll send you the invoice by post."
         }
+      },
+      {
+        "muster": "etwas an + Akkusativ senden",
+        "bedeutung": "etwas zu einem Empfänger schicken",
+        "beispiel": "Bitte senden Sie das Formular an meine Kollegin.",
+        "uebersetzung": {
+          "fa": "لطفاً فرم را برای همکارم ارسال کنید.",
+          "en": "Please send the form to my colleague."
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "formell"
       }
     ],
     "stammformen": {

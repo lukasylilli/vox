@@ -72,6 +72,14 @@
         "en": "She translates the letter from Persian."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Ich übersetze den Satz in meine Muttersprache.",
+      "uebersetzung": {
+        "fa": "جمله را به زبان مادری‌ام ترجمه می‌کنم.",
+        "en": "I am translating the sentence into my native language."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -90,6 +98,14 @@
       },
       "quelle": "verb_praep",
       "muster": "übersetzen aus + Dativ"
+    },
+    {
+      "text": {
+        "fa": "با اسم زبان in + das می‌شود ins: ins Deutsche, ins Persische.",
+        "en": "With the name of a language in + das becomes ins: ins Deutsche, ins Persische."
+      },
+      "quelle": "verb_praep",
+      "muster": "übersetzen in + Akkusativ"
     }
   ],
   "synonyme": [
@@ -124,6 +140,18 @@
         },
         "frage_sache": "woraus",
         "frage_person": null
+      },
+      {
+        "muster": "übersetzen in + Akkusativ",
+        "bedeutung": "einen Text in einer anderen Sprache wiedergeben",
+        "beispiel": "Ich übersetze den Satz in meine Muttersprache.",
+        "uebersetzung": {
+          "fa": "جمله را به زبان مادری‌ام ترجمه می‌کنم.",
+          "en": "I am translating the sentence into my native language."
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "neutral"
       }
     ],
     "stammformen": {

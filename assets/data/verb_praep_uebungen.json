@@ -27,7 +27,22 @@
     "verb_warten_mit",
     "verb_warten_auf",
     "verb_stimmen_fuer",
-    "verb_stimmen_gegen"
+    "verb_stimmen_gegen",
+    "verb_diskutieren_mit",
+    "verb_diskutieren_ueber",
+    "verb_debattieren_mit",
+    "verb_debattieren_ueber",
+    "verb_wetten_mit",
+    "verb_wetten_um",
+    "verb_sich_einigen_mit",
+    "verb_sich_einigen_auf",
+    "verb_sich_informieren_bei",
+    "verb_sich_informieren_ueber",
+    "verb_sich_beklagen_bei",
+    "verb_verlangen_von",
+    "verb_sich_richten_an",
+    "verb_sich_unterscheiden_in",
+    "verb_uebersetzen_in"
   ],
   "saetze": {
     "verb_achten_auf": [
@@ -2616,6 +2631,484 @@
         "zeit": "perfekt",
         "fa": "اعتصاب روی کل رفت‌وآمد تأثیر گذاشت.",
         "en": "The strike had an effect on all traffic."
+      }
+    ],
+    "verb_diskutieren_mit": [
+      {
+        "satz": "Meine Tochter [[diskutiert]] oft {{mit}} ihrem Lehrer.",
+        "zeit": "praesens",
+        "fa": "دخترم اغلب با معلمش بحث می‌کند.",
+        "en": "My daughter often has discussions with her teacher."
+      },
+      {
+        "satz": "Wir haben gestern {{mit}} der Chefin [[diskutiert]].",
+        "zeit": "perfekt",
+        "fa": "دیروز با رئیس بحث کردیم.",
+        "en": "Yesterday we had a discussion with the boss."
+      }
+    ],
+    "verb_reden_mit": [
+      {
+        "satz": "Der Trainer [[redet]] {{mit}} jedem Spieler.",
+        "zeit": "praesens",
+        "fa": "مربی با هر بازیکن حرف می‌زند.",
+        "en": "The coach talks to every player."
+      },
+      {
+        "satz": "Hast du schon {{mit}} deinen Eltern [[geredet]]?",
+        "zeit": "perfekt",
+        "fa": "با پدر و مادرت حرف زده‌ای؟",
+        "en": "Have you talked to your parents yet?"
+      }
+    ],
+    "verb_debattieren_mit": [
+      {
+        "satz": "Die Studenten [[debattieren]] lebhaft {{mit}} ihrem Professor.",
+        "zeit": "praesens",
+        "fa": "دانشجوها با استادشان پرشور مناظره می‌کنند.",
+        "en": "The students are having a lively debate with their professor."
+      },
+      {
+        "satz": "Er hat den ganzen Abend {{mit}} seinen Freunden [[debattiert]].",
+        "zeit": "perfekt",
+        "fa": "او تمام شب با دوستانش مناظره کرد.",
+        "en": "He spent the whole evening debating with his friends."
+      }
+    ],
+    "verb_wetten_mit": [
+      {
+        "satz": "Mein Bruder [[wettet]] ständig {{mit}} seinen Freunden.",
+        "zeit": "praesens",
+        "fa": "برادرم مدام با دوستانش شرط می‌بندد.",
+        "en": "My brother is always betting with his friends."
+      },
+      {
+        "satz": "Ich habe noch nie {{mit}} einem Kind [[gewettet]].",
+        "zeit": "perfekt",
+        "fa": "هنوز هیچ‌وقت با یک بچه شرط نبسته‌ام.",
+        "en": "I have never made a bet with a child."
+      }
+    ],
+    "verb_sich_einigen_mit": [
+      {
+        "satz": "Die Stadt [[einigt]] sich {{mit}} den Anwohnern.",
+        "zeit": "praesens",
+        "fa": "شهرداری با ساکنان به توافق می‌رسد.",
+        "en": "The city reaches an agreement with the residents."
+      },
+      {
+        "satz": "Ich habe mich schnell {{mit}} dem Verkäufer [[geeinigt]].",
+        "zeit": "perfekt",
+        "fa": "زود با فروشنده به توافق رسیدم.",
+        "en": "I quickly came to an agreement with the seller."
+      }
+    ],
+    "verb_spielen_mit": [
+      {
+        "satz": "Mein Sohn [[spielt]] gern {{mit}} den Nachbarskindern.",
+        "zeit": "praesens",
+        "fa": "پسرم دوست دارد با بچه‌های همسایه بازی کند.",
+        "en": "My son likes playing with the neighbours’ children."
+      },
+      {
+        "satz": "Als Kinder haben wir oft {{mit}} Puppen [[gespielt]].",
+        "zeit": "perfekt",
+        "fa": "در بچگی خیلی وقت‌ها با عروسک بازی می‌کردیم.",
+        "en": "As children we often played with dolls."
+      }
+    ],
+    "verb_fordern_von": [
+      {
+        "satz": "Die Opposition [[fordert]] {{von}} der Ministerin eine Antwort.",
+        "zeit": "praesens",
+        "fa": "اپوزیسیون از وزیر جواب می‌خواهد.",
+        "en": "The opposition is demanding an answer from the minister."
+      },
+      {
+        "satz": "Die Bürger haben {{von}} der Stadt mehr Spielplätze [[gefordert]].",
+        "zeit": "perfekt",
+        "fa": "شهروندان از شهرداری زمین بازی بیشتری خواسته‌اند.",
+        "en": "The citizens have demanded more playgrounds from the city."
+      }
+    ],
+    "verb_verlangen_von": [
+      {
+        "satz": "Die Lehrerin [[verlangt]] {{von}} uns absolute Ruhe.",
+        "zeit": "praesens",
+        "fa": "معلم از ما سکوت کامل می‌خواهد.",
+        "en": "The teacher demands absolute silence from us."
+      },
+      {
+        "satz": "Der Kunde hat zu viel {{von}} der Verkäuferin [[verlangt]].",
+        "zeit": "perfekt",
+        "fa": "مشتری از فروشنده زیادی خواسته است.",
+        "en": "The customer asked too much of the shop assistant."
+      }
+    ],
+    "verb_verheimlichen_vor": [
+      {
+        "satz": "Wir [[verheimlichen]] das Geschenk {{vor}} unserer Mutter.",
+        "zeit": "praesens",
+        "fa": "ما هدیه را از مادرمان پنهان می‌کنیم.",
+        "en": "We are keeping the present secret from our mother."
+      },
+      {
+        "satz": "Der Junge hat die schlechte Note {{vor}} seinen Eltern [[verheimlicht]].",
+        "zeit": "perfekt",
+        "fa": "پسر نمره‌ی بد را از پدر و مادرش پنهان کرد.",
+        "en": "The boy concealed the bad mark from his parents."
+      }
+    ],
+    "verb_schicken_an": [
+      {
+        "satz": "Der Arzt [[schickt]] den Bericht {{an}} die Klinik.",
+        "zeit": "praesens",
+        "fa": "دکتر گزارش را برای کلینیک می‌فرستد.",
+        "en": "The doctor sends the report to the clinic."
+      },
+      {
+        "satz": "Hast du die Einladung schon {{an}} alle Gäste [[geschickt]]?",
+        "zeit": "perfekt",
+        "fa": "دعوت‌نامه را برای همه‌ی مهمان‌ها فرستاده‌ای؟",
+        "en": "Have you sent the invitation to all the guests yet?"
+      }
+    ],
+    "verb_schreiben_an": [
+      {
+        "satz": "Mein Opa [[schreibt]] jedes Jahr eine Karte {{an}} seinen alten Lehrer.",
+        "zeit": "praesens",
+        "fa": "پدربزرگم هر سال کارتی به معلم قدیمی‌اش می‌نویسد.",
+        "en": "Every year my grandpa writes a card to his old teacher."
+      },
+      {
+        "satz": "Wir haben gestern {{an}} die Hausverwaltung [[geschrieben]].",
+        "zeit": "perfekt",
+        "fa": "دیروز به مدیریت ساختمان نامه نوشتیم.",
+        "en": "Yesterday we wrote to the property management."
+      }
+    ],
+    "verb_senden_an": [
+      {
+        "satz": "Die Firma [[sendet]] die Rechnung {{an}} ihre Kunden.",
+        "zeit": "praesens",
+        "fa": "شرکت صورت‌حساب را برای مشتری‌هایش ارسال می‌کند.",
+        "en": "The company sends the bill to its customers."
+      },
+      {
+        "satz": "Das Labor hat die Ergebnisse {{an}} den Hausarzt [[gesandt]].",
+        "zeit": "perfekt",
+        "fa": "آزمایشگاه نتیجه‌ها را برای پزشک خانوادگی ارسال کرده است.",
+        "en": "The laboratory has sent the results to the family doctor."
+      }
+    ],
+    "verb_adressieren_an": [
+      {
+        "satz": "Die Sekretärin [[adressiert]] das Paket {{an}} den Kunden.",
+        "zeit": "praesens",
+        "fa": "منشی نشانی مشتری را روی بسته می‌نویسد.",
+        "en": "The secretary addresses the parcel to the customer."
+      },
+      {
+        "satz": "Ich habe den Umschlag {{an}} das Finanzamt [[adressiert]].",
+        "zeit": "perfekt",
+        "fa": "نشانی اداره‌ی مالیات را روی پاکت نوشتم.",
+        "en": "I addressed the envelope to the tax office."
+      }
+    ],
+    "verb_sich_richten_an": [
+      {
+        "satz": "Diese Sendung [[richtet]] sich {{an}} kleine Kinder.",
+        "zeit": "praesens",
+        "fa": "این برنامه برای بچه‌های کوچک است.",
+        "en": "This programme is aimed at small children."
+      },
+      {
+        "satz": "Die Kritik hat sich {{an}} die Regierung [[gerichtet]].",
+        "zeit": "perfekt",
+        "fa": "انتقاد خطاب به دولت بود.",
+        "en": "The criticism was addressed to the government."
+      }
+    ],
+    "verb_anrufen_bei": [
+      {
+        "satz": "Meine Frau [[ruft]] {{bei}} der Versicherung [[an]].",
+        "zeit": "praesens",
+        "fa": "زنم به شرکت بیمه زنگ می‌زند.",
+        "en": "My wife is calling the insurance company."
+      },
+      {
+        "satz": "Hast du schon {{bei}} deinem Vermieter [[angerufen]]?",
+        "zeit": "perfekt",
+        "fa": "به صاحب‌خانه‌ات زنگ زده‌ای؟",
+        "en": "Have you called your landlord yet?"
+      }
+    ],
+    "verb_sich_beklagen_bei": [
+      {
+        "satz": "Die Nachbarin [[beklagt]] sich {{bei}} unserem Hausmeister.",
+        "zeit": "praesens",
+        "fa": "خانم همسایه پیش سرایدارمان شکایت می‌کند.",
+        "en": "The neighbour complains to our caretaker."
+      },
+      {
+        "satz": "Ihr habt euch schon zweimal {{bei}} der Direktorin [[beklagt]].",
+        "zeit": "perfekt",
+        "fa": "شما تا حالا دو بار پیش مدیر شکایت کرده‌اید.",
+        "en": "You have already complained to the headmistress twice."
+      }
+    ],
+    "verb_sich_informieren_bei": [
+      {
+        "satz": "Viele Eltern [[informieren]] sich {{bei}} der Schule.",
+        "zeit": "praesens",
+        "fa": "خیلی از پدر و مادرها از مدرسه اطلاعات می‌گیرند.",
+        "en": "Many parents get information from the school."
+      },
+      {
+        "satz": "Er hat sich {{bei}} seiner Bank [[informiert]].",
+        "zeit": "perfekt",
+        "fa": "او از بانکش اطلاعات گرفت.",
+        "en": "He got information from his bank."
+      }
+    ],
+    "verb_gliedern_in": [
+      {
+        "satz": "Ich [[gliedere]] meinen Aufsatz {{in}} drei Abschnitte.",
+        "zeit": "praesens",
+        "fa": "من انشایم را به سه قسمت تقسیم می‌کنم.",
+        "en": "I divide my essay into three sections."
+      },
+      {
+        "satz": "Der Lehrer hat den Text {{in}} mehrere Teile [[gegliedert]].",
+        "zeit": "perfekt",
+        "fa": "معلم متن را به چند بخش تقسیم کرد.",
+        "en": "The teacher divided the text into several parts."
+      }
+    ],
+    "verb_sich_versetzen_in": [
+      {
+        "satz": "Der Schauspieler [[versetzt]] sich {{in}} seine Rolle.",
+        "zeit": "praesens",
+        "fa": "بازیگر خودش را جای نقشش می‌گذارد.",
+        "en": "The actor puts himself into his role."
+      },
+      {
+        "satz": "Du hast dich nie {{in}} meine Situation [[versetzt]].",
+        "zeit": "perfekt",
+        "fa": "تو هیچ‌وقت خودت را جای من نگذاشته‌ای.",
+        "en": "You have never put yourself in my situation."
+      }
+    ],
+    "verb_sich_unterscheiden_in": [
+      {
+        "satz": "Die zwei Modelle [[unterscheiden]] sich nur {{in}} der Farbe.",
+        "zeit": "praesens",
+        "fa": "این دو مدل فقط در رنگ فرق دارند.",
+        "en": "The two models differ only in colour."
+      },
+      {
+        "satz": "Unsere Meinungen haben sich {{in}} einem Punkt [[unterschieden]].",
+        "zeit": "perfekt",
+        "fa": "نظرهای ما در یک نکته فرق داشت.",
+        "en": "Our opinions differed on one point."
+      },
+      {
+        "satz": "Die Angebote [[unterscheiden]] sich {{darin}}, dass nur eines den Flug enthält.",
+        "zeit": "praesens",
+        "fa": "فرق پیشنهادها در این است که فقط یکی پرواز را هم دارد.",
+        "en": "The offers differ in that only one of them includes the flight."
+      }
+    ],
+    "verb_uebersetzen_in": [
+      {
+        "satz": "Die App [[übersetzt]] jeden Text {{in}} viele Sprachen.",
+        "zeit": "praesens",
+        "fa": "این اپ هر متنی را به زبان‌های زیادی ترجمه می‌کند.",
+        "en": "The app translates every text into many languages."
+      },
+      {
+        "satz": "Sie hat das Lied {{in}} ihre Sprache [[übersetzt]].",
+        "zeit": "perfekt",
+        "fa": "او آهنگ را به زبان خودش ترجمه کرد.",
+        "en": "She translated the song into her own language."
+      }
+    ],
+    "verb_werden_zu": [
+      {
+        "satz": "Das Wasser [[wird]] im Winter {{zu}} Eis.",
+        "zeit": "praesens",
+        "fa": "آب در زمستان به یخ تبدیل می‌شود.",
+        "en": "In winter the water turns to ice."
+      },
+      {
+        "satz": "Der Regen ist am Abend {{zu}} Schnee [[geworden]].",
+        "zeit": "perfekt",
+        "fa": "باران شب به برف تبدیل شد.",
+        "en": "In the evening the rain turned to snow."
+      }
+    ],
+    "verb_wissen_ueber": [
+      {
+        "satz": "Meine Oma [[weiß]] alles {{über}} Pflanzen.",
+        "zeit": "praesens",
+        "fa": "مادربزرگم همه‌چیز را درباره‌ی گیاهان می‌داند.",
+        "en": "My grandma knows everything about plants."
+      },
+      {
+        "satz": "Wir haben fast nichts {{über}} den neuen Mieter [[gewusst]].",
+        "zeit": "perfekt",
+        "fa": "تقریباً هیچ‌چیز درباره‌ی مستأجر جدید نمی‌دانستیم.",
+        "en": "We knew almost nothing about the new tenant."
+      },
+      {
+        "satz": "Das Thema ist mir neu. Ich [[weiß]] nur wenig {{darüber}}.",
+        "zeit": "praesens",
+        "fa": "این موضوع برایم تازه است. کم درباره‌اش می‌دانم.",
+        "en": "The topic is new to me. I know only a little about it."
+      }
+    ],
+    "verb_anregen_zu": [
+      {
+        "satz": "Der Film [[regt]] die Zuschauer {{zu}} vielen Fragen [[an]].",
+        "zeit": "praesens",
+        "fa": "فیلم سؤال‌های زیادی در ذهن تماشاگران بیدار می‌کند.",
+        "en": "The film inspires many questions in the audience."
+      },
+      {
+        "satz": "Die Lehrerin hat uns {{zu}} eigenen Projekten [[angeregt]].",
+        "zeit": "perfekt",
+        "fa": "معلم ما را به پروژه‌های خودمان تشویق کرد.",
+        "en": "The teacher encouraged us to do projects of our own."
+      },
+      {
+        "satz": "Die Ausstellung hat mich {{dazu}} [[angeregt]], selbst zu malen.",
+        "zeit": "perfekt",
+        "fa": "نمایشگاه مرا برانگیخت که خودم نقاشی کنم.",
+        "en": "The exhibition inspired me to paint myself."
+      }
+    ],
+    "verb_befoerdern_zu": [
+      {
+        "satz": "Die Firma [[befördert]] meine Kollegin {{zu}} ihrer neuen Teamleiterin.",
+        "zeit": "praesens",
+        "fa": "شرکت همکارم را به سمت سرپرست جدید تیم ارتقا می‌دهد.",
+        "en": "The company is promoting my colleague to be its new team leader."
+      },
+      {
+        "satz": "Man hat ihn {{zu}} einem der drei Direktoren [[befördert]].",
+        "zeit": "perfekt",
+        "fa": "او را به مقام یکی از سه مدیر ارتقا داده‌اند.",
+        "en": "He has been promoted to one of the three directors."
+      }
+    ],
+    "verb_sich_auseinandersetzen_mit": [
+      {
+        "satz": "Die Forscherin [[setzt]] sich {{mit}} dem Klimawandel [[auseinander]].",
+        "zeit": "praesens",
+        "fa": "پژوهشگر جدی به تغییرات اقلیمی می‌پردازد.",
+        "en": "The researcher is engaging with climate change."
+      },
+      {
+        "satz": "Ich habe mich lange {{mit}} dieser Frage [[auseinandergesetzt]].",
+        "zeit": "perfekt",
+        "fa": "من مدت زیادی به این سؤال جدی پرداختم.",
+        "en": "I engaged with this question for a long time."
+      }
+    ],
+    "verb_sich_umstellen_auf": [
+      {
+        "satz": "Der Körper [[stellt]] sich {{auf}} die Kälte [[um]].",
+        "zeit": "praesens",
+        "fa": "بدن خودش را با سرما وفق می‌دهد.",
+        "en": "The body adjusts to the cold."
+      },
+      {
+        "satz": "Wir haben uns {{auf}} das neue Programm [[umgestellt]].",
+        "zeit": "perfekt",
+        "fa": "ما خودمان را با برنامه‌ی جدید وفق دادیم.",
+        "en": "We have adjusted to the new program."
+      },
+      {
+        "satz": "Im Winter wird es früh dunkel. Man muss sich erst {{darauf}} [[umstellen]].",
+        "zeit": "modal",
+        "fa": "زمستان هوا زود تاریک می‌شود. آدم اول باید خودش را با آن وفق بدهد.",
+        "en": "In winter it gets dark early. You have to adjust to that first."
+      }
+    ],
+    "verb_sich_vertragen_mit": [
+      {
+        "satz": "Die neue Schülerin [[verträgt]] sich gut {{mit}} den anderen.",
+        "zeit": "praesens",
+        "fa": "دانش‌آموز جدید با بقیه خوب کنار می‌آید.",
+        "en": "The new pupil gets along well with the others."
+      },
+      {
+        "satz": "Hast du dich wieder {{mit}} deinem Bruder [[vertragen]]?",
+        "zeit": "perfekt",
+        "fa": "دوباره با برادرت آشتی کردی؟",
+        "en": "Have you made up with your brother again?"
+      }
+    ],
+    "verb_sich_verwandeln_in": [
+      {
+        "satz": "Im Märchen [[verwandelt]] sich der Frosch {{in}} einen Prinzen.",
+        "zeit": "praesens",
+        "fa": "در قصه قورباغه به شاهزاده تبدیل می‌شود.",
+        "en": "In the fairy tale the frog turns into a prince."
+      },
+      {
+        "satz": "Der alte Bahnhof hat sich {{in}} ein modernes Museum [[verwandelt]].",
+        "zeit": "perfekt",
+        "fa": "ایستگاه قدیمی به موزه‌ای مدرن تبدیل شده است.",
+        "en": "The old station has turned into a modern museum."
+      }
+    ],
+    "verb_sich_zusammensetzen_aus": [
+      {
+        "satz": "Das Team [[setzt]] sich {{aus}} Ärzten und Pflegekräften [[zusammen]].",
+        "zeit": "praesens",
+        "fa": "تیم از پزشکان و پرستاران تشکیل شده است.",
+        "en": "The team is made up of doctors and nurses."
+      },
+      {
+        "satz": "Die Kommission hat sich {{aus}} fünf Experten [[zusammengesetzt]].",
+        "zeit": "perfekt",
+        "fa": "کمیسیون از پنج کارشناس تشکیل شده بود.",
+        "en": "The commission was made up of five experts."
+      }
+    ],
+    "verb_verleiten_zu": [
+      {
+        "satz": "Der niedrige Preis [[verleitet]] manche Kunden {{zu}} unnötigen Ausgaben.",
+        "zeit": "praesens",
+        "fa": "قیمت پایین بعضی مشتری‌ها را به خرج‌های غیرضروری می‌کشاند.",
+        "en": "The low price tempts some customers into unnecessary spending."
+      },
+      {
+        "satz": "Seine Freunde haben ihn {{zu}} einer Dummheit [[verleitet]].",
+        "zeit": "perfekt",
+        "fa": "دوستانش او را به یک کار احمقانه کشاندند.",
+        "en": "His friends tempted him into doing something stupid."
+      },
+      {
+        "satz": "Lass dich nicht {{dazu}} [[verleiten]], sofort zu unterschreiben!",
+        "zeit": "imperativ",
+        "fa": "نگذار تو را به امضای فوری بکشانند!",
+        "en": "Do not be tempted into signing right away!"
+      }
+    ],
+    "verb_verstossen_gegen": [
+      {
+        "satz": "Der Fahrer [[verstößt]] {{gegen}} das Gesetz.",
+        "zeit": "praesens",
+        "fa": "راننده قانون را زیر پا می‌گذارد.",
+        "en": "The driver is breaking the law."
+      },
+      {
+        "satz": "Die Firma hat {{gegen}} den Vertrag [[verstoßen]].",
+        "zeit": "perfekt",
+        "fa": "شرکت قرارداد را نقض کرده است.",
+        "en": "The company has violated the contract."
       }
     ]
   }

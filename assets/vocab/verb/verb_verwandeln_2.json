@@ -1,0 +1,201 @@
+{
+  "schema": "3.0",
+  "id": "verb_verwandeln_2",
+  "wort": "verwandeln",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را به چیز دیگری) تبدیل کردن"
+    ],
+    "en": [
+      "to turn (sth into sth else)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Fantasie",
+    "Technik"
+  ],
+  "ipa": "fɛɐ̯ˈvandl̩n",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Die Hexe verwandelt den Prinzen in einen Frosch.",
+      "uebersetzung": {
+        "fa": "جادوگر شاهزاده را به قورباغه تبدیل می‌کند.",
+        "en": "The witch turns the prince into a frog."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Prinzen"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Die Anlage auf dem Dach verwandelt Sonnenlicht in Strom, den wir selbst verbrauchen.",
+      "uebersetzung": {
+        "fa": "دستگاه روی پشت‌بام نور خورشید را به برقی تبدیل می‌کند که خودمان مصرف می‌کنیم.",
+        "en": "The unit on the roof turns sunlight into electricity that we use ourselves."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "Sonnenlicht"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "umwandeln",
+      "uebersetzung": {
+        "fa": "تبدیل کردن",
+        "en": "to convert"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": {
+    "fa": "ver- (پیشوند) + wandeln (دگرگون کردن)",
+    "en": "ver- (prefix) + wandeln (to change)"
+  },
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas in + Akkusativ verwandeln",
+        "bedeutung": "etwas zu etwas anderem machen",
+        "beispiel": "Er verwandelt den Keller in ein Büro.",
+        "uebersetzung": {
+          "fa": "او زیرزمین را به دفتر کار تبدیل می‌کند.",
+          "en": "He is turning the basement into an office."
+        },
+        "frage_sache": null,
+        "frage_person": null,
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verwandeln",
+      "praeteritum": "verwandelte",
+      "partizip2": "verwandelt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verwandle",
+        "du": "verwandelst",
+        "er_sie_es": "verwandelt",
+        "wir": "verwandeln",
+        "ihr": "verwandelt",
+        "sie_Sie": "verwandeln"
+      },
+      "praeteritum": {
+        "ich": "verwandelte",
+        "du": "verwandeltest",
+        "er_sie_es": "verwandelte",
+        "wir": "verwandelten",
+        "ihr": "verwandeltet",
+        "sie_Sie": "verwandelten"
+      },
+      "konjunktiv1": {
+        "ich": "verwandle",
+        "du": "verwandelst",
+        "er_sie_es": "verwandle",
+        "wir": "verwandeln",
+        "ihr": "verwandelt",
+        "sie_Sie": "verwandeln"
+      },
+      "konjunktiv2": {
+        "ich": "verwandelte",
+        "du": "verwandeltest",
+        "er_sie_es": "verwandelte",
+        "wir": "verwandelten",
+        "ihr": "verwandeltet",
+        "sie_Sie": "verwandelten"
+      },
+      "imperativ": {
+        "du": "Verwandle!",
+        "ihr": "Verwandelt!",
+        "Sie": "Verwandeln Sie!"
+      }
+    },
+    "partizip1": "verwandelnd",
+    "nominalisierung": "die Verwandlung",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "wandeln",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "zaubern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جادو کردن",
+          "en": "to do magic"
+        },
+        "id_ref": "verb_zaubern"
+      },
+      {
+        "wort": "der Zauberer",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "جادوگر",
+          "en": "magician"
+        },
+        "id_ref": "nomen_zauberer"
+      },
+      {
+        "wort": "die Hexe",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "جادوگر (زن)",
+          "en": "witch"
+        },
+        "id_ref": "nomen_hexe"
+      },
+      {
+        "wort": "der Prinz",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "شاهزاده",
+          "en": "prince"
+        },
+        "id_ref": "nomen_prinz"
+      },
+      {
+        "wort": "die Energie",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "انرژی",
+          "en": "energy"
+        },
+        "id_ref": "nomen_energie"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

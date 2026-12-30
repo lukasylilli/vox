@@ -54,6 +54,24 @@
         "en": "The team is playing for first place."
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Das Kind spielt mit seinem Bruder.",
+      "uebersetzung": {
+        "fa": "بچه با برادرش بازی می‌کند.",
+        "en": "The child is playing with his brother."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "هم برای شخص (هم‌بازی) و هم برای چیز (اسباب‌بازی).",
+        "en": "For a person (playmate) as well as a thing (toy)."
+      },
+      "quelle": "verb_praep",
+      "muster": "spielen mit + Dativ"
     }
   ],
   "synonyme": [
@@ -108,7 +126,10 @@
         "uebersetzung": {
           "fa": "سگ با توپ بازی می‌کند.",
           "en": "The dog is playing with the ball."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": "mit wem",
+        "register": "neutral"
       },
       {
         "muster": "spielen gegen + Akkusativ",

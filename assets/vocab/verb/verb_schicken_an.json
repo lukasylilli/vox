@@ -1,0 +1,234 @@
+{
+  "schema": "3.0",
+  "id": "verb_schicken_an",
+  "wort": "schicken an",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) برای (کسی) فرستادن"
+    ],
+    "en": [
+      "to send (sth) to (sb)"
+    ]
+  },
+  "niveau": "A2",
+  "themen": [
+    "Arbeit",
+    "Kommunikation"
+  ],
+  "ipa": "ˈʃɪkn̩",
+  "anmerkung": "Regelmäßig. Konstruktion: jemandem (Dativ) etwas (Akkusativ) schicken. Umgangssprachlicher als senden.",
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Ich schicke das Paket an meine Eltern.",
+      "uebersetzung": {
+        "fa": "بسته را برای پدر و مادرم می‌فرستم.",
+        "en": "I am sending the parcel to my parents."
+      }
+    },
+    {
+      "niveau": "B1",
+      "satz": "Bevor du die Bewerbung an die Firma schickst, solltest du sie noch einmal lesen.",
+      "uebersetzung": {
+        "fa": "قبل از اینکه درخواست کار را برای شرکت بفرستی، بهتر است یک بار دیگر بخوانی‌اش.",
+        "en": "Before you send the application to the company, you should read it again."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Ich schicke das Paket an meine Eltern.",
+      "uebersetzung": {
+        "fa": "بسته را برای پدر و مادرم می‌فرستم.",
+        "en": "I am sending the parcel to my parents."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "بدون an شخص در Dativ می‌آید (jemandem etwas schicken)، با an در Akkusativ.",
+        "en": "Without an the person is in the Dativ (jemandem etwas schicken), with an in the Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "etwas an + Akkusativ schicken"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "senden",
+      "uebersetzung": {
+        "fa": "ارسال کردن (رسمی‌تر)",
+        "en": "to send (more formal)"
+      }
+    },
+    {
+      "wort": "zusenden",
+      "uebersetzung": {
+        "fa": "برای کسی فرستادن",
+        "en": "to send to sb"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "empfangen",
+      "uebersetzung": {
+        "fa": "دریافت کردن",
+        "en": "to receive"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "etwas an + Akkusativ schicken",
+        "bedeutung": "etwas zu einem Empfänger bringen lassen",
+        "beispiel": "Ich schicke das Paket an meine Eltern.",
+        "uebersetzung": {
+          "fa": "بسته را برای پدر و مادرم می‌فرستم.",
+          "en": "I am sending the parcel to my parents."
+        },
+        "frage_sache": null,
+        "frage_person": "an wen",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "schicken",
+      "praeteritum": "schickte",
+      "partizip2": "geschickt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "schicke",
+        "du": "schickst",
+        "er_sie_es": "schickt",
+        "wir": "schicken",
+        "ihr": "schickt",
+        "sie_Sie": "schicken"
+      },
+      "praeteritum": {
+        "ich": "schickte",
+        "du": "schicktest",
+        "er_sie_es": "schickte",
+        "wir": "schickten",
+        "ihr": "schicktet",
+        "sie_Sie": "schickten"
+      },
+      "konjunktiv1": {
+        "ich": "schicke",
+        "du": "schickest",
+        "er_sie_es": "schicke",
+        "wir": "schicken",
+        "ihr": "schicket",
+        "sie_Sie": "schicken"
+      },
+      "konjunktiv2": {
+        "ich": "schickte",
+        "du": "schicktest",
+        "er_sie_es": "schickte",
+        "wir": "schickten",
+        "ihr": "schicktet",
+        "sie_Sie": "schickten"
+      },
+      "imperativ": {
+        "du": "Schicke!",
+        "ihr": "Schickt!",
+        "Sie": "Schicken Sie!"
+      }
+    },
+    "partizip1": "schickend",
+    "nominalisierung": "das Schicken"
+  },
+  "wortnetz": {
+    "grundwort": "schicken",
+    "woerter": [
+      {
+        "wort": "senden",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "ارسال کردن",
+          "en": "to send"
+        },
+        "id_ref": "verb_senden"
+      },
+      {
+        "wort": "die Post",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه‌ها، مرسوله‌ها، پست (آنچه می‌رسد یا فرستاده می‌شود)",
+          "en": "mail, post (letters, parcels)"
+        },
+        "homograph": "3",
+        "id_ref": "nomen_post_3"
+      },
+      {
+        "wort": "der Brief",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "نامه",
+          "en": "letter"
+        },
+        "id_ref": "nomen_brief"
+      },
+      {
+        "wort": "die E-Mail",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "ایمیل",
+          "en": "email"
+        },
+        "id_ref": "nomen_e-mail"
+      },
+      {
+        "wort": "empfangen",
+        "wortart": "verb",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "(چیزی را) دریافت کردن، گرفتن",
+          "en": "to receive"
+        },
+        "homograph": "2",
+        "id_ref": "verb_empfangen_2"
+      }
+    ]
+  },
+  "kasus_beispiele": [
+    {
+      "satz": "Ich schicke Ihnen die Informationen per E-Mail.",
+      "dativ": [
+        "Ihnen"
+      ],
+      "akkusativ": [
+        "die Informationen"
+      ],
+      "uebersetzung": {
+        "fa": "اطلاعات را با ایمیل برای شما می‌فرستم.",
+        "en": "I'll send you the information by email."
+      }
+    }
+  ],
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "an",
+    "kasus": "akkusativ",
+    "ohne_praeposition": "schicken",
+    "frage_person": "an wen"
+  },
+  "mutter": "verb_schicken"
+}

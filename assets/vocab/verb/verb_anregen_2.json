@@ -1,0 +1,200 @@
+{
+  "schema": "3.0",
+  "id": "verb_anregen_2",
+  "wort": "anregen",
+  "homograph": "2",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(اشتها، گردش خون) تحریک کردن",
+      "سرحال آوردن"
+    ],
+    "en": [
+      "to stimulate",
+      "to perk (sb) up"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Gesundheit",
+    "Essen"
+  ],
+  "ipa": "ˈanˌʁeːɡn̩",
+  "anmerkung": null,
+  "berufe": [
+    "pflege_medizin"
+  ],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "A2",
+      "satz": "Der Spaziergang regt den Appetit an.",
+      "uebersetzung": {
+        "fa": "پیاده‌روی اشتها را باز می‌کند.",
+        "en": "The walk stimulates the appetite."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Appetit"
+        ]
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Bewegung an der frischen Luft hilft, weil sie den Stoffwechsel anregt.",
+      "uebersetzung": {
+        "fa": "حرکت در هوای آزاد کمک می‌کند، چون سوخت‌وساز بدن را تحریک می‌کند.",
+        "en": "Exercise in the fresh air helps because it stimulates the metabolism."
+      },
+      "kasus_rollen": {
+        "akkusativ": [
+          "den Stoffwechsel"
+        ]
+      }
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "beleben",
+      "uebersetzung": {
+        "fa": "جان تازه دادن",
+        "en": "to invigorate"
+      }
+    }
+  ],
+  "antonyme": [
+    {
+      "wort": "beruhigen",
+      "uebersetzung": {
+        "fa": "آرام کردن",
+        "en": "to calm"
+      }
+    }
+  ],
+  "komposita": [],
+  "etymologie": {
+    "fa": "an- (به سمتِ) + regen (جنباندن)",
+    "en": "an- (on, towards) + regen (to stir)"
+  },
+  "details": {
+    "trennbar": true,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [],
+    "stammformen": {
+      "infinitiv": "anregen",
+      "praeteritum": "regte an",
+      "partizip2": "angeregt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "rege an",
+        "du": "regst an",
+        "er_sie_es": "regt an",
+        "wir": "regen an",
+        "ihr": "regt an",
+        "sie_Sie": "regen an"
+      },
+      "praeteritum": {
+        "ich": "regte an",
+        "du": "regtest an",
+        "er_sie_es": "regte an",
+        "wir": "regten an",
+        "ihr": "regtet an",
+        "sie_Sie": "regten an"
+      },
+      "konjunktiv1": {
+        "ich": "rege an",
+        "du": "regest an",
+        "er_sie_es": "rege an",
+        "wir": "regen an",
+        "ihr": "reget an",
+        "sie_Sie": "regen an"
+      },
+      "konjunktiv2": {
+        "ich": "regte an",
+        "du": "regtest an",
+        "er_sie_es": "regte an",
+        "wir": "regten an",
+        "ihr": "regtet an",
+        "sie_Sie": "regten an"
+      },
+      "imperativ": {
+        "du": "Reg an!",
+        "ihr": "Regt an!",
+        "Sie": "Regen Sie an!"
+      }
+    },
+    "partizip1": "anregend",
+    "nominalisierung": "die Anregung",
+    "praefix": {
+      "praefix": "an",
+      "grundverb": "regen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "der Appetit",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "اشتها",
+          "en": "appetite"
+        },
+        "id_ref": "nomen_appetit"
+      },
+      {
+        "wort": "der Stoffwechsel",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "سوخت‌وساز؛ متابولیسم",
+          "en": "metabolism"
+        },
+        "id_ref": "nomen_stoffwechsel"
+      },
+      {
+        "wort": "beruhigen",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "آرام کردن، تسکین دادن",
+          "en": "to calm"
+        },
+        "id_ref": "verb_beruhigen"
+      },
+      {
+        "wort": "das Medikament",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "دارو",
+          "en": "medicine"
+        },
+        "id_ref": "nomen_medikament"
+      },
+      {
+        "wort": "der Magen",
+        "wortart": "nomen",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "معده",
+          "en": "stomach"
+        },
+        "id_ref": "nomen_magen"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null
+}

@@ -69,6 +69,14 @@
         "en": "Where can I find out more information?"
       },
       "quelle": "reflexiv"
+    },
+    {
+      "satz": "Ich informiere mich bei der Beraterin.",
+      "uebersetzung": {
+        "fa": "از مشاور اطلاعات می‌گیرم.",
+        "en": "I get information from the adviser."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -79,6 +87,14 @@
       },
       "quelle": "reflexiv",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "منبع با bei + Dativ، موضوع با über + Akkusativ.",
+        "en": "The source takes bei + Dativ, the topic über + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "sich bei + Dativ informieren"
     }
   ],
   "synonyme": [
@@ -120,6 +136,18 @@
         },
         "frage_sache": "worüber",
         "frage_person": "über wen",
+        "register": "neutral"
+      },
+      {
+        "muster": "sich bei + Dativ informieren",
+        "bedeutung": "jemanden um Informationen bitten",
+        "beispiel": "Ich informiere mich bei der Beraterin.",
+        "uebersetzung": {
+          "fa": "از مشاور اطلاعات می‌گیرم.",
+          "en": "I get information from the adviser."
+        },
+        "frage_sache": null,
+        "frage_person": "bei wem",
         "register": "neutral"
       }
     ],

@@ -1,0 +1,217 @@
+{
+  "schema": "3.0",
+  "id": "verb_verlangen_von",
+  "wort": "verlangen von",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "(چیزی را) از (کسی) خواستن"
+    ],
+    "en": [
+      "to demand / ask (sth) of (sb)"
+    ]
+  },
+  "niveau": "B1",
+  "themen": [
+    "Kommunikation"
+  ],
+  "ipa": "fɛɐ̯ˈlaŋən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B1",
+      "satz": "Mein Chef verlangt viel von seinen Mitarbeitern.",
+      "uebersetzung": {
+        "fa": "رئیسم از کارکنانش خیلی توقع دارد.",
+        "en": "My boss asks a lot of his employees."
+      }
+    },
+    {
+      "niveau": "B2",
+      "satz": "Niemand kann von dir verlangen, dass du jedes Wochenende arbeitest.",
+      "uebersetzung": {
+        "fa": "هیچ‌کس نمی‌تواند از تو بخواهد که هر آخر هفته کار کنی.",
+        "en": "Nobody can demand that you work every weekend."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Mein Chef verlangt viel von seinen Mitarbeitern.",
+      "uebersetzung": {
+        "fa": "رئیسم از کارکنانش خیلی توقع دارد.",
+        "en": "My boss asks a lot of his employees."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "چیز در Akkusativ، شخص با von + Dativ. verlangen nach معنی دیگری دارد: کسی یا چیزی را به‌شدت خواستن.",
+        "en": "The thing is in the Akkusativ, the person takes von + Dativ. verlangen nach means something else: to long for or call for."
+      },
+      "quelle": "verb_praep",
+      "muster": "verlangen von + Dativ"
+    }
+  ],
+  "synonyme": [
+    {
+      "wort": "fordern",
+      "uebersetzung": {
+        "fa": "مطالبه کردن",
+        "en": "to demand"
+      }
+    }
+  ],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "verlangen von + Dativ",
+        "bedeutung": "etwas von jemandem fordern",
+        "beispiel": "Mein Chef verlangt viel von seinen Mitarbeitern.",
+        "uebersetzung": {
+          "fa": "رئیسم از کارکنانش خیلی توقع دارد.",
+          "en": "My boss asks a lot of his employees."
+        },
+        "frage_sache": null,
+        "frage_person": "von wem",
+        "register": "neutral"
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "verlangen",
+      "praeteritum": "verlangte",
+      "partizip2": "verlangt"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "verlange",
+        "du": "verlangst",
+        "er_sie_es": "verlangt",
+        "wir": "verlangen",
+        "ihr": "verlangt",
+        "sie_Sie": "verlangen"
+      },
+      "praeteritum": {
+        "ich": "verlangte",
+        "du": "verlangtest",
+        "er_sie_es": "verlangte",
+        "wir": "verlangten",
+        "ihr": "verlangtet",
+        "sie_Sie": "verlangten"
+      },
+      "konjunktiv1": {
+        "ich": "verlange",
+        "du": "verlangest",
+        "er_sie_es": "verlange",
+        "wir": "verlangen",
+        "ihr": "verlanget",
+        "sie_Sie": "verlangen"
+      },
+      "konjunktiv2": {
+        "ich": "verlangte",
+        "du": "verlangtest",
+        "er_sie_es": "verlangte",
+        "wir": "verlangten",
+        "ihr": "verlangtet",
+        "sie_Sie": "verlangten"
+      },
+      "imperativ": {
+        "du": "Verlang!",
+        "ihr": "Verlangt!",
+        "Sie": "Verlangen Sie!"
+      }
+    },
+    "partizip1": "verlangend",
+    "nominalisierung": "das Verlangen",
+    "praefix": {
+      "praefix": "ver",
+      "grundverb": "langen",
+      "wechselpraefix": false
+    },
+    "verbklasse": "schwach",
+    "ablaut": null,
+    "reflexivpronomen_kasus": null
+  },
+  "wortnetz": {
+    "grundwort": null,
+    "woerter": [
+      {
+        "wort": "fordern",
+        "wortart": "verb",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "خواستن، مطالبه کردن",
+          "en": "to demand, to call for"
+        },
+        "id_ref": "verb_fordern"
+      },
+      {
+        "wort": "die Forderung",
+        "wortart": "nomen",
+        "niveau": "B2",
+        "uebersetzung": {
+          "fa": "خواسته، مطالبه",
+          "en": "demand, claim"
+        },
+        "id_ref": "nomen_forderung"
+      },
+      {
+        "wort": "wollen",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواستن (+ مصدر)، قصد داشتن، (ادعای دیگری) مدعی بودن که",
+          "en": "to want (to), to intend, to claim (to)"
+        },
+        "id_ref": "verb_wollen"
+      },
+      {
+        "wort": "bitten",
+        "wortart": "verb",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "خواهش کردن، درخواست کردن",
+          "en": "to ask (for), to request"
+        },
+        "id_ref": "verb_bitten"
+      },
+      {
+        "wort": "die Rechnung",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "حساب، محاسبه",
+          "en": "calculation"
+        },
+        "id_ref": "nomen_rechnung"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "von",
+    "kasus": "dativ",
+    "ohne_praeposition": "verlangen",
+    "frage_person": "von wem"
+  },
+  "hinweis_vorne": {
+    "fa": "کسی که باید کاری بکند",
+    "en": "the person who is supposed to do something"
+  },
+  "mutter": "verb_verlangen"
+}

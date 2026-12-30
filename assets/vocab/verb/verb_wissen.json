@@ -57,6 +57,14 @@
         "en": "Do you know about the surprise?"
       },
       "quelle": "verb_praep"
+    },
+    {
+      "satz": "Er weiß viel über deutsche Geschichte.",
+      "uebersetzung": {
+        "fa": "او درباره‌ی تاریخ آلمان خیلی می‌داند.",
+        "en": "He knows a lot about German history."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -67,6 +75,14 @@
       },
       "quelle": "unregelm_verben",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "wissen von یعنی از چیزی خبر داشتن، wissen über یعنی درباره‌ی چیزی اطلاعات داشتن.",
+        "en": "wissen von means to be aware of something, wissen über means to have knowledge about something."
+      },
+      "quelle": "verb_praep",
+      "muster": "wissen über + Akkusativ"
     }
   ],
   "synonyme": [
@@ -106,6 +122,18 @@
         },
         "frage_sache": "wovon",
         "frage_person": "von wem",
+        "register": "neutral"
+      },
+      {
+        "muster": "wissen über + Akkusativ",
+        "bedeutung": "Kenntnisse zu einem Thema haben",
+        "beispiel": "Er weiß viel über deutsche Geschichte.",
+        "uebersetzung": {
+          "fa": "او درباره‌ی تاریخ آلمان خیلی می‌داند.",
+          "en": "He knows a lot about German history."
+        },
+        "frage_sache": "worüber",
+        "frage_person": "über wen",
         "register": "neutral"
       }
     ],
