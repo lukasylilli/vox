@@ -40,6 +40,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Wir wetten um eine Flasche Wein.",
+      "uebersetzung": {
+        "fa": "سر یک بطری شراب شرط می‌بندیم.",
+        "en": "We bet a bottle of wine."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "شخص با mit + Dativ: mit jemandem um etwas wetten. روی یک نتیجه یا اسب: auf + Akkusativ.",
+        "en": "The person takes mit + Dativ: mit jemandem um etwas wetten. On a result or a horse: auf + Akkusativ."
+      },
+      "quelle": "verb_praep",
+      "muster": "wetten um + Akkusativ"
+    }
+  ],
   "synonyme": [
     {
       "wort": "setzen",
@@ -69,7 +89,9 @@
         "uebersetzung": {
           "fa": "سر یک پیتزا شرط بستیم.",
           "en": "We bet a pizza on it."
-        }
+        },
+        "frage_sache": "worum",
+        "frage_person": null
       },
       {
         "muster": "wetten auf + Akkusativ",

@@ -44,6 +44,26 @@
       }
     }
   ],
+  "weitere_beispiele": [
+    {
+      "satz": "Die Klasse wählt Lena zu ihrer Sprecherin.",
+      "uebersetzung": {
+        "fa": "کلاس لنا را به‌عنوان نماینده‌اش انتخاب می‌کند.",
+        "en": "The class elects Lena as its representative."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "شخص در Akkusativ: jemanden zu etwas wählen. خیلی وقت‌ها zum یا zur: zum Präsidenten wählen.",
+        "en": "The person is in the Akkusativ: jemanden zu etwas wählen. Often zum or zur: zum Präsidenten wählen."
+      },
+      "quelle": "verb_praep",
+      "muster": "wählen zu + Dativ"
+    }
+  ],
   "synonyme": [
     {
       "wort": "aussuchen",
@@ -72,7 +92,19 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "wählen zu + Dativ",
+        "bedeutung": "jemandem durch eine Wahl ein Amt geben",
+        "beispiel": "Die Klasse wählt Lena zu ihrer Sprecherin.",
+        "uebersetzung": {
+          "fa": "کلاس لنا را به‌عنوان نماینده‌اش انتخاب می‌کند.",
+          "en": "The class elects Lena as its representative."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null
+      }
+    ],
     "stammformen": {
       "infinitiv": "wählen",
       "praeteritum": "wählte",

@@ -71,7 +71,7 @@
 |---|---|---|
 | Unregelmäßige Verben | 57 فعل (2026-12-29) + 17 فعل با کارت تازه (2026-12-30) + 8 فعل با کارت تازه (2026-12-30)؛ دک حالا 252 فعل | ✅ هیچ |
 | Dativ und Akkusativ Verben | 16 فعل + گروه Doppelakkusativ با 6 فعل (abfragen, kosten, lehren, nennen, schimpfen, taufen)، 2026-12-30؛ دک حالا 132 فعل | ✅ هیچ |
-| Verben mit Präpositionen | دور ۱: 25 فعل (2026-12-30)؛ دک حالا 97 فعل | پایین «مانده» |
+| Verben mit Präpositionen | دور ۱: 25 فعل، دور ۲: 28 فعل (2026-12-30)؛ دک حالا 125 فعل | پایین «مانده» |
 | Nomen · Verb · Adjektiv + Präposition | 0 | 18 صفت و 94 اسم |
 
 - **57 فعل:** abfliegen, abgeben, anbieten, anfangen, anziehen, ausgeben, aussehen, bewegen, beweisen, biegen, braten, brechen, einfallen, einziehen, fangen, fressen, geben, gelten, geschehen, klingen, laden, leihen, raten, reiben, reißen, ringen, rufen, schaffen, schieben, schlagen, schleichen, schlingen, schmeißen, schmelzen, schneiden, schreien, schreiten, schweigen, schwingen, schwören, senden, singen, sinken, spinnen, springen, stechen, stehlen, stoßen, treiben, treten, versprechen, verzeihen, sich wenden, werben, wiegen, zurechtkommen, zwingen.
@@ -82,9 +82,11 @@
 - اگر بازبینی Duden بعداً معنی دک را به کارت دیگری ببرد، فقط فیلد `karte` و کلید همان کارت در `unregelm_uebungen.json`، `buecher.json` و کارت‌های جمله عوض می‌شود.
 
 - **Verben mit Präpositionen، دور ۱ (25 فعل، 2026-12-30):** enden mit, entstehen aus, ernennen zu, beglückwünschen zu, erziehen zu, fliehen vor, flüchten vor, schießen auf, schützen vor, spotten über, staunen über, sterben an, stinken nach, weinen über, werben für, zielen auf, sich einigen auf, sich ekeln vor, rufen nach, kämpfen mit (کارت تازه) · schmecken nach, sich richten nach, sich beziehen auf, sich streiten mit, sich unterhalten mit (کارت از قبل بود).
-- **مانده، دور بعد:**
-  - کارت خود فعل هست: adressieren an, abbringen von, anrufen bei, auffordern zu, bringen zu, debattieren mit/über, dienen zu, erschrecken über/vor, gehen um, gliedern in, fußen auf, liegen an, schicken an, schreiben an, senden an, einigen mit, richten an, unterscheiden in, versetzen in, verteidigen gegen, spielen mit/um, stimmen für/gegen, übersetzen aus/in, verlangen nach, wählen zu, werden zu, wetten mit/um, wissen von/über, zögern mit, bestehen in, diskutieren mit, erzählen über, handeln um/mit, reden mit, schimpfen auf, sich ängstigen um, sich beklagen bei, sich informieren bei, sich sorgen um, warten mit.
-  - **فقط شخص (بدون «wovon»):** fordern von, verlangen von, verheimlichen vor ⇒ دک الان همیشه یک کلمه‌ی wo- می‌خواهد؛ اول کد این حالت را بپذیرد.
-  - **با als:** ansehen als, beschreiben als, bezeichnen als, dienen als, arbeiten als ⇒ als حرف اضافه نیست و Kasus ثابت ندارد؛ در دک حرف اضافه نیاید مگر با ساختار جدا.
+- **دور ۲ (28 فعل، 2026-12-30):** abbringen von, auffordern zu, bringen zu, debattieren über, dienen zu, erschrecken über, erschrecken vor, gehen um, fußen auf, liegen an, verteidigen gegen, spielen um, stimmen für, stimmen gegen, übersetzen aus, verlangen nach, wählen zu, wetten um, wissen von, zögern mit, bestehen in, erzählen über, handeln mit, sich handeln um, schimpfen auf, sich ängstigen um, sich sorgen um, warten mit. کارت حرف اضافه از معنی درست فعل ساخته شد (مثلاً gehen_14، liegen_8، bringen_8).
+- **مانده، دور ۳:**
+  - **فقط شخص:** diskutieren mit, reden mit, debattieren mit, wetten mit, sich einigen mit, spielen mit, fordern von, verlangen von, verheimlichen vor, schicken an, schreiben an, senden an, adressieren an, richten an, anrufen bei, sich beklagen bei, sich informieren bei ⇒ دک الان همیشه یک کلمه‌ی wo- می‌خواهد؛ اول کد و تست این حالت را بپذیرند (`wo_compound` خالی، `frage_sache` null).
+  - **in + Akkusativ:** gliedern in, versetzen in, unterscheiden in, übersetzen in ⇒ همان حالت بدون wo- (worein قدیمی است).
+  - werden zu, wissen über.
   - **خود فعل کارت ندارد (اول کارت با Duden):** anregen, befördern, sich auseinandersetzen, umstellen, sich vertragen, sich verwandeln, sich zusammensetzen, verleiten, verstoßen.
+- **✅ تصمیم Lukas (2026-12-30): فعل با als** (arbeiten, dienen, gelten + Nominativ؛ ansehen, beschreiben, bezeichnen + Akkusativ) در این دک نمی‌آید و بعداً گروه کوچک جدا می‌گیرد. کارت als (`konjunktion_als_7`، «به‌عنوانِ») کامل شد: قاعده‌ی حالت و یک مثال برای هر فعل.
 - روال هر فعل: ردیف دک (`verb_praep_data.json`) + کارت حرف اضافه + همان جمله و نکته و `frage_sache`/`frage_person` روی کارت مادر + ۲ تا ۳ جمله‌ی تمرین (`verb_praep_uebungen.json`) + کارت خلاصه، ته کتاب.

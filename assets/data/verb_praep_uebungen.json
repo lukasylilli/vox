@@ -21,7 +21,13 @@
     "verb_sich_entscheiden_fuer",
     "verb_demonstrieren_fuer",
     "verb_demonstrieren_gegen",
-    "verb_sich_engagieren_fuer"
+    "verb_sich_engagieren_fuer",
+    "verb_bestehen_in",
+    "verb_handeln_mit",
+    "verb_warten_mit",
+    "verb_warten_auf",
+    "verb_stimmen_fuer",
+    "verb_stimmen_gegen"
   ],
   "saetze": {
     "verb_achten_auf": [
@@ -1920,6 +1926,482 @@
         "zeit": "perfekt",
         "fa": "ما در قطار با یک زوج مهربان گفت‌وگو کردیم.",
         "en": "We chatted with a nice couple on the train."
+      }
+    ],
+    "verb_abbringen_von": [
+      {
+        "satz": "Der Arzt [[bringt]] ihn {{von}} seiner schlechten Gewohnheit [[ab]].",
+        "zeit": "praesens",
+        "fa": "دکتر عادت بدش را از سرش می‌اندازد.",
+        "en": "The doctor gets him out of his bad habit."
+      },
+      {
+        "satz": "Wir haben sie {{von}} ihrer Entscheidung nicht [[abgebracht]].",
+        "zeit": "perfekt",
+        "fa": "ما او را از تصمیمش منصرف نکردیم.",
+        "en": "We did not talk her out of her decision."
+      },
+      {
+        "satz": "Meine Eltern haben mich {{davon}} [[abgebracht]], die Schule zu verlassen.",
+        "zeit": "perfekt",
+        "fa": "پدر و مادرم مرا از ترک مدرسه منصرف کردند.",
+        "en": "My parents talked me out of leaving school."
+      }
+    ],
+    "verb_auffordern_zu": [
+      {
+        "satz": "Die Lehrerin [[fordert]] die Klasse {{zu}} einer Diskussion [[auf]].",
+        "zeit": "praesens",
+        "fa": "معلم از کلاس می‌خواهد بحث کند.",
+        "en": "The teacher calls on the class to have a discussion."
+      },
+      {
+        "satz": "Die Stadt hat alle Bürger {{zu}} einer Spende [[aufgefordert]].",
+        "zeit": "perfekt",
+        "fa": "شهر از همه‌ی شهروندان خواست کمک مالی کنند.",
+        "en": "The city called on all citizens to make a donation."
+      },
+      {
+        "satz": "Ein Mann [[forderte]] mich {{dazu}} [[auf]], meinen Ausweis zu zeigen.",
+        "zeit": "praeteritum",
+        "fa": "مردی از من خواست کارت شناسایی‌ام را نشان بدهم.",
+        "en": "A man called on me to show my ID."
+      }
+    ],
+    "verb_bringen_zu": [
+      {
+        "satz": "Diese Musik [[bringt]] mich immer {{zu}} neuen Ideen.",
+        "zeit": "praesens",
+        "fa": "این موسیقی همیشه مرا به فکرهای تازه می‌رساند.",
+        "en": "This music always gets me to new ideas."
+      },
+      {
+        "satz": "Deine Worte haben sie {{zu}} einer Antwort [[gebracht]].",
+        "zeit": "perfekt",
+        "fa": "حرف‌های تو او را به جواب دادن واداشت.",
+        "en": "Your words got her to answer."
+      },
+      {
+        "satz": "Meine Tochter hat mich {{dazu}} [[gebracht]], mehr Sport zu machen.",
+        "zeit": "perfekt",
+        "fa": "دخترم باعث شد بیشتر ورزش کنم.",
+        "en": "My daughter got me to do more sport."
+      }
+    ],
+    "verb_debattieren_ueber": [
+      {
+        "satz": "Die Politiker [[debattieren]] heute {{über}} höhere Steuern.",
+        "zeit": "praesens",
+        "fa": "سیاستمداران امروز درباره‌ی مالیات بیشتر بحث می‌کنند.",
+        "en": "The politicians are debating higher taxes today."
+      },
+      {
+        "satz": "Wir haben gestern {{über}} den Umweltschutz [[debattiert]].",
+        "zeit": "perfekt",
+        "fa": "ما دیروز درباره‌ی حفاظت از محیط زیست بحث کردیم.",
+        "en": "Yesterday we debated environmental protection."
+      },
+      {
+        "satz": "Der Stadtrat [[debattierte]] {{darüber}}, ob ein neues Schwimmbad nötig ist.",
+        "zeit": "praeteritum",
+        "fa": "شورای شهر درباره‌ی این بحث کرد که آیا استخر جدید لازم است.",
+        "en": "The city council debated whether a new swimming pool is necessary."
+      }
+    ],
+    "verb_dienen_zu": [
+      {
+        "satz": "Das Gerät [[dient]] {{zu}} einer genauen Messung.",
+        "zeit": "praesens",
+        "fa": "این دستگاه به کار اندازه‌گیری دقیق می‌آید.",
+        "en": "The device is used for precise measurement."
+      },
+      {
+        "satz": "Der Keller hat früher {{zu}} vielen Zwecken [[gedient]].",
+        "zeit": "perfekt",
+        "fa": "زیرزمین قبلاً به کارهای زیادی می‌آمد.",
+        "en": "The cellar used to serve many purposes."
+      },
+      {
+        "satz": "Der Knopf [[dient]] {{dazu}}, die Maschine sofort zu stoppen.",
+        "zeit": "praesens",
+        "fa": "این دکمه برای این است که دستگاه فوراً متوقف شود.",
+        "en": "The button serves to stop the machine immediately."
+      }
+    ],
+    "verb_erschrecken_ueber": [
+      {
+        "satz": "Der Vater [[erschrickt]] {{über}} die vielen Fehler.",
+        "zeit": "praesens",
+        "fa": "پدر از آن همه غلط یکه می‌خورد.",
+        "en": "The father is shocked by the many mistakes."
+      },
+      {
+        "satz": "Wir sind {{über}} diese Nachricht sehr [[erschrocken]].",
+        "zeit": "perfekt",
+        "fa": "ما از این خبر خیلی یکه خوردیم.",
+        "en": "We were very shocked by this news."
+      },
+      {
+        "satz": "Ich [[erschrak]] {{darüber}}, wie müde sie aussah.",
+        "zeit": "praeteritum",
+        "fa": "یکه خوردم که چقدر خسته به نظر می‌رسید.",
+        "en": "I was shocked by how tired she looked."
+      }
+    ],
+    "verb_erschrecken_vor": [
+      {
+        "satz": "Die Katze [[erschrickt]] {{vor}} dem lauten Staubsauger.",
+        "zeit": "praesens",
+        "fa": "گربه از جاروبرقی پرسروصدا می‌ترسد.",
+        "en": "The cat is startled by the loud vacuum cleaner."
+      },
+      {
+        "satz": "Ich bin {{vor}} einer Spinne [[erschrocken]].",
+        "zeit": "perfekt",
+        "fa": "من از یک عنکبوت ترسیدم.",
+        "en": "I was startled by a spider."
+      }
+    ],
+    "verb_gehen_um": [
+      {
+        "satz": "In diesem Brief [[geht]] es {{um}} deine neue Wohnung.",
+        "zeit": "praesens",
+        "fa": "موضوع این نامه خانه‌ی جدید توست.",
+        "en": "This letter is about your new flat."
+      },
+      {
+        "satz": "Im Unterricht ist es {{um}} das Wetter [[gegangen]].",
+        "zeit": "perfekt",
+        "fa": "موضوع کلاس هوا بود.",
+        "en": "The lesson was about the weather."
+      },
+      {
+        "satz": "Es [[geht]] {{darum}}, schnell eine Lösung zu finden.",
+        "zeit": "praesens",
+        "fa": "موضوع این است که زود راه‌حلی پیدا شود.",
+        "en": "It is a matter of finding a solution quickly."
+      }
+    ],
+    "verb_fussen_auf": [
+      {
+        "satz": "Das Urteil [[fußt]] {{auf}} einem alten Gesetz.",
+        "zeit": "praesens",
+        "fa": "حکم بر پایه‌ی یک قانون قدیمی است.",
+        "en": "The verdict is based on an old law."
+      },
+      {
+        "satz": "Ihre Meinung hat immer {{auf}} klaren Fakten [[gefußt]].",
+        "zeit": "perfekt",
+        "fa": "نظرش همیشه بر پایه‌ی واقعیت‌های روشن بوده است.",
+        "en": "Her opinion has always been based on clear facts."
+      },
+      {
+        "satz": "Der Plan [[fußt]] {{darauf}}, dass alle pünktlich zahlen.",
+        "zeit": "praesens",
+        "fa": "نقشه بر این پایه است که همه به‌موقع پول بدهند.",
+        "en": "The plan is based on everyone paying on time."
+      }
+    ],
+    "verb_liegen_an": [
+      {
+        "satz": "Meine Kopfschmerzen [[liegen]] {{an}} dem vielen Stress.",
+        "zeit": "praesens",
+        "fa": "سردردم به خاطر استرس زیاد است.",
+        "en": "My headaches are due to all the stress."
+      },
+      {
+        "satz": "Der Erfolg hat {{an}} unserer guten Planung [[gelegen]].",
+        "zeit": "perfekt",
+        "fa": "موفقیت به خاطر برنامه‌ریزی خوبمان بود.",
+        "en": "The success was due to our good planning."
+      },
+      {
+        "satz": "Vielleicht [[lag]] es {{daran}}, dass ich zu wenig gegessen hatte.",
+        "zeit": "praeteritum",
+        "fa": "شاید به خاطر این بود که خیلی کم غذا خورده بودم.",
+        "en": "Perhaps it was because I had eaten too little."
+      }
+    ],
+    "verb_verteidigen_gegen": [
+      {
+        "satz": "Die Bewohner [[verteidigen]] ihre Stadt {{gegen}} den Feind.",
+        "zeit": "praesens",
+        "fa": "ساکنان از شهرشان در برابر دشمن دفاع می‌کنند.",
+        "en": "The inhabitants defend their city against the enemy."
+      },
+      {
+        "satz": "Mein Bruder hat mich {{gegen}} die anderen Kinder [[verteidigt]].",
+        "zeit": "perfekt",
+        "fa": "برادرم از من در برابر بچه‌های دیگر دفاع کرد.",
+        "en": "My brother defended me against the other children."
+      }
+    ],
+    "verb_spielen_um": [
+      {
+        "satz": "Heute [[spielen]] wir {{um}} einen kleinen Preis.",
+        "zeit": "praesens",
+        "fa": "امروز سر یک جایزه‌ی کوچک بازی می‌کنیم.",
+        "en": "Today we are playing for a small prize."
+      },
+      {
+        "satz": "Die zwei besten Spieler haben {{um}} den Sieg [[gespielt]].",
+        "zeit": "perfekt",
+        "fa": "دو بازیکن برتر برای پیروزی بازی کردند.",
+        "en": "The two best players played for victory."
+      }
+    ],
+    "verb_stimmen_fuer": [
+      {
+        "satz": "Unsere Familie [[stimmt]] immer {{für}} einen Urlaub am Meer.",
+        "zeit": "praesens",
+        "fa": "خانواده‌ی ما همیشه به تعطیلات کنار دریا رأی می‌دهد.",
+        "en": "Our family always votes for a holiday by the sea."
+      },
+      {
+        "satz": "Hast du {{für}} die neue Kandidatin [[gestimmt]]?",
+        "zeit": "perfekt",
+        "fa": "به نامزد جدید رأی دادی؟",
+        "en": "Did you vote for the new candidate?"
+      }
+    ],
+    "verb_stimmen_gegen": [
+      {
+        "satz": "Meine Kollegen [[stimmen]] {{gegen}} längere Arbeitszeiten.",
+        "zeit": "praesens",
+        "fa": "همکارانم به ساعت کار بیشتر رأی مخالف می‌دهند.",
+        "en": "My colleagues vote against longer working hours."
+      },
+      {
+        "satz": "Niemand hat {{gegen}} diese Idee [[gestimmt]].",
+        "zeit": "perfekt",
+        "fa": "هیچ‌کس به این فکر رأی مخالف نداد.",
+        "en": "Nobody voted against this idea."
+      }
+    ],
+    "verb_uebersetzen_aus": [
+      {
+        "satz": "Ich [[übersetze]] gerade einen Roman {{aus}} dem Englischen.",
+        "zeit": "praesens",
+        "fa": "الان دارم یک رمان را از انگلیسی ترجمه می‌کنم.",
+        "en": "I am currently translating a novel from English."
+      },
+      {
+        "satz": "Meine Tante hat viele Bücher {{aus}} dem Türkischen [[übersetzt]].",
+        "zeit": "perfekt",
+        "fa": "خاله‌ام کتاب‌های زیادی را از ترکی ترجمه کرده است.",
+        "en": "My aunt has translated many books from Turkish."
+      }
+    ],
+    "verb_verlangen_nach": [
+      {
+        "satz": "Das Publikum [[verlangt]] {{nach}} einem zweiten Lied.",
+        "zeit": "praesens",
+        "fa": "تماشاگران یک آهنگ دیگر می‌خواهند.",
+        "en": "The audience is asking for a second song."
+      },
+      {
+        "satz": "Der König hat {{nach}} seinen Dienern [[verlangt]].",
+        "zeit": "perfekt",
+        "fa": "پادشاه خدمتکارانش را خواست.",
+        "en": "The king asked for his servants."
+      }
+    ],
+    "verb_waehlen_zu": [
+      {
+        "satz": "Die Mitglieder [[wählen]] sie {{zu}} ihrer neuen Chefin.",
+        "zeit": "praesens",
+        "fa": "اعضا او را به‌عنوان رئیس جدیدشان انتخاب می‌کنند.",
+        "en": "The members elect her as their new boss."
+      },
+      {
+        "satz": "Der Verein hat meinen Nachbarn {{zu}} seinem Leiter [[gewählt]].",
+        "zeit": "perfekt",
+        "fa": "انجمن همسایه‌ام را به‌عنوان مدیرش انتخاب کرد.",
+        "en": "The club elected my neighbour as its head."
+      }
+    ],
+    "verb_wetten_um": [
+      {
+        "satz": "Meine Brüder [[wetten]] immer {{um}} eine Tafel Schokolade.",
+        "zeit": "praesens",
+        "fa": "برادرهایم همیشه سر یک تخته شکلات شرط می‌بندند.",
+        "en": "My brothers always bet a bar of chocolate."
+      },
+      {
+        "satz": "Ich habe mit ihr {{um}} zehn Euro [[gewettet]].",
+        "zeit": "perfekt",
+        "fa": "با او سر ده یورو شرط بستم.",
+        "en": "I bet her ten euros."
+      }
+    ],
+    "verb_wissen_von": [
+      {
+        "satz": "Meine Eltern [[wissen]] nichts {{von}} meinem Plan.",
+        "zeit": "praesens",
+        "fa": "پدر و مادرم از نقشه‌ام خبر ندارند.",
+        "en": "My parents know nothing about my plan."
+      },
+      {
+        "satz": "Hast du {{von}} seiner Krankheit [[gewusst]]?",
+        "zeit": "perfekt",
+        "fa": "از بیماری‌اش خبر داشتی؟",
+        "en": "Did you know about his illness?"
+      },
+      {
+        "satz": "Ich [[wusste]] nichts {{davon}}, dass das Geschäft geschlossen ist.",
+        "zeit": "praeteritum",
+        "fa": "خبر نداشتم که مغازه تعطیل است.",
+        "en": "I did not know that the shop is closed."
+      }
+    ],
+    "verb_zoegern_mit": [
+      {
+        "satz": "Warum [[zögerst]] du so lange {{mit}} deiner Entscheidung?",
+        "zeit": "praesens",
+        "fa": "چرا این‌قدر در تصمیمت تعلل می‌کنی؟",
+        "en": "Why do you hesitate so long over your decision?"
+      },
+      {
+        "satz": "Wir haben zu lange {{mit}} dem Kauf [[gezögert]].",
+        "zeit": "perfekt",
+        "fa": "ما زیادی در خرید تعلل کردیم.",
+        "en": "We hesitated too long over the purchase."
+      },
+      {
+        "satz": "Sie [[zögerte]] {{damit}}, den Arzt anzurufen.",
+        "zeit": "praeteritum",
+        "fa": "او در زنگ زدن به دکتر تعلل کرد.",
+        "en": "She hesitated to call the doctor."
+      }
+    ],
+    "verb_bestehen_in": [
+      {
+        "satz": "Das größte Problem [[besteht]] {{in}} der fehlenden Zeit.",
+        "zeit": "praesens",
+        "fa": "بزرگ‌ترین مشکل کمبود وقت است.",
+        "en": "The biggest problem lies in the lack of time."
+      },
+      {
+        "satz": "Seine Hilfe hat nur {{in}} guten Ratschlägen [[bestanden]].",
+        "zeit": "perfekt",
+        "fa": "کمکش فقط نصیحت‌های خوب بود.",
+        "en": "His help consisted only in good advice."
+      },
+      {
+        "satz": "Ihre Arbeit [[bestand]] {{darin}}, Briefe zu sortieren.",
+        "zeit": "praeteritum",
+        "fa": "کارش مرتب کردن نامه‌ها بود.",
+        "en": "Her work consisted in sorting letters."
+      }
+    ],
+    "verb_erzaehlen_ueber": [
+      {
+        "satz": "Meine Kollegin [[erzählt]] gern {{über}} ihre Arbeit.",
+        "zeit": "praesens",
+        "fa": "همکارم دوست دارد درباره‌ی کارش تعریف کند.",
+        "en": "My colleague likes to tell people about her work."
+      },
+      {
+        "satz": "Was hat er dir {{über}} mich [[erzählt]]?",
+        "zeit": "perfekt",
+        "fa": "درباره‌ی من چه چیزی به تو گفته است؟",
+        "en": "What did he tell you about me?"
+      }
+    ],
+    "verb_handeln_mit": [
+      {
+        "satz": "Mein Nachbar [[handelt]] {{mit}} alten Möbeln.",
+        "zeit": "praesens",
+        "fa": "همسایه‌ام مبل و اثاث قدیمی خرید و فروش می‌کند.",
+        "en": "My neighbour trades in old furniture."
+      },
+      {
+        "satz": "Die Kaufleute haben {{mit}} Gewürzen [[gehandelt]].",
+        "zeit": "perfekt",
+        "fa": "بازرگانان ادویه خرید و فروش می‌کردند.",
+        "en": "The merchants traded in spices."
+      }
+    ],
+    "verb_sich_handeln_um": [
+      {
+        "satz": "Bei dieser Pflanze [[handelt]] es sich {{um}} eine seltene Art.",
+        "zeit": "praesens",
+        "fa": "این گیاه از یک گونه‌ی کمیاب است.",
+        "en": "This plant is a rare species."
+      },
+      {
+        "satz": "Bei dem Anruf hat es sich {{um}} einen Scherz [[gehandelt]].",
+        "zeit": "perfekt",
+        "fa": "آن تماس تلفنی یک شوخی بود.",
+        "en": "The phone call was a joke."
+      },
+      {
+        "satz": "Es [[handelt]] sich {{darum}}, die Kosten zu senken.",
+        "zeit": "praesens",
+        "fa": "موضوع این است که هزینه‌ها کم شود.",
+        "en": "It is a matter of reducing costs."
+      }
+    ],
+    "verb_schimpfen_auf": [
+      {
+        "satz": "Der Taxifahrer [[schimpft]] den ganzen Tag {{auf}} die Politiker.",
+        "zeit": "praesens",
+        "fa": "راننده‌ی تاکسی تمام روز به سیاستمداران بد و بیراه می‌گوید.",
+        "en": "The taxi driver rants about politicians all day."
+      },
+      {
+        "satz": "Meine Oma hat {{auf}} die laute Musik [[geschimpft]].",
+        "zeit": "perfekt",
+        "fa": "مادربزرگم به موسیقی بلند بد و بیراه گفت.",
+        "en": "My grandma cursed the loud music."
+      }
+    ],
+    "verb_sich_aengstigen_um": [
+      {
+        "satz": "Viele Arbeiter [[ängstigen]] sich {{um}} ihre Zukunft.",
+        "zeit": "praesens",
+        "fa": "کارگران زیادی نگران آینده‌شان هستند.",
+        "en": "Many workers are anxious about their future."
+      },
+      {
+        "satz": "Ich habe mich die ganze Nacht {{um}} dich [[geängstigt]].",
+        "zeit": "perfekt",
+        "fa": "تمام شب نگران تو بودم.",
+        "en": "I was anxious about you all night."
+      }
+    ],
+    "verb_sich_sorgen_um": [
+      {
+        "satz": "Meine Großeltern [[sorgen]] sich {{um}} ihre Gesundheit.",
+        "zeit": "praesens",
+        "fa": "پدربزرگ و مادربزرگم نگران سلامتی‌شان هستند.",
+        "en": "My grandparents worry about their health."
+      },
+      {
+        "satz": "Wir haben uns sehr {{um}} die kranke Katze [[gesorgt]].",
+        "zeit": "perfekt",
+        "fa": "ما خیلی نگران گربه‌ی بیمار بودیم.",
+        "en": "We worried a lot about the sick cat."
+      }
+    ],
+    "verb_warten_mit": [
+      {
+        "satz": "Der Lehrer [[wartet]] {{mit}} dem Test bis Montag.",
+        "zeit": "praesens",
+        "fa": "معلم با امتحان تا دوشنبه صبر می‌کند.",
+        "en": "The teacher is holding off on the test until Monday."
+      },
+      {
+        "satz": "Wir haben {{mit}} der Hochzeit ein Jahr [[gewartet]].",
+        "zeit": "perfekt",
+        "fa": "ما با عروسی یک سال صبر کردیم.",
+        "en": "We held off on the wedding for a year."
+      },
+      {
+        "satz": "Bitte [[warten]] Sie {{damit}}, das Formular zu unterschreiben.",
+        "zeit": "imperativ",
+        "fa": "لطفاً با امضای فرم صبر کنید.",
+        "en": "Please hold off on signing the form."
       }
     ]
   }

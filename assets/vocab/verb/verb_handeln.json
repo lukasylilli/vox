@@ -52,6 +52,14 @@
         "en": "The book is about an unusual friendship."
       },
       "quelle": "praepositionen"
+    },
+    {
+      "satz": "Die Firma handelt mit gebrauchten Autos.",
+      "uebersetzung": {
+        "fa": "شرکت ماشین دست‌دوم خرید و فروش می‌کند.",
+        "en": "The company trades in used cars."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -62,6 +70,14 @@
       },
       "quelle": "praepositionen",
       "muster": "von + Dativ handeln"
+    },
+    {
+      "text": {
+        "fa": "handeln von = درباره‌ی چیزی بودن (کتاب، فیلم).",
+        "en": "handeln von = to be about (a book, a film)."
+      },
+      "quelle": "verb_praep",
+      "muster": "handeln mit + Dativ"
     }
   ],
   "synonyme": [
@@ -97,7 +113,9 @@
         "uebersetzung": {
           "fa": "شرکت خرید و فروش ماشین دست‌دوم می‌کند.",
           "en": "The company deals in used cars."
-        }
+        },
+        "frage_sache": "womit",
+        "frage_person": null
       },
       {
         "muster": "von + Dativ handeln",

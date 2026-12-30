@@ -1,0 +1,197 @@
+{
+  "schema": "3.0",
+  "id": "verb_dienen_zu",
+  "wort": "dienen zu",
+  "wortart": "verb",
+  "uebersetzung": {
+    "fa": [
+      "به کارِ (چیزی) آمدن"
+    ],
+    "en": [
+      "to serve to / be used for"
+    ]
+  },
+  "niveau": "B2",
+  "themen": [
+    "Alltag"
+  ],
+  "ipa": "ˈdiːnən",
+  "anmerkung": null,
+  "berufe": [],
+  "anstoessig": null,
+  "zeitlich": null,
+  "ersatz": null,
+  "beispiele": [
+    {
+      "niveau": "B2",
+      "satz": "Dieser Raum dient zu unserer Erholung.",
+      "uebersetzung": {
+        "fa": "این اتاق برای استراحت ماست.",
+        "en": "This room serves for our relaxation."
+      }
+    },
+    {
+      "niveau": "C1",
+      "satz": "Die Übung dient zu Ihrer Sicherheit, deshalb müssen alle mitmachen.",
+      "uebersetzung": {
+        "fa": "این تمرین برای ایمنی شماست، به همین دلیل همه باید شرکت کنند.",
+        "en": "The drill serves your safety, so everyone has to take part."
+      }
+    }
+  ],
+  "weitere_beispiele": [
+    {
+      "satz": "Dieser Raum dient zu unserer Erholung.",
+      "uebersetzung": {
+        "fa": "این اتاق برای استراحت ماست.",
+        "en": "This room serves for our relaxation."
+      },
+      "quelle": "verb_praep"
+    }
+  ],
+  "deck_hinweise": [
+    {
+      "text": {
+        "fa": "خیلی وقت‌ها به شکل zum یا zur می‌آید: Das dient zur Sicherheit.",
+        "en": "Often in the form zum or zur: Das dient zur Sicherheit."
+      },
+      "quelle": "verb_praep",
+      "muster": "dienen zu + Dativ"
+    }
+  ],
+  "synonyme": [],
+  "antonyme": [],
+  "komposita": [],
+  "etymologie": null,
+  "details": {
+    "trennbar": false,
+    "regelmaessig": true,
+    "modalverb": false,
+    "hilfsverb": "haben",
+    "reflexiv": "nein",
+    "rektion": [
+      {
+        "muster": "dienen zu + Dativ",
+        "bedeutung": "für einen Zweck benutzt werden",
+        "beispiel": "Dieser Raum dient zu unserer Erholung.",
+        "uebersetzung": {
+          "fa": "این اتاق برای استراحت ماست.",
+          "en": "This room serves for our relaxation."
+        },
+        "frage_sache": "wozu",
+        "frage_person": null
+      }
+    ],
+    "stammformen": {
+      "infinitiv": "dienen",
+      "praeteritum": "diente",
+      "partizip2": "gedient"
+    },
+    "konjugation": {
+      "praesens": {
+        "ich": "diene",
+        "du": "dienst",
+        "er_sie_es": "dient",
+        "wir": "dienen",
+        "ihr": "dient",
+        "sie_Sie": "dienen"
+      },
+      "praeteritum": {
+        "ich": "diente",
+        "du": "dientest",
+        "er_sie_es": "diente",
+        "wir": "dienten",
+        "ihr": "dientet",
+        "sie_Sie": "dienten"
+      },
+      "konjunktiv1": {
+        "ich": "diene",
+        "du": "dienest",
+        "er_sie_es": "diene",
+        "wir": "dienen",
+        "ihr": "dienet",
+        "sie_Sie": "dienen"
+      },
+      "konjunktiv2": {
+        "ich": "diente",
+        "du": "dientest",
+        "er_sie_es": "diente",
+        "wir": "dienten",
+        "ihr": "dientet",
+        "sie_Sie": "dienten"
+      },
+      "imperativ": {
+        "du": "Diene!",
+        "ihr": "Dient!",
+        "Sie": "Dienen Sie!"
+      }
+    },
+    "partizip1": "dienend",
+    "nominalisierung": "der Dienst"
+  },
+  "wortnetz": {
+    "grundwort": "Dienst",
+    "woerter": [
+      {
+        "wort": "das Museum",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "موزه",
+          "en": "museum"
+        },
+        "id_ref": "nomen_museum"
+      },
+      {
+        "wort": "der Zweck",
+        "wortart": "nomen",
+        "niveau": "B1",
+        "uebersetzung": {
+          "fa": "هدف",
+          "en": "purpose"
+        },
+        "id_ref": "nomen_zweck"
+      },
+      {
+        "wort": "genau",
+        "wortart": "adjektiv",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دقیق",
+          "en": "exact, precise"
+        },
+        "id_ref": "adjektiv_genau"
+      },
+      {
+        "wort": "die Hand",
+        "wortart": "nomen",
+        "niveau": "A1",
+        "uebersetzung": {
+          "fa": "دست",
+          "en": "hand"
+        },
+        "id_ref": "nomen_hand"
+      },
+      {
+        "wort": "angenehm",
+        "wortart": "adjektiv",
+        "niveau": "A2",
+        "uebersetzung": {
+          "fa": "خوشایند",
+          "en": "pleasant"
+        },
+        "id_ref": "adjektiv_angenehm"
+      }
+    ]
+  },
+  "box": 1,
+  "nextReviewDate": null,
+  "praep_karte": {
+    "praeposition": "zu",
+    "kasus": "dativ",
+    "ohne_praeposition": "dienen",
+    "frage_sache": "wozu",
+    "frage_person": null
+  },
+  "mutter": "verb_dienen"
+}

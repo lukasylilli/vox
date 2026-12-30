@@ -64,6 +64,14 @@
           "diesen Text"
         ]
       }
+    },
+    {
+      "satz": "Sie übersetzt den Brief aus dem Persischen.",
+      "uebersetzung": {
+        "fa": "او نامه را از فارسی ترجمه می‌کند.",
+        "en": "She translates the letter from Persian."
+      },
+      "quelle": "verb_praep"
     }
   ],
   "deck_hinweise": [
@@ -74,6 +82,14 @@
       },
       "quelle": "trennbar",
       "muster": null
+    },
+    {
+      "text": {
+        "fa": "زبان مقصد با in + Akkusativ: aus dem Deutschen ins Persische. فعل جدانشدنی است: hat übersetzt.",
+        "en": "The target language takes in + Akkusativ: aus dem Deutschen ins Persische. The verb is inseparable: hat übersetzt."
+      },
+      "quelle": "verb_praep",
+      "muster": "übersetzen aus + Dativ"
     }
   ],
   "synonyme": [
@@ -97,7 +113,19 @@
     "modalverb": false,
     "hilfsverb": "haben",
     "reflexiv": "nein",
-    "rektion": [],
+    "rektion": [
+      {
+        "muster": "übersetzen aus + Dativ",
+        "bedeutung": "einen Text aus einer Sprache in eine andere übertragen",
+        "beispiel": "Sie übersetzt den Brief aus dem Persischen.",
+        "uebersetzung": {
+          "fa": "او نامه را از فارسی ترجمه می‌کند.",
+          "en": "She translates the letter from Persian."
+        },
+        "frage_sache": "woraus",
+        "frage_person": null
+      }
+    ],
     "stammformen": {
       "infinitiv": "übersetzen",
       "praeteritum": "übersetzte",

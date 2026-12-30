@@ -43,6 +43,16 @@ const keinePerson = <String, List<String>>{
   'sterben': ['an'],
   'stinken': ['nach'],
   'schmecken': ['nach'],
+  // Runde 2 (2026-12-30)
+  'abbringen': ['von'],
+  'auffordern': ['zu'],
+  'dienen': ['zu'],
+  'fußen': ['auf'],
+  'übersetzen': ['aus'],
+  'wählen': ['zu'],
+  'wetten': ['um'],
+  'zögern': ['mit'],
+  'warten': ['mit'],
 };
 
 bool _verboten(String verbText, String? person) {
