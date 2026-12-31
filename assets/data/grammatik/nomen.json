@@ -3643,28 +3643,58 @@
      "headingDE": "Welche Nomen gehören dazu?",
      "headingFA": "کدام اسم‌ها جزوشان هستند؟",
      "headingEN": "Which nouns belong here?",
-     "bodyDE": "Fast alle maskulinen Personen und Tiere auf -e gehören dazu, außerdem Wörter auf -ent, -ant und -ist. Einige kurze Wörter muss man lernen: Herr, Mensch, Nachbar, Bär.",
+     "bodyDE": "Männer und Tiere auf -e; Nationalitäten auf -e; Fremdwörter auf -and, -ant, -ent, -at, -ist; und einige kurze Wörter zum Lernen. Nomen auf -er gehören nicht dazu: der Lehrer, der Italiener.",
      "teile": [
       {
-       "fa": "سه گروه، همه مذکر:",
-       "en": "Three groups, all masculine:"
+       "fa": "همه مذکرند. این گروه‌ها را بشناس:",
+       "en": "They are all masculine. Learn to recognise these groups:"
       },
       {
        "analyse": [
         {
-         "de": "der Kunde · der Neffe · der Löwe",
-         "fa": "آخرشان -e است",
-         "en": "ending in -e"
+         "de": "der Kunde, der Junge, der Neffe",
+         "fa": "آدم با e- در آخر",
+         "en": "people ending in -e"
         },
         {
-         "de": "der Patient · der Praktikant · der Polizist",
-         "fa": "آخرشان -ent، -ant یا -ist است",
-         "en": "ending in -ent, -ant or -ist"
+         "de": "der Pole, der Däne, der Grieche",
+         "fa": "ملیت با e- در آخر",
+         "en": "nationalities ending in -e"
         },
         {
-         "de": "der Nachbar · der Bär · der Herr",
-         "fa": "باید حفظ شوند",
-         "en": "to be learnt by heart"
+         "de": "der Hase, der Affe, der Löwe",
+         "fa": "حیوان با e- در آخر",
+         "en": "animals ending in -e"
+        },
+        {
+         "de": "der Praktikant, der Patient",
+         "fa": "پایان ant- و ent-",
+         "en": "ending in -ant, -ent"
+        },
+        {
+         "de": "der Polizist, der Soldat",
+         "fa": "پایان ist- و at-",
+         "en": "ending in -ist, -at"
+        },
+        {
+         "de": "der Doktorand",
+         "fa": "پایان and-",
+         "en": "ending in -and"
+        },
+        {
+         "de": "der Herr, der Mensch, der Nachbar",
+         "fa": "باید حفظ شود",
+         "en": "to be learned"
+        },
+        {
+         "de": "der Bär, der Bauer, der Held",
+         "fa": "باید حفظ شود",
+         "en": "to be learned"
+        },
+        {
+         "de": "der Architekt, der Fotograf",
+         "fa": "باید حفظ شود",
+         "en": "to be learned"
         }
        ]
       },
@@ -3676,6 +3706,15 @@
         "Der Polizist=mNan",
         "dem Touristen=mDan"
        ]
+      },
+      {
+       "fa": "ملیت‌ها و شغل‌هایی که با er- تمام می‌شوند معمولی‌اند:",
+       "en": "Nationalities and jobs ending in -er are normal nouns:"
+      },
+      {
+       "de": "Er fragt **den Italiener**.",
+       "fa": "از آن مرد ایتالیایی می‌پرسد.",
+       "en": "He asks the Italian."
       }
      ]
     },
@@ -3812,67 +3851,6 @@
     },
     {
      "id": "block-6",
-     "headingDE": "Alle Gruppen",
-     "headingFA": "همه‌ی گروه‌ها",
-     "headingEN": "All the groups",
-     "bodyDE": "Männer und Tiere auf -e; Nationalitäten auf -e; Fremdwörter auf -and, -ant, -ent, -at, -ist; und einige kurze Wörter zum Lernen. Nomen auf -er gehören nicht dazu: der Lehrer, der Italiener.",
-     "teile": [
-      {
-       "fa": "این گروه‌ها را بشناس:",
-       "en": "Learn to recognise these groups:"
-      },
-      {
-       "analyse": [
-        {
-         "de": "der Junge, der Neffe, der Zeuge",
-         "fa": "آدم با e- در آخر",
-         "en": "people ending in -e"
-        },
-        {
-         "de": "der Pole, der Däne, der Grieche",
-         "fa": "ملیت با e- در آخر",
-         "en": "nationalities ending in -e"
-        },
-        {
-         "de": "der Hase, der Affe, der Löwe",
-         "fa": "حیوان با e- در آخر",
-         "en": "animals ending in -e"
-        },
-        {
-         "de": "der Praktikant, der Patient",
-         "fa": "پایان ant- و ent-",
-         "en": "ending in -ant, -ent"
-        },
-        {
-         "de": "der Soldat, der Tourist, der Doktorand",
-         "fa": "پایان at- و ist- و and-",
-         "en": "ending in -at, -ist, -and"
-        },
-        {
-         "de": "der Bauer, der Held, der Prinz",
-         "fa": "باید حفظ شود",
-         "en": "to be learned"
-        },
-        {
-         "de": "der Architekt, der Fotograf",
-         "fa": "باید حفظ شود",
-         "en": "to be learned"
-        }
-       ]
-      },
-      {
-       "fa": "ملیت‌ها و شغل‌هایی که با er- تمام می‌شوند معمولی‌اند:",
-       "en": "Nationalities and jobs ending in -er are normal nouns:"
-      },
-      {
-       "de": "Er fragt **den Italiener**.",
-       "fa": "از آن مرد ایتالیایی می‌پرسد.",
-       "en": "He asks the Italian."
-      }
-     ]
-    },
-    {
-     "id": "block-7",
      "headingDE": "Name und Herz",
      "headingFA": "دو مورد خاص: Name و Herz",
      "headingEN": "Name and Herz",
@@ -4057,9 +4035,9 @@
      "titleEN": "Normal and n-declension",
      "style": "simple",
      "columns": [
-      "normal",
-      "n-Deklination",
-      "mit -s im Genitiv"
+      "Mann",
+      "Herr",
+      "Name"
      ],
      "rows": [
       {
