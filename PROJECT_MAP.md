@@ -29,6 +29,8 @@
 | ساختار Grammatik و Prüfungen › Übungen (طرح) | `docs/zukunft/STRUKTUR_GRAMMATIK_UEBUNGEN.md` | قبل از کار روی Grammatik، Prüfungen یا پوشه‌ی تمرین‌ها |
 | 📚 چارچوب گرامر طبق دو کتاب مرجع: مرحله‌ها، قاعده‌ها، جدول ۱۶۸ فصل با سطح (2026-12-28) | `docs/zukunft/GRAMMATIK_GERUEST.md` | قبل از هر کار روی پوشه، سطح یا محتوای Grammatik |
 | لایتنر: تمرین آزاد، تعیین محدودیت، مرور همه (ثبت 2026-12-27) | `docs/zukunft/LEITNER_EINSTELLUNGEN.md` | قبل از کار روی منو، سقف‌ها یا شروع مرور لایتنر |
+| 👁️ قسمت‌های خوانده‌شده و خوانده‌نشده (ثبت 2026-12-31) | `docs/zukunft/GELESEN_ANZEIGE.md` | قبل از بازبینی نهایی |
+| دک جهت و مکان: hin، her، hinunter … (ثبت 2026-12-31) | `docs/zukunft/DECK_RICHTUNG.md` | قبل از ساخت این دک |
 
 ارجاع‌های قدیمی مثل «PROJECT_MAP.md → wortschatz_grammatikon.dart» حالا در `docs/DATEIEN.md` هستند.
 

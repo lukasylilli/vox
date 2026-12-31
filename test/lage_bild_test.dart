@@ -78,7 +78,9 @@ void main() {
       'nach_unten': 'nach unten', 'nach_links': 'nach links',
       'nach_rechts': 'nach rechts', 'nach_vorne': 'nach vorne',
       'nach_hinten': 'nach hinten', 'links': 'links', 'rechts': 'rechts',
-      'vorne': 'vorne', 'hinten': 'hinten', 'ueberall': 'überall',
+      'vorne': 'vorne', 'hinten': 'hinten',
+      'licht_an': 'an', 'licht_aus': 'aus', 'tuer_auf': 'auf',
+      'tuer_zu': 'zu', 'ist_da': 'da', 'ist_weg': 'weg', 'ueberall': 'überall',
       'irgendwo': 'irgendwo', 'nirgendwo': 'nirgendwo',
       'zeit_bis': 'bis', 'zeit_ab': 'ab', 'zeit_seit': 'seit|seitdem',
       'zeit_von_bis': 'vo[nm] .* bis', 'zeit_zwischen': 'zwischen',
@@ -125,11 +127,17 @@ void main() {
         if (!e.containsKey('bild')) continue;
         final u = GrammatikUebung.ausJson(e)!;
         expect(LageBild.gibtEs(u.bild), isTrue, reason: u.id);
-        expect(u.loesung, u.bild.replaceAll('_', ' '), reason: u.id);
+        // nach_oben ⇒ «nach oben», licht_an ⇒ «an»
+        expect(
+            u.loesung,
+            u.bild
+                .replaceFirst(RegExp('^(licht|tuer|ist)_'), '')
+                .replaceAll('_', ' '),
+            reason: u.id);
         n++;
       }
     }
-    expect(n, greaterThanOrEqualTo(12));
+    expect(n, greaterThanOrEqualTo(18));
   });
 
   testWidgets('Übung mit Bild zeigt es', (tester) async {

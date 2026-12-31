@@ -155,9 +155,9 @@ void main() {
       // Buch-Kapitel A36–A39 (2026-12-29): A2 + 166, B1 + 49 — 227 neue
       // Übungen ohne die 12 transform.
       expect(groesse, {
-        'A1': 1277, 'A2': 1058, 'B1': 708, 'B2': 1256, 'C1': 607, 'C2': 0,
+        'A1': 1283, 'A2': 1058, 'B1': 708, 'B2': 1256, 'C1': 607, 'C2': 0,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 1277,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 1283,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });

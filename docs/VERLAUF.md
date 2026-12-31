@@ -5,6 +5,7 @@
 
 ## ثبت‌های تازه (از 2026-11-10 — جدیدترین بالا)
 
+- **2026-12-31 — شکل‌های A47 و دو ثبت برای بعد** (Lukas: «اره بساز»): ۶ شکل و ۶ تمرین تصویری (an / aus، auf / zu، da / weg). فقط ثبت: نشان دادن قسمت‌های خوانده‌شده (`GELESEN_ANZEIGE.md`) و دک جهت و مکان (`DECK_RICHTUNG.md`). شاخه‌ی `temp/bilder-an-aus`.
 - **2026-12-31 — 📚 مرحله‌ی ۴ (محتوا)، دور ۱۱: فصل A44 تا A48، و شکل‌های جهت** (Lukas: «بله بساز … بعدش هم طبق پلن ادامه بده»): هشت شکل تازه و ۱۲ تمرین تصویری برای `lokaladverbien` (تمرین حالا فیلد `bild` دارد)؛ Partikeln، اسم مرکب، پسوندها، an/aus/auf/zu …، قاعده‌های آرتیکل؛ سه درس تازه، ۱۶۹ تمرین. اصلاح: در مثال قدیمی `komposita` آرتیکل غلط «der Arbeit» شد «die Arbeit». شاخه‌ی `temp/stufe4-a44-a48`.
 - **2026-12-31 — 📚 مرحله‌ی ۴ (محتوا)، دور ۱۰: فصل A40 تا A43** (Lukas: «فصل A40 تا A43.. ادامه بده»): und/oder/aber/denn و حذف بخش تکراری، deshalb/sonst/dann، جمله با weil/dass/wenn، قید مکان؛ ۱۲ بخش توضیح، ۱۳۶ تمرین، همه متن خودمان. نام درس `deshalb-trotzdem-dann` حالا sonst هم دارد. شاخه‌ی `temp/stufe4-a40-a43`.
 - **2026-12-31 — دو کلمه‌ی سؤالی غیرطبیعی پاک شد** (Lukas: «اره پاک کن»): «wobei» برای sich bedanken bei، «durch wen» برای sich auszeichnen durch، در دک و کارت‌ها. به همین دلیل اثر انگشت «durch wen» از `auswendig_baseline.json` برداشته شد. شاخه‌ی `temp/fragewort-2`.

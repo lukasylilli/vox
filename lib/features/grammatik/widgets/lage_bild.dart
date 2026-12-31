@@ -217,6 +217,12 @@ extension on _Stift {
         schwarz);
   }
 
+  /// Glühbirne: Kreis und Fassung.
+  void lampe() {
+    c.drawCircle(const Offset(56, 34), 14, schwarz);
+    kasten(const Rect.fromLTWH(50, 48, 12, 12));
+  }
+
   /// Boden eines Raums, der nach hinten schmaler wird.
   void raum() => c.drawPath(
       Path()
@@ -720,6 +726,45 @@ final Map<String, _Zeichner> _bilder = {
   'nirgendwo': (s) {
     s.kasten(const Rect.fromLTWH(22, 8, 68, 60));
     s.kreuz(56, 38, 12);
+  },
+
+  // an, aus · auf, zu · da, weg: so ist es gerade
+  'licht_an': (s) {
+    s.lampe();
+    s.punkt(56, 34, 13);
+    for (var i = 0; i < 7; i++) {
+      final w = math.pi * (.85 + i * 1.3 / 6);
+      s.c.drawLine(Offset(56 + 20 * math.cos(w), 34 + 20 * math.sin(w)),
+          Offset(56 + 28 * math.cos(w), 34 + 28 * math.sin(w)), s.farbig);
+    }
+  },
+  'licht_aus': (s) => s.lampe(),
+  'tuer_zu': (s) {
+    s.boden();
+    s.kasten(const Rect.fromLTWH(40, 12, 32, 54));
+    s.punkt(65, 40, 3);
+  },
+  'tuer_auf': (s) {
+    s.boden();
+    s.kasten(const Rect.fromLTWH(40, 12, 32, 54));
+    // Türblatt, nach vorne geöffnet
+    s.c.drawPath(
+        Path()
+          ..moveTo(40, 12)
+          ..lineTo(20, 20)
+          ..lineTo(20, 74)
+          ..lineTo(40, 66),
+        s.schwarz);
+    s.punkt(25, 47, 3);
+  },
+  'ist_da': (s) {
+    s.kasten(_q(56, 38, 44));
+    s.punkt(56, 38, 10);
+  },
+  'ist_weg': (s) {
+    s.kasten(_q(38, 38, 44));
+    s.pfeil(38, 38, 92, 38);
+    s.punkt(102, 38, 6);
   },
 
   // Satzfelder: gefüllt = Verb, Kreis = Konnektor

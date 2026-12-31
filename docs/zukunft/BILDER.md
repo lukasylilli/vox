@@ -6,7 +6,7 @@
 ## ۱. کد
 
 - شکل در داده فقط یک کد است: فیلد `bild` در یک تکه‌ی `teile` (مثلاً `"bild": "wohin_auf"`). هیچ رنگ یا اندازه‌ای در داده نیست.
-- رسم فقط در `lib/features/grammatik/widgets/lage_bild.dart` (۱۰۶ شکل). شکل تازه = یک خط در `_bilder`. عوض کردن ظاهر = همین یک فایل.
+- رسم فقط در `lib/features/grammatik/widgets/lage_bild.dart` (۱۱۲ شکل). شکل تازه = یک خط در `_bilder`. عوض کردن ظاهر = همین یک فایل.
 - نمایش کنار جمله: `SatzKarte` در `erklaerung_teile.dart`. پس همه‌ی جاهایی که درس دیده می‌شود همان شکل را دارند.
 - رنگ خنثی و رنگ تم، هرگز رنگ آرتیکل. کد ناشناخته ⇒ شکلی نیست.
 - نگهبان: `test/lage_bild_test.dart` (شکل با حرف اضافه و حالت جمله باید بخواند).
@@ -47,4 +47,7 @@
 - کتاب A43 (ص ۱۰۴، ۱۰۵) جهت‌ها را با تصویر تمرین می‌دهد. هشت شکل تازه در `lokaladverbien`: `vorne`، `hinten`، `links`، `rechts`، `nach_vorne`، `nach_hinten`، `nach_rechts`، `nach_unten`. جلو و عقب: کف یک اتاق از روبه‌رو، پهن = نزدیک، باریک = دور.
 - **تمرین هم می‌تواند شکل داشته باشد:** فیلد `bild` در خود تمرین (`GrammatikUebung.bild`)؛ `UebungKarte` آن را بالای سؤال نشان می‌دهد، پس در درس، Prüfungen، لایتنر و آزمون یکی است. در `tool/grammatik_kapitel.py`: خط `@bild code` قبل از تمرین.
 - نگهبان: `test/lage_bild_test.dart` (جواب تمرین تصویری = کد شکل).
-- **⛔ منتظر جواب Lukas:** کتاب A47 (ص ۱۱۴) هم تصویر دارد: an / aus، auf / zu، da / weg، dafür / dagegen (درس `an-aus-weg-dabei`).
+
+## ۵. an / aus، auf / zu، da / weg ✅ (2026-12-31، Lukas: «اره بساز»)
+
+کتاب A47 (ص ۱۱۴) این‌ها را با تصویر نشان می‌دهد. شکل‌ها از کتاب نیست: `licht_an`، `licht_aus` (لامپ)، `tuer_auf`، `tuer_zu` (در)، `ist_da`، `ist_weg` (نقطه در مربع، یا بیرون رفته). شش کارت توضیح و شش تمرین تصویری در `an-aus-weg-dabei`. برای dafür / dagegen شکلی نیست.

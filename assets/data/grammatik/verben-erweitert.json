@@ -23411,23 +23411,32 @@
        "en": "With sein and a little word you say how something is at the moment. an is on and aus is off:"
       },
       {
-       "de": "Der Computer ist **an**.",
-       "fa": "کامپیوتر روشن است.",
-       "en": "The computer is on."
+       "de": "Die Lampe ist **an**.",
+       "fa": "چراغ روشن است.",
+       "en": "The lamp is on.",
+       "bild": "licht_an"
       },
       {
-       "de": "Das Handy ist **aus**.",
-       "fa": "موبایل خاموش است.",
-       "en": "The phone is off."
+       "de": "Die Lampe ist **aus**.",
+       "fa": "چراغ خاموش است.",
+       "en": "The lamp is off.",
+       "bild": "licht_aus"
       },
       {
        "fa": "auf یعنی باز و zu یعنی بسته:",
        "en": "auf means open and zu means shut:"
       },
       {
-       "de": "Das Fenster ist **auf**.",
-       "fa": "پنجره باز است.",
-       "en": "The window is open."
+       "de": "Die Tür ist **auf**.",
+       "fa": "در باز است.",
+       "en": "The door is open.",
+       "bild": "tuer_auf"
+      },
+      {
+       "de": "Die Tür ist **zu**.",
+       "fa": "در بسته است.",
+       "en": "The door is shut.",
+       "bild": "tuer_zu"
       },
       {
        "de": "Der Supermarkt ist heute **zu**.",
@@ -23459,12 +23468,14 @@
       {
        "de": "Der Arzt ist schon **da**.",
        "fa": "پزشک آمده است.",
-       "en": "The doctor is already here."
+       "en": "The doctor is already here.",
+       "bild": "ist_da"
       },
       {
        "de": "Mein Geld ist **weg**!",
        "fa": "پولم نیست!",
-       "en": "My money is gone!"
+       "en": "My money is gone!",
+       "bild": "ist_weg"
       },
       {
        "fa": "dafür یعنی موافق و dagegen یعنی مخالف:",
@@ -23728,7 +23739,13 @@
     "ex-an-aus-weg-dabei-k34",
     "ex-an-aus-weg-dabei-k35",
     "ex-an-aus-weg-dabei-k36",
-    "ex-an-aus-weg-dabei-k37"
+    "ex-an-aus-weg-dabei-k37",
+    "ex-an-aus-weg-dabei-k38",
+    "ex-an-aus-weg-dabei-k39",
+    "ex-an-aus-weg-dabei-k40",
+    "ex-an-aus-weg-dabei-k41",
+    "ex-an-aus-weg-dabei-k42",
+    "ex-an-aus-weg-dabei-k43"
    ]
   }
  ],
@@ -54554,6 +54571,186 @@
      "en": "an means on, aus means off."
     }
    ]
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k38",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Licht ist ___.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "aus",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "an sein: Es läuft. aus sein: Es läuft nicht.",
+   "erklaerung": [
+    {
+     "fa": "an یعنی روشن، aus یعنی خاموش.",
+     "en": "an means on, aus means off."
+    },
+    {
+     "de": "Das Licht ist an.",
+     "fa": "چراغ روشن است.",
+     "en": "The light is on."
+    }
+   ],
+   "bild": "licht_an"
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k39",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tür ist ___.",
+    "correctAnswer": "zu",
+    "alternatives": [
+     "auf",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf sein: offen. zu sein: geschlossen.",
+   "erklaerung": [
+    {
+     "fa": "auf یعنی باز، zu یعنی بسته.",
+     "en": "auf means open, zu means shut."
+    },
+    {
+     "de": "Die Tür ist zu.",
+     "fa": "در بسته است.",
+     "en": "The door is shut."
+    }
+   ],
+   "bild": "tuer_zu"
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k40",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "weg",
+    "alternatives": [
+     "da",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "da sein: hier sein. weg sein: nicht mehr hier sein.",
+   "erklaerung": [
+    {
+     "fa": "da یعنی هست، weg یعنی دیگر نیست.",
+     "en": "da means here, weg means gone."
+    },
+    {
+     "de": "Der Punkt ist weg.",
+     "fa": "نقطه رفته است.",
+     "en": "The dot is gone."
+    }
+   ],
+   "bild": "ist_weg"
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k41",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lampe ist ___.",
+    "correctAnswer": "aus",
+    "alternatives": [
+     "an",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "an sein: Es läuft. aus sein: Es läuft nicht.",
+   "erklaerung": [
+    {
+     "fa": "an یعنی روشن، aus یعنی خاموش.",
+     "en": "an means on, aus means off."
+    },
+    {
+     "de": "Die Lampe ist aus.",
+     "fa": "چراغ خاموش است.",
+     "en": "The lamp is off."
+    }
+   ],
+   "bild": "licht_aus"
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k42",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tür ist jetzt ___.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "zu",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf sein: offen. zu sein: geschlossen.",
+   "erklaerung": [
+    {
+     "fa": "auf یعنی باز، zu یعنی بسته.",
+     "en": "auf means open, zu means shut."
+    },
+    {
+     "de": "Die Tür ist jetzt auf.",
+     "fa": "حالا در باز است.",
+     "en": "The door is open now."
+    }
+   ],
+   "bild": "tuer_auf"
+  },
+  {
+   "id": "ex-an-aus-weg-dabei-k43",
+   "lessonSlug": "an-aus-weg-dabei",
+   "type": "fillBlank",
+   "promptDE": "Schau auf das Bild. Was passt?",
+   "promptFA": "به شکل نگاه کن. کدام درست است؟",
+   "promptEN": "Look at the picture. Which one fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist noch ___.",
+    "correctAnswer": "da",
+    "alternatives": [
+     "weg",
+     "aus"
+    ]
+   },
+   "explanationAfterAnswerDE": "da sein: hier sein. weg sein: nicht mehr hier sein.",
+   "erklaerung": [
+    {
+     "fa": "da یعنی هست، weg یعنی دیگر نیست.",
+     "en": "da means here, weg means gone."
+    },
+    {
+     "de": "Der Punkt ist noch da.",
+     "fa": "نقطه هنوز هست.",
+     "en": "The dot is still there."
+    }
+   ],
+   "bild": "ist_da"
   }
  ]
 }
