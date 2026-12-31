@@ -1,6 +1,6 @@
 // FILE: test/grammatik_lektionen_test.dart
 // PHASE: فاز LAUNCH L.2c / فاز G G3–G6 (2026-09-16)
-// PURPOSE: Alle 462 Kern-Lektionen sind da (84 aus der Quelle + «Adjektive als Nomen», 2026-11-15, + «Modalverben – Vertiefung», 2026-12-15, + 8 zu Dativ/Akkusativ 9 zu Reflexivverben, 7 zu trennbaren Verben, 2026-12-25, … + 4 zum Artikel, 2026-12-27), erreichbar und darstellbar.
+// PURPOSE: Alle 463 Kern-Lektionen sind da (84 aus der Quelle + «Adjektive als Nomen», 2026-11-15, + «Modalverben – Vertiefung», 2026-12-15, + 8 zu Dativ/Akkusativ 9 zu Reflexivverben, 7 zu trennbaren Verben, 2026-12-25, … + 4 zum Artikel, 2026-12-27), erreichbar und darstellbar.
 //
 // Wächter:
 //   · jede Datei in assets/data/grammatik/ wird geladen (grammatikContentFiles)
@@ -68,9 +68,9 @@ void main() {
     }
   });
 
-  test('462 Kern-Lektionen, keine doppelt', () {
-    expect(rohe.length, 462);
-    expect(lektionen.length, 462);
+  test('463 Kern-Lektionen, keine doppelt', () {
+    expect(rohe.length, 463);
+    expect(lektionen.length, 463);
   });
 
   test('Lektionen und Katalog passen zusammen', () {

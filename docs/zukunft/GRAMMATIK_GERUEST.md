@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۵ ✅ (2026-12-31):** فصل‌های A61 تا A64 (lassen، فعل‌های وضعیت، Genitiv، n-Deklination) کامل شد؛ درس تازه: `lassen` (A61، فصل خالی بود). ۱۰ بخش توضیح تازه در درس‌های موجود، ۱۸۴ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۱۴ ✅ (2026-12-31):** فصل‌های A57 تا A60 (مجهول، Futur I، سه کار werden) کامل شد؛ دو درس تازه: `passiv-vergangenheit` (A58، فصل خالی بود؛ گذشته از `vorgangspassiv` جدا و هر دو از نو نوشته شد) و `werden-drei-aufgaben` (A60). پنج تمرین با `key` جابه‌جا شد. ۲۱۵ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۱۳ ✅ (2026-12-31):** فصل‌های A53 تا A56 (فعل با حرف اضافه، dafür / wofür، Konjunktiv II) کامل شد؛ درس تازه: `daneben-danach-dabei` (A54)، چون مکان و زمان با da در هیچ درسی نبود. ۱۷۰ تمرین، بدون تصویر.
@@ -248,15 +250,15 @@
 | A58 | Passiv, Teil 2 (Vergangenheit) | B1 | 136 | ✅ | ✅ | ✅ |
 | A59 | Futur I: Zukunft und Vermutung | B1 | 138 | ✅ | ✅ | ✅ |
 | A60 | Funktionen von werden | B1 | 140 | ✅ | ✅ | ✅ |
-| A61 | Das Verb lassen | B1 | 142 | ✅ | خالی | [ ] |
-| A62 | Positions- und Richtungsverben | B1 | 144 | ✅ | ✅ | [ ] |
+| A61 | Das Verb lassen | B1 | 142 | ✅ | ✅ | ✅ |
+| A62 | Positions- und Richtungsverben | B1 | 144 | ✅ | ✅ | ✅ |
 
 #### A-10. Nomen 2
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A63 | Genitiv | B1 | 148 | ✅ | ✅ | [ ] |
-| A64 | n-Deklination | B1 | 150 | ✅ | ✅ | [ ] |
+| A63 | Genitiv | B1 | 148 | ✅ | ✅ | ✅ |
+| A64 | n-Deklination | B1 | 150 | ✅ | ✅ | ✅ |
 | A65 | Adjektive als Nomen: Personen | B1 | 152 | ✅ | ✅ | [ ] |
 | A66 | Adjektive als Nomen: Neutrum | B1 | 154 | ✅ | ✅ | [ ] |
 
@@ -527,6 +529,7 @@
 | A58 Passiv, Teil 2 (Vergangenheit) | B1 | 136، 137 | `passiv-vergangenheit` (تازه، دور ۱۴) |
 | A59 Futur I: Zukunft und Vermutung | B1 | 138، 139 | `futur-1` |
 | A60 Funktionen von werden | B1 | 140، 141 | `werden-drei-aufgaben` (تازه، دور ۱۴) · `zwei-partizipien` |
+| A61 Das Verb lassen | B1 | 142، 143 | `lassen` (تازه، دور ۱۵) |
 | A62 Positions- und Richtungsverben | B1 | 144، 145 | `positionsverben` (A1 ⇐ حالا B1) · `positionsverben-wohin` (A2 ⇐ حالا B1) · `liegen-oder-legen` (A2 ⇐ حالا B1) · `liegen-oder-stehen` (A2 ⇐ حالا B1) · `positionsverben-perfekt` (A2 ⇐ حالا B1) · `positionsverben-praeteritum` · `haengen-gehangen-gehaengt` · `positionsverben-fehler` |
 | A63 Genitiv | B1 | 148، 149 | `genitiv` |
 | A64 n-Deklination | B1 | 150، 151 | `n-deklination` |
@@ -835,4 +838,8 @@
 | **A58** | 64 | 0 | 76 |
 | **A59** | 38 | 11 | 47 |
 | **A60** | 87 | 12 | 97 |
+| **A61** | 49 | 0 | 52 |
+| **A62** | 65 | 98 | 134 |
+| **A63** | 70 | 11 | 82 |
+| **A64** | 58 | 14 | 72 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |
