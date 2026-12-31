@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۲ ✅ (2026-12-31):** فصل‌های A49 تا A52 (Präteritum، Plusquamperfekt، mich یا mir، فعل جداشدنی و جدانشدنی) کامل شد؛ درس تازه لازم نبود: ۱۵ بخش توضیح، یک جدول «دو فعل در همه‌ی شکل‌ها» و ۲۳۸ تمرین در هفت درس موجود.
+
 **مرحله‌ی ۴، دور ۱۱ ✅ (2026-12-31):** فصل‌های A44 تا A48 (Partikeln و ساختن کلمه) کامل شد؛ سه درس تازه: `nomen-chen-er-in` و `nomen-ung-infinitiv` (A46) و `an-aus-weg-dabei` (A47)، چون هر دو فصل خالی بودند. A43 هشت شکل و ۱۲ تمرین تصویری گرفت (`BILDER.md` بند ۴).
 
 **مرحله‌ی ۴، دور ۱۰ ✅ (2026-12-31):** فصل‌های A40 تا A43 (وصل کردن جمله‌ها، قید مکان) کامل شد؛ درس تازه لازم نبود. sonst در درس `deshalb-trotzdem-dann` آمد (اسم درس هم عوض شد، نشانی نه)، wann یا wenn در `konditionalsaetze`، da و dorthin در `lokaladverbien`.
@@ -230,10 +232,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A49 | Präteritum | B1 | 118 | ✅ | ✅ | [ ] |
-| A50 | Plusquamperfekt | B1 | 120 | ✅ | ✅ | [ ] |
-| A51 | Reflexivpronomen im Dativ | B1 | 122 | ✅ | ✅ | [ ] |
-| A52 | Trennbare und untrennbare Verben | B1 | 124 | ✅ | ✅ | [ ] |
+| A49 | Präteritum | B1 | 118 | ✅ | ✅ | ✅ |
+| A50 | Plusquamperfekt | B1 | 120 | ✅ | ✅ | ✅ |
+| A51 | Reflexivpronomen im Dativ | B1 | 122 | ✅ | ✅ | ✅ |
+| A52 | Trennbare und untrennbare Verben | B1 | 124 | ✅ | ✅ | ✅ |
 | A53 | Verben mit Präpositionen | B1 | 126 | ✅ | ✅ | [ ] |
 | A54 | Präpositionaladverbien (dafür, wofür) | B1 | 128 | ✅ | ✅ | [ ] |
 | A55 | Konjunktiv II: Formen | B1 | 130 | ✅ | ✅ | [ ] |
@@ -816,4 +818,8 @@
 | **A46** | 39 | 0 | 58 |
 | **A47** | 34 | 0 | 47 |
 | **A48** | 96 | 53 | 105 |
+| **A49** | 66 | 73 | 152 |
+| **A50** | 57 | 11 | 72 |
+| **A51** | 66 | 12 | 83 |
+| **A52** | 61 | 29 | 97 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |
