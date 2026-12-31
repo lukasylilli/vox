@@ -262,7 +262,13 @@
     "ex-kausal-5",
     "ex-kausal-6",
     "ex-kausal-7",
-    "ex-kausal-8"
+    "ex-kausal-8",
+    "ex-kausalsaetze-k1",
+    "ex-kausalsaetze-k2",
+    "ex-kausalsaetze-k3",
+    "ex-kausalsaetze-k4",
+    "ex-kausalsaetze-k5",
+    "ex-kausalsaetze-k6"
    ]
   },
   {
@@ -1559,6 +1565,47 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "wenn oder wann?",
+     "headingFA": "کدام یکی: wenn یا wann؟",
+     "headingEN": "wenn or wann?",
+     "bodyDE": "wann ist ein Fragewort: Man fragt nach der Zeit. wenn ist eine Konjunktion: Sie verbindet zwei Sätze. Auch in einer indirekten Frage steht wann: Ich weiß nicht, wann er kommt.",
+     "teile": [
+      {
+       "fa": "هر دو به زمان مربوط‌اند، ولی کارشان فرق دارد. با wann سؤال می‌کنیم؛ با wenn دو جمله را به هم وصل می‌کنیم.",
+       "en": "Both have to do with time, but they do different jobs. wann asks a question; wenn joins two clauses."
+      },
+      {
+       "de": "**Wann** kommst du?",
+       "fa": "کی می‌آیی؟",
+       "en": "When are you coming?"
+      },
+      {
+       "de": "Ich komme, **wenn** ich fertig bin.",
+       "fa": "وقتی کارم تمام شود، می‌آیم.",
+       "en": "I'll come when I'm finished.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "Ich komme, **wann** ich fertig bin.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "اگر سؤال داخل یک جمله‌ی دیگر باشد، باز هم wann می‌آید:",
+       "en": "If the question is part of another sentence, you still use wann:"
+      },
+      {
+       "de": "Ich weiß nicht, **wann** er kommt.",
+       "fa": "نمی‌دانم کی می‌آید.",
+       "en": "I don't know when he is coming."
+      }
+     ]
     }
    ],
    "examples": [
@@ -1676,7 +1723,22 @@
     "ex-konditional-5",
     "ex-konditional-6",
     "ex-konditional-7",
-    "ex-konditional-8"
+    "ex-konditional-8",
+    "ex-konditionalsaetze-k1",
+    "ex-konditionalsaetze-k2",
+    "ex-konditionalsaetze-k3",
+    "ex-konditionalsaetze-k4",
+    "ex-konditionalsaetze-k5",
+    "ex-konditionalsaetze-k6",
+    "ex-konditionalsaetze-k7",
+    "ex-konditionalsaetze-k8",
+    "ex-konditionalsaetze-k9",
+    "ex-konditionalsaetze-k10",
+    "ex-konditionalsaetze-k11",
+    "ex-konditionalsaetze-k12",
+    "ex-konditionalsaetze-k13",
+    "ex-konditionalsaetze-k14",
+    "ex-konditionalsaetze-k15"
    ]
   },
   {
@@ -5924,6 +5986,653 @@
    ],
    "symbole": [
     "Falls=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k1",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warum kommst du nicht mit? Ich habe Besuch.",
+    "instructionDE": "Antworte kurz und beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "جواب کوتاه بده و با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Give a short answer starting with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil ich Besuch habe."
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Weil ich Besuch habe.",
+     "fa": "چون مهمان دارم.",
+     "en": "Because I have visitors."
+    }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k2",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warum bist du so müde? Ich musste nachts arbeiten.",
+    "instructionDE": "Antworte kurz und beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "جواب کوتاه بده و با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Give a short answer starting with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil ich nachts arbeiten musste."
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Weil ich nachts arbeiten musste.",
+     "fa": "چون مجبور بودم شب کار کنم.",
+     "en": "Because I had to work at night."
+    }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k3",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warum machst du das Licht an? Es ist zu dunkel.",
+    "instructionDE": "Antworte kurz und beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "جواب کوتاه بده و با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Give a short answer starting with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil es zu dunkel ist."
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Weil es zu dunkel ist.",
+     "fa": "چون خیلی تاریک است.",
+     "en": "Because it's too dark."
+    }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k4",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warum antwortet er nicht? Er telefoniert gerade.",
+    "instructionDE": "Antworte kurz und beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "جواب کوتاه بده و با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Give a short answer starting with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil er gerade telefoniert."
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Weil er gerade telefoniert.",
+     "fa": "چون الان دارد تلفنی حرف می‌زند.",
+     "en": "Because he's on the phone right now."
+    }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k5",
+   "lessonSlug": "kausalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Warum hast du nichts gesagt? Ich wollte dich nicht wecken.",
+    "instructionDE": "Antworte kurz und beginne mit 'Weil'. Schreib den ganzen Satz.",
+    "instructionFA": "جواب کوتاه بده و با «Weil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Give a short answer starting with 'Weil'. Write the whole sentence.",
+    "correctAnswer": "Weil ich dich nicht wecken wollte."
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Weil ich dich nicht wecken wollte.",
+     "fa": "چون نمی‌خواستم بیدارت کنم.",
+     "en": "Because I didn't want to wake you."
+    }
+   ],
+   "symbole": [
+    "Weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-kausalsaetze-k6",
+   "lessonSlug": "kausalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich gehe früh schlafen, weil ich um fünf aufstehe.",
+     "Ich gehe früh schlafen, weil ich um fünf stehe auf.",
+     "Ich gehe früh schlafen, weil ich stehe um fünf auf."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ein trennbares Verb ist im Nebensatz ein Wort und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی در جمله‌ی وابسته یک کلمه است و آخر می‌آید.",
+     "en": "A separable verb is one word in a subordinate clause and goes to the end."
+    },
+    {
+     "de": "Ich gehe früh schlafen, weil ich um fünf aufstehe.",
+     "fa": "زود می‌خوابم، چون ساعت پنج بیدار می‌شوم.",
+     "en": "I'm going to bed early because I get up at five."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k1",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wann geht sie schwimmen? Es ist heiß.",
+    "instructionDE": "Antworte mit 'wenn' und beginne mit 'Sie geht'. Schreib den ganzen Satz.",
+    "instructionFA": "با «wenn» جواب بده و با «Sie geht» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with 'wenn' and start with 'Sie geht'. Write the whole sentence.",
+    "correctAnswer": "Sie geht schwimmen, wenn es heiß ist."
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Sie geht schwimmen, wenn es heiß ist.",
+     "fa": "وقتی هوا گرم است، به شنا می‌رود.",
+     "en": "She goes swimming when it's hot."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k2",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wann ist er nervös? Er hat eine Prüfung.",
+    "instructionDE": "Antworte mit 'wenn' und beginne mit 'Er ist'. Schreib den ganzen Satz.",
+    "instructionFA": "با «wenn» جواب بده و با «Er ist» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with 'wenn' and start with 'Er ist'. Write the whole sentence.",
+    "correctAnswer": "Er ist nervös, wenn er eine Prüfung hat."
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Er ist nervös, wenn er eine Prüfung hat.",
+     "fa": "وقتی امتحان دارد، عصبی است.",
+     "en": "He is nervous when he has an exam."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k3",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wann kochen sie zusammen? Freunde kommen zu Besuch.",
+    "instructionDE": "Antworte mit 'wenn' und beginne mit 'Sie kochen'. Schreib den ganzen Satz.",
+    "instructionFA": "با «wenn» جواب بده و با «Sie kochen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with 'wenn' and start with 'Sie kochen'. Write the whole sentence.",
+    "correctAnswer": "Sie kochen zusammen, wenn Freunde zu Besuch kommen."
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Sie kochen zusammen, wenn Freunde zu Besuch kommen.",
+     "fa": "وقتی دوستانشان مهمانی می‌آیند، با هم آشپزی می‌کنند.",
+     "en": "They cook together when friends come to visit."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k4",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wann nimmt sie ein Taxi? Sie muss schnell zum Flughafen.",
+    "instructionDE": "Antworte mit 'wenn' und beginne mit 'Sie nimmt'. Schreib den ganzen Satz.",
+    "instructionFA": "با «wenn» جواب بده و با «Sie nimmt» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with 'wenn' and start with 'Sie nimmt'. Write the whole sentence.",
+    "correctAnswer": "Sie nimmt ein Taxi, wenn sie schnell zum Flughafen muss."
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Sie nimmt ein Taxi, wenn sie schnell zum Flughafen muss.",
+     "fa": "وقتی باید سریع به فرودگاه برود، تاکسی می‌گیرد.",
+     "en": "She takes a taxi when she has to get to the airport quickly."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k5",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie geht schwimmen, wenn es heiß ist.",
+    "instructionDE": "Beginne mit 'Wenn'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wenn» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Wenn'. Write the whole sentence.",
+    "correctAnswer": "Wenn es heiß ist, geht sie schwimmen."
+   },
+   "explanationAfterAnswerDE": "Steht der Nebensatz zuerst, folgt nach dem Komma sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "اگر جمله‌ی وابسته اول بیاید، بلافاصله بعد از ویرگول فعل می‌آید.",
+     "en": "If the subordinate clause comes first, the verb follows right after the comma."
+    },
+    {
+     "de": "Wenn es heiß ist, geht sie schwimmen.",
+     "fa": "وقتی هوا گرم است، به شنا می‌رود.",
+     "en": "When it's hot, she goes swimming."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k6",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist nervös, wenn er eine Prüfung hat.",
+    "instructionDE": "Beginne mit 'Wenn'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wenn» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Wenn'. Write the whole sentence.",
+    "correctAnswer": "Wenn er eine Prüfung hat, ist er nervös."
+   },
+   "explanationAfterAnswerDE": "Steht der Nebensatz zuerst, folgt nach dem Komma sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "اگر جمله‌ی وابسته اول بیاید، بلافاصله بعد از ویرگول فعل می‌آید.",
+     "en": "If the subordinate clause comes first, the verb follows right after the comma."
+    },
+    {
+     "de": "Wenn er eine Prüfung hat, ist er nervös.",
+     "fa": "وقتی امتحان دارد، عصبی است.",
+     "en": "When he has an exam, he is nervous."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k7",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie kochen zusammen, wenn Freunde zu Besuch kommen.",
+    "instructionDE": "Beginne mit 'Wenn'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wenn» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Wenn'. Write the whole sentence.",
+    "correctAnswer": "Wenn Freunde zu Besuch kommen, kochen sie zusammen."
+   },
+   "explanationAfterAnswerDE": "Steht der Nebensatz zuerst, folgt nach dem Komma sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "اگر جمله‌ی وابسته اول بیاید، بلافاصله بعد از ویرگول فعل می‌آید.",
+     "en": "If the subordinate clause comes first, the verb follows right after the comma."
+    },
+    {
+     "de": "Wenn Freunde zu Besuch kommen, kochen sie zusammen.",
+     "fa": "وقتی دوستانشان مهمانی می‌آیند، با هم آشپزی می‌کنند.",
+     "en": "When friends come to visit, they cook together."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k8",
+   "lessonSlug": "konditionalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie nimmt ein Taxi, wenn sie schnell zum Flughafen muss.",
+    "instructionDE": "Beginne mit 'Wenn'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Wenn» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Wenn'. Write the whole sentence.",
+    "correctAnswer": "Wenn sie schnell zum Flughafen muss, nimmt sie ein Taxi."
+   },
+   "explanationAfterAnswerDE": "Steht der Nebensatz zuerst, folgt nach dem Komma sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "اگر جمله‌ی وابسته اول بیاید، بلافاصله بعد از ویرگول فعل می‌آید.",
+     "en": "If the subordinate clause comes first, the verb follows right after the comma."
+    },
+    {
+     "de": "Wenn sie schnell zum Flughafen muss, nimmt sie ein Taxi.",
+     "fa": "وقتی باید سریع به فرودگاه برود، تاکسی می‌گیرد.",
+     "en": "When she has to get to the airport quickly, she takes a taxi."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k9",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ hast du Geburtstag? – Am dritten Mai.",
+    "correctAnswer": "Wann",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wann ist ein Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wann برای سؤال کردن درباره‌ی زمان است.",
+     "en": "wann asks about the time."
+    },
+    {
+     "de": "Wann hast du Geburtstag? – Am dritten Mai.",
+     "fa": "تولدت کی است؟ سوم مه.",
+     "en": "When is your birthday? On the third of May."
+    }
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k10",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich Geburtstag habe, backe ich einen Kuchen.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Wann",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn verbindet zwei Sätze.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn دو جمله را به هم وصل می‌کند.",
+     "en": "wenn joins two clauses."
+    },
+    {
+     "de": "Wenn ich Geburtstag habe, backe ich einen Kuchen.",
+     "fa": "وقتی تولدم است، کیک می‌پزم.",
+     "en": "When it's my birthday, I bake a cake."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k11",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ fährst du nach Hause? – Nach dem Kurs.",
+    "correctAnswer": "Wann",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wann ist ein Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wann برای سؤال کردن درباره‌ی زمان است.",
+     "en": "wann asks about the time."
+    },
+    {
+     "de": "Wann fährst du nach Hause? – Nach dem Kurs.",
+     "fa": "کی به خانه می‌روی؟ بعد از کلاس.",
+     "en": "When are you going home? After the class."
+    }
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k12",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich fahre nach Hause, ___ der Kurs zu Ende ist.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "wann",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn verbindet zwei Sätze.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn دو جمله را به هم وصل می‌کند.",
+     "en": "wenn joins two clauses."
+    },
+    {
+     "de": "Ich fahre nach Hause, wenn der Kurs zu Ende ist.",
+     "fa": "وقتی کلاس تمام شود، به خانه می‌روم.",
+     "en": "I'm going home when the class is over."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k13",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ fängt der Film an? – Um acht.",
+    "correctAnswer": "Wann",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wann ist ein Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wann برای سؤال کردن درباره‌ی زمان است.",
+     "en": "wann asks about the time."
+    },
+    {
+     "de": "Wann fängt der Film an? – Um acht.",
+     "fa": "فیلم کی شروع می‌شود؟ ساعت هشت.",
+     "en": "When does the film start? At eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k14",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ alle da sind, fängt der Film an.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Wann",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn verbindet zwei Sätze.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn دو جمله را به هم وصل می‌کند.",
+     "en": "wenn joins two clauses."
+    },
+    {
+     "de": "Wenn alle da sind, fängt der Film an.",
+     "fa": "وقتی همه آمدند، فیلم شروع می‌شود.",
+     "en": "When everyone is here, the film starts."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-konditionalsaetze-k15",
+   "lessonSlug": "konditionalsaetze",
+   "type": "fillBlank",
+   "promptDE": "wann oder wenn?",
+   "promptFA": "کدام یکی می‌آید: wann یا wenn؟",
+   "promptEN": "wann or wenn?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Weißt du, ___ die Apotheke aufmacht? – Ja, um acht.",
+    "correctAnswer": "wann",
+    "alternatives": [
+     "wenn",
+     "dass"
+    ]
+   },
+   "explanationAfterAnswerDE": "wann ist ein Fragewort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wann برای سؤال کردن درباره‌ی زمان است.",
+     "en": "wann asks about the time."
+    },
+    {
+     "de": "Weißt du, wann die Apotheke aufmacht? – Ja, um acht.",
+     "fa": "می‌دانی داروخانه کی باز می‌شود؟ بله، ساعت هشت.",
+     "en": "Do you know when the chemist's opens? Yes, at eight."
+    }
    ]
   }
  ]

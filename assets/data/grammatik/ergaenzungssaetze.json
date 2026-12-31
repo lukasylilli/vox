@@ -280,7 +280,16 @@
     "ex-dass-5",
     "ex-dass-6",
     "ex-dass-7",
-    "ex-dass-8"
+    "ex-dass-8",
+    "ex-dass-saetze-k1",
+    "ex-dass-saetze-k2",
+    "ex-dass-saetze-k3",
+    "ex-dass-saetze-k4",
+    "ex-dass-saetze-k5",
+    "ex-dass-saetze-k6",
+    "ex-dass-saetze-k7",
+    "ex-dass-saetze-k8",
+    "ex-dass-saetze-k9"
    ]
   },
   {
@@ -3050,6 +3059,289 @@
      "fa": "خوشحال است که بالاخره کار پیدا کرده است.",
      "en": "She is happy to have finally found a job."
     }
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k1",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Paul hat Urlaub.",
+    "instructionDE": "Beginne mit 'Ich glaube, dass Paul'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich glaube, dass Paul» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich glaube, dass Paul'. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass Paul Urlaub hat."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich glaube, dass Paul Urlaub hat.",
+     "fa": "فکر می‌کنم که پاول مرخصی است.",
+     "en": "I think that Paul is on holiday."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k2",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er muss zum Amt gehen.",
+    "instructionDE": "Beginne mit 'Ich denke, dass er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich denke, dass er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich denke, dass er'. Write the whole sentence.",
+    "correctAnswer": "Ich denke, dass er zum Amt gehen muss."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich denke, dass er zum Amt gehen muss.",
+     "fa": "فکر می‌کنم که باید به اداره برود.",
+     "en": "I think that he has to go to a government office."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k3",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er holt seine Tochter ab.",
+    "instructionDE": "Beginne mit 'Ich glaube, dass er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich glaube, dass er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich glaube, dass er'. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass er seine Tochter abholt."
+   },
+   "explanationAfterAnswerDE": "Ein trennbares Verb ist im Nebensatz ein Wort und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی در جمله‌ی وابسته یک کلمه است و آخر می‌آید.",
+     "en": "A separable verb is one word in a subordinate clause and goes to the end."
+    },
+    {
+     "de": "Ich glaube, dass er seine Tochter abholt.",
+     "fa": "فکر می‌کنم که دنبال دخترش می‌رود.",
+     "en": "I think that he is picking up his daughter."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k4",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat den Termin vergessen.",
+    "instructionDE": "Beginne mit 'Ich denke, dass er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich denke, dass er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich denke, dass er'. Write the whole sentence.",
+    "correctAnswer": "Ich denke, dass er den Termin vergessen hat."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich denke, dass er den Termin vergessen hat.",
+     "fa": "فکر می‌کنم که قرار را فراموش کرده است.",
+     "en": "I think that he has forgotten the appointment."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k5",
+   "lessonSlug": "dass-saetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er freut sich auf das Wochenende.",
+    "instructionDE": "Beginne mit 'Ich glaube, dass er'. Schreib den ganzen Satz.",
+    "instructionFA": "با «Ich glaube, dass er» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with 'Ich glaube, dass er'. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass er sich auf das Wochenende freut."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich glaube, dass er sich auf das Wochenende freut.",
+     "fa": "فکر می‌کنم که از رسیدن آخر هفته خوشحال است.",
+     "en": "I think that he is looking forward to the weekend."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k6",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Ende des Satzes.",
+   "promptFA": "آخر جمله را کامل کن.",
+   "promptEN": "Complete the end of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich glaube, dass sein Auto kaputt ___. (sein)",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "sind",
+     "bist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich glaube, dass sein Auto kaputt ist.",
+     "fa": "فکر می‌کنم که ماشینش خراب است.",
+     "en": "I think that his car has broken down."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k7",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Ende des Satzes.",
+   "promptFA": "آخر جمله را کامل کن.",
+   "promptEN": "Complete the end of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich denke, dass er noch ___. (schlafen)",
+    "correctAnswer": "schläft",
+    "alternatives": [
+     "schlafen",
+     "schlaft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich denke, dass er noch schläft.",
+     "fa": "فکر می‌کنم که هنوز خواب است.",
+     "en": "I think that he is still asleep."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k8",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Ende des Satzes.",
+   "promptFA": "آخر جمله را کامل کن.",
+   "promptEN": "Complete the end of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich denke, dass er heute zu Hause ___. (arbeiten, wollen)",
+    "correctAnswer": "arbeiten will",
+    "alternatives": [
+     "will arbeiten",
+     "arbeiten wollen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich denke, dass er heute zu Hause arbeiten will.",
+     "fa": "فکر می‌کنم که امروز می‌خواهد در خانه کار کند.",
+     "en": "I think that he wants to work at home today."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-dass-saetze-k9",
+   "lessonSlug": "dass-saetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Ende des Satzes.",
+   "promptFA": "آخر جمله را کامل کن.",
+   "promptEN": "Complete the end of the sentence.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich glaube, dass er gerade ___. (einkaufen)",
+    "correctAnswer": "einkauft",
+    "alternatives": [
+     "kauft ein",
+     "einkaufen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein trennbares Verb ist im Nebensatz ein Wort und steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی در جمله‌ی وابسته یک کلمه است و آخر می‌آید.",
+     "en": "A separable verb is one word in a subordinate clause and goes to the end."
+    },
+    {
+     "de": "Ich glaube, dass er gerade einkauft.",
+     "fa": "فکر می‌کنم که الان دارد خرید می‌کند.",
+     "en": "I think that he is shopping right now."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
    ]
   }
  ]

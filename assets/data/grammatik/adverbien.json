@@ -219,6 +219,211 @@
        "richtig": false
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Welche Verben passen?",
+     "headingFA": "کدام فعل‌ها می‌آیند؟",
+     "headingEN": "Which verbs fit?",
+     "bodyDE": "Verben der Bewegung stehen mit nach oben, nach unten, nach links. Verben ohne Bewegung zu einem Ziel stehen ohne nach.",
+     "teile": [
+      {
+       "fa": "فعل نشان می‌دهد که nach لازم است یا نه. با این فعل‌ها به طرف جایی می‌رویم، پس nach می‌آید:",
+       "en": "The verb shows whether you need nach. With these verbs you move towards a place, so nach is used:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gehen",
+         "fa": "رفتن، پیاده",
+         "en": "to go, to walk"
+        },
+        {
+         "de": "kommen",
+         "fa": "آمدن",
+         "en": "to come"
+        },
+        {
+         "de": "laufen",
+         "fa": "دویدن، راه رفتن",
+         "en": "to run, to walk"
+        },
+        {
+         "de": "fahren",
+         "fa": "رفتن با وسیله",
+         "en": "to go by vehicle"
+        }
+       ]
+      },
+      {
+       "de": "Der Aufzug fährt **nach unten**.",
+       "fa": "آسانسور پایین می‌رود.",
+       "en": "The lift is going down.",
+       "symbole": [
+        "nach unten=adverb_grundform"
+       ]
+      },
+      {
+       "fa": "این فعل‌ها جای ثابت را می‌گویند، پس nach نمی‌آید:",
+       "en": "These verbs name a fixed place, so there is no nach:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sein",
+         "fa": "بودن",
+         "en": "to be"
+        },
+        {
+         "de": "stehen",
+         "fa": "ایستادن",
+         "en": "to stand"
+        },
+        {
+         "de": "bleiben",
+         "fa": "ماندن",
+         "en": "to stay"
+        },
+        {
+         "de": "wohnen",
+         "fa": "زندگی کردن",
+         "en": "to live"
+        }
+       ]
+      },
+      {
+       "de": "Meine Nachbarn wohnen **unten**.",
+       "fa": "همسایه‌هایم پایین زندگی می‌کنند.",
+       "en": "My neighbours live downstairs.",
+       "symbole": [
+        "unten=adverb_grundform"
+       ],
+       "bild": "unten"
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Allein, ohne Nomen",
+     "headingFA": "تنها، بدون اسم",
+     "headingEN": "Alone, without a noun",
+     "bodyDE": "oben, unten, links, rechts, vorne und hinten sind keine Präpositionen. Danach steht kein Nomen. Mit einem Nomen braucht man eine Präposition: auf dem Schrank.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها حرف اضافه نیستند، پس مستقیم بعدشان اسم نمی‌آید.",
+       "en": "These words are not prepositions, so no noun follows them directly."
+      },
+      {
+       "de": "Die Koffer sind **oben**.",
+       "fa": "چمدان‌ها بالا هستند.",
+       "en": "The suitcases are up there.",
+       "symbole": [
+        "oben=adverb_grundform"
+       ],
+       "bild": "oben"
+      },
+      {
+       "de": "Die Koffer sind **auf dem Schrank**.",
+       "fa": "چمدان‌ها روی کمد هستند.",
+       "en": "The suitcases are on top of the wardrobe."
+      },
+      {
+       "de": "Die Koffer sind **oben dem Schrank**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "da, dort und dahin, dorthin",
+     "headingFA": "این چهار کلمه: da، dort، dahin، dorthin",
+     "headingEN": "da, dort and dahin, dorthin",
+     "bodyDE": "Mit da und dort wiederholt man einen Ort nicht (Wo?). Mit dahin und dorthin wiederholt man ein Ziel nicht (Wohin?).",
+     "teile": [
+      {
+       "fa": "وقتی نمی‌خواهیم اسم یک جا را تکرار کنیم، این کلمه‌ها جایش را می‌گیرند. برای «کجا؟» da یا dort:",
+       "en": "When you do not want to repeat a place, these words stand in for it. For \"where?\" use da or dort:"
+      },
+      {
+       "de": "Meine Eltern leben in Izmir. **Dort** ist es immer warm.",
+       "fa": "پدر و مادرم در ازمیر زندگی می‌کنند. آنجا همیشه گرم است.",
+       "en": "My parents live in Izmir. It's always warm there.",
+       "analyse": [
+        {
+         "de": "Dort",
+         "fa": "یعنی in Izmir",
+         "en": "= in Izmir"
+        }
+       ],
+       "symbole": [
+        "Dort=adverb_grundform"
+       ]
+      },
+      {
+       "fa": "برای «به کجا؟» dahin یا dorthin:",
+       "en": "For \"where to?\" use dahin or dorthin:"
+      },
+      {
+       "de": "Ich fahre nach Bregenz. Fährst du auch **dorthin**?",
+       "fa": "من به برگنتس می‌روم. تو هم به آنجا می‌روی؟",
+       "en": "I'm going to Bregenz. Are you going there too?",
+       "analyse": [
+        {
+         "de": "dorthin",
+         "fa": "یعنی nach Bregenz",
+         "en": "= nach Bregenz"
+        }
+       ],
+       "symbole": [
+        "dorthin=adverb_grundform"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "da kann auch eine Zeit sein",
+     "headingFA": "کلمه‌ی da برای زمان هم می‌آید",
+     "headingEN": "da can also be a time",
+     "bodyDE": "da wiederholt nicht nur einen Ort, sondern auch eine Zeit: am Freitag, im Juli, nächste Woche. Der Satz davor zeigt, was gemeint ist.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی da گاهی به زمانی برمی‌گردد که تازه گفته شده است، یعنی «آن موقع». از جمله‌ی قبل می‌فهمیم که مکان است یا زمان.",
+       "en": "Sometimes da refers to a time that was just mentioned and means \"then\". The sentence before shows whether it is a place or a time."
+      },
+      {
+       "de": "Am Freitag kann ich nicht, **da** habe ich Dienst.",
+       "fa": "جمعه نمی‌توانم، آن روز شیفت دارم.",
+       "en": "I can't on Friday, I'm on duty then.",
+       "analyse": [
+        {
+         "de": "da",
+         "fa": "یعنی am Freitag: زمان",
+         "en": "= am Freitag: time"
+        }
+       ],
+       "symbole": [
+        "da=adverb_grundform"
+       ]
+      },
+      {
+       "de": "Das Café ist schön, **da** sitze ich gern.",
+       "fa": "آن کافه قشنگ است، دوست دارم آنجا بنشینم.",
+       "en": "The café is nice, I like sitting there.",
+       "analyse": [
+        {
+         "de": "da",
+         "fa": "یعنی im Café: مکان",
+         "en": "= im Café: place"
+        }
+       ],
+       "symbole": [
+        "da=adverb_grundform"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -322,6 +527,13 @@
        ]
       },
       {
+       "rowLabel": "da, dort – dahin, dorthin",
+       "cells": [
+        "Dort wohne ich.",
+        "Fährst du auch dorthin?"
+       ]
+      },
+      {
        "rowLabel": "zu Hause – nach Hause",
        "cells": [
         "Ich bin zu Hause.",
@@ -343,7 +555,46 @@
     "ex-lokal-5",
     "ex-lokal-6",
     "ex-lokal-7",
-    "ex-lokal-8"
+    "ex-lokal-8",
+    "ex-lokaladverbien-k1",
+    "ex-lokaladverbien-k2",
+    "ex-lokaladverbien-k3",
+    "ex-lokaladverbien-k4",
+    "ex-lokaladverbien-k5",
+    "ex-lokaladverbien-k6",
+    "ex-lokaladverbien-k7",
+    "ex-lokaladverbien-k8",
+    "ex-lokaladverbien-k9",
+    "ex-lokaladverbien-k10",
+    "ex-lokaladverbien-k11",
+    "ex-lokaladverbien-k12",
+    "ex-lokaladverbien-k13",
+    "ex-lokaladverbien-k14",
+    "ex-lokaladverbien-k15",
+    "ex-lokaladverbien-k16",
+    "ex-lokaladverbien-k17",
+    "ex-lokaladverbien-k18",
+    "ex-lokaladverbien-k19",
+    "ex-lokaladverbien-k20",
+    "ex-lokaladverbien-k21",
+    "ex-lokaladverbien-k22",
+    "ex-lokaladverbien-k23",
+    "ex-lokaladverbien-k24",
+    "ex-lokaladverbien-k25",
+    "ex-lokaladverbien-k26",
+    "ex-lokaladverbien-k27",
+    "ex-lokaladverbien-k28",
+    "ex-lokaladverbien-k29",
+    "ex-lokaladverbien-k30",
+    "ex-lokaladverbien-k31",
+    "ex-lokaladverbien-k32",
+    "ex-lokaladverbien-k33",
+    "ex-lokaladverbien-k34",
+    "ex-lokaladverbien-k35",
+    "ex-lokaladverbien-k36",
+    "ex-lokaladverbien-k37",
+    "ex-lokaladverbien-k38",
+    "ex-lokaladverbien-k39"
    ]
   },
   {
@@ -5432,6 +5683,1256 @@
    ],
    "symbole": [
     "bloß=partikel"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k1",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Garage ist nicht links, sie ist ___.",
+    "correctAnswer": "rechts",
+    "alternatives": [
+     "oben",
+     "hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "Die Garage ist nicht links, sie ist rechts.",
+     "fa": "گاراژ سمت چپ نیست، سمت راست است.",
+     "en": "The garage isn't on the left, it's on the right."
+    }
+   ],
+   "symbole": [
+    "rechts=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k2",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Keller ist nicht oben, er ist ___.",
+    "correctAnswer": "unten",
+    "alternatives": [
+     "vorne",
+     "rechts"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "Der Keller ist nicht oben, er ist unten.",
+     "fa": "زیرزمین بالا نیست، پایین است.",
+     "en": "The cellar isn't upstairs, it's downstairs."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k3",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder sitzen im Auto nicht vorne, sie sitzen ___.",
+    "correctAnswer": "hinten",
+    "alternatives": [
+     "oben",
+     "links"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "Die Kinder sitzen im Auto nicht vorne, sie sitzen hinten.",
+     "fa": "بچه‌ها در ماشین جلو نمی‌نشینند، عقب می‌نشینند.",
+     "en": "The children don't sit in the front of the car, they sit in the back."
+    }
+   ],
+   "symbole": [
+    "hinten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k4",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Schlafzimmer ist nicht unten, es ist ___.",
+    "correctAnswer": "oben",
+    "alternatives": [
+     "hinten",
+     "links"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "Das Schlafzimmer ist nicht unten, es ist oben.",
+     "fa": "اتاق خواب پایین نیست، بالاست.",
+     "en": "The bedroom isn't downstairs, it's upstairs."
+    }
+   ],
+   "symbole": [
+    "oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k5",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Fahrer sitzt nicht hinten, er sitzt ___.",
+    "correctAnswer": "vorne",
+    "alternatives": [
+     "unten",
+     "oben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "Der Fahrer sitzt nicht hinten, er sitzt vorne.",
+     "fa": "راننده عقب نمی‌نشیند، جلو می‌نشیند.",
+     "en": "The driver doesn't sit in the back, he sits in the front."
+    }
+   ],
+   "symbole": [
+    "vorne=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k6",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Gegenteil.",
+   "promptFA": "متضاد کلمه را بنویس.",
+   "promptEN": "Complete with the opposite.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In England fährt man nicht rechts, man fährt ___.",
+    "correctAnswer": "links",
+    "alternatives": [
+     "oben",
+     "hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Lerne die Wörter in Paaren.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه‌ها را جفت‌جفت یاد بگیر.",
+     "en": "Learn these words in pairs."
+    },
+    {
+     "de": "In England fährt man nicht rechts, man fährt links.",
+     "fa": "در انگلستان از سمت راست رانندگی نمی‌کنند، از سمت چپ می‌روند.",
+     "en": "In England you don't drive on the right, you drive on the left."
+    }
+   ],
+   "symbole": [
+    "links=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k7",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Katze ___ nach oben.",
+    "correctAnswer": "klettert",
+    "alternatives": [
+     "sitzt",
+     "bleibt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Die Katze klettert nach oben.",
+     "fa": "گربه از جایی بالا می‌رود.",
+     "en": "The cat is climbing up."
+    }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k8",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma ___ unten.",
+    "correctAnswer": "wohnt",
+    "alternatives": [
+     "geht",
+     "kommt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Meine Oma wohnt unten.",
+     "fa": "مادربزرگم پایین زندگی می‌کند.",
+     "en": "My grandma lives downstairs."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k9",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bus ___ nach links.",
+    "correctAnswer": "fährt",
+    "alternatives": [
+     "steht",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Der Bus fährt nach links.",
+     "fa": "اتوبوس به سمت چپ می‌رود.",
+     "en": "The bus is going left."
+    }
+   ],
+   "symbole": [
+    "nach links=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k10",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Stuhl ___ hinten.",
+    "correctAnswer": "steht",
+    "alternatives": [
+     "geht",
+     "kommt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Der Stuhl steht hinten.",
+     "fa": "صندلی عقب است.",
+     "en": "The chair is at the back."
+    }
+   ],
+   "symbole": [
+    "hinten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k11",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bitte ___ Sie nach vorne!",
+    "correctAnswer": "kommen",
+    "alternatives": [
+     "bleiben",
+     "sitzen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Bitte kommen Sie nach vorne!",
+     "fa": "لطفاً بیایید جلو!",
+     "en": "Please come to the front!"
+    }
+   ],
+   "symbole": [
+    "nach vorne=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k12",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ heute oben.",
+    "correctAnswer": "bleibe",
+    "alternatives": [
+     "gehe",
+     "laufe"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Ich bleibe heute oben.",
+     "fa": "امروز بالا می‌مانم.",
+     "en": "I'm staying upstairs today."
+    }
+   ],
+   "symbole": [
+    "oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k13",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder ___ nach draußen.",
+    "correctAnswer": "laufen",
+    "alternatives": [
+     "sind",
+     "stehen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Die Kinder laufen nach draußen.",
+     "fa": "بچه‌ها به بیرون می‌دوند.",
+     "en": "The children are running outside."
+    }
+   ],
+   "symbole": [
+    "nach draußen=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k14",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Welches Verb passt?",
+   "promptFA": "کدام فعل می‌آید؟",
+   "promptEN": "Which verb fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Ausgang ___ rechts.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "geht",
+     "fährt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Der Ausgang ist rechts.",
+     "fa": "خروجی سمت راست است.",
+     "en": "The exit is on the right."
+    }
+   ],
+   "symbole": [
+    "rechts=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k15",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er arbeitet im Keller. Er ist ___.",
+    "correctAnswer": "unten",
+    "alternatives": [
+     "nach unten",
+     "oben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Er arbeitet im Keller. Er ist unten.",
+     "fa": "او در زیرزمین کار می‌کند. پایین است.",
+     "en": "He is working in the cellar. He is downstairs."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k16",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie nimmt die Treppe in den Keller. Sie geht ___.",
+    "correctAnswer": "nach unten",
+    "alternatives": [
+     "unten",
+     "nach oben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Sie nimmt die Treppe in den Keller. Sie geht nach unten.",
+     "fa": "او از پله به زیرزمین می‌رود. پایین می‌رود.",
+     "en": "She is taking the stairs to the cellar. She is going downstairs."
+    }
+   ],
+   "symbole": [
+    "nach unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k17",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sein Platz im Bus ist in der letzten Reihe. Er sitzt ___.",
+    "correctAnswer": "hinten",
+    "alternatives": [
+     "nach hinten",
+     "vorne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Sein Platz im Bus ist in der letzten Reihe. Er sitzt hinten.",
+     "fa": "جایش در اتوبوس ردیف آخر است. عقب نشسته است.",
+     "en": "His seat on the bus is in the last row. He is sitting at the back."
+    }
+   ],
+   "symbole": [
+    "hinten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k18",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er will in die letzte Reihe. Er geht ___.",
+    "correctAnswer": "nach hinten",
+    "alternatives": [
+     "hinten",
+     "nach vorne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Er will in die letzte Reihe. Er geht nach hinten.",
+     "fa": "می‌خواهد به ردیف آخر برود. عقب می‌رود.",
+     "en": "He wants to go to the last row. He is going to the back."
+    }
+   ],
+   "symbole": [
+    "nach hinten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k19",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lehrerin ruft sie an die Tafel. Sie geht ___.",
+    "correctAnswer": "nach vorne",
+    "alternatives": [
+     "vorne",
+     "nach hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Die Lehrerin ruft sie an die Tafel. Sie geht nach vorne.",
+     "fa": "معلم او را پای تخته صدا می‌زند. او جلو می‌رود.",
+     "en": "The teacher calls her to the board. She goes to the front."
+    }
+   ],
+   "symbole": [
+    "nach vorne=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k20",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Mit oder ohne nach?",
+   "promptFA": "با nach یا بدون آن؟",
+   "promptEN": "With or without nach?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt ist sie an der Tafel. Sie steht ___.",
+    "correctAnswer": "vorne",
+    "alternatives": [
+     "nach vorne",
+     "hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Jetzt ist sie an der Tafel. Sie steht vorne.",
+     "fa": "حالا پای تخته است. جلو ایستاده است.",
+     "en": "Now she is at the board. She is standing at the front."
+    }
+   ],
+   "symbole": [
+    "vorne=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k21",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Blick ist toll, komm doch nach oben!",
+     "Der Blick ist toll, komm doch oben!",
+     "Der Blick ist toll, komm doch zu oben!"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Der Blick ist toll, komm doch nach oben!",
+     "fa": "منظره عالی است، بیا بالا!",
+     "en": "The view is great, come on up!"
+    }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k22",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir wohnen unten im Erdgeschoss.",
+     "Wir wohnen nach unten im Erdgeschoss.",
+     "Wir wohnen zu unten im Erdgeschoss."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Wir wohnen unten im Erdgeschoss.",
+     "fa": "ما پایین در طبقه‌ی همکف زندگی می‌کنیم.",
+     "en": "We live downstairs on the ground floor."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k23",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gehen Sie bitte nach vorne, dort hören Sie besser.",
+     "Gehen Sie bitte vorne, dort hören Sie besser.",
+     "Gehen Sie bitte vorne, dorthin hören Sie besser."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Gehen Sie bitte nach vorne, dort hören Sie besser.",
+     "fa": "لطفاً جلو بروید، آنجا بهتر می‌شنوید.",
+     "en": "Please go to the front, you'll hear better there."
+    }
+   ],
+   "symbole": [
+    "nach vorne=adverb_grundform",
+    "dort=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k24",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Unten ist ein Café und oben sind Büros.",
+     "Nach unten ist ein Café und oben sind Büros.",
+     "Unten ist ein Café und nach oben sind Büros."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Unten ist ein Café und oben sind Büros.",
+     "fa": "پایین یک کافه است و بالا دفتر کار است.",
+     "en": "Downstairs there's a café and upstairs there are offices."
+    }
+   ],
+   "symbole": [
+    "Unten=adverb_grundform",
+    "oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k25",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich trage die Koffer oben.",
+     "Ich trage die Koffer in oben.",
+     "Ich trage die Koffer nach oben."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Bewegung zu einem Ziel: mit nach.",
+   "erklaerung": [
+    {
+     "fa": "حرکت به طرف یک جا: با nach.",
+     "en": "Movement towards a place: with nach."
+    },
+    {
+     "de": "Ich trage die Koffer nach oben.",
+     "fa": "چمدان‌ها را بالا می‌برم.",
+     "en": "I'm carrying the suitcases upstairs."
+    }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k26",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Mein Freund wartet nach unten.",
+     "Mein Freund wartet unten.",
+     "Mein Freund wartet zu unten."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Keine Bewegung zu einem Ziel: ohne nach.",
+   "erklaerung": [
+    {
+     "fa": "جای ثابت: بدون nach.",
+     "en": "A fixed place: without nach."
+    },
+    {
+     "de": "Mein Freund wartet unten.",
+     "fa": "دوستم پایین منتظر است.",
+     "en": "My friend is waiting downstairs."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k27",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "da, dort, dahin oder dorthin?",
+   "promptFA": "کدام کلمه می‌آید: برای «کجا» یا برای «به کجا»؟",
+   "promptEN": "Which word fits: for \"where\" or for \"where to\"?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kennst du Hallstatt? – Nein, ich war noch nie ___.",
+    "correctAnswer": "dort",
+    "alternatives": [
+     "dorthin",
+     "dahin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? da oder dort",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» da یا dort می‌آید.",
+     "en": "For \"where?\" you use da or dort."
+    },
+    {
+     "de": "Kennst du Hallstatt? – Nein, ich war noch nie dort.",
+     "fa": "هالشتات را می‌شناسی؟ نه، هنوز هیچ‌وقت آنجا نبوده‌ام.",
+     "en": "Do you know Hallstatt? No, I've never been there."
+    }
+   ],
+   "symbole": [
+    "dort=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k28",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "da, dort, dahin oder dorthin?",
+   "promptFA": "کدام کلمه می‌آید: برای «کجا» یا برای «به کجا»؟",
+   "promptEN": "Which word fits: for \"where\" or for \"where to\"?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Mai fliegen wir nach Rom. Fliegt ihr auch ___?",
+    "correctAnswer": "dorthin",
+    "alternatives": [
+     "dort",
+     "hier"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? dahin oder dorthin",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» dahin یا dorthin می‌آید.",
+     "en": "For \"where to?\" you use dahin or dorthin."
+    },
+    {
+     "de": "Im Mai fliegen wir nach Rom. Fliegt ihr auch dorthin?",
+     "fa": "ماه مه به رم پرواز می‌کنیم. شما هم به آنجا پرواز می‌کنید؟",
+     "en": "We're flying to Rome in May. Are you flying there too?"
+    }
+   ],
+   "symbole": [
+    "dorthin=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k29",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "da, dort, dahin oder dorthin?",
+   "promptFA": "کدام کلمه می‌آید: برای «کجا» یا برای «به کجا»؟",
+   "promptEN": "Which word fits: for \"where\" or for \"where to\"?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Siehst du die Bank im Park? ___ habe ich Eva kennengelernt.",
+    "correctAnswer": "Dort",
+    "alternatives": [
+     "Dorthin",
+     "Dahin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? da oder dort",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» da یا dort می‌آید.",
+     "en": "For \"where?\" you use da or dort."
+    },
+    {
+     "de": "Siehst du die Bank im Park? Dort habe ich Eva kennengelernt.",
+     "fa": "آن نیمکت را در پارک می‌بینی؟ آنجا با اوا آشنا شدم.",
+     "en": "Do you see the bench in the park? That's where I met Eva."
+    }
+   ],
+   "symbole": [
+    "Dort=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k30",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "da, dort, dahin oder dorthin?",
+   "promptFA": "کدام کلمه می‌آید: برای «کجا» یا برای «به کجا»؟",
+   "promptEN": "Which word fits: for \"where\" or for \"where to\"?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Morgen ist ein Straßenfest. Gehst du auch ___?",
+    "correctAnswer": "dahin",
+    "alternatives": [
+     "da",
+     "dort"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? dahin oder dorthin",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» dahin یا dorthin می‌آید.",
+     "en": "For \"where to?\" you use dahin or dorthin."
+    },
+    {
+     "de": "Morgen ist ein Straßenfest. Gehst du auch dahin?",
+     "fa": "فردا جشن خیابانی است. تو هم به آنجا می‌روی؟",
+     "en": "There's a street party tomorrow. Are you going there too?"
+    }
+   ],
+   "symbole": [
+    "dahin=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k31",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "da, dort, dahin oder dorthin?",
+   "promptFA": "کدام کلمه می‌آید: برای «کجا» یا برای «به کجا»؟",
+   "promptEN": "Which word fits: for \"where\" or for \"where to\"?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schule war in der Gartenstraße. ___ steht jetzt ein Hotel.",
+    "correctAnswer": "Da",
+    "alternatives": [
+     "Dahin",
+     "Dorthin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? da oder dort",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» da یا dort می‌آید.",
+     "en": "For \"where?\" you use da or dort."
+    },
+    {
+     "de": "Meine Schule war in der Gartenstraße. Da steht jetzt ein Hotel.",
+     "fa": "مدرسه‌ام در گارتن‌شتراسه بود. حالا آنجا یک هتل است.",
+     "en": "My school was in Gartenstraße. There's a hotel there now."
+    }
+   ],
+   "symbole": [
+    "Da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k32",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Am Sonntag geht es nicht, da besuchen wir meine Eltern.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bei meinen Eltern",
+     "am Sonntag",
+     "zu Hause"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "da kann auch eine Zeit meinen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da می‌تواند به زمان هم برگردد.",
+     "en": "da can also refer to a time."
+    },
+    {
+     "de": "Am Sonntag geht es nicht, da besuchen wir meine Eltern.",
+     "fa": "یکشنبه نمی‌شود، آن روز به دیدن پدر و مادرم می‌رویم.",
+     "en": "Sunday doesn't work, we're visiting my parents then."
+    }
+   ],
+   "symbole": [
+    "da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k33",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Im September habe ich eine Prüfung. Da lerne ich jeden Tag.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in der Schule",
+     "jeden Tag",
+     "im September"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "da kann auch eine Zeit meinen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da می‌تواند به زمان هم برگردد.",
+     "en": "da can also refer to a time."
+    },
+    {
+     "de": "Im September habe ich eine Prüfung. Da lerne ich jeden Tag.",
+     "fa": "در سپتامبر امتحان دارم. آن موقع هر روز درس می‌خوانم.",
+     "en": "I have an exam in September. I'll be studying every day then."
+    }
+   ],
+   "symbole": [
+    "Da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k34",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Heute Nachmittag kann ich nicht. Da bin ich beim Friseur.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "beim Friseur",
+     "heute Nachmittag",
+     "morgen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "da kann auch eine Zeit meinen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da می‌تواند به زمان هم برگردد.",
+     "en": "da can also refer to a time."
+    },
+    {
+     "de": "Heute Nachmittag kann ich nicht. Da bin ich beim Friseur.",
+     "fa": "امروز بعدازظهر نمی‌توانم. آن موقع آرایشگاه هستم.",
+     "en": "I can't make it this afternoon. I'll be at the hairdresser's then."
+    }
+   ],
+   "symbole": [
+    "Da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k35",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Was macht ihr an Silvester? – Da feiern wir bei Freunden.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bei Freunden",
+     "zu Hause",
+     "an Silvester"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "da kann auch eine Zeit meinen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da می‌تواند به زمان هم برگردد.",
+     "en": "da can also refer to a time."
+    },
+    {
+     "de": "Was macht ihr an Silvester? – Da feiern wir bei Freunden.",
+     "fa": "شب سال نو چه می‌کنید؟ آن شب پیش دوستانمان جشن می‌گیریم.",
+     "en": "What are you doing on New Year's Eve? We're celebrating with friends then."
+    }
+   ],
+   "symbole": [
+    "Da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k36",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Warst du schon in der neuen Bibliothek? – Ja, da war ich gestern.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gestern",
+     "zu Hause",
+     "in der neuen Bibliothek"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "da meint hier einen Ort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da اینجا به یک مکان برمی‌گردد.",
+     "en": "Here da refers to a place."
+    },
+    {
+     "de": "Warst du schon in der neuen Bibliothek? – Ja, da war ich gestern.",
+     "fa": "تا حالا به کتابخانه‌ی جدید رفته‌ای؟ بله، دیروز آنجا بودم.",
+     "en": "Have you been to the new library yet? Yes, I was there yesterday."
+    }
+   ],
+   "symbole": [
+    "da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k37",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Ich kenne Norwegen nicht, aber ich möchte gern dorthin reisen.“ Was bedeutet „dorthin“ hier?",
+   "promptFA": "کلمه‌ی dorthin اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „dorthin“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in Norwegen",
+     "nach Norwegen",
+     "aus Norwegen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wohin? dahin oder dorthin",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» dahin یا dorthin می‌آید.",
+     "en": "For \"where to?\" you use dahin or dorthin."
+    },
+    {
+     "de": "Ich kenne Norwegen nicht, aber ich möchte gern dorthin reisen.",
+     "fa": "نروژ را نمی‌شناسم، ولی دوست دارم به آنجا سفر کنم.",
+     "en": "I don't know Norway, but I'd like to travel there."
+    }
+   ],
+   "symbole": [
+    "dorthin=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k38",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Fährst du im Mai mit an den Gardasee? – Nein, da muss ich arbeiten.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "im Mai",
+     "am Gardasee",
+     "im Urlaub"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "da kann auch eine Zeit meinen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da می‌تواند به زمان هم برگردد.",
+     "en": "da can also refer to a time."
+    },
+    {
+     "de": "Fährst du im Mai mit an den Gardasee? – Nein, da muss ich arbeiten.",
+     "fa": "ماه مه با ما به دریاچه‌ی گاردا می‌آیی؟ نه، آن موقع باید کار کنم.",
+     "en": "Are you coming to Lake Garda with us in May? No, I have to work then."
+    }
+   ],
+   "symbole": [
+    "da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k39",
+   "lessonSlug": "lokaladverbien",
+   "type": "multipleChoice",
+   "promptDE": "„Gehst du ins Schwimmbad? – Nein, da ist es mir zu voll.“ Was bedeutet „da“ hier?",
+   "promptFA": "کلمه‌ی da اینجا به چه چیزی برمی‌گردد؟",
+   "promptEN": "What does „da“ refer to here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "heute",
+     "im Schwimmbad",
+     "im Wasser"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "da meint hier einen Ort.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی da اینجا به یک مکان برمی‌گردد.",
+     "en": "Here da refers to a place."
+    },
+    {
+     "de": "Gehst du ins Schwimmbad? – Nein, da ist es mir zu voll.",
+     "fa": "به استخر می‌روی؟ نه، آنجا برایم زیادی شلوغ است.",
+     "en": "Are you going to the swimming pool? No, it's too crowded for me there."
+    }
+   ],
+   "symbole": [
+    "da=adverb_grundform"
    ]
   }
  ]

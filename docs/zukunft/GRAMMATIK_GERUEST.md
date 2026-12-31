@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۰ ✅ (2026-12-31):** فصل‌های A40 تا A43 (وصل کردن جمله‌ها، قید مکان) کامل شد؛ درس تازه لازم نبود. sonst در درس `deshalb-trotzdem-dann` آمد (اسم درس هم عوض شد، نشانی نه)، wann یا wenn در `konditionalsaetze`، da و dorthin در `lokaladverbien`.
+
 **مرحله‌ی ۴، دور ۹ ✅ (2026-12-29):** فصل‌های A36 تا A39 (صفت‌ها) کامل شد؛ درس تازه `adjektivendungen-dativ` (A37، چون صفت در Dativ درس نداشت). صفحه‌ی دونفره‌ی ۹۶ در Sprechen است.
 
 **مرحله‌ی ۴، دور ۷ ✅ (2026-12-29):** فصل‌های A29 تا A32 و صفحه‌ی دونفره‌ی Perfekt کامل شد؛ درس تازه لازم نبود.
@@ -207,10 +209,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A40 | Hauptsätze verbinden: Position 0 | A2 | 98 | ✅ | ✅ | [ ] |
-| A41 | Hauptsätze verbinden: Position 1 | A2 | 100 | ✅ | ✅ | [ ] |
-| A42 | Nebensätze mit weil, dass, wenn | A2 | 102 | ✅ | ✅ | [ ] |
-| A43 | Adverbien: Ort und Richtung | A2 | 104 | ✅ | ✅ | [ ] |
+| A40 | Hauptsätze verbinden: Position 0 | A2 | 98 | ✅ | ✅ | ✅ |
+| A41 | Hauptsätze verbinden: Position 1 | A2 | 100 | ✅ | ✅ | ✅ |
+| A42 | Nebensätze mit weil, dass, wenn | A2 | 102 | ✅ | ✅ | ✅ |
+| A43 | Adverbien: Ort und Richtung | A2 | 104 | ✅ | ✅ | ✅ |
 | A44 | Modalpartikeln | A2 | 106 | ✅ | ✅ | [ ] |
 
 #### A-8. Wortbildung
@@ -801,4 +803,8 @@
 | **A37** | 70 | 12 | 81 |
 | **A38** | 50 | 12 | 62 |
 | **A39** | 67 | 12 | 77 |
+| **A40** | 30 | 19 | 49 |
+| **A41** | 29 | 8 | 41 |
+| **A42** | 43 | 42 | 87 |
+| **A43** | 42 | 12 | 51 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

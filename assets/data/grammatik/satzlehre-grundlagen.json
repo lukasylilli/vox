@@ -784,6 +784,60 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "Ein Merkwort: ADUSO",
+     "headingFA": "یک کلمه برای حفظ کردن: ADUSO",
+     "headingEN": "A memory aid: ADUSO",
+     "bodyDE": "Die ersten Buchstaben von aber, denn, und, sondern und oder ergeben ADUSO. Diese fünf Wörter stehen immer auf Position 0. Alle anderen Verbindungswörter ändern den Platz von Verb oder Subjekt.",
+     "teile": [
+      {
+       "fa": "حرف اول این پنج کلمه با هم ADUSO می‌شود. همه‌شان در جای صفر می‌آیند و جای فعل را عوض نمی‌کنند:",
+       "en": "The first letters of these five words make ADUSO. They all stand in position 0 and do not move the verb:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "aber",
+         "fa": "اما",
+         "en": "but"
+        },
+        {
+         "de": "denn",
+         "fa": "چون",
+         "en": "because"
+        },
+        {
+         "de": "und",
+         "fa": "و",
+         "en": "and"
+        },
+        {
+         "de": "sondern",
+         "fa": "بلکه",
+         "en": "but rather"
+        },
+        {
+         "de": "oder",
+         "fa": "یا",
+         "en": "or"
+        }
+       ]
+      },
+      {
+       "fa": "کلمه‌ی deshalb جزو این گروه نیست، چون خودش جای اول را می‌گیرد:",
+       "en": "deshalb is not in this group, because it takes position 1 itself:"
+      },
+      {
+       "de": "Ich habe Durst, **deshalb trinke** ich Wasser.",
+       "fa": "تشنه‌ام، برای همین آب می‌خورم.",
+       "en": "I'm thirsty, so I'm drinking water.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-2",
      "headingDE": "aber oder sondern?",
      "headingFA": "کدام یکی: aber یا sondern؟",
@@ -1054,7 +1108,9 @@
     "ex-konj-5",
     "ex-konj-6",
     "ex-konj-7",
-    "ex-konj-8"
+    "ex-konj-8",
+    "ex-konjunktionen-k1",
+    "ex-konjunktionen-k2"
    ]
   },
   {
@@ -1703,6 +1759,77 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "Was? Warum? Wann?",
+     "headingFA": "چه چیزی؟ چرا؟ کی؟",
+     "headingEN": "What? Why? When?",
+     "bodyDE": "Die drei wichtigsten Nebensätze antworten auf drei Fragen: dass auf Was?, weil auf Warum? und wenn auf Wann? Sätze mit wenn stehen oft am Anfang, Sätze mit weil seltener und Sätze mit dass fast nie.",
+     "teile": [
+      {
+       "fa": "سه جمله‌ی وابسته‌ی مهم به سه سؤال جواب می‌دهند:",
+       "en": "The three most important subordinate clauses answer three questions:"
+      },
+      {
+       "de": "Ich weiß, **dass** der Zug Verspätung **hat**.",
+       "fa": "می‌دانم که قطار تأخیر دارد.",
+       "en": "I know that the train is late.",
+       "analyse": [
+        {
+         "de": "dass",
+         "fa": "چه چیزی را می‌دانم؟",
+         "en": "what do I know?"
+        }
+       ],
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "Ich bleibe noch, **weil** ich auf Lena **warte**.",
+       "fa": "هنوز می‌مانم، چون منتظر لنا هستم.",
+       "en": "I'm staying a bit longer because I'm waiting for Lena.",
+       "analyse": [
+        {
+         "de": "weil",
+         "fa": "چرا می‌مانم؟",
+         "en": "why am I staying?"
+        }
+       ],
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ],
+       "bild": "satz_nebensatz"
+      },
+      {
+       "de": "Ich rufe an, **wenn** ich **ankomme**.",
+       "fa": "وقتی برسم، زنگ می‌زنم.",
+       "en": "I'll call when I arrive.",
+       "analyse": [
+        {
+         "de": "wenn",
+         "fa": "کی زنگ می‌زنم؟",
+         "en": "when will I call?"
+        }
+       ],
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "جمله با wenn اغلب اول می‌آید. weil کمتر اول می‌آید و dass تقریباً هرگز.",
+       "en": "A clause with wenn often comes first. weil does so less often, and dass hardly ever."
+      },
+      {
+       "de": "**Wenn** die Sonne **scheint**, **frühstücken** wir auf dem Balkon.",
+       "fa": "وقتی آفتاب باشد، در بالکن صبحانه می‌خوریم.",
+       "en": "When the sun is shining, we have breakfast on the balcony.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-2",
      "headingDE": "Der Nebensatz kommt zuerst",
      "headingFA": "جمله‌ی وابسته اول می‌آید",
@@ -1978,7 +2105,20 @@
     "ex-nebeneinf-5",
     "ex-nebeneinf-6",
     "ex-nebeneinf-7",
-    "ex-nebeneinf-8"
+    "ex-nebeneinf-8",
+    "ex-nebensaetze-einfuehrung-k1",
+    "ex-nebensaetze-einfuehrung-k2",
+    "ex-nebensaetze-einfuehrung-k3",
+    "ex-nebensaetze-einfuehrung-k4",
+    "ex-nebensaetze-einfuehrung-k5",
+    "ex-nebensaetze-einfuehrung-k6",
+    "ex-nebensaetze-einfuehrung-k7",
+    "ex-nebensaetze-einfuehrung-k8",
+    "ex-nebensaetze-einfuehrung-k9",
+    "ex-nebensaetze-einfuehrung-k10",
+    "ex-nebensaetze-einfuehrung-k11",
+    "ex-nebensaetze-einfuehrung-k12",
+    "ex-nebensaetze-einfuehrung-k13"
    ]
   },
   {
@@ -2099,6 +2239,56 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "Position 0: Danach beginnt der Satz neu",
+     "headingFA": "جای صفر: بعد از آن جمله از نو شروع می‌شود",
+     "headingEN": "Position 0: after it the sentence starts afresh",
+     "bodyDE": "und, oder, aber und denn stehen auf Position 0. Sie gehören zu keinem der beiden Sätze. Auf Position 1 kann das Subjekt stehen, aber auch eine Zeit oder ein Ort. Das Verb steht immer auf Position 2.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها جزو هیچ‌کدام از دو جمله نیستند، پس جایشان را صفر می‌شماریم. جای اول بعد از آن‌هاست و آنجا همیشه لازم نیست فاعل باشد؛ زمان یا مکان هم می‌تواند باشد. فعل در جای دوم می‌ماند.",
+       "en": "These words belong to neither sentence, so we count their place as zero. Position 1 comes after them. It need not be the subject; it can also be a time or a place. The verb stays in position 2."
+      },
+      {
+       "de": "Heute arbeite ich, **aber** morgen **habe** ich frei.",
+       "fa": "امروز کار می‌کنم، اما فردا تعطیلم.",
+       "en": "I'm working today, but tomorrow I'm off.",
+       "analyse": [
+        {
+         "de": "aber",
+         "fa": "جای صفر",
+         "en": "position 0"
+        },
+        {
+         "de": "morgen",
+         "fa": "جای ۱: زمان",
+         "en": "position 1: time"
+        },
+        {
+         "de": "habe",
+         "fa": "جای ۲: فعل",
+         "en": "position 2: verb"
+        },
+        {
+         "de": "ich",
+         "fa": "فاعل، بعد از فعل",
+         "en": "subject, after the verb"
+        }
+       ],
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ],
+       "bild": "satz_position_0"
+      },
+      {
+       "de": "Heute arbeite ich, aber morgen **ich habe** frei.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
      "id": "block-3",
      "headingDE": "Was wiederholt wird, kann wegfallen",
      "headingFA": "کلمه‌ی تکراری را حذف کن",
@@ -2139,6 +2329,67 @@
        "en": "I'm eating something because I'm hungry.",
        "symbole": [
         "denn=konnektor_nebenordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Wie viel darf wegfallen?",
+     "headingFA": "چه مقدار را می‌شود حذف کرد؟",
+     "headingEN": "How much can be left out?",
+     "bodyDE": "Nach und, oder und aber sagt man alles, was gleich ist, nur einmal: Subjekt, Verb und andere Wörter. Was verschieden ist, muss bleiben. Ist nichts gleich, fällt nichts weg. Bei Fragen mit oder ist es genauso.",
+     "teile": [
+      {
+       "fa": "نه فقط فاعل، بلکه هر چیزی که در هر دو جمله یکی است حذف می‌شود. بخش داخل پرانتز را معمولاً نمی‌گوییم:",
+       "en": "Not only the subject but everything that is the same in both sentences can go. You normally leave out the part in brackets:"
+      },
+      {
+       "de": "Wir kaufen heute einen Tisch **und** (wir kaufen heute) zwei Stühle.",
+       "fa": "امروز یک میز و دو صندلی می‌خریم.",
+       "en": "Today we're buying a table and two chairs.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Sie kocht **und** (sie) deckt den Tisch.",
+       "fa": "او غذا می‌پزد و میز را می‌چیند.",
+       "en": "She cooks and sets the table.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "fa": "سؤال با oder هم همین‌طور است:",
+       "en": "It is the same in questions with oder:"
+      },
+      {
+       "de": "Möchten Sie Tee **oder** (möchten Sie) Kaffee?",
+       "fa": "چای میل دارید یا قهوه؟",
+       "en": "Would you like tea or coffee?",
+       "symbole": [
+        "oder=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "fa": "اگر دو جمله هیچ بخش مشترکی ندارند، چیزی حذف نمی‌شود:",
+       "en": "If the two sentences have nothing in common, nothing is left out:"
+      },
+      {
+       "de": "Es regnet **und** wir bleiben zu Hause.",
+       "fa": "باران می‌بارد و ما خانه می‌مانیم.",
+       "en": "It's raining and we're staying at home.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Soll ich dich abholen **oder** nimmst du ein Taxi?",
+       "fa": "دنبالت بیایم یا تاکسی می‌گیری؟",
+       "en": "Shall I pick you up or are you taking a taxi?",
+       "symbole": [
+        "oder=konnektor_nebenordnend"
        ]
       }
      ]
@@ -2288,15 +2539,43 @@
     "ex-konju-5",
     "ex-konju-6",
     "ex-konju-7",
-    "ex-konju-8"
+    "ex-konju-8",
+    "ex-und-oder-aber-denn-k1",
+    "ex-und-oder-aber-denn-k2",
+    "ex-und-oder-aber-denn-k3",
+    "ex-und-oder-aber-denn-k4",
+    "ex-und-oder-aber-denn-k5",
+    "ex-und-oder-aber-denn-k6",
+    "ex-und-oder-aber-denn-k7",
+    "ex-und-oder-aber-denn-k8",
+    "ex-und-oder-aber-denn-k9",
+    "ex-und-oder-aber-denn-k10",
+    "ex-und-oder-aber-denn-k11",
+    "ex-und-oder-aber-denn-k12",
+    "ex-und-oder-aber-denn-k13",
+    "ex-und-oder-aber-denn-k14",
+    "ex-und-oder-aber-denn-k15",
+    "ex-und-oder-aber-denn-k16",
+    "ex-und-oder-aber-denn-k17",
+    "ex-und-oder-aber-denn-k18",
+    "ex-und-oder-aber-denn-k19",
+    "ex-und-oder-aber-denn-k20",
+    "ex-und-oder-aber-denn-k21",
+    "ex-und-oder-aber-denn-k22",
+    "ex-und-oder-aber-denn-k23",
+    "ex-und-oder-aber-denn-k24",
+    "ex-und-oder-aber-denn-k25",
+    "ex-und-oder-aber-denn-k26",
+    "ex-und-oder-aber-denn-k27",
+    "ex-und-oder-aber-denn-k28"
    ]
   },
   {
    "id": "deshalb-trotzdem-dann",
    "slug": "deshalb-trotzdem-dann",
-   "titleDE": "deshalb, trotzdem, dann: das Verb kommt sofort",
-   "titleFA": "فعل بلافاصله می‌آید: deshalb، trotzdem، dann",
-   "titleEN": "deshalb, trotzdem, dann: the Verb Follows at Once",
+   "titleDE": "deshalb, sonst, trotzdem, dann: das Verb kommt sofort",
+   "titleFA": "فعل بلافاصله می‌آید: deshalb، sonst، trotzdem، dann",
+   "titleEN": "deshalb, sonst, trotzdem, dann: the Verb Follows at Once",
    "levels": [
     "A2"
    ],
@@ -2433,6 +2712,53 @@
      ]
     },
     {
+     "id": "block-6",
+     "headingDE": "sonst: was sonst passiert",
+     "headingFA": "وگرنه: sonst",
+     "headingEN": "sonst: or else",
+     "bodyDE": "sonst bedeutet: Wenn man das nicht macht, passiert etwas anderes, meistens etwas Schlechtes. Zuerst sagt man, was nötig ist, dann kommt sonst mit dem Verb.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی sonst یعنی «وگرنه». اول می‌گوییم چه کاری لازم است، بعد می‌گوییم بدون آن چه می‌شود. فعل درست بعد از sonst می‌آید.",
+       "en": "sonst means \"or else\". First you say what is necessary, then what happens without it. The verb comes right after sonst."
+      },
+      {
+       "de": "Stell den Wecker, **sonst verschläfst** du.",
+       "fa": "ساعت را کوک کن، وگرنه خواب می‌مانی.",
+       "en": "Set the alarm, or else you'll oversleep.",
+       "symbole": [
+        "sonst=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Ich schreibe alles auf, **sonst vergesse** ich es.",
+       "fa": "همه چیز را می‌نویسم، وگرنه یادم می‌رود.",
+       "en": "I write everything down, or else I forget it.",
+       "symbole": [
+        "sonst=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Stell den Wecker, sonst **du verschläfst**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "همین معنی با wenn و nicht:",
+       "en": "The same meaning with wenn and nicht:"
+      },
+      {
+       "de": "**Wenn** du den Wecker **nicht** stellst, verschläfst du.",
+       "fa": "اگر ساعت را کوک نکنی، خواب می‌مانی.",
+       "en": "If you don't set the alarm, you'll oversleep.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-4",
      "headingDE": "zuerst, dann, danach: die Reihenfolge",
      "headingFA": "ترتیب کارها",
@@ -2479,6 +2805,43 @@
      ]
     },
     {
+     "id": "block-7",
+     "headingDE": "Zwei Verben: eins auf Position 2, eins am Ende",
+     "headingFA": "دو فعل: یکی جای دوم، یکی آخر",
+     "headingEN": "Two verbs: one in position 2, one at the end",
+     "bodyDE": "Hat der Satz zwei Verbteile, steht nur das konjugierte Verb direkt nach deshalb, sonst oder dann. Infinitiv, Partizip oder Präfix stehen am Ende.",
+     "teile": [
+      {
+       "fa": "اگر جمله دو بخش فعلی دارد، فقط فعل صرف‌شده بلافاصله می‌آید. مصدر، Partizip یا پیشوند جداشده آخر جمله می‌رود.",
+       "en": "If the sentence has two verb parts, only the conjugated verb follows directly. The infinitive, participle or separated prefix goes to the end."
+      },
+      {
+       "de": "Ich habe Urlaub, **deshalb kann** ich lange **schlafen**.",
+       "fa": "مرخصی دارم، برای همین می‌توانم زیاد بخوابم.",
+       "en": "I'm on holiday, so I can sleep in.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Der Bus war weg, **deshalb bin** ich zu Fuß **gegangen**.",
+       "fa": "اتوبوس رفته بود، برای همین پیاده رفتم.",
+       "en": "The bus had gone, so I walked.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Wir frühstücken, **danach räumen** wir die Küche **auf**.",
+       "fa": "صبحانه می‌خوریم، بعد از آن آشپزخانه را مرتب می‌کنیم.",
+       "en": "We have breakfast, after that we tidy the kitchen.",
+       "symbole": [
+        "danach=konnektor_adverb"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-5",
      "headingDE": "Auch in der Mitte",
      "headingFA": "وسط جمله هم ممکن است",
@@ -2495,6 +2858,49 @@
        "en": "It's raining. I'm going for a walk anyway.",
        "symbole": [
         "trotzdem=konnektor_adverb"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-8",
+     "headingDE": "Position 0 oder Position 1?",
+     "headingFA": "جای صفر یا جای یک؟",
+     "headingEN": "Position 0 or position 1?",
+     "bodyDE": "denn steht auf Position 0, danach kommt das Subjekt. deshalb steht auf Position 1, danach kommt das Verb. denn nennt den Grund, deshalb die Folge.",
+     "teile": [
+      {
+       "fa": "این دو جمله یک موقعیت را می‌گویند. denn دلیل را می‌آورد و deshalb نتیجه را؛ جای فاعل و فعل هم فرق دارد.",
+       "en": "These two sentences describe the same situation. denn gives the reason, deshalb the result, and subject and verb change places."
+      },
+      {
+       "de": "Ich koche etwas, **denn** ich habe Hunger.",
+       "fa": "چیزی می‌پزم، چون گرسنه‌ام.",
+       "en": "I'm cooking something because I'm hungry.",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "جای صفر، بعد فاعل",
+         "en": "position 0, then the subject"
+        }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Ich habe Hunger, **deshalb** koche ich etwas.",
+       "fa": "گرسنه‌ام، برای همین چیزی می‌پزم.",
+       "en": "I'm hungry, so I'm cooking something.",
+       "analyse": [
+        {
+         "de": "deshalb",
+         "fa": "جای ۱، بعد فعل",
+         "en": "position 1, then the verb"
+        }
+       ],
+       "symbole": [
+        "deshalb=konnektor_adverb"
        ]
       }
      ]
@@ -2588,6 +2994,14 @@
        ]
       },
       {
+       "rowLabel": "sonst",
+       "cells": [
+        "verschläfst",
+        "du",
+        "وگرنه · or else"
+       ]
+      },
+      {
        "rowLabel": "dann",
        "cells": [
         "koche",
@@ -2619,7 +3033,31 @@
     "ex-deshtr-5",
     "ex-deshtr-6",
     "ex-deshtr-7",
-    "ex-deshtr-8"
+    "ex-deshtr-8",
+    "ex-deshalb-trotzdem-dann-k1",
+    "ex-deshalb-trotzdem-dann-k2",
+    "ex-deshalb-trotzdem-dann-k3",
+    "ex-deshalb-trotzdem-dann-k4",
+    "ex-deshalb-trotzdem-dann-k5",
+    "ex-deshalb-trotzdem-dann-k6",
+    "ex-deshalb-trotzdem-dann-k7",
+    "ex-deshalb-trotzdem-dann-k8",
+    "ex-deshalb-trotzdem-dann-k9",
+    "ex-deshalb-trotzdem-dann-k10",
+    "ex-deshalb-trotzdem-dann-k11",
+    "ex-deshalb-trotzdem-dann-k12",
+    "ex-deshalb-trotzdem-dann-k13",
+    "ex-deshalb-trotzdem-dann-k14",
+    "ex-deshalb-trotzdem-dann-k15",
+    "ex-deshalb-trotzdem-dann-k16",
+    "ex-deshalb-trotzdem-dann-k17",
+    "ex-deshalb-trotzdem-dann-k18",
+    "ex-deshalb-trotzdem-dann-k19",
+    "ex-deshalb-trotzdem-dann-k20",
+    "ex-deshalb-trotzdem-dann-k21",
+    "ex-deshalb-trotzdem-dann-k22",
+    "ex-deshalb-trotzdem-dann-k23",
+    "ex-deshalb-trotzdem-dann-k24"
    ]
   },
   {
@@ -9420,6 +9858,2201 @@
      "fa": "این فیلم را دیده‌ایم.",
      "en": "We have already seen the film."
     }
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k1",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich nehme den Aufzug, ___ mein Knie tut weh. (Grund)",
+    "correctAnswer": "denn",
+    "alternatives": [
+     "aber",
+     "oder"
+    ]
+   },
+   "explanationAfterAnswerDE": "denn nennt den Grund. Danach steht der Satz in normaler Reihenfolge.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn دلیل را می‌گوید. ترتیب جمله بعد از آن عادی می‌ماند.",
+     "en": "denn gives the reason. The word order after it stays normal."
+    },
+    {
+     "de": "Ich nehme den Aufzug, denn mein Knie tut weh.",
+     "fa": "سوار آسانسور می‌شوم، چون زانویم درد می‌کند.",
+     "en": "I'm taking the lift because my knee hurts."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k2",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kleid ist hübsch, ___ es passt mir nicht. (Gegensatz)",
+    "correctAnswer": "aber",
+    "alternatives": [
+     "denn",
+     "oder"
+    ]
+   },
+   "explanationAfterAnswerDE": "aber zeigt einen Gegensatz.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی aber تضاد را نشان می‌دهد.",
+     "en": "aber shows a contrast."
+    },
+    {
+     "de": "Das Kleid ist hübsch, aber es passt mir nicht.",
+     "fa": "پیراهن قشنگ است، اما اندازه‌ام نیست.",
+     "en": "The dress is pretty, but it doesn't fit me."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k3",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tante wohnt in Graz ___ mein Onkel wohnt in Linz. (dazu)",
+    "correctAnswer": "und",
+    "alternatives": [
+     "oder",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "und fügt etwas hinzu.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی und چیزی را اضافه می‌کند.",
+     "en": "und adds something."
+    },
+    {
+     "de": "Meine Tante wohnt in Graz und mein Onkel wohnt in Linz.",
+     "fa": "خاله‌ام در گراتس زندگی می‌کند و دایی‌ام در لینتس.",
+     "en": "My aunt lives in Graz and my uncle lives in Linz."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k4",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nehmen wir die Treppe ___ fahren wir mit dem Aufzug? (Wahl)",
+    "correctAnswer": "oder",
+    "alternatives": [
+     "aber",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "oder nennt eine Wahl.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی oder انتخاب را نشان می‌دهد.",
+     "en": "oder gives a choice."
+    },
+    {
+     "de": "Nehmen wir die Treppe oder fahren wir mit dem Aufzug?",
+     "fa": "از پله برویم یا با آسانسور؟",
+     "en": "Shall we take the stairs or the lift?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k5",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Salzburg ist kleiner als Wien, ___ die Altstadt ist sehr bekannt. (Gegensatz)",
+    "correctAnswer": "aber",
+    "alternatives": [
+     "oder",
+     "denn"
+    ]
+   },
+   "explanationAfterAnswerDE": "aber zeigt einen Gegensatz.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی aber تضاد را نشان می‌دهد.",
+     "en": "aber shows a contrast."
+    },
+    {
+     "de": "Salzburg ist kleiner als Wien, aber die Altstadt ist sehr bekannt.",
+     "fa": "سالزبورگ از وین کوچک‌تر است، اما بافت قدیمی‌اش خیلی معروف است.",
+     "en": "Salzburg is smaller than Vienna, but its old town is very well known."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k6",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Viele junge Leute ziehen nach Graz, ___ dort gibt es mehrere Universitäten. (Grund)",
+    "correctAnswer": "denn",
+    "alternatives": [
+     "oder",
+     "aber"
+    ]
+   },
+   "explanationAfterAnswerDE": "denn nennt den Grund. Danach steht der Satz in normaler Reihenfolge.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn دلیل را می‌گوید. ترتیب جمله بعد از آن عادی می‌ماند.",
+     "en": "denn gives the reason. The word order after it stays normal."
+    },
+    {
+     "de": "Viele junge Leute ziehen nach Graz, denn dort gibt es mehrere Universitäten.",
+     "fa": "خیلی از جوان‌ها به گراتس می‌روند، چون آنجا چند دانشگاه هست.",
+     "en": "Many young people move to Graz because there are several universities there."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k7",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In Innsbruck kann man im Sommer wandern ___ im Winter Ski fahren. (dazu)",
+    "correctAnswer": "und",
+    "alternatives": [
+     "denn",
+     "aber"
+    ]
+   },
+   "explanationAfterAnswerDE": "und fügt etwas hinzu.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی und چیزی را اضافه می‌کند.",
+     "en": "und adds something."
+    },
+    {
+     "de": "In Innsbruck kann man im Sommer wandern und im Winter Ski fahren.",
+     "fa": "در اینسبروک می‌شود تابستان کوه‌پیمایی و زمستان اسکی کرد.",
+     "en": "In Innsbruck you can hike in summer and ski in winter."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k8",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام کلمه می‌آید؟ راهنمای داخل پرانتز کمک می‌کند: Grund یعنی دلیل، Gegensatz یعنی تضاد، Wahl یعنی انتخاب، dazu یعنی چیزی اضافه می‌شود.",
+   "promptEN": "Which word fits? The hint in brackets helps: Grund = reason, Gegensatz = contrast, Wahl = choice, dazu = something is added.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend können Sie ins Konzert gehen ___ Sie essen in einem Gasthaus. (Wahl)",
+    "correctAnswer": "oder",
+    "alternatives": [
+     "denn",
+     "aber"
+    ]
+   },
+   "explanationAfterAnswerDE": "oder nennt eine Wahl.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی oder انتخاب را نشان می‌دهد.",
+     "en": "oder gives a choice."
+    },
+    {
+     "de": "Am Abend können Sie ins Konzert gehen oder Sie essen in einem Gasthaus.",
+     "fa": "شب می‌توانید به کنسرت بروید یا در یک رستوران غذا بخورید.",
+     "en": "In the evening you can go to a concert or you can eat at an inn."
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k9",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Jana",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Jana",
+   "promptEN": "Put the words in order. Start with: Jana",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "ich",
+     "Bad",
+     "Jana",
+     "koche",
+     "und",
+     "das",
+     "putzt",
+     "Suppe"
+    ],
+    "correctSentence": "Jana putzt das Bad und ich koche Suppe."
+   },
+   "explanationAfterAnswerDE": "und fügt etwas hinzu.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی und چیزی را اضافه می‌کند.",
+     "en": "und adds something."
+    },
+    {
+     "de": "Jana putzt das Bad und ich koche Suppe.",
+     "fa": "یانا حمام را تمیز می‌کند و من سوپ می‌پزم.",
+     "en": "Jana is cleaning the bathroom and I'm cooking soup."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k10",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "schläft",
+     "rufe",
+     "Paul",
+     "aber",
+     "Ich",
+     "an",
+     "er"
+    ],
+    "correctSentence": "Ich rufe Paul an, aber er schläft."
+   },
+   "explanationAfterAnswerDE": "aber zeigt einen Gegensatz.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی aber تضاد را نشان می‌دهد.",
+     "en": "aber shows a contrast."
+    },
+    {
+     "de": "Ich rufe Paul an, aber er schläft.",
+     "fa": "به پاول زنگ می‌زنم، اما او خواب است.",
+     "en": "I'm calling Paul, but he is asleep."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k11",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Schirm",
+     "mit",
+     "regnet",
+     "es",
+     "den",
+     "denn",
+     "nehmen",
+     "Wir"
+    ],
+    "correctSentence": "Wir nehmen den Schirm mit, denn es regnet."
+   },
+   "explanationAfterAnswerDE": "denn nennt den Grund. Danach steht der Satz in normaler Reihenfolge.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn دلیل را می‌گوید. ترتیب جمله بعد از آن عادی می‌ماند.",
+     "en": "denn gives the reason. The word order after it stays normal."
+    },
+    {
+     "de": "Wir nehmen den Schirm mit, denn es regnet.",
+     "fa": "چتر را با خودمان می‌بریم، چون باران می‌آید.",
+     "en": "We're taking the umbrella because it's raining."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k12",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Kommst",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Kommst",
+   "promptEN": "Put the words in order. Start with: Kommst",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Kommst",
+     "bleibst",
+     "mit",
+     "du",
+     "du",
+     "hier",
+     "oder"
+    ],
+    "correctSentence": "Kommst du mit oder bleibst du hier?"
+   },
+   "explanationAfterAnswerDE": "oder nennt eine Wahl.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی oder انتخاب را نشان می‌دهد.",
+     "en": "oder gives a choice."
+    },
+    {
+     "de": "Kommst du mit oder bleibst du hier?",
+     "fa": "همراه ما می‌آیی یا اینجا می‌مانی؟",
+     "en": "Are you coming along or staying here?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k13",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Heute bin ich müde, aber morgen komme ich mit.",
+     "Heute bin ich müde, aber morgen ich komme mit.",
+     "Heute bin ich müde, aber komme ich morgen mit."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Bindewort steht auf Position 0. Danach kommt Position 1, dann das Verb.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی ربط در جای صفر است. بعد از آن جای اول می‌آید و سپس فعل.",
+     "en": "The connector is in position 0. Then comes position 1, then the verb."
+    },
+    {
+     "de": "Heute bin ich müde, aber morgen komme ich mit.",
+     "fa": "امروز خسته‌ام، اما فردا همراهتان می‌آیم.",
+     "en": "I'm tired today, but tomorrow I'll come along."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k14",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich bleibe hier, denn am Abend meine Tochter kommt.",
+     "Ich bleibe hier, denn am Abend kommt meine Tochter.",
+     "Ich bleibe hier, denn kommt am Abend meine Tochter."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Bindewort steht auf Position 0. Danach kommt Position 1, dann das Verb.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی ربط در جای صفر است. بعد از آن جای اول می‌آید و سپس فعل.",
+     "en": "The connector is in position 0. Then comes position 1, then the verb."
+    },
+    {
+     "de": "Ich bleibe hier, denn am Abend kommt meine Tochter.",
+     "fa": "اینجا می‌مانم، چون شب دخترم می‌آید.",
+     "en": "I'm staying here because my daughter is coming in the evening."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k15",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich höre gern Radio. Ich höre gern Podcasts.",
+    "instructionDE": "Verbinde beide Sätze mit 'und'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «und» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'und' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Ich höre gern Radio und Podcasts."
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Ich höre gern Radio und Podcasts.",
+     "fa": "رادیو و پادکست را با علاقه گوش می‌دهم.",
+     "en": "I like listening to the radio and podcasts."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k16",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bucht einen Flug. Er bucht ein Hotel.",
+    "instructionDE": "Verbinde beide Sätze mit 'und'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «und» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'und' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Er bucht einen Flug und ein Hotel."
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Er bucht einen Flug und ein Hotel.",
+     "fa": "او یک پرواز و یک هتل رزرو می‌کند.",
+     "en": "He is booking a flight and a hotel."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k17",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie putzt das Fenster. Sie gießt die Blumen.",
+    "instructionDE": "Verbinde beide Sätze mit 'und'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «und» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'und' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Sie putzt das Fenster und gießt die Blumen."
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Sie putzt das Fenster und gießt die Blumen.",
+     "fa": "او پنجره را تمیز می‌کند و به گل‌ها آب می‌دهد.",
+     "en": "She is cleaning the window and watering the flowers."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k18",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir möchten zusammen kochen. Wir möchten zusammen essen.",
+    "instructionDE": "Verbinde beide Sätze mit 'und'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «und» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'und' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Wir möchten zusammen kochen und essen."
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Wir möchten zusammen kochen und essen.",
+     "fa": "می‌خواهیم با هم غذا بپزیم و بخوریم.",
+     "en": "We'd like to cook and eat together."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k19",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich spiele Gitarre. Meine Tochter singt.",
+    "instructionDE": "Verbinde beide Sätze mit 'und'. Lass nichts weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «und» به هم وصل کن و چیزی را حذف نکن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'und' and leave nothing out. Write the whole sentence.",
+    "correctAnswer": "Ich spiele Gitarre und meine Tochter singt."
+   },
+   "explanationAfterAnswerDE": "In beiden Sätzen ist nichts gleich, also bleibt alles stehen.",
+   "erklaerung": [
+    {
+     "fa": "در دو جمله هیچ بخشی مشترک نیست، پس چیزی حذف نمی‌شود.",
+     "en": "The two sentences have nothing in common, so nothing is left out."
+    },
+    {
+     "de": "Ich spiele Gitarre und meine Tochter singt.",
+     "fa": "من گیتار می‌زنم و دخترم می‌خواند.",
+     "en": "I play the guitar and my daughter sings."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k20",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nehmen Sie den Zug? Nehmen Sie das Auto?",
+    "instructionDE": "Verbinde beide Fragen mit 'oder'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو سؤال را با «oder» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both questions with 'oder' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Nehmen Sie den Zug oder das Auto?"
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Nehmen Sie den Zug oder das Auto?",
+     "fa": "با قطار می‌روید یا با ماشین؟",
+     "en": "Are you taking the train or the car?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k21",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Trinkst du Saft? Trinkst du lieber Wasser?",
+    "instructionDE": "Verbinde beide Fragen mit 'oder'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو سؤال را با «oder» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both questions with 'oder' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Trinkst du Saft oder lieber Wasser?"
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Trinkst du Saft oder lieber Wasser?",
+     "fa": "آبمیوه می‌خوری یا ترجیح می‌دهی آب بخوری؟",
+     "en": "Will you have juice or would you prefer water?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k22",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wartest du hier? Gehst du nach Hause?",
+    "instructionDE": "Verbinde beide Fragen mit 'oder'. Lass nichts weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو سؤال را با «oder» به هم وصل کن و چیزی را حذف نکن. کل جمله را بنویس.",
+    "instructionEN": "Join both questions with 'oder' and leave nothing out. Write the whole sentence.",
+    "correctAnswer": "Wartest du hier oder gehst du nach Hause?"
+   },
+   "explanationAfterAnswerDE": "In beiden Sätzen ist nichts gleich, also bleibt alles stehen.",
+   "erklaerung": [
+    {
+     "fa": "در دو جمله هیچ بخشی مشترک نیست، پس چیزی حذف نمی‌شود.",
+     "en": "The two sentences have nothing in common, so nothing is left out."
+    },
+    {
+     "de": "Wartest du hier oder gehst du nach Hause?",
+     "fa": "اینجا منتظر می‌مانی یا به خانه می‌روی؟",
+     "en": "Are you waiting here or going home?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k23",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich gehe zum Markt. Ich brauche Obst.",
+    "instructionDE": "Verbinde beide Sätze mit 'denn'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «denn» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'denn'. Write the whole sentence.",
+    "correctAnswer": "Ich gehe zum Markt, denn ich brauche Obst."
+   },
+   "explanationAfterAnswerDE": "denn nennt den Grund. Danach steht der Satz in normaler Reihenfolge.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn دلیل را می‌گوید. ترتیب جمله بعد از آن عادی می‌ماند.",
+     "en": "denn gives the reason. The word order after it stays normal."
+    },
+    {
+     "de": "Ich gehe zum Markt, denn ich brauche Obst.",
+     "fa": "به بازار می‌روم، چون میوه لازم دارم.",
+     "en": "I'm going to the market because I need fruit."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k24",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Soll ich Äpfel kaufen? Soll ich Trauben kaufen?",
+    "instructionDE": "Verbinde beide Fragen mit 'oder'. Lass weg, was doppelt ist. Schreib den ganzen Satz.",
+    "instructionFA": "دو سؤال را با «oder» به هم وصل کن و بخش تکراری را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join both questions with 'oder' and leave out what is repeated. Write the whole sentence.",
+    "correctAnswer": "Soll ich Äpfel oder Trauben kaufen?"
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Soll ich Äpfel oder Trauben kaufen?",
+     "fa": "سیب بخرم یا انگور؟",
+     "en": "Shall I buy apples or grapes?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k25",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Birnen sehen gut aus. Sie sind noch hart.",
+    "instructionDE": "Verbinde beide Sätze mit 'aber'. Lass nichts weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «aber» به هم وصل کن و چیزی را حذف نکن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'aber' and leave nothing out. Write the whole sentence.",
+    "correctAnswer": "Die Birnen sehen gut aus, aber sie sind noch hart."
+   },
+   "explanationAfterAnswerDE": "aber zeigt einen Gegensatz.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی aber تضاد را نشان می‌دهد.",
+     "en": "aber shows a contrast."
+    },
+    {
+     "de": "Die Birnen sehen gut aus, aber sie sind noch hart.",
+     "fa": "گلابی‌ها خوب به نظر می‌رسند، اما هنوز سفت‌اند.",
+     "en": "The pears look good, but they are still hard."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k26",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kaufe nur Kirschen. Ich habe wenig Geld dabei.",
+    "instructionDE": "Verbinde beide Sätze mit 'denn'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با «denn» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with 'denn'. Write the whole sentence.",
+    "correctAnswer": "Ich kaufe nur Kirschen, denn ich habe wenig Geld dabei."
+   },
+   "explanationAfterAnswerDE": "denn nennt den Grund. Danach steht der Satz in normaler Reihenfolge.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn دلیل را می‌گوید. ترتیب جمله بعد از آن عادی می‌ماند.",
+     "en": "denn gives the reason. The word order after it stays normal."
+    },
+    {
+     "de": "Ich kaufe nur Kirschen, denn ich habe wenig Geld dabei.",
+     "fa": "فقط گیلاس می‌خرم، چون پول کمی همراهم است.",
+     "en": "I'm only buying cherries because I don't have much money on me."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k27",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "multipleChoice",
+   "promptDE": "„Er wäscht das Auto und er repariert das Rad.“ Was kann man weglassen?",
+   "promptFA": "کدام بخش را می‌شود حذف کرد؟",
+   "promptEN": "What can be left out?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "das zweite „er“",
+     "das Wort „repariert“",
+     "das Wort „und“"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Was in beiden Sätzen gleich ist, sagt man nur einmal.",
+   "erklaerung": [
+    {
+     "fa": "چیزی که در هر دو جمله یکی است فقط یک بار گفته می‌شود.",
+     "en": "What is the same in both sentences is said only once."
+    },
+    {
+     "de": "Er wäscht das Auto und er repariert das Rad.",
+     "fa": "او ماشین را می‌شوید و دوچرخه را تعمیر می‌کند.",
+     "en": "He is washing the car and repairing the bike."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-und-oder-aber-denn-k28",
+   "lessonSlug": "und-oder-aber-denn",
+   "type": "multipleChoice",
+   "promptDE": "„Ich lese ein Buch und meine Frau sieht fern.“ Was kann man weglassen?",
+   "promptFA": "کدام بخش را می‌شود حذف کرد؟",
+   "promptEN": "What can be left out?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nichts",
+     "„meine Frau“",
+     "„sieht fern“"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In beiden Sätzen ist nichts gleich, also bleibt alles stehen.",
+   "erklaerung": [
+    {
+     "fa": "در دو جمله هیچ بخشی مشترک نیست، پس چیزی حذف نمی‌شود.",
+     "en": "The two sentences have nothing in common, so nothing is left out."
+    },
+    {
+     "de": "Ich lese ein Buch und meine Frau sieht fern.",
+     "fa": "من کتاب می‌خوانم و همسرم تلویزیون نگاه می‌کند.",
+     "en": "I'm reading a book and my wife is watching TV."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-konjunktionen-k1",
+   "lessonSlug": "konjunktionen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort steht nicht auf Position 0?",
+   "promptFA": "کدام کلمه در جای صفر نمی‌آید؟",
+   "promptEN": "Which word does not stand in position 0?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sondern",
+     "deshalb",
+     "denn",
+     "oder"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern und oder stehen auf Position 0. deshalb steht auf Position 1.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی deshalb جای اول را می‌گیرد؛ بقیه در جای صفر می‌آیند.",
+     "en": "deshalb takes position 1; the others stand in position 0."
+    }
+   ]
+  },
+  {
+   "id": "ex-konjunktionen-k2",
+   "lessonSlug": "konjunktionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir kommen nicht am Montag, sondern am Mittwoch.",
+     "Wir kommen nicht am Montag, aber am Mittwoch.",
+     "Wir kommen nicht am Montag, denn am Mittwoch."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "sondern ersetzt das Falsche nach nicht oder kein.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sondern بعد از منفی می‌آید و چیز درست را جای چیز نادرست می‌گذارد.",
+     "en": "sondern comes after a negation and replaces the wrong thing with the right one."
+    },
+    {
+     "de": "Wir kommen nicht am Montag, sondern am Mittwoch.",
+     "fa": "ما دوشنبه نمی‌آییم، بلکه چهارشنبه می‌آییم.",
+     "en": "We're not coming on Monday but on Wednesday."
+    }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k1",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "matching",
+   "promptDE": "Was passt zusammen?",
+   "promptFA": "هر جمله را به ادامه‌ی مناسبش وصل کن.",
+   "promptEN": "What goes together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mein Handy ist leer.",
+      "right": "Deshalb kann ich dich nicht anrufen."
+     },
+     {
+      "left": "Der Aufzug ist kaputt.",
+      "right": "Deshalb nehmen wir die Treppe."
+     },
+     {
+      "left": "Das Brot ist alt.",
+      "right": "Deshalb gehe ich zum Bäcker."
+     },
+     {
+      "left": "Der Film war langweilig.",
+      "right": "Deshalb sind wir früher gegangen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb nennt die Folge. Der Grund steht davor.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی deshalb نتیجه را می‌گوید. دلیل قبل از آن آمده است.",
+     "en": "deshalb gives the result. The reason comes before it."
+    }
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k2",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "matching",
+   "promptDE": "Was passt zusammen?",
+   "promptFA": "هر جمله را به ادامه‌ی مناسبش وصل کن.",
+   "promptEN": "What goes together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Nimm eine Jacke mit,",
+      "right": "sonst wird dir kalt."
+     },
+     {
+      "left": "Schreib den Termin auf,",
+      "right": "sonst vergisst du ihn."
+     },
+     {
+      "left": "Mach bitte die Musik leiser,",
+      "right": "sonst wacht das Baby auf."
+     },
+     {
+      "left": "Wir müssen bald tanken,",
+      "right": "sonst bleibt das Auto stehen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "sonst heißt: Wenn das nicht passiert, gibt es ein Problem.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sonst یعنی «وگرنه»: اگر این کار نشود، مشکلی پیش می‌آید.",
+     "en": "sonst means \"or else\": if this doesn't happen, there is a problem."
+    }
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k3",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "matching",
+   "promptDE": "Was passt zusammen?",
+   "promptFA": "هر جمله را به ادامه‌ی مناسبش وصل کن.",
+   "promptEN": "What goes together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er wäscht sich die Haare.",
+      "right": "Dann föhnt er sie."
+     },
+     {
+      "left": "Sie schreibt den Brief fertig.",
+      "right": "Danach bringt sie ihn zur Post."
+     },
+     {
+      "left": "Wir kaufen zwei Kinokarten.",
+      "right": "Dann suchen wir unsere Plätze im Saal."
+     },
+     {
+      "left": "Er deckt den Tisch.",
+      "right": "Danach ruft er alle zum Essen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "dann und danach nennen den nächsten Schritt.",
+   "erklaerung": [
+    {
+     "fa": "dann و danach کار بعدی را می‌گویند.",
+     "en": "dann and danach give the next step."
+    }
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k4",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bett",
+     "deshalb",
+     "bleibe",
+     "Ich",
+     "bin",
+     "ich",
+     "erkältet",
+     "im"
+    ],
+    "correctSentence": "Ich bin erkältet, deshalb bleibe ich im Bett."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Ich bin erkältet, deshalb bleibe ich im Bett.",
+     "fa": "سرما خورده‌ام، برای همین در تخت می‌مانم.",
+     "en": "I have a cold, so I'm staying in bed."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k5",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Beeil",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Beeil",
+   "promptEN": "Put the words in order. Start with: Beeil",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dich",
+     "wir",
+     "zu",
+     "kommen",
+     "spät",
+     "sonst",
+     "Beeil"
+    ],
+    "correctSentence": "Beeil dich, sonst kommen wir zu spät."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Beeil dich, sonst kommen wir zu spät.",
+     "fa": "عجله کن، وگرنه دیر می‌رسیم.",
+     "en": "Hurry up, or else we'll be late."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k6",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Hotel",
+     "gebucht",
+     "Meine",
+     "heiratet",
+     "deshalb",
+     "wir",
+     "ein",
+     "Schwester",
+     "haben"
+    ],
+    "correctSentence": "Meine Schwester heiratet, deshalb haben wir ein Hotel gebucht."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Meine Schwester heiratet, deshalb haben wir ein Hotel gebucht.",
+     "fa": "خواهرم عروسی می‌کند، برای همین هتل رزرو کرده‌ایم.",
+     "en": "My sister is getting married, so we have booked a hotel."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k7",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "meine",
+     "nichts",
+     "sonst",
+     "ich",
+     "lesen",
+     "Brille",
+     "kann",
+     "Ich",
+     "brauche"
+    ],
+    "correctSentence": "Ich brauche meine Brille, sonst kann ich nichts lesen."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Ich brauche meine Brille, sonst kann ich nichts lesen.",
+     "fa": "عینکم را لازم دارم، وگرنه نمی‌توانم چیزی بخوانم.",
+     "en": "I need my glasses, or else I can't read anything."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k8",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zuerst essen wir, dann wir wollen tanzen.",
+     "Zuerst wir essen, dann wollen wir tanzen.",
+     "Zuerst essen wir, dann wollen wir tanzen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Zuerst essen wir, dann wollen wir tanzen.",
+     "fa": "اول غذا می‌خوریم، بعد می‌خواهیم برقصیم.",
+     "en": "First we'll eat, then we want to dance."
+    }
+   ],
+   "symbole": [
+    "dann=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k9",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Mach das Fenster zu, sonst wird es kalt.",
+     "Mach das Fenster zu, sonst es wird kalt.",
+     "Mach das Fenster zu, sonst es kalt wird."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Mach das Fenster zu, sonst wird es kalt.",
+     "fa": "پنجره را ببند، وگرنه سرد می‌شود.",
+     "en": "Close the window, or else it will get cold."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k10",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Fahrrad ist kaputt. Ich fahre mit dem Bus.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'deshalb'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «deshalb» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'deshalb'. Write the whole sentence.",
+    "correctAnswer": "Mein Fahrrad ist kaputt, deshalb fahre ich mit dem Bus."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Mein Fahrrad ist kaputt, deshalb fahre ich mit dem Bus.",
+     "fa": "دوچرخه‌ام خراب است، برای همین با اتوبوس می‌روم.",
+     "en": "My bike is broken, so I'm taking the bus."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k11",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir müssen leise sein. Das Baby wacht auf.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'sonst'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «sonst» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'sonst'. Write the whole sentence.",
+    "correctAnswer": "Wir müssen leise sein, sonst wacht das Baby auf."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Wir müssen leise sein, sonst wacht das Baby auf.",
+     "fa": "باید آرام باشیم، وگرنه بچه بیدار می‌شود.",
+     "en": "We have to be quiet, or else the baby will wake up."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k12",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir machen ein Foto. Wir gehen weiter.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'dann'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «dann» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'dann'. Write the whole sentence.",
+    "correctAnswer": "Wir machen ein Foto, dann gehen wir weiter."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Wir machen ein Foto, dann gehen wir weiter.",
+     "fa": "یک عکس می‌گیریم، بعد به راهمان ادامه می‌دهیم.",
+     "en": "We'll take a photo, then we'll go on."
+    }
+   ],
+   "symbole": [
+    "dann=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k13",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Sohn hat Fieber. Er kann nicht in den Kindergarten gehen.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'deshalb'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «deshalb» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'deshalb'. Write the whole sentence.",
+    "correctAnswer": "Mein Sohn hat Fieber, deshalb kann er nicht in den Kindergarten gehen."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Mein Sohn hat Fieber, deshalb kann er nicht in den Kindergarten gehen.",
+     "fa": "پسرم تب دارد، برای همین نمی‌تواند به مهدکودک برود.",
+     "en": "My son has a fever, so he can't go to nursery school."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k14",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lese das Formular. Ich unterschreibe es.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'danach'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «danach» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'danach'. Write the whole sentence.",
+    "correctAnswer": "Ich lese das Formular, danach unterschreibe ich es."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Ich lese das Formular, danach unterschreibe ich es.",
+     "fa": "فرم را می‌خوانم، بعد از آن امضایش می‌کنم.",
+     "en": "I read the form, after that I sign it."
+    }
+   ],
+   "symbole": [
+    "danach=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k15",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir müssen reservieren. Wir bekommen keinen Tisch.",
+    "instructionDE": "Verbinde beide Sätze mit Komma und 'sonst'. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با ویرگول و «sonst» به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join both sentences with a comma and 'sonst'. Write the whole sentence.",
+    "correctAnswer": "Wir müssen reservieren, sonst bekommen wir keinen Tisch."
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Wir müssen reservieren, sonst bekommen wir keinen Tisch.",
+     "fa": "باید رزرو کنیم، وگرنه میز گیرمان نمی‌آید.",
+     "en": "We have to book, or else we won't get a table."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k16",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Geschäft ist heute geschlossen, ___ kommen wir morgen wieder.",
+    "correctAnswer": "deshalb",
+    "alternatives": [
+     "sonst",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb nennt die Folge. Der Grund steht davor.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی deshalb نتیجه را می‌گوید. دلیل قبل از آن آمده است.",
+     "en": "deshalb gives the result. The reason comes before it."
+    },
+    {
+     "de": "Das Geschäft ist heute geschlossen, deshalb kommen wir morgen wieder.",
+     "fa": "مغازه امروز بسته است، برای همین فردا دوباره می‌آییم.",
+     "en": "The shop is closed today, so we'll come back tomorrow."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k17",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nimm den Schlüssel mit, ___ kommst du nicht ins Haus.",
+    "correctAnswer": "sonst",
+    "alternatives": [
+     "deshalb",
+     "danach"
+    ]
+   },
+   "explanationAfterAnswerDE": "sonst heißt: Wenn das nicht passiert, gibt es ein Problem.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sonst یعنی «وگرنه»: اگر این کار نشود، مشکلی پیش می‌آید.",
+     "en": "sonst means \"or else\": if this doesn't happen, there is a problem."
+    },
+    {
+     "de": "Nimm den Schlüssel mit, sonst kommst du nicht ins Haus.",
+     "fa": "کلید را با خودت ببر، وگرنه نمی‌توانی وارد خانه شوی.",
+     "en": "Take the key with you, or else you won't get into the house."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k18",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst trinke ich meinen Tee aus, ___ gehen wir los.",
+    "correctAnswer": "dann",
+    "alternatives": [
+     "sonst",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "dann und danach nennen den nächsten Schritt.",
+   "erklaerung": [
+    {
+     "fa": "dann و danach کار بعدی را می‌گویند.",
+     "en": "dann and danach give the next step."
+    },
+    {
+     "de": "Zuerst trinke ich meinen Tee aus, dann gehen wir los.",
+     "fa": "اول چایم را تمام می‌کنم، بعد راه می‌افتیم.",
+     "en": "First I'll finish my tea, then we'll set off."
+    }
+   ],
+   "symbole": [
+    "dann=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k19",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag ziehe ich um, ___ brauche ich viele Helfer.",
+    "correctAnswer": "deshalb",
+    "alternatives": [
+     "sonst",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb nennt die Folge. Der Grund steht davor.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی deshalb نتیجه را می‌گوید. دلیل قبل از آن آمده است.",
+     "en": "deshalb gives the result. The reason comes before it."
+    },
+    {
+     "de": "Am Samstag ziehe ich um, deshalb brauche ich viele Helfer.",
+     "fa": "شنبه اسباب‌کشی دارم، برای همین به کمک خیلی‌ها احتیاج دارم.",
+     "en": "I'm moving house on Saturday, so I need a lot of helpers."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k20",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bring bitte Handschuhe mit, ___ tun dir die Hände weh.",
+    "correctAnswer": "sonst",
+    "alternatives": [
+     "deshalb",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "sonst heißt: Wenn das nicht passiert, gibt es ein Problem.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sonst یعنی «وگرنه»: اگر این کار نشود، مشکلی پیش می‌آید.",
+     "en": "sonst means \"or else\": if this doesn't happen, there is a problem."
+    },
+    {
+     "de": "Bring bitte Handschuhe mit, sonst tun dir die Hände weh.",
+     "fa": "لطفاً دستکش بیاور، وگرنه دست‌هایت درد می‌گیرد.",
+     "en": "Please bring gloves, or else your hands will hurt."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k21",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst tragen wir die Möbel, ___ gibt es Pizza für alle.",
+    "correctAnswer": "danach",
+    "alternatives": [
+     "sonst",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "dann und danach nennen den nächsten Schritt.",
+   "erklaerung": [
+    {
+     "fa": "dann و danach کار بعدی را می‌گویند.",
+     "en": "dann and danach give the next step."
+    },
+    {
+     "de": "Zuerst tragen wir die Möbel, danach gibt es Pizza für alle.",
+     "fa": "اول اثاثیه را می‌بریم، بعد از آن برای همه پیتزا هست.",
+     "en": "First we'll carry the furniture, after that there'll be pizza for everyone."
+    }
+   ],
+   "symbole": [
+    "danach=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k22",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast ein großes Auto, ___ frage ich dich.",
+    "correctAnswer": "deshalb",
+    "alternatives": [
+     "sonst",
+     "trotzdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "deshalb nennt die Folge. Der Grund steht davor.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی deshalb نتیجه را می‌گوید. دلیل قبل از آن آمده است.",
+     "en": "deshalb gives the result. The reason comes before it."
+    },
+    {
+     "de": "Du hast ein großes Auto, deshalb frage ich dich.",
+     "fa": "تو ماشین بزرگی داری، برای همین از تو می‌پرسم.",
+     "en": "You have a big car, so I'm asking you."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k23",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Verb und Subjekt: Welche Reihenfolge und Form passt?",
+   "promptFA": "فعل و فاعل: کدام ترتیب و کدام شکل درست است؟",
+   "promptEN": "Verb and subject: which order and form fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist dunkel, deshalb ___ das Licht an. (machen, ich)",
+    "correctAnswer": "mache ich",
+    "alternatives": [
+     "ich mache",
+     "machen ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Es ist dunkel, deshalb mache ich das Licht an.",
+     "fa": "تاریک است، برای همین چراغ را روشن می‌کنم.",
+     "en": "It's dark, so I'm turning on the light."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-deshalb-trotzdem-dann-k24",
+   "lessonSlug": "deshalb-trotzdem-dann",
+   "type": "fillBlank",
+   "promptDE": "Verb und Subjekt: Welche Reihenfolge und Form passt?",
+   "promptFA": "فعل و فاعل: کدام ترتیب و کدام شکل درست است؟",
+   "promptEN": "Verb and subject: which order and form fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Iss etwas, sonst ___ Hunger. (bekommen, du)",
+    "correctAnswer": "bekommst du",
+    "alternatives": [
+     "du bekommst",
+     "bekommen du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Wort steht auf Position 1. Direkt danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "این کلمه جای اول را می‌گیرد. فعل درست بعد از آن می‌آید و فاعل بعد از فعل.",
+     "en": "The word takes position 1. The verb comes right after it, then the subject."
+    },
+    {
+     "de": "Iss etwas, sonst bekommst du Hunger.",
+     "fa": "چیزی بخور، وگرنه گرسنه می‌شوی.",
+     "en": "Eat something, or else you'll get hungry."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k1",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Tom",
+     "kocht",
+     "weiß",
+     "dass",
+     "Ich",
+     "gern"
+    ],
+    "correctSentence": "Ich weiß, dass Tom gern kocht."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Ich weiß, dass Tom gern kocht.",
+     "fa": "می‌دانم که تام آشپزی را دوست دارد.",
+     "en": "I know that Tom likes cooking."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k2",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Tom",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Tom",
+   "promptEN": "Put the words in order. Start with: Tom",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hat",
+     "ein",
+     "er",
+     "Gäste",
+     "Tom",
+     "kauft",
+     "weil"
+    ],
+    "correctSentence": "Tom kauft ein, weil er Gäste hat."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Tom kauft ein, weil er Gäste hat.",
+     "fa": "تام خرید می‌کند، چون مهمان دارد.",
+     "en": "Tom is going shopping because he has guests."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k3",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Er",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Er",
+   "promptEN": "Put the words in order. Start with: Er",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Er",
+     "alle",
+     "sich",
+     "wenn",
+     "mitessen",
+     "freut"
+    ],
+    "correctSentence": "Er freut sich, wenn alle mitessen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Er freut sich, wenn alle mitessen.",
+     "fa": "خوشحال می‌شود وقتی همه با هم غذا می‌خورند.",
+     "en": "He is happy when everyone joins in the meal."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k4",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Nina",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Nina",
+   "promptEN": "Put the words in order. Start with: Nina",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "den",
+     "Zahnarzt",
+     "sie",
+     "weil",
+     "Schmerzen",
+     "hat",
+     "Nina",
+     "ruft",
+     "an"
+    ],
+    "correctSentence": "Nina ruft den Zahnarzt an, weil sie Schmerzen hat."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Nina ruft den Zahnarzt an, weil sie Schmerzen hat.",
+     "fa": "نینا به دندان‌پزشک زنگ می‌زند، چون درد دارد.",
+     "en": "Nina is calling the dentist because she is in pain."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k5",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Zahnarzt",
+     "kommen",
+     "dass",
+     "Der",
+     "sie",
+     "sofort",
+     "meint",
+     "soll"
+    ],
+    "correctSentence": "Der Zahnarzt meint, dass sie sofort kommen soll."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Der Zahnarzt meint, dass sie sofort kommen soll.",
+     "fa": "دندان‌پزشک می‌گوید که او باید فوراً بیاید.",
+     "en": "The dentist says that she should come at once."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k6",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "eine",
+     "wehtut",
+     "bekommt",
+     "wenn",
+     "Sie",
+     "Tablette",
+     "es"
+    ],
+    "correctSentence": "Sie bekommt eine Tablette, wenn es wehtut."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وابسته فعل صرف‌شده آخر می‌آید.",
+     "en": "In a subordinate clause the conjugated verb goes to the end."
+    },
+    {
+     "de": "Sie bekommt eine Tablette, wenn es wehtut.",
+     "fa": "اگر درد بگیرد، یک قرص به او می‌دهند.",
+     "en": "She'll get a tablet if it hurts."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k7",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "matching",
+   "promptDE": "Welches Wort antwortet auf welche Frage?",
+   "promptFA": "کدام کلمه به کدام سؤال جواب می‌دهد؟",
+   "promptEN": "Which word answers which question?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Was?",
+      "right": "dass"
+     },
+     {
+      "left": "Warum?",
+      "right": "weil"
+     },
+     {
+      "left": "Wann?",
+      "right": "wenn"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "dass antwortet auf Was?, weil auf Warum?, wenn auf Wann?",
+   "erklaerung": [
+    {
+     "fa": "هر کلمه‌ی ربط به یک سؤال جواب می‌دهد: چه چیزی، چرا یا کی.",
+     "en": "Each connector answers one question: what, why or when."
+    }
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k8",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei uns ist es gerade laut, ___ die Nachbarn umbauen.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "dass",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Bei uns ist es gerade laut, weil die Nachbarn umbauen.",
+     "fa": "خانه‌ی ما الان پر از سروصداست، چون همسایه‌ها بازسازی می‌کنند.",
+     "en": "It's noisy at our place right now because the neighbours are renovating."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k9",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich schlafe schlecht, ___ der Lärm schon um sieben beginnt.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "dass",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید.",
+     "en": "weil gives the reason."
+    },
+    {
+     "de": "Ich schlafe schlecht, weil der Lärm schon um sieben beginnt.",
+     "fa": "بد می‌خوابم، چون سروصدا از ساعت هفت شروع می‌شود.",
+     "en": "I sleep badly because the noise starts at seven."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k10",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich hoffe, ___ die Arbeiten bald fertig sind.",
+    "correctAnswer": "dass",
+    "alternatives": [
+     "weil",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach glauben, hoffen, meinen und wissen steht dass.",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل فکر کردن و گفتن، dass می‌آید.",
+     "en": "After verbs of thinking and saying you use dass."
+    },
+    {
+     "de": "Ich hoffe, dass die Arbeiten bald fertig sind.",
+     "fa": "امیدوارم که کارها زود تمام شود.",
+     "en": "I hope that the work will be finished soon."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k11",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich komme gern zu dir, ___ du am Wochenende Zeit hast.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "dass",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Ich komme gern zu dir, wenn du am Wochenende Zeit hast.",
+     "fa": "اگر آخر هفته وقت داشته باشی، با کمال میل پیش تو می‌آیم.",
+     "en": "I'd love to come to your place if you have time at the weekend."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k12",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Glaubst du, ___ das klappt?",
+    "correctAnswer": "dass",
+    "alternatives": [
+     "weil",
+     "wenn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach glauben, hoffen, meinen und wissen steht dass.",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل فکر کردن و گفتن، dass می‌آید.",
+     "en": "After verbs of thinking and saying you use dass."
+    },
+    {
+     "de": "Glaubst du, dass das klappt?",
+     "fa": "فکر می‌کنی که این کار عملی می‌شود؟",
+     "en": "Do you think that will work?"
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nebensaetze-einfuehrung-k13",
+   "lessonSlug": "nebensaetze-einfuehrung",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort passt?",
+   "promptFA": "کدام کلمه می‌آید؟",
+   "promptEN": "Which word fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ruf mich bitte an, ___ du zu Hause bist.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "dass",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn sagt, wann oder unter welcher Bedingung etwas passiert.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn می‌گوید کاری کی یا با چه شرطی انجام می‌شود.",
+     "en": "wenn says when or on what condition something happens."
+    },
+    {
+     "de": "Ruf mich bitte an, wenn du zu Hause bist.",
+     "fa": "لطفاً وقتی خانه رسیدی به من زنگ بزن.",
+     "en": "Please call me when you're home."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
    ]
   }
  ]
