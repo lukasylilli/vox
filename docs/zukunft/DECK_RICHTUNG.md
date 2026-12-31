@@ -27,9 +27,9 @@
 
 ## ۳. وضع امروز (2026-12-31، از روی `assets/vocab/`)
 
-- **کارت دارند:** nach، zu، in، aus، hinter، um، entlang · hinten، vorne، oben، unten، links، rechts، hier، dort · darauf، darin، daran، darüber، davor.
-- **کارت ندارند (با Duden ساخته شود):** hin، her، dorthin، dahin، hierhin، hierher، dorther · hinunter، hinüber، hinauf، hinein، hinaus، hinab · herunter، herauf، herein، heraus، herüber، heran · runter، rauf، rüber، raus · herum، umher · drinnen، draußen، überall، nirgends، irgendwo · darunter، dahinter، daneben، dazwischen · geradeaus، zurück، vorbei، vorwärts، rückwärts، aufwärts، abwärts · weg (قید؛ فقط اسم der Weg هست) · rein (قید؛ فقط صفت هست).
-- بقیه‌ی کلمه‌های جدول هنگام ساخت کنترل شود. هر معنی Duden یک کارت (پرامپت Regel 19)؛ حرف اضافه‌ها چند کارت دارند، فقط معنی مکان و جهت به این دک می‌آید.
+- **کارت دارند:** nach، zu، in، aus، hinter، um، von، bei، durch، entlang · woher، wohin · hinten، vorne، oben، unten، links، rechts، hier، dort · darauf، darin، daran، darüber، davor.
+- **کارت ندارند (با Duden ساخته شود):** hin، her، dorthin، dahin، hierhin، hierher، dorther · hinunter، hinüber، hinauf، hinein، hinaus، hinab · herunter، herauf، herein، heraus، herüber، heran · runter، rauf، rüber، raus · herum، umher · drinnen، draußen، überall، nirgends، irgendwo · darunter، dahinter، daneben، dazwischen · geradeaus، zurück، vorbei، vorwärts، rückwärts، aufwärts، abwärts · gegenüber · rundherum · da (قید؛ فقط حرف ربط هست) · weg (قید؛ فقط اسم der Weg هست) · rein (قید؛ فقط صفت هست).
+- هر معنی Duden یک کارت (پرامپت Regel 19)؛ حرف اضافه‌ها چند کارت دارند، فقط معنی مکان و جهت به این دک می‌آید.
 - **درس‌های آماده‌ی گرامر** (فقط با فیلد `decks` وصل می‌شوند، بدون کپی): `lokaladverbien` (A2، با شکل و تمرین تصویری)، `aus-von-nach-zu` (A2)، `lokale-praepositionen` (A2)، `wo-mit-dativ` (A1)، `wechselpraepositionen` (A2)، `hin-her-ueberall` (B2)، `verb-praep-darauf` (B1).
 - **شکل‌های آماده** (`lage_bild.dart`): hin، her، rein، raus، vorne، hinten، links، rechts، oben، unten، همان‌ها با nach، um، durch، entlang، vorbei، gegenueber، aus، von، nach، zu، ueberall، irgendwo، nirgendwo، و ۱۸ شکل wo و wohin. **نیست:** hinauf، hinunter، herauf، herunter، hinüber، herüber، herum، zurück، geradeaus.
 
