@@ -13,9 +13,9 @@
   {
    "id": "vorgangspassiv",
    "slug": "vorgangspassiv",
-   "titleDE": "Das Vorgangspassiv",
-   "titleFA": "مجهول جریانی (Vorgangspassiv)",
-   "titleEN": "The Process Passive",
+   "titleDE": "Passiv im Präsens (Vorgangspassiv): wird geprüft",
+   "titleFA": "مجهول در زمان حال (Vorgangspassiv)",
+   "titleEN": "The passive in the present (Vorgangspassiv)",
    "levels": [
     "B1"
    ],
@@ -24,19 +24,19 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Bildung",
-     "headingFA": "ساختار",
-     "headingEN": "Formation",
-     "bodyDE": "Das Vorgangspassiv wird mit 'werden' (konjugiert) + Partizip II gebildet. Es betont den Vorgang/die Handlung, nicht wer sie ausführt. Der Handelnde kann mit 'von' + Dativ genannt werden.",
+     "headingDE": "Die Handlung ist wichtig, nicht die Person",
+     "headingFA": "خود کار مهم است، نه کسی که انجامش می‌دهد",
+     "headingEN": "The action matters, not the person",
+     "bodyDE": "Im Aktiv sagst du, wer etwas macht: Der Kollege repariert das Auto. Im Passiv sagst du, was passiert: Das Auto wird repariert. Du bildest es mit werden + Partizip II.",
      "teile": [
       {
-       "fa": "این مجهول خود کار را نشان می‌دهد، نه کسی که انجامش می‌دهد. ساختش werden + Partizip II است:",
-       "en": "This passive shows the action itself, not who does it. It is formed with werden + Partizip II:"
+       "fa": "در جمله‌ی معلوم می‌گویی چه کسی کار را می‌کند. در مجهول می‌گویی چه کاری انجام می‌شود. ساختش werden + Partizip II است:",
+       "en": "An active sentence says who does something. The passive says what is being done. It is formed with werden + Partizip II:"
       },
       {
        "de": "Der Kollege **repariert** das Auto.",
        "fa": "همکار ماشین را تعمیر می‌کند.",
-       "en": "The colleague repairs the car.",
+       "en": "The colleague is repairing the car.",
        "analyse": [
         {
          "de": "Aktiv",
@@ -62,30 +62,88 @@
        ]
       },
       {
-       "fa": "اگر بخواهیم کننده‌ی کار را بگوییم، von + Dativ می‌آید:",
-       "en": "To mention who does it, use von + Dativ:"
+       "fa": "این شکل را وقتی به کار می‌بری که انجام‌دهنده معلوم است، مهم نیست یا او را نمی‌شناسی:",
+       "en": "You use it when it is clear who does it, when it does not matter, or when you do not know:"
       },
       {
-       "de": "Das Auto wird **vom Kollegen** repariert.",
-       "fa": "ماشین را همکار تعمیر می‌کند.",
-       "en": "The car is being repaired by the colleague.",
+       "de": "Die Post **wird** um zehn **gebracht**.",
+       "fa": "نامه‌ها را ساعت ده می‌آورند.",
+       "en": "The post is brought at ten.",
        "symbole": [
         "wird=v.wl",
-        "repariert=v.k.p2"
+        "gebracht=v.h.p2"
        ]
       }
      ]
     },
     {
      "id": "block-2",
-     "headingDE": "Vom Aktiv zum Passiv",
-     "headingFA": "از معلوم به مجهول",
-     "headingEN": "From active to passive",
-     "bodyDE": "Der Akkusativ wird zum Nominativ und steht oft vorn. Das Verb richtet sich nach diesem neuen Subjekt. 'man' fällt weg.",
+     "headingDE": "werden auf Position 2, Partizip am Ende",
+     "headingFA": "جای فعل‌ها: werden در جای دوم، Partizip آخر جمله",
+     "headingEN": "werden in second position, the participle at the end",
+     "bodyDE": "werden richtet sich nach dem Subjekt und steht auf Position 2. Das Partizip II bleibt immer gleich und steht ganz am Ende. Alles andere kommt dazwischen.",
      "teile": [
       {
-       "fa": "مفعول Akkusativ فاعل تازه می‌شود، یعنی Nominativ:",
-       "en": "The Akkusativ object becomes the new subject, so it is Nominativ:"
+       "fa": "فقط werden با فاعل عوض می‌شود. Partizip همیشه یک شکل دارد و آخر جمله می‌ماند. بقیه‌ی جمله بین این دو می‌آید:",
+       "en": "Only werden changes with the subject. The participle always stays the same and stands at the end. Everything else goes in between:"
+      },
+      {
+       "de": "Ich **werde** heute um drei **abgeholt**.",
+       "fa": "امروز ساعت سه می‌آیند دنبالم.",
+       "en": "I am being picked up at three today.",
+       "symbole": [
+        "werde=v.wl",
+        "abgeholt=v.k.p2"
+       ]
+      },
+      {
+       "de": "**Wirst** du auch **abgeholt**?",
+       "fa": "دنبال تو هم می‌آیند؟",
+       "en": "Are you being picked up too?",
+       "symbole": [
+        "Wirst=v.wl",
+        "abgeholt=v.k.p2"
+       ]
+      },
+      {
+       "de": "Die Kinder **werden** jeden Tag mit dem Bus **abgeholt**.",
+       "fa": "هر روز با اتوبوس می‌آیند دنبال بچه‌ها.",
+       "en": "The children are picked up by bus every day.",
+       "symbole": [
+        "werden=v.wl",
+        "abgeholt=v.k.p2"
+       ]
+      },
+      {
+       "fa": "شکل du و er صدای i دارد:",
+       "en": "The forms for du and er have an i:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du wirst",
+         "fa": "نه werdest",
+         "en": "not werdest"
+        },
+        {
+         "de": "er wird",
+         "fa": "نه werdet",
+         "en": "not werdet"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Aus dem Akkusativ wird das Subjekt",
+     "headingFA": "مفعول Akkusativ فاعل می‌شود",
+     "headingEN": "The Akkusativ becomes the subject",
+     "bodyDE": "Das Akkusativobjekt aus dem Aktivsatz ist im Passivsatz das Subjekt, also Nominativ: Man baut einen Spielplatz. Ein Spielplatz wird gebaut. man fällt weg.",
+     "teile": [
+      {
+       "fa": "مفعول Akkusativ در جمله‌ی مجهول فاعل است، پس Nominativ می‌شود و werden با آن جور می‌آید. کلمه‌ی man حذف می‌شود:",
+       "en": "The Akkusativ object is the subject of the passive sentence, so it is Nominativ and werden agrees with it. The word man disappears:"
       },
       {
        "de": "Man baut **einen Spielplatz**.",
@@ -106,46 +164,175 @@
        "fa": "",
        "en": "",
        "richtig": false
+      },
+      {
+       "fa": "ضمیرها هم همین‌طور عوض می‌شوند:",
+       "en": "Pronouns change in the same way:"
+      },
+      {
+       "de": "Man fragt **mich** oft.",
+       "fa": "خیلی وقت‌ها از من می‌پرسند.",
+       "en": "People often ask me."
+      },
+      {
+       "de": "**Ich** werde oft gefragt.",
+       "fa": "خیلی وقت‌ها از من می‌پرسند.",
+       "en": "I am often asked.",
+       "symbole": [
+        "werde=v.wl",
+        "gefragt=v.k.p2"
+       ]
       }
      ]
     },
     {
-     "id": "block-3",
-     "headingDE": "Vergangenheit und Nebensatz",
-     "headingFA": "گذشته و جمله‌ی فرعی",
-     "headingEN": "Past and subordinate clause",
-     "bodyDE": "In Berichten steht meist wurde + Partizip II. Das Perfekt hat worden: ist gebaut worden. Im Nebensatz steht die Form von werden am Ende.",
+     "id": "block-4",
+     "headingDE": "Und die Person? von + Dativ",
+     "headingFA": "اگر انجام‌دهنده مهم باشد: von + Dativ",
+     "headingEN": "And the person? von + Dativ",
+     "bodyDE": "Meistens nennst du die Person nicht. Ist sie doch wichtig, steht sie mit von + Dativ: Das Auto wird vom Kollegen repariert.",
      "teile": [
       {
-       "fa": "در نوشته بیشتر wurde می‌آید، در گفت‌وگو هم ist و worden:",
-       "en": "Written texts mostly use wurde; conversation also uses ist … worden:"
+       "fa": "معمولاً انجام‌دهنده گفته نمی‌شود. اگر مهم است، با von + Dativ می‌آید:",
+       "en": "Usually the person is not mentioned. If it matters, use von + Dativ:"
       },
       {
-       "de": "Das Haus **wurde** 1990 **gebaut**.",
-       "fa": "این خانه سال ۱۹۹۰ ساخته شد.",
-       "en": "The house was built in 1990.",
+       "de": "Das Auto wird **vom Kollegen** repariert.",
+       "fa": "ماشین را همکار تعمیر می‌کند.",
+       "en": "The car is being repaired by the colleague.",
        "symbole": [
-        "wurde=v.w.pt",
-        "gebaut=v.k.p2"
+        "wird=v.wl",
+        "repariert=v.k.p2"
        ]
       },
       {
-       "de": "Das Haus **ist** 1990 **gebaut worden**.",
-       "fa": "این خانه سال ۱۹۹۰ ساخته شده است.",
-       "en": "The house was built in 1990.",
+       "de": "Die Patientin wird **von einer Ärztin** untersucht.",
+       "fa": "یک خانم دکتر بیمار را معاینه می‌کند.",
+       "en": "The patient is being examined by a doctor.",
        "symbole": [
-        "ist=v.wl",
-        "gebaut=v.k.p2",
-        "worden=v.w.p2"
+        "wird=v.wl",
+        "untersucht=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "man oder Passiv: gleiche Bedeutung",
+     "headingFA": "man یا مجهول: معنی یکی است",
+     "headingEN": "man or passive: the same meaning",
+     "bodyDE": "Ein Satz mit man und ein Satz im Passiv sagen dasselbe. man ist Aktiv, danach steht der Akkusativ. Das Passiv klingt sachlicher und steht oft in Regeln und Anleitungen.",
+     "teile": [
+      {
+       "fa": "جمله با man معلوم است، ولی معنی‌اش با مجهول یکی است. مجهول رسمی‌تر است و در قانون و راهنما زیاد می‌آید:",
+       "en": "A sentence with man is active, but it means the same as the passive. The passive sounds more formal and is common in rules and instructions:"
+      },
+      {
+       "de": "Hier **spricht man** Deutsch.",
+       "fa": "اینجا آلمانی حرف می‌زنند.",
+       "en": "People speak German here."
+      },
+      {
+       "de": "Hier **wird** Deutsch **gesprochen**.",
+       "fa": "اینجا آلمانی حرف می‌زنند.",
+       "en": "German is spoken here.",
+       "symbole": [
+        "wird=v.wl",
+        "gesprochen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Mit Modalverb: am Ende steht werden",
+     "headingFA": "با فعل وجهی: werden آخر جمله می‌آید",
+     "headingEN": "With a modal verb: werden goes to the end",
+     "bodyDE": "Das Modalverb steht auf Position 2. Am Ende stehen zwei Wörter: das Partizip II und der Infinitiv werden. So sagst du auch, was verboten ist: Hier darf nicht geparkt werden.",
+     "teile": [
+      {
+       "fa": "فعل وجهی در جای دوم است. آخر جمله دو کلمه می‌آید: Partizip II و بعد werden، بدون تغییر:",
+       "en": "The modal verb is in second position. Two words stand at the end: the Partizip II and then werden, unchanged:"
+      },
+      {
+       "de": "Die Tablette **muss** mit Wasser **genommen werden**.",
+       "fa": "قرص را باید با آب خورد.",
+       "en": "The tablet must be taken with water.",
+       "symbole": [
+        "muss=v.wo",
+        "genommen=v.w.p2",
+        "werden=v.wl"
        ]
       },
       {
-       "de": "Weißt du, wann das Haus **gebaut wurde**?",
-       "fa": "می‌دانی این خانه کی ساخته شد؟",
-       "en": "Do you know when the house was built?",
+       "de": "Die Tablette muss mit Wasser genommen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید:",
+       "en": "For a ban use dürfen with nicht or kein:"
+      },
+      {
+       "de": "Hier **darf** kein Müll **abgestellt werden**.",
+       "fa": "اینجا نباید زباله گذاشت.",
+       "en": "Rubbish must not be left here.",
        "symbole": [
-        "gebaut=v.k.p2",
-        "wurde=v.w.pt"
+        "darf=v.wo",
+        "abgestellt=v.k.p2",
+        "werden=v.wl"
+       ]
+      },
+      {
+       "de": "Hier **darf man** keinen Müll **abstellen**.",
+       "fa": "اینجا نباید زباله گذاشت.",
+       "en": "You must not leave rubbish here.",
+       "analyse": [
+        {
+         "de": "man",
+         "fa": "همان معنی، معلوم",
+         "en": "same meaning, active"
+        }
+       ],
+       "symbole": [
+        "darf=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Im Nebensatz steht werden ganz am Ende",
+     "headingFA": "در جمله‌ی فرعی werden آخر از همه است",
+     "headingEN": "In a subordinate clause werden comes last",
+     "bodyDE": "Nach dass, weil oder wenn steht die Form von werden hinter dem Partizip: dass hier Deutsch gesprochen wird. Mit Modalverb steht das Modalverb ganz am Ende: dass die Tür geschlossen werden muss.",
+     "teile": [
+      {
+       "fa": "بعد از dass، weil و wenn شکل صرف‌شده‌ی werden پشت Partizip می‌رود:",
+       "en": "After dass, weil and wenn the conjugated form of werden goes behind the participle:"
+      },
+      {
+       "de": "Ich weiß, dass hier Deutsch **gesprochen wird**.",
+       "fa": "می‌دانم که اینجا آلمانی حرف می‌زنند.",
+       "en": "I know that German is spoken here.",
+       "symbole": [
+        "gesprochen=v.w.p2",
+        "wird=v.wl"
+       ]
+      },
+      {
+       "fa": "با فعل وجهی، خود فعل وجهی آخر از همه است:",
+       "en": "With a modal verb, the modal verb itself comes last:"
+      },
+      {
+       "de": "Denk daran, dass die Tür **geschlossen werden muss**.",
+       "fa": "یادت باشد که در باید بسته شود.",
+       "en": "Remember that the door must be closed.",
+       "symbole": [
+        "geschlossen=v.w.p2",
+        "werden=v.wl",
+        "muss=v.wo"
        ]
       }
      ]
@@ -161,36 +348,6 @@
      "symbole": [
       "wird=v.wl",
       "geschrieben=v.w.p2"
-     ]
-    },
-    {
-     "id": "ex-2",
-     "german": "Die Rechnung wurde gestern bezahlt.",
-     "meaningFA": "فاکتور دیروز پرداخت شد.",
-     "meaningFAFluessig": "صورت‌حساب دیروز پرداخت شد.",
-     "meaningEN": "The invoice was paid yesterday.",
-     "symbole": [
-      "wurde=v.w.pt",
-      "bezahlt=v.k.p2"
-     ]
-    },
-    {
-     "id": "ex-3",
-     "german": "Das Projekt ist letzte Woche vorgestellt worden.",
-     "meaningFA": "پروژه هفتهٔ پیش معرفی شده است.",
-     "meaningFAFluessig": "پروژه را هفته‌ی پیش معرفی کردند.",
-     "meaningEN": "The project was presented last week.",
-     "noteDE": "Perfekt Passiv: 'worden' statt 'geworden'.",
-     "note": [
-      {
-       "fa": "Perfekt Passiv: «worden» به‌جای «geworden».",
-       "en": "Perfekt Passiv: 'worden' instead of 'geworden'."
-      }
-     ],
-     "symbole": [
-      "ist=v.wl",
-      "vorgestellt=v.k.p2",
-      "worden=v.w.p2"
      ]
     },
     {
@@ -216,7 +373,642 @@
      ]
     },
     {
-     "id": "ex-6",
+     "id": "ex-7",
+     "german": "Die Betten werden jeden Morgen gemacht.",
+     "meaningFA": "تخت‌ها را هر روز صبح مرتب می‌کنند.",
+     "meaningEN": "The beds are made every morning.",
+     "symbole": [
+      "werden=v.wl",
+      "gemacht=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Wir werden von unserer Tochter abgeholt.",
+     "meaningFA": "دخترمان می‌آید دنبالمان.",
+     "meaningEN": "We are being picked up by our daughter.",
+     "symbole": [
+      "werden=v.wl",
+      "abgeholt=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-9",
+     "german": "Der Verband muss heute gewechselt werden.",
+     "meaningFA": "پانسمان باید امروز عوض شود.",
+     "meaningEN": "The dressing has to be changed today.",
+     "symbole": [
+      "muss=v.wo",
+      "gewechselt=v.k.p2",
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-10",
+     "german": "Ich finde es gut, dass hier viel gelacht wird.",
+     "meaningFA": "خوشم می‌آید که اینجا زیاد می‌خندند.",
+     "meaningEN": "I like it that people laugh a lot here.",
+     "symbole": [
+      "gelacht=v.k.p2",
+      "wird=v.wl"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "werden + Partizip II: alle Personen",
+     "titleFA": "صرف مجهول در زمان حال",
+     "titleEN": "werden + Partizip II: all persons",
+     "style": "simple",
+     "columns": [
+      "werden",
+      "Partizip II"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "werde",
+        "eingeladen"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "wirst",
+        "eingeladen"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es/man",
+       "cells": [
+        "wird",
+        "eingeladen"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "werden",
+        "eingeladen"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "werdet",
+        "eingeladen"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "werden",
+        "eingeladen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Wo steht was?",
+     "titleFA": "جای هر قسمت",
+     "titleEN": "What goes where?",
+     "style": "simple",
+     "columns": [
+      "Position 2",
+      "Mitte",
+      "Ende"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Das Zimmer",
+       "cells": [
+        "wird",
+        "jeden Tag",
+        "geputzt"
+       ]
+      },
+      {
+       "rowLabel": "Das Zimmer",
+       "cells": [
+        "muss",
+        "jeden Tag",
+        "geputzt werden"
+       ]
+      },
+      {
+       "rowLabel": "…, dass",
+       "cells": [
+        "",
+        "das Zimmer jeden Tag",
+        "geputzt wird"
+       ]
+      },
+      {
+       "rowLabel": "…, dass",
+       "cells": [
+        "",
+        "das Zimmer jeden Tag",
+        "geputzt werden muss"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "passiv-vergangenheit",
+    "passiv-mit-modalverb",
+    "passiv-von-durch",
+    "zustandspassiv"
+   ],
+   "exerciseSlugs": [
+    "ex-vorgpass-1",
+    "ex-vorgpass-2",
+    "ex-vorgpass-4",
+    "ex-vorgangspassiv-7",
+    "ex-vorgangspassiv-k1",
+    "ex-vorgangspassiv-k2",
+    "ex-vorgangspassiv-k3",
+    "ex-vorgangspassiv-k4",
+    "ex-vorgangspassiv-k5",
+    "ex-vorgangspassiv-k6",
+    "ex-vorgangspassiv-k7",
+    "ex-vorgangspassiv-k8",
+    "ex-vorgangspassiv-k9",
+    "ex-vorgangspassiv-k10",
+    "ex-vorgangspassiv-k11",
+    "ex-vorgangspassiv-k12",
+    "ex-vorgangspassiv-k13",
+    "ex-vorgangspassiv-k14",
+    "ex-vorgangspassiv-k15",
+    "ex-vorgangspassiv-k16",
+    "ex-vorgangspassiv-k17",
+    "ex-vorgangspassiv-k18",
+    "ex-vorgangspassiv-k19",
+    "ex-vorgangspassiv-k20",
+    "ex-vorgangspassiv-k21",
+    "ex-vorgangspassiv-k22",
+    "ex-vorgangspassiv-k23",
+    "ex-vorgangspassiv-k24",
+    "ex-vorgangspassiv-k25",
+    "ex-vorgangspassiv-k26",
+    "ex-vorgangspassiv-k27",
+    "ex-vorgangspassiv-k28",
+    "ex-vorgangspassiv-k29",
+    "ex-vorgangspassiv-k30",
+    "ex-vorgangspassiv-k31",
+    "ex-vorgangspassiv-k32",
+    "ex-vorgangspassiv-k33",
+    "ex-vorgangspassiv-k34",
+    "ex-vorgangspassiv-k35",
+    "ex-vorgangspassiv-k36",
+    "ex-vorgangspassiv-k37",
+    "ex-vorgangspassiv-k38",
+    "ex-vorgangspassiv-k39",
+    "ex-vorgangspassiv-k40",
+    "ex-vorgangspassiv-k41",
+    "ex-vorgangspassiv-k42",
+    "ex-vorgangspassiv-k43",
+    "ex-vorgangspassiv-k44",
+    "ex-vorgangspassiv-k45",
+    "ex-vorgangspassiv-k46",
+    "ex-vorgangspassiv-k47",
+    "ex-vorgangspassiv-k48",
+    "ex-vorgangspassiv-k49",
+    "ex-vorgangspassiv-k50",
+    "ex-vorgangspassiv-k51",
+    "ex-vorgangspassiv-k52",
+    "ex-vorgangspassiv-k53",
+    "ex-vorgangspassiv-k54"
+   ]
+  },
+  {
+   "id": "passiv-vergangenheit",
+   "slug": "passiv-vergangenheit",
+   "titleDE": "Passiv in der Vergangenheit: wurde geprüft, ist geprüft worden",
+   "titleFA": "مجهول در گذشته: wurde و ist … worden",
+   "titleEN": "The passive in the past: wurde and ist … worden",
+   "levels": [
+    "B1"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Präteritum: wurde + Partizip II",
+     "headingFA": "شکل Präteritum: wurde + Partizip II",
+     "headingEN": "Präteritum: wurde + Partizip II",
+     "bodyDE": "Nur werden kommt in die Vergangenheit: wird geöffnet, wurde geöffnet. Das Partizip bleibt gleich. ich und er haben dieselbe Form: wurde.",
+     "teile": [
+      {
+       "fa": "فقط werden به گذشته می‌رود و wurde می‌شود. Partizip همان می‌ماند:",
+       "en": "Only werden goes into the past and becomes wurde. The participle stays the same:"
+      },
+      {
+       "de": "Die Praxis **wird** um acht **geöffnet**.",
+       "fa": "مطب ساعت هشت باز می‌شود.",
+       "en": "The surgery opens at eight.",
+       "analyse": [
+        {
+         "de": "wird",
+         "fa": "زمان حال",
+         "en": "present"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "geöffnet=v.k.p2"
+       ]
+      },
+      {
+       "de": "Die Praxis **wurde** um acht **geöffnet**.",
+       "fa": "مطب ساعت هشت باز شد.",
+       "en": "The surgery was opened at eight.",
+       "analyse": [
+        {
+         "de": "wurde",
+         "fa": "گذشته",
+         "en": "past"
+        }
+       ],
+       "symbole": [
+        "wurde=v.w.pt",
+        "geöffnet=v.k.p2"
+       ]
+      },
+      {
+       "fa": "شکل ich و er یکی است و t ندارد:",
+       "en": "The forms for ich and er are the same and have no t:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich wurde · er wurde",
+         "fa": "مفرد",
+         "en": "singular"
+        },
+        {
+         "de": "wir wurden · sie wurden",
+         "fa": "جمع",
+         "en": "plural"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Perfekt: ist + Partizip II + worden",
+     "headingFA": "شکل Perfekt: ist + Partizip II + worden",
+     "headingEN": "Perfekt: ist + Partizip II + worden",
+     "bodyDE": "Das Perfekt bildest du mit sein. Am Ende stehen das Partizip II und worden. Im Passiv hat werden kein ge-: worden, nicht geworden.",
+     "teile": [
+      {
+       "fa": "شکل Perfekt همیشه با sein ساخته می‌شود. آخر جمله اول Partizip II و بعد worden می‌آید:",
+       "en": "The Perfekt is always formed with sein. At the end comes the Partizip II, then worden:"
+      },
+      {
+       "de": "Die Rechnung **ist** schon **bezahlt worden**.",
+       "fa": "صورت‌حساب پرداخت شده است.",
+       "en": "The bill has already been paid.",
+       "symbole": [
+        "ist=v.wl",
+        "bezahlt=v.k.p2",
+        "worden=v.w.p2"
+       ]
+      },
+      {
+       "de": "Wir **sind** gestern **angerufen worden**.",
+       "fa": "دیروز به ما زنگ زدند.",
+       "en": "We were called yesterday.",
+       "symbole": [
+        "sind=v.wl",
+        "angerufen=v.w.p2",
+        "worden=v.w.p2"
+       ]
+      },
+      {
+       "fa": "در مجهول werden هیچ‌وقت ge نمی‌گیرد:",
+       "en": "In the passive, werden never takes ge:"
+      },
+      {
+       "de": "Die Rechnung ist schon bezahlt geworden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Die Rechnung hat schon bezahlt worden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Welche Form nehme ich?",
+     "headingFA": "کدام شکل را به کار ببرم؟",
+     "headingEN": "Which form do I use?",
+     "bodyDE": "Beide Formen bedeuten dasselbe. In Berichten, Zeitungen und bei Geschichte steht meistens wurde. Beim Sprechen hörst du beide Formen, das Perfekt oft bei Dingen, die gerade fertig sind.",
+     "teile": [
+      {
+       "fa": "معنی هر دو یکی است. در گزارش، روزنامه و تاریخ بیشتر wurde می‌آید:",
+       "en": "Both mean the same. Reports, newspapers and history mostly use wurde:"
+      },
+      {
+       "de": "Das Krankenhaus **wurde** 1974 **gebaut**.",
+       "fa": "بیمارستان سال ۱۹۷۴ ساخته شد.",
+       "en": "The hospital was built in 1974.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "gebaut=v.k.p2"
+       ]
+      },
+      {
+       "fa": "در گفت‌وگو هر دو را می‌شنوی. برای کاری که تازه تمام شده Perfekt زیاد است:",
+       "en": "In conversation you hear both. The Perfekt is common for something that has just been finished:"
+      },
+      {
+       "de": "Das Essen **ist** gerade **gebracht worden**.",
+       "fa": "غذا را همین الان آوردند.",
+       "en": "The food has just been brought.",
+       "symbole": [
+        "ist=v.wl",
+        "gebracht=v.h.p2",
+        "worden=v.w.p2"
+       ]
+      },
+      {
+       "fa": "سؤال هم همین‌طور ساخته می‌شود. برای انجام‌دهنده بپرس von wem:",
+       "en": "Questions work in the same way. To ask who did it, use von wem:"
+      },
+      {
+       "de": "**Von wem ist** das Fenster **geöffnet worden**?",
+       "fa": "پنجره را چه کسی باز کرد؟",
+       "en": "Who was the window opened by?",
+       "symbole": [
+        "ist=v.wl",
+        "geöffnet=v.k.p2",
+        "worden=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mit Modalverb: musste gemacht werden",
+     "headingFA": "با فعل وجهی: فقط فعل وجهی عوض می‌شود",
+     "headingEN": "With a modal verb: only the modal verb changes",
+     "bodyDE": "In der Vergangenheit steht das Modalverb im Präteritum: musste, konnte, durfte, sollte, wollte. Am Ende bleibt alles wie im Präsens: Partizip II + werden.",
+     "teile": [
+      {
+       "fa": "فعل وجهی به Präteritum می‌رود. آخر جمله مثل زمان حال می‌ماند، پس werden نه worden:",
+       "en": "The modal verb goes into the Präteritum. The end stays as in the present, so werden and not worden:"
+      },
+      {
+       "de": "Der Zahn **muss gezogen werden**.",
+       "fa": "دندان باید کشیده شود.",
+       "en": "The tooth has to be pulled out.",
+       "analyse": [
+        {
+         "de": "muss",
+         "fa": "زمان حال",
+         "en": "present"
+        }
+       ],
+       "symbole": [
+        "muss=v.wo",
+        "gezogen=v.w.p2",
+        "werden=v.wl"
+       ]
+      },
+      {
+       "de": "Der Zahn **musste gezogen werden**.",
+       "fa": "دندان را مجبور شدند بکشند.",
+       "en": "The tooth had to be pulled out.",
+       "analyse": [
+        {
+         "de": "musste",
+         "fa": "گذشته",
+         "en": "past"
+        }
+       ],
+       "symbole": [
+        "musste=v.wo",
+        "gezogen=v.w.p2",
+        "werden=v.wl"
+       ]
+      },
+      {
+       "de": "Der Zahn musste gezogen worden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Vom Aktiv zum Passiv: Die Zeit bleibt gleich",
+     "headingFA": "از معلوم به مجهول: زمان عوض نمی‌شود",
+     "headingEN": "From active to passive: the tense stays the same",
+     "bodyDE": "Schau zuerst auf die Zeit im Aktivsatz. Präsens bleibt Präsens, Präteritum bleibt Präteritum, Perfekt bleibt Perfekt.",
+     "teile": [
+      {
+       "fa": "اول ببین جمله‌ی معلوم چه زمانی دارد. مجهول هم همان زمان را می‌گیرد:",
+       "en": "First look at the tense of the active sentence. The passive takes the same tense:"
+      },
+      {
+       "de": "Man **hat** das Schloss **ausgetauscht**.",
+       "fa": "قفل را عوض کردند.",
+       "en": "They have replaced the lock.",
+       "analyse": [
+        {
+         "de": "hat ausgetauscht",
+         "fa": "شکل Perfekt",
+         "en": "Perfekt"
+        }
+       ],
+       "symbole": [
+        "hat=v.wl",
+        "ausgetauscht=v.k.p2"
+       ]
+      },
+      {
+       "de": "Das Schloss **ist ausgetauscht worden**.",
+       "fa": "قفل عوض شده است.",
+       "en": "The lock has been replaced.",
+       "analyse": [
+        {
+         "de": "ist … worden",
+         "fa": "شکل Perfekt",
+         "en": "Perfekt"
+        }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "ausgetauscht=v.k.p2",
+        "worden=v.w.p2"
+       ]
+      },
+      {
+       "de": "Man **konnte** den Fehler **finden**.",
+       "fa": "توانستند اشکال را پیدا کنند.",
+       "en": "They were able to find the mistake.",
+       "analyse": [
+        {
+         "de": "konnte",
+         "fa": "شکل Präteritum",
+         "en": "Präteritum"
+        }
+       ]
+      },
+      {
+       "de": "Der Fehler **konnte gefunden werden**.",
+       "fa": "اشکال پیدا شد.",
+       "en": "The mistake could be found.",
+       "analyse": [
+        {
+         "de": "konnte",
+         "fa": "شکل Präteritum",
+         "en": "Präteritum"
+        }
+       ],
+       "symbole": [
+        "konnte=v.wo",
+        "gefunden=v.w.p2",
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Im Nebensatz",
+     "headingFA": "در جمله‌ی فرعی",
+     "headingEN": "In a subordinate clause",
+     "bodyDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende: wann das Haus gebaut wurde, dass das Haus verkauft worden ist, weil das Dach repariert werden musste.",
+     "teile": [
+      {
+       "fa": "فعل صرف‌شده آخر از همه می‌آید:",
+       "en": "The conjugated verb comes last:"
+      },
+      {
+       "de": "Weißt du, wann das Haus **gebaut wurde**?",
+       "fa": "می‌دانی این خانه کی ساخته شد؟",
+       "en": "Do you know when the house was built?",
+       "symbole": [
+        "gebaut=v.k.p2",
+        "wurde=v.w.pt"
+       ]
+      },
+      {
+       "de": "Ich habe gehört, dass es **verkauft worden ist**.",
+       "fa": "شنیده‌ام که فروخته شده است.",
+       "en": "I have heard that it has been sold.",
+       "symbole": [
+        "verkauft=v.k.p2",
+        "worden=v.w.p2",
+        "ist=v.wl"
+       ]
+      },
+      {
+       "de": "Es war teuer, weil das Dach **repariert werden musste**.",
+       "fa": "گران شد، چون سقف باید تعمیر می‌شد.",
+       "en": "It was expensive because the roof had to be repaired.",
+       "symbole": [
+        "repariert=v.k.p2",
+        "werden=v.wl",
+        "musste=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Kurz in der Zeitung: ohne wurde",
+     "headingFA": "تیتر روزنامه: بدون wurde",
+     "headingEN": "Short in the newspaper: without wurde",
+     "bodyDE": "In Schlagzeilen fehlen der Artikel und das Hilfsverb. Nur das Partizip bleibt: Bäckerei überfallen! Im ganzen Satz ergänzt du beides: Eine Bäckerei wurde überfallen.",
+     "teile": [
+      {
+       "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف می‌شود و فقط Partizip می‌ماند. تو هر دو را برمی‌گردانی:",
+       "en": "Headlines leave out the article and the helping verb, only the participle stays. You put both back:"
+      },
+      {
+       "de": "Bäckerei überfallen!",
+       "fa": "دزدی از یک نانوایی!",
+       "en": "Bakery robbed!",
+       "analyse": [
+        {
+         "de": "überfallen",
+         "fa": "فقط Partizip II",
+         "en": "only the Partizip II"
+        }
+       ],
+       "symbole": [
+        "überfallen=v.w.p2"
+       ]
+      },
+      {
+       "de": "**Eine** Bäckerei **wurde** überfallen.",
+       "fa": "به یک نانوایی دستبرد زدند.",
+       "en": "A bakery was robbed.",
+       "symbole": [
+        "wurde=v.w.pt",
+        "überfallen=v.w.p2"
+       ]
+      },
+      {
+       "de": "**Eine** Bäckerei **ist** überfallen **worden**.",
+       "fa": "به یک نانوایی دستبرد زده‌اند.",
+       "en": "A bakery has been robbed.",
+       "symbole": [
+        "ist=v.wl",
+        "überfallen=v.w.p2",
+        "worden=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Rechnung wurde gestern bezahlt.",
+     "meaningFA": "فاکتور دیروز پرداخت شد.",
+     "meaningFAFluessig": "صورت‌حساب دیروز پرداخت شد.",
+     "meaningEN": "The invoice was paid yesterday.",
+     "symbole": [
+      "wurde=v.w.pt",
+      "bezahlt=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Das Projekt ist letzte Woche vorgestellt worden.",
+     "meaningFA": "پروژه هفتهٔ پیش معرفی شده است.",
+     "meaningFAFluessig": "پروژه را هفته‌ی پیش معرفی کردند.",
+     "meaningEN": "The project was presented last week.",
+     "noteDE": "Perfekt Passiv: 'worden' statt 'geworden'.",
+     "note": [
+      {
+       "fa": "Perfekt Passiv: «worden» به‌جای «geworden».",
+       "en": "Perfekt Passiv: 'worden' instead of 'geworden'."
+      }
+     ],
+     "symbole": [
+      "ist=v.wl",
+      "vorgestellt=v.k.p2",
+      "worden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-3",
      "german": "Die Anfrage wurde vom Team schnell bearbeitet.",
      "meaningFA": "درخواست توسط تیم سریع پردازش شد.",
      "meaningFAFluessig": "تیم خیلی زود به درخواست رسیدگی کرد.",
@@ -225,66 +1017,253 @@
       "wurde=v.w.pt",
       "bearbeitet=v.k.p2"
      ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Ihr wurdet gestern im Büro gesucht.",
+     "meaningFA": "دیروز در اداره دنبالتان می‌گشتند.",
+     "meaningEN": "People were looking for you in the office yesterday.",
+     "symbole": [
+      "wurdet=v.w.pt",
+      "gesucht=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich bin noch nie geröntgt worden.",
+     "meaningFA": "تا حالا از من عکس رادیولوژی نگرفته‌اند.",
+     "meaningEN": "I have never been X-rayed.",
+     "symbole": [
+      "bin=v.wl",
+      "geröntgt=v.k.p2",
+      "worden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Straße musste gesperrt werden.",
+     "meaningFA": "مجبور شدند خیابان را ببندند.",
+     "meaningEN": "The street had to be closed.",
+     "symbole": [
+      "musste=v.wo",
+      "gesperrt=v.k.p2",
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Wann ist die Heizung repariert worden?",
+     "meaningFA": "شوفاژ کی تعمیر شد؟",
+     "meaningEN": "When was the heating repaired?",
+     "symbole": [
+      "ist=v.wl",
+      "repariert=v.k.p2",
+      "worden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Er erzählt, dass er freundlich begrüßt wurde.",
+     "meaningFA": "تعریف می‌کند که با او خوش‌رویی کردند.",
+     "meaningEN": "He says that he was given a friendly welcome.",
+     "symbole": [
+      "begrüßt=v.k.p2",
+      "wurde=v.w.pt"
+     ]
     }
    ],
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "Vorgangspassiv in allen Zeiten",
-     "titleFA": "مجهول جریانی در همهٔ زمان‌ها",
-     "titleEN": "Process Passive in All Tenses",
+     "titleDE": "Passiv in allen Zeiten",
+     "titleFA": "مجهول در همه‌ی زمان‌ها",
+     "titleEN": "The passive in all tenses",
      "style": "simple",
      "columns": [
-      "Zeit",
-      "Struktur",
+      "So bildest du es",
       "Beispiel"
      ],
      "rows": [
       {
        "rowLabel": "Präsens",
        "cells": [
-        "werden + Partizip II",
+        "wird + Partizip II",
         "wird geschrieben"
        ]
       },
       {
        "rowLabel": "Präteritum",
        "cells": [
-        "wurden + Partizip II",
+        "wurde + Partizip II",
         "wurde geschrieben"
        ]
       },
       {
        "rowLabel": "Perfekt",
        "cells": [
-        "sein + Partizip II + worden",
+        "ist + Partizip II + worden",
         "ist geschrieben worden"
        ]
       },
       {
        "rowLabel": "Futur I",
        "cells": [
-        "werden + Partizip II + werden",
+        "wird + Partizip II + werden",
         "wird geschrieben werden"
+       ]
+      },
+      {
+       "rowLabel": "Modalverb, Präsens",
+       "cells": [
+        "muss + Partizip II + werden",
+        "muss geschrieben werden"
+       ]
+      },
+      {
+       "rowLabel": "Modalverb, Präteritum",
+       "cells": [
+        "musste + Partizip II + werden",
+        "musste geschrieben werden"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Alle Personen",
+     "titleFA": "همه‌ی شخص‌ها",
+     "titleEN": "All persons",
+     "style": "simple",
+     "columns": [
+      "Präteritum",
+      "Perfekt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "wurde gefragt",
+        "bin gefragt worden"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "wurdest gefragt",
+        "bist gefragt worden"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es/man",
+       "cells": [
+        "wurde gefragt",
+        "ist gefragt worden"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "wurden gefragt",
+        "sind gefragt worden"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "wurdet gefragt",
+        "seid gefragt worden"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "wurden gefragt",
+        "sind gefragt worden"
        ]
       }
      ]
     }
    ],
    "relatedSlugs": [
-    "passiv-von-durch",
-    "zustandspassiv",
-    "passiversatz"
+    "vorgangspassiv",
+    "zwei-partizipien",
+    "passiv-mit-modalverb",
+    "passiv-ueberblick"
    ],
    "exerciseSlugs": [
-    "ex-vorgpass-1",
-    "ex-vorgpass-2",
     "ex-vorgpass-3",
-    "ex-vorgpass-4",
     "ex-vorgangspassiv-5",
     "ex-vorgangspassiv-6",
-    "ex-vorgangspassiv-7",
-    "ex-vorgangspassiv-8"
+    "ex-vorgangspassiv-8",
+    "ex-passiv-vergangenheit-k1",
+    "ex-passiv-vergangenheit-k2",
+    "ex-passiv-vergangenheit-k3",
+    "ex-passiv-vergangenheit-k4",
+    "ex-passiv-vergangenheit-k5",
+    "ex-passiv-vergangenheit-k6",
+    "ex-passiv-vergangenheit-k7",
+    "ex-passiv-vergangenheit-k8",
+    "ex-passiv-vergangenheit-k9",
+    "ex-passiv-vergangenheit-k10",
+    "ex-passiv-vergangenheit-k11",
+    "ex-passiv-vergangenheit-k12",
+    "ex-passiv-vergangenheit-k13",
+    "ex-passiv-vergangenheit-k14",
+    "ex-passiv-vergangenheit-k15",
+    "ex-passiv-vergangenheit-k16",
+    "ex-passiv-vergangenheit-k17",
+    "ex-passiv-vergangenheit-k18",
+    "ex-passiv-vergangenheit-k19",
+    "ex-passiv-vergangenheit-k20",
+    "ex-passiv-vergangenheit-k21",
+    "ex-passiv-vergangenheit-k22",
+    "ex-passiv-vergangenheit-k23",
+    "ex-passiv-vergangenheit-k24",
+    "ex-passiv-vergangenheit-k25",
+    "ex-passiv-vergangenheit-k26",
+    "ex-passiv-vergangenheit-k27",
+    "ex-passiv-vergangenheit-k28",
+    "ex-passiv-vergangenheit-k29",
+    "ex-passiv-vergangenheit-k30",
+    "ex-passiv-vergangenheit-k31",
+    "ex-passiv-vergangenheit-k32",
+    "ex-passiv-vergangenheit-k33",
+    "ex-passiv-vergangenheit-k34",
+    "ex-passiv-vergangenheit-k35",
+    "ex-passiv-vergangenheit-k36",
+    "ex-passiv-vergangenheit-k37",
+    "ex-passiv-vergangenheit-k38",
+    "ex-passiv-vergangenheit-k39",
+    "ex-passiv-vergangenheit-k40",
+    "ex-passiv-vergangenheit-k41",
+    "ex-passiv-vergangenheit-k42",
+    "ex-passiv-vergangenheit-k43",
+    "ex-passiv-vergangenheit-k44",
+    "ex-passiv-vergangenheit-k45",
+    "ex-passiv-vergangenheit-k46",
+    "ex-passiv-vergangenheit-k47",
+    "ex-passiv-vergangenheit-k48",
+    "ex-passiv-vergangenheit-k49",
+    "ex-passiv-vergangenheit-k50",
+    "ex-passiv-vergangenheit-k51",
+    "ex-passiv-vergangenheit-k52",
+    "ex-passiv-vergangenheit-k53",
+    "ex-passiv-vergangenheit-k54",
+    "ex-passiv-vergangenheit-k55",
+    "ex-passiv-vergangenheit-k56",
+    "ex-passiv-vergangenheit-k57",
+    "ex-passiv-vergangenheit-k58",
+    "ex-passiv-vergangenheit-k59",
+    "ex-passiv-vergangenheit-k60",
+    "ex-passiv-vergangenheit-k61",
+    "ex-passiv-vergangenheit-k62",
+    "ex-passiv-vergangenheit-k63",
+    "ex-passiv-vergangenheit-k64",
+    "ex-passiv-vergangenheit-k65",
+    "ex-passiv-vergangenheit-k66",
+    "ex-passiv-vergangenheit-k67",
+    "ex-passiv-vergangenheit-k68",
+    "ex-passiv-vergangenheit-k69"
    ]
   },
   {
@@ -2476,35 +3455,6 @@
    ]
   },
   {
-   "id": "ex-vorgpass-3",
-   "lessonSlug": "vorgangspassiv",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن.",
-   "promptEN": "Complete with the correct form.",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Das Projekt ist letzte Woche vorgestellt ___.",
-    "correctAnswer": "worden",
-    "alternatives": [
-     "geworden",
-     "gewesen"
-    ]
-   },
-   "explanationAfterAnswerDE": "Im Perfekt Passiv verwendet man 'worden', nicht 'geworden'.",
-   "erklaerung": [
-    {
-     "fa": "در Perfekt Passiv از «worden» استفاده می‌شود، نه «geworden».",
-     "en": "In the Perfect passive, 'worden' is used, not 'geworden'."
-    }
-   ],
-   "symbole": [
-    "ist=v.wl",
-    "vorgestellt=v.k.p2",
-    "worden=v.w.p2"
-   ]
-  },
-  {
    "id": "ex-vorgpass-4",
    "lessonSlug": "vorgangspassiv",
    "type": "wordOrder",
@@ -2537,64 +3487,6 @@
    ]
   },
   {
-   "id": "ex-vorgangspassiv-5",
-   "lessonSlug": "vorgangspassiv",
-   "type": "multipleChoice",
-   "promptDE": "Die Briefe ___ gestern verschickt.",
-   "promptFA": "کدام گزینه درست است؟ (معنی: نامه‌ها دیروز فرستاده شدند)",
-   "promptEN": "Which option is correct? (Meaning: The letters were sent yesterday)",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "wurde",
-     "werden",
-     "wurden",
-     "worden"
-    ],
-    "correctIndex": 2
-   },
-   "explanationAfterAnswerDE": "Die Briefe wurden gestern verschickt.",
-   "erklaerung": [
-    {
-     "de": "Die Briefe wurden gestern verschickt.",
-     "fa": "نامه‌ها دیروز فرستاده شدند.",
-     "en": "The letters were sent yesterday."
-    }
-   ],
-   "symbole": [
-    "wurden=v.w.pt"
-   ]
-  },
-  {
-   "id": "ex-vorgangspassiv-6",
-   "lessonSlug": "vorgangspassiv",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (معنی: این قصر کی ساخته شد؟)",
-   "promptEN": "Complete with the correct form. (Meaning: When was this castle built?)",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Wann ___ dieses Schloss gebaut?",
-    "correctAnswer": "wurde",
-    "alternatives": [
-     "wurden",
-     "hat"
-    ]
-   },
-   "explanationAfterAnswerDE": "Wann wurde dieses Schloss gebaut?",
-   "erklaerung": [
-    {
-     "de": "Wann wurde dieses Schloss gebaut?",
-     "fa": "این قصر کی ساخته شد؟",
-     "en": "When was this castle built?"
-    }
-   ],
-   "symbole": [
-    "wurde=v.w.pt",
-    "gebaut=v.k.p2"
-   ]
-  },
-  {
    "id": "ex-vorgangspassiv-7",
    "lessonSlug": "vorgangspassiv",
    "type": "transform",
@@ -2620,42 +3512,6 @@
    "symbole": [
     "wird=v.wl",
     "repariert=v.k.p2"
-   ]
-  },
-  {
-   "id": "ex-vorgangspassiv-8",
-   "lessonSlug": "vorgangspassiv",
-   "type": "matching",
-   "promptDE": "Was passt zusammen? Ordne zu.",
-   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
-   "promptEN": "What goes together? Match.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "Das Essen wird gekocht.",
-      "right": "Präsens"
-     },
-     {
-      "left": "Das Essen wurde gekocht.",
-      "right": "Präteritum"
-     },
-     {
-      "left": "Das Essen ist gekocht worden.",
-      "right": "Perfekt"
-     },
-     {
-      "left": "Das Essen wird gekocht werden.",
-      "right": "Futur I"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "Das Essen wird gekocht. – Präsens · Das Essen wurde gekocht. – Präteritum · Das Essen ist gekocht worden. – Perfekt · Das Essen wird gekocht werden. – Futur I",
-   "erklaerung": [
-    {
-     "fa": "به شکل werden و به worden دقت کن.",
-     "en": "Look at the form of werden and at worden."
-    }
    ]
   },
   {
@@ -4542,6 +5398,4158 @@
      "fa": "باید دید این نقشه موفق می‌شود یا نه.",
      "en": "It remains to be seen whether the plan will succeed."
     }
+   ]
+  },
+  {
+   "id": "ex-vorgpass-3",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Projekt ist letzte Woche vorgestellt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "gewesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Perfekt Passiv verwendet man 'worden', nicht 'geworden'.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt Passiv از «worden» استفاده می‌شود، نه «geworden».",
+     "en": "In the Perfect passive, 'worden' is used, not 'geworden'."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "vorgestellt=v.k.p2",
+    "worden=v.w.p2"
+   ],
+   "key": "vorgangspassiv/ex-vorgpass-3"
+  },
+  {
+   "id": "ex-vorgangspassiv-5",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "multipleChoice",
+   "promptDE": "Die Briefe ___ gestern verschickt.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: نامه‌ها دیروز فرستاده شدند)",
+   "promptEN": "Which option is correct? (Meaning: The letters were sent yesterday)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wurde",
+     "werden",
+     "wurden",
+     "worden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Die Briefe wurden gestern verschickt.",
+   "erklaerung": [
+    {
+     "de": "Die Briefe wurden gestern verschickt.",
+     "fa": "نامه‌ها دیروز فرستاده شدند.",
+     "en": "The letters were sent yesterday."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt"
+   ],
+   "key": "vorgangspassiv/ex-vorgangspassiv-5"
+  },
+  {
+   "id": "ex-vorgangspassiv-6",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: این قصر کی ساخته شد؟)",
+   "promptEN": "Complete with the correct form. (Meaning: When was this castle built?)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wann ___ dieses Schloss gebaut?",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "wurden",
+     "hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wann wurde dieses Schloss gebaut?",
+   "erklaerung": [
+    {
+     "de": "Wann wurde dieses Schloss gebaut?",
+     "fa": "این قصر کی ساخته شد؟",
+     "en": "When was this castle built?"
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gebaut=v.k.p2"
+   ],
+   "key": "vorgangspassiv/ex-vorgangspassiv-6"
+  },
+  {
+   "id": "ex-vorgangspassiv-8",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Essen wird gekocht.",
+      "right": "Präsens"
+     },
+     {
+      "left": "Das Essen wurde gekocht.",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Das Essen ist gekocht worden.",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Das Essen wird gekocht werden.",
+      "right": "Futur I"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Essen wird gekocht. – Präsens · Das Essen wurde gekocht. – Präteritum · Das Essen ist gekocht worden. – Perfekt · Das Essen wird gekocht werden. – Futur I",
+   "erklaerung": [
+    {
+     "fa": "به شکل werden و به worden دقت کن.",
+     "en": "Look at the form of werden and at worden."
+    }
+   ],
+   "key": "vorgangspassiv/ex-vorgangspassiv-8"
+  },
+  {
+   "id": "ex-vorgangspassiv-k1",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ heute am Flughafen abgeholt.",
+    "correctAnswer": "werde",
+    "alternatives": [
+     "wird",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Ich werde heute am Flughafen abgeholt.",
+     "fa": "امروز در فرودگاه می‌آیند دنبالم.",
+     "en": "I am being picked up at the airport today."
+    }
+   ],
+   "symbole": [
+    "werde=v.wl",
+    "abgeholt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k2",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ gleich untersucht.",
+    "correctAnswer": "wirst",
+    "alternatives": [
+     "wird",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Du wirst gleich untersucht.",
+     "fa": "الان معاینه‌ات می‌کنند.",
+     "en": "You will be examined in a moment."
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl",
+    "untersucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k3",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Zimmer ___ jeden Tag geputzt.",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "wirst",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Das Zimmer wird jeden Tag geputzt.",
+     "fa": "اتاق را هر روز تمیز می‌کنند.",
+     "en": "The room is cleaned every day."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geputzt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k4",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ an der Tür oft kontrolliert.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "werdet",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Wir werden an der Tür oft kontrolliert.",
+     "fa": "خیلی وقت‌ها دم در کنترلمان می‌کنند.",
+     "en": "We are often checked at the door."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "kontrolliert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k5",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ zum Chef gerufen.",
+    "correctAnswer": "werdet",
+    "alternatives": [
+     "werden",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Ihr werdet zum Chef gerufen.",
+     "fa": "رئیس صدایتان می‌کند.",
+     "en": "You are being called to the boss."
+    }
+   ],
+   "symbole": [
+    "werdet=v.wl",
+    "gerufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k6",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Fenster ___ heute ausgetauscht.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "wird",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Die Fenster werden heute ausgetauscht.",
+     "fa": "امروز پنجره‌ها را عوض می‌کنند.",
+     "en": "The windows are being replaced today."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "ausgetauscht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k7",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von werden.",
+   "promptFA": "شکل درست werden را کامل کن.",
+   "promptEN": "Fill in the right form of werden.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Frau Klein, Sie ___ sofort bedient.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "wird",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید.",
+     "en": "werden agrees with the subject."
+    },
+    {
+     "de": "Frau Klein, Sie werden sofort bedient.",
+     "fa": "خانم کلاین، همین الان به کارتان رسیدگی می‌کنند.",
+     "en": "Ms Klein, you will be served right away."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "bedient=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k8",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Brief wird noch heute ___. (abschicken)",
+    "correctAnswer": "abgeschickt",
+    "alternatives": [
+     "abschicken",
+     "geabschickt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Passiv braucht das Partizip II am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول آخر جمله Partizip II می‌آید.",
+     "en": "The passive needs the Partizip II at the end."
+    },
+    {
+     "de": "Der Brief wird noch heute abgeschickt.",
+     "fa": "نامه همین امروز فرستاده می‌شود.",
+     "en": "The letter will be sent off today."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "abgeschickt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k9",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Hemden werden bei 40 Grad ___. (waschen)",
+    "correctAnswer": "gewaschen",
+    "alternatives": [
+     "gewascht",
+     "waschen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Passiv braucht das Partizip II am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول آخر جمله Partizip II می‌آید.",
+     "en": "The passive needs the Partizip II at the end."
+    },
+    {
+     "de": "Die Hemden werden bei 40 Grad gewaschen.",
+     "fa": "پیراهن‌ها را در ۴۰ درجه می‌شویند.",
+     "en": "The shirts are washed at 40 degrees."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "gewaschen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k10",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Brot wird hier frisch ___. (backen)",
+    "correctAnswer": "gebacken",
+    "alternatives": [
+     "gebackt",
+     "backen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Passiv braucht das Partizip II am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول آخر جمله Partizip II می‌آید.",
+     "en": "The passive needs the Partizip II at the end."
+    },
+    {
+     "de": "Das Brot wird hier frisch gebacken.",
+     "fa": "نان را همین‌جا تازه می‌پزند.",
+     "en": "The bread is baked fresh here."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gebacken=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k11",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Übung wird noch einmal ___. (erklären)",
+    "correctAnswer": "erklärt",
+    "alternatives": [
+     "geerklärt",
+     "erklären"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Passiv braucht das Partizip II am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول آخر جمله Partizip II می‌آید.",
+     "en": "The passive needs the Partizip II at the end."
+    },
+    {
+     "de": "Die Übung wird noch einmal erklärt.",
+     "fa": "تمرین را یک بار دیگر توضیح می‌دهند.",
+     "en": "The exercise is explained once more."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "erklärt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k12",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip II.",
+   "promptFA": "شکل Partizip II را کامل کن.",
+   "promptEN": "Fill in the Partizip II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Patientin wird im Rollstuhl ins Zimmer ___. (bringen)",
+    "correctAnswer": "gebracht",
+    "alternatives": [
+     "gebringt",
+     "bringen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Passiv braucht das Partizip II am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول آخر جمله Partizip II می‌آید.",
+     "en": "The passive needs the Partizip II at the end."
+    },
+    {
+     "de": "Die Patientin wird im Rollstuhl ins Zimmer gebracht.",
+     "fa": "بیمار را با ویلچر به اتاق می‌برند.",
+     "en": "The patient is taken to the room in a wheelchair."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k13",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Tür · schließen",
+    "instructionDE": "Bilde einen Satz im Passiv Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the present. Write the whole sentence.",
+    "correctAnswer": "Die Tür wird geschlossen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die Tür wird geschlossen.",
+     "fa": "در بسته می‌شود.",
+     "en": "The door is being closed."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geschlossen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k14",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "du · am Bahnhof abholen",
+    "instructionDE": "Bilde einen Satz im Passiv Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the present. Write the whole sentence.",
+    "correctAnswer": "Du wirst am Bahnhof abgeholt."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Du wirst am Bahnhof abgeholt.",
+     "fa": "در ایستگاه می‌آیند دنبالت.",
+     "en": "You are being picked up at the station."
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl",
+    "abgeholt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k15",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Kinder · impfen",
+    "instructionDE": "Bilde einen Satz im Passiv Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the present. Write the whole sentence.",
+    "correctAnswer": "Die Kinder werden geimpft."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die Kinder werden geimpft.",
+     "fa": "بچه‌ها را واکسن می‌زنند.",
+     "en": "The children are being vaccinated."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "geimpft=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k16",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · zum Essen einladen",
+    "instructionDE": "Bilde einen Satz im Passiv Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the present. Write the whole sentence.",
+    "correctAnswer": "Ich werde zum Essen eingeladen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Ich werde zum Essen eingeladen.",
+     "fa": "مرا به غذا دعوت می‌کنند.",
+     "en": "I am being invited to dinner."
+    }
+   ],
+   "symbole": [
+    "werde=v.wl",
+    "eingeladen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k17",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Fieber muss jede Stunde ___. (messen)",
+    "correctAnswer": "gemessen werden",
+    "alternatives": [
+     "gemessen",
+     "messen werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Das Fieber muss jede Stunde gemessen werden.",
+     "fa": "تب را باید هر ساعت اندازه گرفت.",
+     "en": "The temperature has to be taken every hour."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "gemessen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k18",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Handy darf im Kino nicht ___. (benutzen)",
+    "correctAnswer": "benutzt werden",
+    "alternatives": [
+     "benutzt",
+     "benutzen werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Das Handy darf im Kino nicht benutzt werden.",
+     "fa": "در سینما نباید از موبایل استفاده کرد.",
+     "en": "Phones must not be used in the cinema."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "benutzt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k19",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Wunde · müssen · verbinden",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb, in the present. Write the whole sentence.",
+    "correctAnswer": "Die Wunde muss verbunden werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Die Wunde muss verbunden werden.",
+     "fa": "زخم باید پانسمان شود.",
+     "en": "The wound has to be bandaged."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "verbunden=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k20",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Müll · müssen · trennen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb, in the present. Write the whole sentence.",
+    "correctAnswer": "Der Müll muss getrennt werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Der Müll muss getrennt werden.",
+     "fa": "زباله باید تفکیک شود.",
+     "en": "The rubbish has to be separated."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "getrennt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k21",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Milch · können · noch trinken",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb, in the present. Write the whole sentence.",
+    "correctAnswer": "Die Milch kann noch getrunken werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Die Milch kann noch getrunken werden.",
+     "fa": "شیر هنوز قابل خوردن است.",
+     "en": "The milk can still be drunk."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo",
+    "getrunken=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k22",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ihr · wollen · in Ruhe lassen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb, in the present. Write the whole sentence.",
+    "correctAnswer": "Ihr wollt in Ruhe gelassen werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Ihr wollt in Ruhe gelassen werden.",
+     "fa": "می‌خواهید راحتتان بگذارند.",
+     "en": "You want to be left in peace."
+    }
+   ],
+   "symbole": [
+    "wollt=v.wo",
+    "gelassen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k23",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Termin · können · verschieben",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb, in the present. Write the whole sentence.",
+    "correctAnswer": "Der Termin kann verschoben werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Der Termin kann verschoben werden.",
+     "fa": "می‌شود نوبت را عقب انداخت.",
+     "en": "The appointment can be postponed."
+    }
+   ],
+   "symbole": [
+    "kann=v.wo",
+    "verschoben=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k24",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Bücher",
+     "Die",
+     "werden",
+     "Kartons",
+     "gepackt",
+     "in"
+    ],
+    "correctSentence": "Die Bücher werden in Kartons gepackt."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die Bücher werden in Kartons gepackt.",
+     "fa": "کتاب‌ها را در کارتن می‌گذارند.",
+     "en": "The books are packed into boxes."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "gepackt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k25",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "in",
+     "werden",
+     "Wagen",
+     "Möbel",
+     "getragen",
+     "den",
+     "Die"
+    ],
+    "correctSentence": "Die Möbel werden in den Wagen getragen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die Möbel werden in den Wagen getragen.",
+     "fa": "مبل‌ها را به ماشین می‌برند.",
+     "en": "The furniture is carried into the van."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "getragen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k26",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wird",
+     "Der",
+     "abgemeldet",
+     "Strom"
+    ],
+    "correctSentence": "Der Strom wird abgemeldet."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Der Strom wird abgemeldet.",
+     "fa": "اشتراک برق را قطع می‌کنند.",
+     "en": "The electricity contract is cancelled."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "abgemeldet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k27",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wohnung",
+     "gestrichen",
+     "Die",
+     "alte",
+     "wird"
+    ],
+    "correctSentence": "Die alte Wohnung wird gestrichen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die alte Wohnung wird gestrichen.",
+     "fa": "خانه‌ی قبلی را رنگ می‌زنند.",
+     "en": "The old flat is painted."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gestrichen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k28",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mitgeteilt",
+     "Adresse",
+     "Die",
+     "Bank",
+     "der",
+     "wird",
+     "neue"
+    ],
+    "correctSentence": "Die neue Adresse wird der Bank mitgeteilt."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präsens: Form von werden, am Ende das Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در زمان حال: شکل صرف‌شده‌ی werden و آخر جمله Partizip II.",
+     "en": "Passive in the present: a form of werden, and the Partizip II at the end."
+    },
+    {
+     "de": "Die neue Adresse wird der Bank mitgeteilt.",
+     "fa": "نشانی تازه را به بانک خبر می‌دهند.",
+     "en": "The bank is told the new address."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "mitgeteilt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k29",
+   "lessonSlug": "vorgangspassiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "vorsichtig",
+     "werden",
+     "getragen",
+     "Lampen",
+     "müssen",
+     "Die"
+    ],
+    "correctSentence": "Die Lampen müssen vorsichtig getragen werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb stehen am Ende das Partizip II und werden.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی آخر جمله اول Partizip II و بعد werden می‌آید.",
+     "en": "With a modal verb, the Partizip II and then werden stand at the end."
+    },
+    {
+     "de": "Die Lampen müssen vorsichtig getragen werden.",
+     "fa": "چراغ‌ها را باید با احتیاط برد.",
+     "en": "The lamps have to be carried carefully."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo",
+    "getragen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k30",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In der Schweiz werden vier Sprachen gesprochen.",
+    "instructionDE": "Sag es mit man, die ersten Wörter bleiben am Anfang. Schreib den ganzen Satz.",
+    "instructionFA": "با man بگو؛ اول جمله همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Say it with man; the beginning of the sentence stays the same. Write the whole sentence.",
+    "correctAnswer": "In der Schweiz spricht man vier Sprachen."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "In der Schweiz spricht man vier Sprachen.",
+     "fa": "در سوئیس به چهار زبان حرف می‌زنند.",
+     "en": "Four languages are spoken in Switzerland."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k31",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "An Nouruz werden Verwandte besucht.",
+    "instructionDE": "Sag es mit man, die ersten Wörter bleiben am Anfang. Schreib den ganzen Satz.",
+    "instructionFA": "با man بگو؛ اول جمله همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Say it with man; the beginning of the sentence stays the same. Write the whole sentence.",
+    "correctAnswer": "An Nouruz besucht man Verwandte."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "An Nouruz besucht man Verwandte.",
+     "fa": "نوروز به دیدن فامیل می‌روند.",
+     "en": "People visit relatives at Nowruz."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k32",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Im Winter werden die Reifen gewechselt.",
+    "instructionDE": "Sag es mit man, die ersten Wörter bleiben am Anfang. Schreib den ganzen Satz.",
+    "instructionFA": "با man بگو؛ اول جمله همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Say it with man; the beginning of the sentence stays the same. Write the whole sentence.",
+    "correctAnswer": "Im Winter wechselt man die Reifen."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "Im Winter wechselt man die Reifen.",
+     "fa": "زمستان لاستیک‌ها را عوض می‌کنند.",
+     "en": "People change their tyres in winter."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k33",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hier können Fahrräder gemietet werden.",
+    "instructionDE": "Sag es mit man, die ersten Wörter bleiben am Anfang. Schreib den ganzen Satz.",
+    "instructionFA": "با man بگو؛ اول جمله همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Say it with man; the beginning of the sentence stays the same. Write the whole sentence.",
+    "correctAnswer": "Hier kann man Fahrräder mieten."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "Hier kann man Fahrräder mieten.",
+     "fa": "اینجا می‌شود دوچرخه کرایه کرد.",
+     "en": "You can rent bikes here."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k34",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In diesem Haus spricht man Persisch.",
+    "instructionDE": "Setze den Satz ins Passiv, ohne Person. Beginne mit: In diesem Haus. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون انجام‌دهنده. با In diesem Haus شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive, without a person. Begin with: In diesem Haus. Write the whole sentence.",
+    "correctAnswer": "In diesem Haus wird Persisch gesprochen."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "In diesem Haus wird Persisch gesprochen.",
+     "fa": "در این خانه فارسی حرف می‌زنند.",
+     "en": "Persian is spoken in this house."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gesprochen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k35",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Am Sonntag schließt man die Geschäfte.",
+    "instructionDE": "Setze den Satz ins Passiv, ohne Person. Beginne mit: Am Sonntag. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون انجام‌دهنده. با Am Sonntag شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive, without a person. Begin with: Am Sonntag. Write the whole sentence.",
+    "correctAnswer": "Am Sonntag werden die Geschäfte geschlossen."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "Am Sonntag werden die Geschäfte geschlossen.",
+     "fa": "یکشنبه مغازه‌ها را می‌بندند.",
+     "en": "The shops are closed on Sundays."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "geschlossen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k36",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Im Herbst erntet man die Äpfel.",
+    "instructionDE": "Setze den Satz ins Passiv, ohne Person. Beginne mit: Im Herbst. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون انجام‌دهنده. با Im Herbst شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive, without a person. Begin with: Im Herbst. Write the whole sentence.",
+    "correctAnswer": "Im Herbst werden die Äpfel geerntet."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "Im Herbst werden die Äpfel geerntet.",
+     "fa": "پاییز سیب‌ها را می‌چینند.",
+     "en": "The apples are picked in autumn."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "geerntet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k37",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Online kann man die Karten bestellen.",
+    "instructionDE": "Setze den Satz ins Passiv, ohne Person. Beginne mit: Online. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون انجام‌دهنده. با Online شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive, without a person. Begin with: Online. Write the whole sentence.",
+    "correctAnswer": "Online können die Karten bestellt werden."
+   },
+   "explanationAfterAnswerDE": "man + Aktiv und Passiv bedeuten dasselbe. Der Akkusativ aus dem Satz mit man ist im Passiv das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله با man و جمله‌ی مجهول یک معنی دارند. مفعول Akkusativ در مجهول فاعل می‌شود.",
+     "en": "A sentence with man and a passive sentence mean the same. The Akkusativ object is the subject of the passive."
+    },
+    {
+     "de": "Online können die Karten bestellt werden.",
+     "fa": "بلیت‌ها را می‌شود اینترنتی سفارش داد.",
+     "en": "The tickets can be ordered online."
+    }
+   ],
+   "symbole": [
+    "können=v.wo",
+    "bestellt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k38",
+   "lessonSlug": "vorgangspassiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Einen Koch wird gesucht.",
+     "Ein Koch wird suchen.",
+     "Ein Koch wird gesucht."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das Subjekt im Passiv steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "فاعل جمله‌ی مجهول Nominativ است.",
+     "en": "The subject of a passive sentence is Nominativ."
+    },
+    {
+     "de": "Ein Koch wird gesucht.",
+     "fa": "دنبال یک آشپز می‌گردند.",
+     "en": "A cook is wanted."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gesucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k39",
+   "lessonSlug": "vorgangspassiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Den Patienten wird morgen entlassen.",
+     "Der Patient wird morgen entlassen.",
+     "Der Patient werden morgen entlassen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Subjekt im Passiv steht im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "فاعل جمله‌ی مجهول Nominativ است.",
+     "en": "The subject of a passive sentence is Nominativ."
+    },
+    {
+     "de": "Der Patient wird morgen entlassen.",
+     "fa": "بیمار فردا مرخص می‌شود.",
+     "en": "The patient will be discharged tomorrow."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "entlassen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k40",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Weißt du, dass die Praxis nächste Woche ___? (schließen)",
+    "correctAnswer": "geschlossen wird",
+    "alternatives": [
+     "wird geschlossen",
+     "geschlossen werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Weißt du, dass die Praxis nächste Woche geschlossen wird?",
+     "fa": "می‌دانی که هفته‌ی بعد مطب بسته می‌شود؟",
+     "en": "Do you know that the surgery will be closed next week?"
+    }
+   ],
+   "symbole": [
+    "geschlossen=v.w.p2",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k41",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe gehört, dass hier ein Park ___. (bauen)",
+    "correctAnswer": "gebaut wird",
+    "alternatives": [
+     "wird gebaut",
+     "bauen wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Ich habe gehört, dass hier ein Park gebaut wird.",
+     "fa": "شنیده‌ام که اینجا پارک می‌سازند.",
+     "en": "I have heard that a park is being built here."
+    }
+   ],
+   "symbole": [
+    "gebaut=v.k.p2",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k42",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ist klar, dass das Dach repariert ___. (müssen)",
+    "correctAnswer": "werden muss",
+    "alternatives": [
+     "muss werden",
+     "wird müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Es ist klar, dass das Dach repariert werden muss.",
+     "fa": "معلوم است که سقف باید تعمیر شود.",
+     "en": "It is clear that the roof has to be repaired."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "repariert=v.k.p2",
+    "werden=v.wl",
+    "muss=v.wo"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k43",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In Wien wird viel Musik gemacht.",
+    "instructionDE": "Beginne mit „Ich weiß, dass“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich weiß, dass شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with \"Ich weiß, dass\". Write the whole sentence.",
+    "correctAnswer": "Ich weiß, dass in Wien viel Musik gemacht wird."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Ich weiß, dass in Wien viel Musik gemacht wird.",
+     "fa": "می‌دانم که در وین زیاد موسیقی می‌زنند.",
+     "en": "I know that a lot of music is made in Vienna."
+    }
+   ],
+   "symbole": [
+    "gemacht=v.k.p2",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k44",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In Japan wird viel Fisch gekauft.",
+    "instructionDE": "Beginne mit „Ich weiß, dass“. Schreib den ganzen Satz.",
+    "instructionFA": "با Ich weiß, dass شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with \"Ich weiß, dass\". Write the whole sentence.",
+    "correctAnswer": "Ich weiß, dass in Japan viel Fisch gekauft wird."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Ich weiß, dass in Japan viel Fisch gekauft wird.",
+     "fa": "می‌دانم که در ژاپن زیاد ماهی می‌خرند.",
+     "en": "I know that a lot of fish is bought in Japan."
+    }
+   ],
+   "symbole": [
+    "gekauft=v.k.p2",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k45",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "kein Feuer machen",
+    "instructionDE": "Schreib das Verbot im Passiv. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را مجهول بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban in the passive. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf kein Feuer gemacht werden."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf kein Feuer gemacht werden.",
+     "fa": "اینجا نباید آتش روشن کرد.",
+     "en": "No fires may be lit here."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "gemacht=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k46",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "kein Feuer machen",
+    "instructionDE": "Schreib das Verbot mit man. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را با man بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban with man. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf man kein Feuer machen."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf man kein Feuer machen.",
+     "fa": "اینجا نباید آتش روشن کرد.",
+     "en": "You must not light a fire here."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k47",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "keine Hunde mitbringen",
+    "instructionDE": "Schreib das Verbot im Passiv. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را مجهول بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban in the passive. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier dürfen keine Hunde mitgebracht werden."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier dürfen keine Hunde mitgebracht werden.",
+     "fa": "اینجا نباید سگ آورد.",
+     "en": "No dogs may be brought here."
+    }
+   ],
+   "symbole": [
+    "dürfen=v.wo",
+    "mitgebracht=v.h.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k48",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "keine Hunde mitbringen",
+    "instructionDE": "Schreib das Verbot mit man. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را با man بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban with man. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf man keine Hunde mitbringen."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf man keine Hunde mitbringen.",
+     "fa": "اینجا نباید سگ آورد.",
+     "en": "You must not bring dogs here."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k49",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "keine Fotos machen",
+    "instructionDE": "Schreib das Verbot im Passiv. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را مجهول بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban in the passive. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier dürfen keine Fotos gemacht werden."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier dürfen keine Fotos gemacht werden.",
+     "fa": "اینجا نباید عکس گرفت.",
+     "en": "No photos may be taken here."
+    }
+   ],
+   "symbole": [
+    "dürfen=v.wo",
+    "gemacht=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k50",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "keine Fotos machen",
+    "instructionDE": "Schreib das Verbot mit man. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را با man بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban with man. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf man keine Fotos machen."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf man keine Fotos machen.",
+     "fa": "اینجا نباید عکس گرفت.",
+     "en": "You must not take photos here."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k51",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Fenster nicht öffnen",
+    "instructionDE": "Schreib das Verbot im Passiv. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را مجهول بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban in the passive. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf das Fenster nicht geöffnet werden."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf das Fenster nicht geöffnet werden.",
+     "fa": "اینجا نباید پنجره را باز کرد.",
+     "en": "The window must not be opened here."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "geöffnet=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k52",
+   "lessonSlug": "vorgangspassiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Fenster nicht öffnen",
+    "instructionDE": "Schreib das Verbot mit man. Beginne mit: Hier. Schreib den ganzen Satz.",
+    "instructionFA": "ممنوعیت را با man بنویس. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the ban with man. Begin with: Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf man das Fenster nicht öffnen."
+   },
+   "explanationAfterAnswerDE": "Ein Verbot: dürfen mit nicht oder kein, im Passiv oder mit man",
+   "erklaerung": [
+    {
+     "fa": "برای ممنوعیت dürfen با nicht یا kein می‌آید، چه مجهول و چه با man.",
+     "en": "For a ban use dürfen with nicht or kein, in the passive or with man."
+    },
+    {
+     "de": "Hier darf man das Fenster nicht öffnen.",
+     "fa": "اینجا نباید پنجره را باز کرد.",
+     "en": "You must not open the window here."
+    }
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k53",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Wer macht es? Ergänze.",
+   "promptFA": "چه کسی این کار را می‌کند؟ کامل کن.",
+   "promptEN": "Who does it? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Kind wird ___ Großmutter abgeholt.",
+    "correctAnswer": "von der",
+    "alternatives": [
+     "von die",
+     "vom"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Passiv mit von + Dativ.",
+   "erklaerung": [
+    {
+     "fa": "انجام‌دهنده در مجهول با von + Dativ می‌آید.",
+     "en": "In the passive the person follows von + Dativ."
+    },
+    {
+     "de": "Das Kind wird von der Großmutter abgeholt.",
+     "fa": "مادربزرگ می‌آید دنبال بچه.",
+     "en": "The child is picked up by the grandmother."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "abgeholt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vorgangspassiv-k54",
+   "lessonSlug": "vorgangspassiv",
+   "type": "fillBlank",
+   "promptDE": "Wer macht es? Ergänze.",
+   "promptFA": "چه کسی این کار را می‌کند؟ کامل کن.",
+   "promptEN": "Who does it? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film wird ___ jungen Team gemacht.",
+    "correctAnswer": "von einem",
+    "alternatives": [
+     "von ein",
+     "von einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Passiv mit von + Dativ.",
+   "erklaerung": [
+    {
+     "fa": "انجام‌دهنده در مجهول با von + Dativ می‌آید.",
+     "en": "In the passive the person follows von + Dativ."
+    },
+    {
+     "de": "Der Film wird von einem jungen Team gemacht.",
+     "fa": "یک گروه جوان فیلم را می‌سازد.",
+     "en": "The film is being made by a young team."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gemacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k1",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ sehr freundlich empfangen.",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "wurden",
+     "wurdest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Ich wurde sehr freundlich empfangen.",
+     "fa": "خیلی گرم از من استقبال کردند.",
+     "en": "I was given a very warm welcome."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "empfangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k2",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ gestern überall gesucht.",
+    "correctAnswer": "wurdest",
+    "alternatives": [
+     "wurde",
+     "wurdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Du wurdest gestern überall gesucht.",
+     "fa": "دیروز همه جا دنبالت می‌گشتند.",
+     "en": "People were looking for you everywhere yesterday."
+    }
+   ],
+   "symbole": [
+    "wurdest=v.w.pt",
+    "gesucht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k3",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das alte Rad ___ billig verkauft.",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "wurden",
+     "worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Das alte Rad wurde billig verkauft.",
+     "fa": "دوچرخه‌ی قدیمی را ارزان فروختند.",
+     "en": "The old bike was sold cheaply."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "verkauft=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k4",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ leider nicht gefragt.",
+    "correctAnswer": "wurden",
+    "alternatives": [
+     "wurde",
+     "wurdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Wir wurden leider nicht gefragt.",
+     "fa": "متأسفانه از ما نپرسیدند.",
+     "en": "Unfortunately we were not asked."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt",
+    "gefragt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k5",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ in dem Geschäft gut beraten.",
+    "correctAnswer": "wurdet",
+    "alternatives": [
+     "wurden",
+     "wurdest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Ihr wurdet in dem Geschäft gut beraten.",
+     "fa": "در آن مغازه خوب راهنمایی‌تان کردند.",
+     "en": "You were given good advice in that shop."
+    }
+   ],
+   "symbole": [
+    "wurdet=v.w.pt",
+    "beraten=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k6",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form von wurde.",
+   "promptFA": "شکل درست wurde را کامل کن.",
+   "promptEN": "Fill in the right form of wurde.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Gäste ___ zum Hotel gebracht.",
+    "correctAnswer": "wurden",
+    "alternatives": [
+     "wurde",
+     "wurdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Die Gäste wurden zum Hotel gebracht.",
+     "fa": "مهمان‌ها را به هتل بردند.",
+     "en": "The guests were taken to the hotel."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt",
+    "gebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k7",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Passiv im Perfekt: Ergänze das Hilfsverb.",
+   "promptFA": "مجهول در Perfekt: فعل کمکی را کامل کن.",
+   "promptEN": "Passive in the Perfekt: fill in the helping verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du ___ doch gewarnt worden!",
+    "correctAnswer": "bist",
+    "alternatives": [
+     "hast",
+     "wirst"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Du bist doch gewarnt worden!",
+     "fa": "به تو که هشدار داده بودند!",
+     "en": "But you were warned!"
+    }
+   ],
+   "symbole": [
+    "bist=v.wl",
+    "gewarnt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k8",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Passiv im Perfekt: Ergänze das Hilfsverb.",
+   "promptFA": "مجهول در Perfekt: فعل کمکی را کامل کن.",
+   "promptEN": "Passive in the Perfekt: fill in the helping verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Fenster ___ gestern geputzt worden.",
+    "correctAnswer": "sind",
+    "alternatives": [
+     "haben",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Fenster sind gestern geputzt worden.",
+     "fa": "پنجره‌ها را دیروز تمیز کردند.",
+     "en": "The windows were cleaned yesterday."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "geputzt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k9",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Passiv im Perfekt: Ergänze das Hilfsverb.",
+   "promptFA": "مجهول در Perfekt: فعل کمکی را کامل کن.",
+   "promptEN": "Passive in the Perfekt: fill in the helping verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ an der Grenze kontrolliert worden.",
+    "correctAnswer": "seid",
+    "alternatives": [
+     "habt",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Ihr seid an der Grenze kontrolliert worden.",
+     "fa": "سر مرز کنترلتان کردند.",
+     "en": "You were checked at the border."
+    }
+   ],
+   "symbole": [
+    "seid=v.wl",
+    "kontrolliert=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k10",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Passiv im Perfekt: Ergänze das Hilfsverb.",
+   "promptFA": "مجهول در Perfekt: فعل کمکی را کامل کن.",
+   "promptEN": "Passive in the Perfekt: fill in the helping verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Saft ___ schon getrunken worden.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wurde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Der Saft ist schon getrunken worden.",
+     "fa": "آبمیوه را خورده‌اند.",
+     "en": "The juice has already been drunk."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "getrunken=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k11",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Suppe · kochen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Die Suppe wurde gekocht."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Die Suppe wurde gekocht.",
+     "fa": "سوپ پخته شد.",
+     "en": "The soup was cooked."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gekocht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k12",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Suppe · kochen",
+    "instructionDE": "Bilde einen Satz im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Die Suppe ist gekocht worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Suppe ist gekocht worden.",
+     "fa": "سوپ پخته شده است.",
+     "en": "The soup has been cooked."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gekocht=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k13",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · nicht einladen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Ich wurde nicht eingeladen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Ich wurde nicht eingeladen.",
+     "fa": "مرا دعوت نکردند.",
+     "en": "I was not invited."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "eingeladen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k14",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · nicht einladen",
+    "instructionDE": "Bilde einen Satz im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Ich bin nicht eingeladen worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Ich bin nicht eingeladen worden.",
+     "fa": "مرا دعوت نکرده‌اند.",
+     "en": "I have not been invited."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "eingeladen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k15",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Betten · frisch beziehen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Die Betten wurden frisch bezogen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Die Betten wurden frisch bezogen.",
+     "fa": "ملحفه‌ی تخت‌ها را عوض کردند.",
+     "en": "The beds were made up with clean sheets."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt",
+    "bezogen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k16",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Betten · frisch beziehen",
+    "instructionDE": "Bilde einen Satz im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Die Betten sind frisch bezogen worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Betten sind frisch bezogen worden.",
+     "fa": "ملحفه‌ی تخت‌ها عوض شده است.",
+     "en": "The beds have been made up with clean sheets."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "bezogen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k17",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Dieb · verhaften",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Dieb wurde verhaftet."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "Der Dieb wurde verhaftet.",
+     "fa": "دزد دستگیر شد.",
+     "en": "The thief was arrested."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "verhaftet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k18",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Dieb · verhaften",
+    "instructionDE": "Bilde einen Satz im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Der Dieb ist verhaftet worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Der Dieb ist verhaftet worden.",
+     "fa": "دزد دستگیر شده است.",
+     "en": "The thief has been arrested."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "verhaftet=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k19",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Kind · müssen · impfen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Das Kind musste geimpft werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Das Kind musste geimpft werden.",
+     "fa": "بچه باید واکسن می‌زد.",
+     "en": "The child had to be vaccinated."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "geimpft=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k20",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Koffer (Plural) · müssen · wiegen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Die Koffer mussten gewogen werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Die Koffer mussten gewogen werden.",
+     "fa": "چمدان‌ها باید وزن می‌شدند.",
+     "en": "The suitcases had to be weighed."
+    }
+   ],
+   "symbole": [
+    "mussten=v.wo",
+    "gewogen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k21",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "du · müssen · wecken",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Du musstest geweckt werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Du musstest geweckt werden.",
+     "fa": "مجبور شدند بیدارت کنند.",
+     "en": "You had to be woken up."
+    }
+   ],
+   "symbole": [
+    "musstest=v.wo",
+    "geweckt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k22",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · wollen · ernst nehmen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Ich wollte ernst genommen werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Ich wollte ernst genommen werden.",
+     "fa": "می‌خواستم مرا جدی بگیرند.",
+     "en": "I wanted to be taken seriously."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo",
+    "genommen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k23",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Flug · können · nicht buchen",
+    "instructionDE": "Bilde einen Satz im Passiv mit Modalverb im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با فعل وجهی در Präteritum بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Flug konnte nicht gebucht werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Der Flug konnte nicht gebucht werden.",
+     "fa": "نشد پرواز را رزرو کنند.",
+     "en": "The flight could not be booked."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo",
+    "gebucht=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k24",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1791 · Mozarts Zauberflöte · zum ersten Mal spielen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "1791 wurde Mozarts Zauberflöte zum ersten Mal gespielt."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "1791 wurde Mozarts Zauberflöte zum ersten Mal gespielt.",
+     "fa": "سال ۱۷۹۱ «فلوت سحرآمیز» موتسارت برای اولین بار اجرا شد.",
+     "en": "Mozart's Magic Flute was first performed in 1791."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gespielt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k25",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1869 · der Suezkanal · eröffnen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "1869 wurde der Suezkanal eröffnet."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "1869 wurde der Suezkanal eröffnet.",
+     "fa": "سال ۱۸۶۹ کانال سوئز افتتاح شد.",
+     "en": "The Suez Canal was opened in 1869."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "eröffnet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k26",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1889 · der Eiffelturm · eröffnen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "1889 wurde der Eiffelturm eröffnet."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "1889 wurde der Eiffelturm eröffnet.",
+     "fa": "سال ۱۸۸۹ برج ایفل افتتاح شد.",
+     "en": "The Eiffel Tower was opened in 1889."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "eröffnet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k27",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1955 · der Staatsvertrag in Wien · unterschreiben",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "1955 wurde der Staatsvertrag in Wien unterschrieben."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "1955 wurde der Staatsvertrag in Wien unterschrieben.",
+     "fa": "سال ۱۹۵۵ پیمان دولتی اتریش در وین امضا شد.",
+     "en": "The Austrian State Treaty was signed in Vienna in 1955."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "unterschrieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k28",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1995 · Österreich · in die EU aufnehmen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "1995 wurde Österreich in die EU aufgenommen."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "1995 wurde Österreich in die EU aufgenommen.",
+     "fa": "سال ۱۹۹۵ اتریش به اتحادیه‌ی اروپا پذیرفته شد.",
+     "en": "Austria was admitted to the EU in 1995."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "aufgenommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k29",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "2002 · das Euro-Bargeld · einführen",
+    "instructionDE": "Bilde einen Satz im Passiv Präteritum. Beginne mit dem Jahr. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول در Präteritum بساز. با سال شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence in the Präteritum. Begin with the year. Write the whole sentence.",
+    "correctAnswer": "2002 wurde das Euro-Bargeld eingeführt."
+   },
+   "explanationAfterAnswerDE": "Passiv im Präteritum: wurde + Partizip II",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Präteritum: wurde و آخر جمله Partizip II.",
+     "en": "Passive in the Präteritum: wurde and the Partizip II at the end."
+    },
+    {
+     "de": "2002 wurde das Euro-Bargeld eingeführt.",
+     "fa": "سال ۲۰۰۲ پول نقد یورو رایج شد.",
+     "en": "Euro cash was introduced in 2002."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "eingeführt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k30",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wann · das Telefon · erfinden",
+    "instructionDE": "Bilde eine Frage im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک سؤال مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive question in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Wann ist das Telefon erfunden worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Wann ist das Telefon erfunden worden?",
+     "fa": "تلفن کی اختراع شد؟",
+     "en": "When was the telephone invented?"
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "erfunden=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k31",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "von wem · das Bild · malen",
+    "instructionDE": "Bilde eine Frage im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک سؤال مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive question in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Von wem ist das Bild gemalt worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Von wem ist das Bild gemalt worden?",
+     "fa": "این تابلو را چه کسی کشیده است؟",
+     "en": "Who was the picture painted by?"
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gemalt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k32",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wo · dein Auto · finden",
+    "instructionDE": "Bilde eine Frage im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک سؤال مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive question in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Wo ist dein Auto gefunden worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Wo ist dein Auto gefunden worden?",
+     "fa": "ماشینت را کجا پیدا کردند؟",
+     "en": "Where was your car found?"
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefunden=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k33",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "warum · der Flug · streichen",
+    "instructionDE": "Bilde eine Frage im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک سؤال مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive question in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Warum ist der Flug gestrichen worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Warum ist der Flug gestrichen worden?",
+     "fa": "چرا پرواز لغو شد؟",
+     "en": "Why was the flight cancelled?"
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gestrichen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k34",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wie oft · der Film · zeigen",
+    "instructionDE": "Bilde eine Frage im Passiv Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "یک سؤال مجهول در Perfekt بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive question in the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Wie oft ist der Film gezeigt worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Wie oft ist der Film gezeigt worden?",
+     "fa": "فیلم را چند بار نشان دادند؟",
+     "en": "How many times was the film shown?"
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gezeigt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k35",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wann",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wann",
+   "promptEN": "Put the words in order. Start with: Wann",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "worden",
+     "die",
+     "Wann",
+     "verschickt",
+     "Briefe"
+    ],
+    "correctSentence": "Wann sind die Briefe verschickt worden?"
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Wann sind die Briefe verschickt worden?",
+     "fa": "نامه‌ها کی فرستاده شد؟",
+     "en": "When were the letters sent?"
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "verschickt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k36",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Wäsche? (waschen)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Die Wäsche ist schon gewaschen worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Wäsche ist schon gewaschen worden.",
+     "fa": "لباس‌ها شسته شده است.",
+     "en": "The laundry has already been washed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gewaschen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k37",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Tisch? (decken)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Der Tisch ist schon gedeckt worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Der Tisch ist schon gedeckt worden.",
+     "fa": "میز چیده شده است.",
+     "en": "The table has already been set."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gedeckt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k38",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Blumen? (gießen)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Die Blumen sind schon gegossen worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Blumen sind schon gegossen worden.",
+     "fa": "به گل‌ها آب داده‌اند.",
+     "en": "The flowers have already been watered."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gegossen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k39",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Taxi? (bestellen)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Das Taxi ist schon bestellt worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Das Taxi ist schon bestellt worden.",
+     "fa": "تاکسی سفارش داده شده است.",
+     "en": "The taxi has already been ordered."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "bestellt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k40",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Nachbarn? (informieren)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Die Nachbarn sind schon informiert worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Die Nachbarn sind schon informiert worden.",
+     "fa": "به همسایه‌ها خبر داده‌اند.",
+     "en": "The neighbours have already been informed."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "informiert=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k41",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Hund? (füttern)",
+    "instructionDE": "Antworte im Passiv Perfekt mit schon. Schreib den ganzen Satz.",
+    "instructionFA": "با schon و مجهول در Perfekt جواب بده. کل جمله را بنویس.",
+    "instructionEN": "Answer in the passive Perfekt with schon. Write the whole sentence.",
+    "correctAnswer": "Der Hund ist schon gefüttert worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: Form von sein, am Ende Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt: شکل صرف‌شده‌ی sein و آخر جمله Partizip II و worden.",
+     "en": "Passive in the Perfekt: a form of sein, and the Partizip II plus worden at the end."
+    },
+    {
+     "de": "Der Hund ist schon gefüttert worden.",
+     "fa": "به سگ غذا داده‌اند.",
+     "en": "The dog has already been fed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefüttert=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k42",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "einen Saal mieten",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Ein Saal musste gemietet werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Ein Saal musste gemietet werden.",
+     "fa": "باید سالن اجاره می‌شد.",
+     "en": "A hall had to be rented."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "gemietet=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k43",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Gäste einladen",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Die Gäste mussten eingeladen werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Die Gäste mussten eingeladen werden.",
+     "fa": "باید مهمان‌ها دعوت می‌شدند.",
+     "en": "The guests had to be invited."
+    }
+   ],
+   "symbole": [
+    "mussten=v.wo",
+    "eingeladen=v.w.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k44",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "eine Torte bestellen",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Eine Torte musste bestellt werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Eine Torte musste bestellt werden.",
+     "fa": "باید کیک سفارش داده می‌شد.",
+     "en": "A cake had to be ordered."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "bestellt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k45",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Kleid ändern",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Das Kleid musste geändert werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Das Kleid musste geändert werden.",
+     "fa": "باید لباس اندازه می‌شد.",
+     "en": "The dress had to be altered."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "geändert=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k46",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "einen Fotografen suchen",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Ein Fotograf musste gesucht werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Ein Fotograf musste gesucht werden.",
+     "fa": "باید دنبال عکاس می‌گشتند.",
+     "en": "A photographer had to be found."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "gesucht=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k47",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Musik auswählen",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Die Musik musste ausgewählt werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Die Musik musste ausgewählt werden.",
+     "fa": "باید موسیقی انتخاب می‌شد.",
+     "en": "The music had to be chosen."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "ausgewählt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k48",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "den Raum schmücken",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Der Raum musste geschmückt werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Der Raum musste geschmückt werden.",
+     "fa": "باید اتاق تزیین می‌شد.",
+     "en": "The room had to be decorated."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "geschmückt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k49",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Ringe kaufen",
+    "instructionDE": "Vor der Hochzeit: Was musste gemacht werden? Antworte im Passiv. Schreib den ganzen Satz.",
+    "instructionFA": "قبل از عروسی چه کارهایی لازم بود؟ مجهول با musste بنویس. کل جمله را بنویس.",
+    "instructionEN": "Before the wedding: what had to be done? Answer in the passive with musste. Write the whole sentence.",
+    "correctAnswer": "Die Ringe mussten gekauft werden."
+   },
+   "explanationAfterAnswerDE": "Nur das Modalverb steht im Präteritum. Am Ende bleiben Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل وجهی به Präteritum می‌رود. آخر جمله Partizip II و werden می‌ماند.",
+     "en": "Only the modal verb is in the Präteritum. The Partizip II and werden stay at the end."
+    },
+    {
+     "de": "Die Ringe mussten gekauft werden.",
+     "fa": "باید حلقه‌ها خریده می‌شد.",
+     "en": "The rings had to be bought."
+    }
+   ],
+   "symbole": [
+    "mussten=v.wo",
+    "gekauft=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k50",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat den Patienten geröntgt.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Patient ist geröntgt worden."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Der Patient ist geröntgt worden.",
+     "fa": "از بیمار عکس رادیولوژی گرفته‌اند.",
+     "en": "The patient has been X-rayed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geröntgt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k51",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man musste den Verband wechseln.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Verband musste gewechselt werden."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Der Verband musste gewechselt werden.",
+     "fa": "پانسمان باید عوض می‌شد.",
+     "en": "The dressing had to be changed."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo",
+    "gewechselt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k52",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat die Angehörigen angerufen.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Die Angehörigen sind angerufen worden."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Die Angehörigen sind angerufen worden.",
+     "fa": "به خانواده‌ی بیمار زنگ زده‌اند.",
+     "en": "The relatives have been called."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "angerufen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k53",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man konnte das Fieber senken.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Das Fieber konnte gesenkt werden."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Das Fieber konnte gesenkt werden.",
+     "fa": "توانستند تب را پایین بیاورند.",
+     "en": "The fever could be brought down."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo",
+    "gesenkt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k54",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man misst den Blutdruck jeden Tag.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Blutdruck wird jeden Tag gemessen."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Der Blutdruck wird jeden Tag gemessen.",
+     "fa": "فشار خون را هر روز اندازه می‌گیرند.",
+     "en": "The blood pressure is taken every day."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gemessen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k55",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man brachte das Essen ins Zimmer.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Das Essen wurde ins Zimmer gebracht."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Das Essen wurde ins Zimmer gebracht.",
+     "fa": "غذا را به اتاق آوردند.",
+     "en": "The food was brought to the room."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k56",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat die Medikamente bestellt.",
+    "instructionDE": "Setze den Satz ins Passiv. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence in the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Die Medikamente sind bestellt worden."
+   },
+   "explanationAfterAnswerDE": "Die Zeit bleibt gleich, das Akkusativobjekt ist jetzt das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله عوض نمی‌شود و مفعول Akkusativ حالا فاعل است.",
+     "en": "The tense stays the same, and the Akkusativ object is now the subject."
+    },
+    {
+     "de": "Die Medikamente sind bestellt worden.",
+     "fa": "داروها سفارش داده شده است.",
+     "en": "The medicines have been ordered."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "bestellt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k57",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alte Brücke gesperrt!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Präteritum. Beginne mit: Eine alte Brücke. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Präteritum تبدیل کن. با Eine alte Brücke شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Präteritum. Begin with: Eine alte Brücke. Write the whole sentence.",
+    "correctAnswer": "Eine alte Brücke wurde gesperrt."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Eine alte Brücke wurde gesperrt.",
+     "fa": "یک پل قدیمی بسته شد.",
+     "en": "An old bridge was closed."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gesperrt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k58",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alte Brücke gesperrt!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Perfekt. Beginne mit: Eine alte Brücke. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Perfekt تبدیل کن. با Eine alte Brücke شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Perfekt. Begin with: Eine alte Brücke. Write the whole sentence.",
+    "correctAnswer": "Eine alte Brücke ist gesperrt worden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Eine alte Brücke ist gesperrt worden.",
+     "fa": "یک پل قدیمی بسته شده است.",
+     "en": "An old bridge has been closed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gesperrt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k59",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Auto im See gefunden!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Präteritum. Beginne mit: Ein Auto. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Präteritum تبدیل کن. با Ein Auto شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Präteritum. Begin with: Ein Auto. Write the whole sentence.",
+    "correctAnswer": "Ein Auto wurde im See gefunden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein Auto wurde im See gefunden.",
+     "fa": "یک ماشین در دریاچه پیدا شد.",
+     "en": "A car was found in the lake."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gefunden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k60",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Auto im See gefunden!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Perfekt. Beginne mit: Ein Auto. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Perfekt تبدیل کن. با Ein Auto شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Perfekt. Begin with: Ein Auto. Write the whole sentence.",
+    "correctAnswer": "Ein Auto ist im See gefunden worden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein Auto ist im See gefunden worden.",
+     "fa": "یک ماشین در دریاچه پیدا شده است.",
+     "en": "A car has been found in the lake."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefunden=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k61",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zwei Wanderer gerettet!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Präteritum. Beginne mit: Zwei Wanderer. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Präteritum تبدیل کن. با Zwei Wanderer شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Präteritum. Begin with: Zwei Wanderer. Write the whole sentence.",
+    "correctAnswer": "Zwei Wanderer wurden gerettet."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Zwei Wanderer wurden gerettet.",
+     "fa": "دو کوهنورد نجات پیدا کردند.",
+     "en": "Two hikers were rescued."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt",
+    "gerettet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k62",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zwei Wanderer gerettet!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Perfekt. Beginne mit: Zwei Wanderer. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Perfekt تبدیل کن. با Zwei Wanderer شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Perfekt. Begin with: Zwei Wanderer. Write the whole sentence.",
+    "correctAnswer": "Zwei Wanderer sind gerettet worden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Zwei Wanderer sind gerettet worden.",
+     "fa": "دو کوهنورد نجات پیدا کرده‌اند.",
+     "en": "Two hikers have been rescued."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gerettet=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k63",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Neues Krankenhaus gebaut!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Präteritum. Beginne mit: Ein neues Krankenhaus. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Präteritum تبدیل کن. با Ein neues Krankenhaus شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Präteritum. Begin with: Ein neues Krankenhaus. Write the whole sentence.",
+    "correctAnswer": "Ein neues Krankenhaus wurde gebaut."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein neues Krankenhaus wurde gebaut.",
+     "fa": "یک بیمارستان تازه ساخته شد.",
+     "en": "A new hospital was built."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gebaut=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k64",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Neues Krankenhaus gebaut!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Perfekt. Beginne mit: Ein neues Krankenhaus. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Perfekt تبدیل کن. با Ein neues Krankenhaus شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Perfekt. Begin with: Ein neues Krankenhaus. Write the whole sentence.",
+    "correctAnswer": "Ein neues Krankenhaus ist gebaut worden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein neues Krankenhaus ist gebaut worden.",
+     "fa": "یک بیمارستان تازه ساخته شده است.",
+     "en": "A new hospital has been built."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gebaut=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k65",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Teures Bild gestohlen!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Präteritum. Beginne mit: Ein teures Bild. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Präteritum تبدیل کن. با Ein teures Bild شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Präteritum. Begin with: Ein teures Bild. Write the whole sentence.",
+    "correctAnswer": "Ein teures Bild wurde gestohlen."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein teures Bild wurde gestohlen.",
+     "fa": "یک تابلوی گران‌قیمت دزدیده شد.",
+     "en": "An expensive picture was stolen."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "gestohlen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k66",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Teures Bild gestohlen!",
+    "instructionDE": "Schlagzeile: Schreib sie als Satz im Passiv Perfekt. Beginne mit: Ein teures Bild. Schreib den ganzen Satz.",
+    "instructionFA": "این تیتر خبر را به جمله‌ی مجهول در Perfekt تبدیل کن. با Ein teures Bild شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A headline: write it as a passive sentence in the Perfekt. Begin with: Ein teures Bild. Write the whole sentence.",
+    "correctAnswer": "Ein teures Bild ist gestohlen worden."
+   },
+   "explanationAfterAnswerDE": "In der Schlagzeile fehlen Artikel und Hilfsverb.",
+   "erklaerung": [
+    {
+     "fa": "در تیتر خبر آرتیکل و فعل کمکی حذف شده است.",
+     "en": "The headline leaves out the article and the helping verb."
+    },
+    {
+     "de": "Ein teures Bild ist gestohlen worden.",
+     "fa": "یک تابلوی گران‌قیمت دزدیده شده است.",
+     "en": "An expensive picture has been stolen."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gestohlen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k67",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Fenster ist repariert worden.",
+     "Das Fenster ist repariert geworden.",
+     "Das Fenster hat repariert worden."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Passiv hat werden kein ge-: worden",
+   "erklaerung": [
+    {
+     "fa": "در مجهول werden بدون ge می‌آید: worden.",
+     "en": "In the passive werden has no ge: worden."
+    },
+    {
+     "de": "Das Fenster ist repariert worden.",
+     "fa": "پنجره تعمیر شده است.",
+     "en": "The window has been repaired."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "repariert=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k68",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Weißt du, wann die Schule ___? (bauen)",
+    "correctAnswer": "gebaut wurde",
+    "alternatives": [
+     "wurde gebaut",
+     "gebaut worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Weißt du, wann die Schule gebaut wurde?",
+     "fa": "می‌دانی مدرسه کی ساخته شد؟",
+     "en": "Do you know when the school was built?"
+    }
+   ],
+   "symbole": [
+    "gebaut=v.k.p2",
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-vergangenheit-k69",
+   "lessonSlug": "passiv-vergangenheit",
+   "type": "fillBlank",
+   "promptDE": "Was steht am Ende? Ergänze.",
+   "promptFA": "آخر جمله چه می‌آید؟ کامل کن.",
+   "promptEN": "What goes at the end? Fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich glaube, dass der Schlüssel schon ___. (abgeben)",
+    "correctAnswer": "abgegeben worden ist",
+    "alternatives": [
+     "ist abgegeben worden",
+     "abgegeben ist worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das konjugierte Verb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل صرف‌شده آخر از همه می‌آید.",
+     "en": "In a subordinate clause the conjugated verb comes last."
+    },
+    {
+     "de": "Ich glaube, dass der Schlüssel schon abgegeben worden ist.",
+     "fa": "فکر می‌کنم کلید را تحویل داده‌اند.",
+     "en": "I think the key has already been handed in."
+    }
+   ],
+   "symbole": [
+    "abgegeben=v.w.p2",
+    "worden=v.w.p2",
+    "ist=v.wl"
    ]
   }
  ]

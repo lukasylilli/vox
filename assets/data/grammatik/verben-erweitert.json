@@ -13242,6 +13242,472 @@
    ]
   },
   {
+   "id": "werden-drei-aufgaben",
+   "slug": "werden-drei-aufgaben",
+   "titleDE": "werden hat drei Aufgaben: Veränderung, Passiv, Futur",
+   "titleFA": "فعل werden سه کار دارد: تغییر، مجهول، آینده",
+   "titleEN": "werden has three jobs: change, passive, future",
+   "levels": [
+    "B1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Schau auf das Wort, das dazugehört",
+     "headingFA": "به کلمه‌ای نگاه کن که با werden می‌آید",
+     "headingEN": "Look at the word that belongs to werden",
+     "bodyDE": "werden sieht immer gleich aus, hat aber drei Aufgaben. Das zweite Wort verrät sie: Nomen oder Adjektiv, Partizip II oder Infinitiv.",
+     "teile": [
+      {
+       "fa": "خود werden همیشه یک شکل دارد. کلمه‌ی دوم نشان می‌دهد کدام کار است:",
+       "en": "werden itself always looks the same. The second word shows which job it has:"
+      },
+      {
+       "de": "Er **wird Koch**.",
+       "fa": "او آشپز می‌شود.",
+       "en": "He is becoming a cook.",
+       "analyse": [
+        {
+         "de": "Koch",
+         "fa": "اسم: تغییر",
+         "en": "noun: change"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl"
+       ]
+      },
+      {
+       "de": "Die Suppe **wird gekocht**.",
+       "fa": "سوپ پخته می‌شود.",
+       "en": "The soup is being cooked.",
+       "analyse": [
+        {
+         "de": "gekocht",
+         "fa": "Partizip II: مجهول",
+         "en": "Partizip II: passive"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "gekocht=v.k.p2"
+       ]
+      },
+      {
+       "de": "Er **wird kochen**.",
+       "fa": "او آشپزی خواهد کرد.",
+       "en": "He will cook.",
+       "analyse": [
+        {
+         "de": "kochen",
+         "fa": "مصدر: آینده",
+         "en": "infinitive: future"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "kochen=v.k"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Veränderung: werden + Nomen oder Adjektiv",
+     "headingFA": "تغییر: werden + اسم یا صفت",
+     "headingEN": "Change: werden + noun or adjective",
+     "bodyDE": "Hier ist werden das einzige Verb: Etwas ist noch nicht so, aber bald. Berufe stehen ohne Artikel. So sagst du auch das Alter und langsame Veränderungen: immer wärmer.",
+     "teile": [
+      {
+       "fa": "اینجا werden تنها فعل جمله است و یعنی «شدن». شغل بدون آرتیکل می‌آید:",
+       "en": "Here werden is the only verb and means to become. Jobs have no article:"
+      },
+      {
+       "de": "Meine Cousine **wird** Pilotin.",
+       "fa": "دخترعمویم خلبان می‌شود.",
+       "en": "My cousin is going to be a pilot.",
+       "symbole": [
+        "wird=v.wl"
+       ]
+      },
+      {
+       "de": "Mir **wird** kalt.",
+       "fa": "دارد سردم می‌شود.",
+       "en": "I'm getting cold.",
+       "symbole": [
+        "wird=v.wl"
+       ]
+      },
+      {
+       "de": "Im März **wird** er vierzig.",
+       "fa": "ماه مارس چهل ساله می‌شود.",
+       "en": "He turns forty in March.",
+       "symbole": [
+        "wird=v.wl"
+       ]
+      },
+      {
+       "fa": "برای تغییر آهسته immer با Komparativ می‌آید:",
+       "en": "For a slow change use immer with the Komparativ:"
+      },
+      {
+       "de": "Die Mieten **werden immer höher**.",
+       "fa": "اجاره‌ها مدام بالاتر می‌رود.",
+       "en": "Rents are getting higher and higher.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Passiv: werden + Partizip II",
+     "headingFA": "مجهول: werden + Partizip II",
+     "headingEN": "Passive: werden + Partizip II",
+     "bodyDE": "Mit einem Partizip II ist es Passiv. Jemand macht etwas, aber du sagst nicht, wer: Das Bad wird geputzt.",
+     "teile": [
+      {
+       "fa": "با Partizip II جمله مجهول است. کسی کاری می‌کند، ولی نمی‌گویی چه کسی:",
+       "en": "With a Partizip II it is passive. Someone is doing something, but you do not say who:"
+      },
+      {
+       "de": "Leise, das Baby **wird** gerade **gewickelt**.",
+       "fa": "ساکت، دارند پوشک بچه را عوض می‌کنند.",
+       "en": "Quiet, the baby is being changed.",
+       "symbole": [
+        "wird=v.wl",
+        "gewickelt=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zukunft oder Vermutung: werden + Infinitiv",
+     "headingFA": "آینده یا حدس: werden + مصدر",
+     "headingEN": "Future or guess: werden + infinitive",
+     "bodyDE": "Mit einem Infinitiv ist es Futur I. Es geht um später oder um etwas, was du nur vermutest: Sie wird wohl schlafen.",
+     "teile": [
+      {
+       "fa": "با مصدر Futur I است: یا آینده یا چیزی که فقط حدس می‌زنی:",
+       "en": "With an infinitive it is Futur I: the future or something you only guess:"
+      },
+      {
+       "de": "Der Kurs **wird** im Oktober **beginnen**.",
+       "fa": "دوره ماه اکتبر شروع می‌شود.",
+       "en": "The course will begin in October.",
+       "analyse": [
+        {
+         "de": "Zukunft",
+         "fa": "آینده",
+         "en": "future"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "beginnen=v.w.u"
+       ]
+      },
+      {
+       "de": "Sie **wird** wohl schon **schlafen**.",
+       "fa": "لابد دیگر خوابیده.",
+       "en": "She is probably already asleep.",
+       "analyse": [
+        {
+         "de": "Vermutung",
+         "fa": "حدس",
+         "en": "guess"
+        }
+       ],
+       "symbole": [
+        "wird=v.wl",
+        "schlafen=v.w"
+       ]
+      },
+      {
+       "fa": "فرق مصدر و Partizip معنی را کاملاً عوض می‌کند:",
+       "en": "Infinitive or participle changes the meaning completely:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Er wird fragen",
+         "fa": "خودش سؤال می‌کند",
+         "en": "he asks"
+        },
+        {
+         "de": "Er wird gefragt",
+         "fa": "از او سؤال می‌کنند",
+         "en": "someone asks him"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Mit Modalverb: werden steht am Ende",
+     "headingFA": "با فعل وجهی: werden آخر جمله است",
+     "headingEN": "With a modal verb: werden is at the end",
+     "bodyDE": "Auch hier hilft das Wort davor. Nomen oder Adjektiv: Veränderung. Partizip II: Passiv.",
+     "teile": [
+      {
+       "fa": "اینجا هم کلمه‌ی قبل از werden را نگاه کن:",
+       "en": "Here too, look at the word before werden:"
+      },
+      {
+       "de": "Sie will **Richterin werden**.",
+       "fa": "می‌خواهد قاضی شود.",
+       "en": "She wants to become a judge.",
+       "analyse": [
+        {
+         "de": "Richterin",
+         "fa": "اسم: تغییر",
+         "en": "noun: change"
+        }
+       ],
+       "symbole": [
+        "will=v.wo",
+        "werden=v.wl"
+       ]
+      },
+      {
+       "de": "Der Rasen muss **gemäht werden**.",
+       "fa": "چمن باید کوتاه شود.",
+       "en": "The lawn has to be mowed.",
+       "analyse": [
+        {
+         "de": "gemäht",
+         "fa": "Partizip II: مجهول",
+         "en": "Partizip II: passive"
+        }
+       ],
+       "symbole": [
+        "muss=v.wo",
+        "gemäht=v.k.p2",
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "In der Vergangenheit: geworden oder worden",
+     "headingFA": "در گذشته: geworden یا worden",
+     "headingEN": "In the past: geworden or worden",
+     "bodyDE": "Im Präteritum heißt es immer wurde. Im Perfekt gibt es zwei Formen: Veränderung mit geworden, Passiv mit worden. Beide bilden das Perfekt mit sein.",
+     "teile": [
+      {
+       "fa": "در Präteritum همیشه wurde است. در Perfekt دو شکل داری: برای تغییر geworden و برای مجهول worden. هر دو با sein:",
+       "en": "In the Präteritum it is always wurde. The Perfekt has two forms: geworden for change and worden for the passive. Both use sein:"
+      },
+      {
+       "de": "Das Wetter **ist** schlecht **geworden**.",
+       "fa": "هوا بد شد.",
+       "en": "The weather has turned bad.",
+       "analyse": [
+        {
+         "de": "geworden",
+         "fa": "تغییر",
+         "en": "change"
+        }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "geworden=v.w.p2"
+       ]
+      },
+      {
+       "de": "Das Konzert **ist** abgesagt **worden**.",
+       "fa": "کنسرت لغو شد.",
+       "en": "The concert has been cancelled.",
+       "analyse": [
+        {
+         "de": "worden",
+         "fa": "مجهول",
+         "en": "passive"
+        }
+       ],
+       "symbole": [
+        "ist=v.wl",
+        "abgesagt=v.k.p2",
+        "worden=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Wenn du nicht schläfst, wirst du krank.",
+     "meaningFA": "اگر نخوابی، مریض می‌شوی.",
+     "meaningEN": "If you don't sleep, you'll get ill.",
+     "symbole": [
+      "wirst=v.wl"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Mein Bruder ist letztes Jahr Vater geworden.",
+     "meaningFA": "برادرم پارسال پدر شد.",
+     "meaningEN": "My brother became a father last year.",
+     "symbole": [
+      "ist=v.wl",
+      "geworden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Wohnung wird gerade gestrichen.",
+     "meaningFA": "دارند خانه را رنگ می‌زنند.",
+     "meaningEN": "The flat is being painted.",
+     "symbole": [
+      "wird=v.wl",
+      "gestrichen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Zug wird gleich abfahren.",
+     "meaningFA": "قطار همین الان راه می‌افتد.",
+     "meaningEN": "The train is about to leave.",
+     "symbole": [
+      "wird=v.wl",
+      "abfahren=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Pakete sind heute geliefert worden.",
+     "meaningFA": "بسته‌ها امروز رسید.",
+     "meaningEN": "The parcels were delivered today.",
+     "symbole": [
+      "sind=v.wl",
+      "geliefert=v.k.p2",
+      "worden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Abends wird es schnell dunkel.",
+     "meaningFA": "عصرها هوا زود تاریک می‌شود.",
+     "meaningEN": "It gets dark quickly in the evening.",
+     "symbole": [
+      "wird=v.wl"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Drei Aufgaben von werden",
+     "titleFA": "سه کار werden",
+     "titleEN": "Three jobs of werden",
+     "style": "simple",
+     "columns": [
+      "werden +",
+      "Präsens",
+      "Perfekt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Veränderung",
+       "cells": [
+        "Nomen",
+        "Sie wird Ärztin.",
+        "Sie ist Ärztin geworden."
+       ]
+      },
+      {
+       "rowLabel": "Veränderung",
+       "cells": [
+        "Adjektiv",
+        "Es wird spät.",
+        "Es ist spät geworden."
+       ]
+      },
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "Partizip II",
+        "Das Haus wird verkauft.",
+        "Das Haus ist verkauft worden."
+       ]
+      },
+      {
+       "rowLabel": "Zukunft",
+       "cells": [
+        "Infinitiv",
+        "Wir werden umziehen.",
+        "–"
+       ]
+      },
+      {
+       "rowLabel": "Vermutung",
+       "cells": [
+        "Infinitiv",
+        "Er wird wohl arbeiten.",
+        "–"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "zwei-partizipien",
+    "vorgangspassiv",
+    "futur-1",
+    "sein-haben-werden-wissen"
+   ],
+   "exerciseSlugs": [
+    "ex-futur-1-7",
+    "ex-werden-drei-aufgaben-k1",
+    "ex-werden-drei-aufgaben-k2",
+    "ex-werden-drei-aufgaben-k3",
+    "ex-werden-drei-aufgaben-k4",
+    "ex-werden-drei-aufgaben-k5",
+    "ex-werden-drei-aufgaben-k6",
+    "ex-werden-drei-aufgaben-k7",
+    "ex-werden-drei-aufgaben-k8",
+    "ex-werden-drei-aufgaben-k9",
+    "ex-werden-drei-aufgaben-k10",
+    "ex-werden-drei-aufgaben-k11",
+    "ex-werden-drei-aufgaben-k12",
+    "ex-werden-drei-aufgaben-k13",
+    "ex-werden-drei-aufgaben-k14",
+    "ex-werden-drei-aufgaben-k15",
+    "ex-werden-drei-aufgaben-k16",
+    "ex-werden-drei-aufgaben-k17",
+    "ex-werden-drei-aufgaben-k18",
+    "ex-werden-drei-aufgaben-k19",
+    "ex-werden-drei-aufgaben-k20",
+    "ex-werden-drei-aufgaben-k21",
+    "ex-werden-drei-aufgaben-k22",
+    "ex-werden-drei-aufgaben-k23",
+    "ex-werden-drei-aufgaben-k24",
+    "ex-werden-drei-aufgaben-k25",
+    "ex-werden-drei-aufgaben-k26",
+    "ex-werden-drei-aufgaben-k27",
+    "ex-werden-drei-aufgaben-k28",
+    "ex-werden-drei-aufgaben-k29",
+    "ex-werden-drei-aufgaben-k30",
+    "ex-werden-drei-aufgaben-k31",
+    "ex-werden-drei-aufgaben-k32",
+    "ex-werden-drei-aufgaben-k33",
+    "ex-werden-drei-aufgaben-k34",
+    "ex-werden-drei-aufgaben-k35",
+    "ex-werden-drei-aufgaben-k36",
+    "ex-werden-drei-aufgaben-k37",
+    "ex-werden-drei-aufgaben-k38",
+    "ex-werden-drei-aufgaben-k39",
+    "ex-werden-drei-aufgaben-k40"
+   ]
+  },
+  {
    "id": "zwei-partizipien",
    "slug": "zwei-partizipien",
    "titleDE": "geworden oder worden? gekonnt oder können?",
@@ -13270,7 +13736,7 @@
        "en": "He became a doctor.",
        "symbole": [
         "ist=v.wl",
-        "geworden=v.wl"
+        "geworden=v.w.p2"
        ]
       },
       {
@@ -13279,7 +13745,7 @@
        "en": "It got cold.",
        "symbole": [
         "ist=v.wl",
-        "geworden=v.wl"
+        "geworden=v.w.p2"
        ]
       }
      ]
@@ -13300,8 +13766,8 @@
        "fa": "خانه ساخته شد.",
        "en": "The house was built.",
        "symbole": [
-        "wurde=v.wl",
-        "gebaut=v.k"
+        "wurde=v.w.pt",
+        "gebaut=v.k.p2"
        ]
       },
       {
@@ -13314,8 +13780,8 @@
        "en": "The house has been built.",
        "symbole": [
         "ist=v.wl",
-        "gebaut=v.k",
-        "worden=v.wl"
+        "gebaut=v.k.p2",
+        "worden=v.w.p2"
        ]
       }
      ]
@@ -13414,7 +13880,7 @@
      ],
      "symbole": [
       "ist=v.wl",
-      "geworden=v.wl"
+      "geworden=v.w.p2"
      ]
     },
     {
@@ -13430,8 +13896,8 @@
       }
      ],
      "symbole": [
-      "wurde=v.wl",
-      "gebaut=v.k"
+      "wurde=v.w.pt",
+      "gebaut=v.k.p2"
      ]
     },
     {
@@ -13448,8 +13914,8 @@
      ],
      "symbole": [
       "ist=v.wl",
-      "gebaut=v.k",
-      "worden=v.wl"
+      "gebaut=v.k.p2",
+      "worden=v.w.p2"
      ]
     },
     {
@@ -13598,6 +14064,7 @@
     }
    ],
    "relatedSlugs": [
+    "werden-drei-aufgaben",
     "modalverben-vertiefung",
     "vorgangspassiv",
     "sein-haben-werden-wissen"
@@ -13611,7 +14078,23 @@
     "ex-unregzwp-6",
     "ex-unregzwp-7",
     "ex-unregzwp-8",
-    "ex-unregzwp-9"
+    "ex-unregzwp-9",
+    "ex-zwei-partizipien-k1",
+    "ex-zwei-partizipien-k2",
+    "ex-zwei-partizipien-k3",
+    "ex-zwei-partizipien-k4",
+    "ex-zwei-partizipien-k5",
+    "ex-zwei-partizipien-k6",
+    "ex-zwei-partizipien-k7",
+    "ex-zwei-partizipien-k8",
+    "ex-zwei-partizipien-k9",
+    "ex-zwei-partizipien-k10",
+    "ex-zwei-partizipien-k11",
+    "ex-zwei-partizipien-k12",
+    "ex-zwei-partizipien-k13",
+    "ex-zwei-partizipien-k14",
+    "ex-zwei-partizipien-k15",
+    "ex-zwei-partizipien-k16"
    ]
   },
   {
@@ -33901,7 +34384,7 @@
    "symbole": [
     "ist=v.wl",
     "operiert=v.k",
-    "worden=v.wl"
+    "worden=v.w.p2"
    ]
   },
   {
@@ -33935,7 +34418,7 @@
    ],
    "symbole": [
     "ist=v.wl",
-    "geworden=v.wl"
+    "geworden=v.w.p2"
    ]
   },
   {
@@ -34033,8 +34516,8 @@
    ],
    "symbole": [
     "ist=v.wl",
-    "gestohlen=v.w",
-    "worden=v.wl"
+    "gestohlen=v.w.p2",
+    "worden=v.w.p2"
    ]
   },
   {
@@ -34143,8 +34626,8 @@
    ],
    "symbole": [
     "ist=v.wl",
-    "untersucht=v.k.u",
-    "worden=v.wl"
+    "untersucht=v.k.p2",
+    "worden=v.w.p2"
    ]
   },
   {
@@ -61452,6 +61935,1938 @@
    ],
    "symbole": [
     "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-futur-1-7",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er wird Koch.",
+      "right": "werden + Nomen"
+     },
+     {
+      "left": "Er wird kochen.",
+      "right": "werden + Infinitiv (Futur)"
+     },
+     {
+      "left": "Die Suppe wird gekocht.",
+      "right": "werden + Partizip II (Passiv)"
+     },
+     {
+      "left": "Die Suppe wird kalt.",
+      "right": "werden + Adjektiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Er wird Koch. – werden + Nomen · Er wird kochen. – werden + Infinitiv (Futur) · Die Suppe wird gekocht. – werden + Partizip II (Passiv) · Die Suppe wird kalt. – werden + Adjektiv",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی کنار werden نشان می‌دهد معنی چیست.",
+     "en": "The word that goes with werden shows the meaning."
+    }
+   ],
+   "key": "futur-1/ex-futur-1-7"
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k1",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Meine Nichte möchte Tierärztin werden.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Passiv",
+     "Zukunft oder Vermutung",
+     "Veränderung"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Meine Nichte möchte Tierärztin werden.",
+     "fa": "خواهرزاده‌ام می‌خواهد دامپزشک شود.",
+     "en": "My niece wants to become a vet."
+    }
+   ],
+   "symbole": [
+    "möchte=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k2",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Nachher wird es wohl ein Gewitter geben.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Passiv",
+     "Veränderung",
+     "Zukunft oder Vermutung"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Nachher wird es wohl ein Gewitter geben.",
+     "fa": "لابد بعداً رعد و برق می‌زند.",
+     "en": "There will probably be a thunderstorm later."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k3",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Von dieser Arbeit wird man schnell müde.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zukunft oder Vermutung",
+     "Veränderung",
+     "Passiv"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Von dieser Arbeit wird man schnell müde.",
+     "fa": "آدم از این کار زود خسته می‌شود.",
+     "en": "This work makes you tired quickly."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k4",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Konferenz wird im März beginnen.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Veränderung",
+     "Passiv",
+     "Zukunft oder Vermutung"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Die Konferenz wird im März beginnen.",
+     "fa": "کنفرانس ماه مارس شروع می‌شود.",
+     "en": "The conference will begin in March."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "beginnen=v.w.u"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k5",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Das Obst wird geschnitten.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Veränderung",
+     "Passiv",
+     "Zukunft oder Vermutung"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Das Obst wird geschnitten.",
+     "fa": "میوه را تکه می‌کنند.",
+     "en": "The fruit is being cut."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "geschnitten=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k6",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Katze muss abgeholt werden.“ Was macht werden hier?",
+   "promptFA": "اینجا werden چه کاری دارد؟",
+   "promptEN": "What is werden doing here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zukunft oder Vermutung",
+     "Veränderung",
+     "Passiv"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Die Katze muss abgeholt werden.",
+     "fa": "باید بروند دنبال گربه.",
+     "en": "The cat has to be picked up."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "abgeholt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k7",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Königin ___ im Mai Wien besuchen.",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "werdet",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Die Königin wird im Mai Wien besuchen.",
+     "fa": "ملکه ماه مه از وین دیدن خواهد کرد.",
+     "en": "The queen will visit Vienna in May."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "besuchen=v.k.u"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k8",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn du so wenig schläfst, ___ du krank.",
+    "correctAnswer": "wirst",
+    "alternatives": [
+     "wird",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Wenn du so wenig schläfst, wirst du krank.",
+     "fa": "اگر این‌قدر کم بخوابی، مریض می‌شوی.",
+     "en": "If you sleep so little, you'll get ill."
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k9",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Cousin lernt viel, denn er will Richter ___.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "geworden",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb steht werden im Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی werden بدون تغییر آخر جمله می‌آید.",
+     "en": "With a modal verb, werden stands unchanged at the end."
+    },
+    {
+     "de": "Mein Cousin lernt viel, denn er will Richter werden.",
+     "fa": "پسرعمویم زیاد درس می‌خواند، چون می‌خواهد قاضی شود.",
+     "en": "My cousin studies a lot because he wants to become a judge."
+    }
+   ],
+   "symbole": [
+    "will=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k10",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In dieser Fabrik werden täglich 500 Stühle ___. (herstellen)",
+    "correctAnswer": "hergestellt",
+    "alternatives": [
+     "herstellen",
+     "herstellt"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "In dieser Fabrik werden täglich 500 Stühle hergestellt.",
+     "fa": "در این کارخانه روزی ۵۰۰ صندلی تولید می‌شود.",
+     "en": "500 chairs are made in this factory every day."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "hergestellt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k11",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Dezember ___ es schon um fünf dunkel.",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "werden",
+     "wirst"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Im Dezember wird es schon um fünf dunkel.",
+     "fa": "در دسامبر ساعت پنج هوا تاریک می‌شود.",
+     "en": "In December it gets dark at five."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k12",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kartoffeln werden vor dem Kochen ___. (waschen)",
+    "correctAnswer": "gewaschen",
+    "alternatives": [
+     "waschen",
+     "gewascht"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Kartoffeln werden vor dem Kochen gewaschen.",
+     "fa": "سیب‌زمینی را قبل از پختن می‌شویند.",
+     "en": "Potatoes are washed before cooking."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "gewaschen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k13",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Warum ___ du plötzlich so blass?",
+    "correctAnswer": "wirst",
+    "alternatives": [
+     "wird",
+     "werdest"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Warum wirst du plötzlich so blass?",
+     "fa": "چرا یک‌دفعه این‌قدر رنگت پرید؟",
+     "en": "Why are you suddenly turning so pale?"
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k14",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nächste Woche wird der Stadtrat über den Park ___.",
+    "correctAnswer": "diskutieren",
+    "alternatives": [
+     "diskutiert",
+     "zu diskutieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Nächste Woche wird der Stadtrat über den Park diskutieren.",
+     "fa": "شورای شهر هفته‌ی بعد درباره‌ی پارک بحث خواهد کرد.",
+     "en": "The city council will discuss the park next week."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "diskutieren=v.k"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k15",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Achtung, der Boden wird gerade ___! (wischen)",
+    "correctAnswer": "gewischt",
+    "alternatives": [
+     "wischen",
+     "wischt"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Achtung, der Boden wird gerade gewischt!",
+     "fa": "مواظب باش، دارند زمین را تی می‌کشند!",
+     "en": "Careful, the floor is being mopped!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gewischt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k16",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Flug aus Rom wird eine Stunde später ___.",
+    "correctAnswer": "landen",
+    "alternatives": [
+     "gelandet",
+     "landet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Der Flug aus Rom wird eine Stunde später landen.",
+     "fa": "پرواز رم یک ساعت دیرتر می‌نشیند.",
+     "en": "The flight from Rome will land an hour late."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k17",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Keine Sorge, sie wird uns rechtzeitig ___.",
+    "correctAnswer": "anrufen",
+    "alternatives": [
+     "angerufen",
+     "ruft an"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Keine Sorge, sie wird uns rechtzeitig anrufen.",
+     "fa": "نگران نباش، به موقع به ما زنگ می‌زند.",
+     "en": "Don't worry, she will call us in time."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "anrufen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k18",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Frühling ___ die Tage wieder länger.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "wird",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "werden + Nomen oder Adjektiv: Etwas verändert sich.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با اسم یا صفت یعنی چیزی عوض می‌شود.",
+     "en": "werden with a noun or adjective: something changes."
+    },
+    {
+     "de": "Im Frühling werden die Tage wieder länger.",
+     "fa": "بهار روزها دوباره بلندتر می‌شود.",
+     "en": "The days get longer again in spring."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k19",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "matching",
+   "promptDE": "Welche Aufgabe hat werden? Ordne zu.",
+   "promptFA": "فعل werden اینجا کدام کار را دارد؟ وصل کن.",
+   "promptEN": "Which job does werden have? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das Wetter wird schön.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Das Auto wird gewaschen.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Er wird wohl schlafen.",
+      "right": "Zukunft oder Vermutung"
+     },
+     {
+      "left": "Sie wird Chefin.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Der Kuchen wird geschnitten.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Wir werden gewinnen.",
+      "right": "Zukunft oder Vermutung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das zweite Wort: Nomen oder Adjektiv, Partizip II, Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "به کلمه‌ی دوم نگاه کن: اسم یا صفت، Partizip II یا مصدر.",
+     "en": "Look at the second word: noun or adjective, Partizip II, or infinitive."
+    }
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k20",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "matching",
+   "promptDE": "Welche Aufgabe hat werden? Ordne zu.",
+   "promptFA": "فعل werden اینجا کدام کار را دارد؟ وصل کن.",
+   "promptEN": "Which job does werden have? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wird … kalt",
+      "right": "Veränderung"
+     },
+     {
+      "left": "wird … gebaut",
+      "right": "Passiv"
+     },
+     {
+      "left": "wird … bauen",
+      "right": "Zukunft oder Vermutung"
+     },
+     {
+      "left": "wird … Lehrer",
+      "right": "Veränderung"
+     },
+     {
+      "left": "wird … verkauft",
+      "right": "Passiv"
+     },
+     {
+      "left": "wird … regnen",
+      "right": "Zukunft oder Vermutung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das zweite Wort: Nomen oder Adjektiv, Partizip II, Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "به کلمه‌ی دوم نگاه کن: اسم یا صفت، Partizip II یا مصدر.",
+     "en": "Look at the second word: noun or adjective, Partizip II, or infinitive."
+    }
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k21",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "matching",
+   "promptDE": "Welche Aufgabe hat werden? Ordne zu.",
+   "promptFA": "فعل werden اینجا کدام کار را دارد؟ وصل کن.",
+   "promptEN": "Which job does werden have? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mir wird schlecht.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Ein Arzt wird gerufen.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Das Licht wird angemacht.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Es wird dunkel.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Oma wird 80 Jahre alt.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Ein Kuchen wird gebacken.",
+      "right": "Passiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das zweite Wort: Nomen oder Adjektiv, Partizip II, Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "به کلمه‌ی دوم نگاه کن: اسم یا صفت، Partizip II یا مصدر.",
+     "en": "Look at the second word: noun or adjective, Partizip II, or infinitive."
+    }
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k22",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "matching",
+   "promptDE": "Welche Aufgabe hat werden? Ordne zu.",
+   "promptFA": "فعل werden اینجا کدام کار را دارد؟ وصل کن.",
+   "promptEN": "Which job does werden have? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Der Kaffee wird kalt.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Neuer Kaffee wird gekocht.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Er wird nervös.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Er wird geprüft.",
+      "right": "Passiv"
+     },
+     {
+      "left": "Das Kind wird müde.",
+      "right": "Veränderung"
+     },
+     {
+      "left": "Das Kind wird ins Bett gebracht.",
+      "right": "Passiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das zweite Wort: Nomen oder Adjektiv, Partizip II, Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "به کلمه‌ی دوم نگاه کن: اسم یا صفت، Partizip II یا مصدر.",
+     "en": "Look at the second word: noun or adjective, Partizip II, or infinitive."
+    }
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k23",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mir wird schlecht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Mir ist schlecht geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Mir ist schlecht geworden.",
+     "fa": "حالم بد شد.",
+     "en": "I started to feel sick."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k24",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ein Arzt wird gerufen.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Ein Arzt ist gerufen worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Ein Arzt ist gerufen worden.",
+     "fa": "دکتر خبر کردند.",
+     "en": "A doctor was called."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gerufen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k25",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wird dunkel.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Es ist dunkel geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Es ist dunkel geworden.",
+     "fa": "هوا تاریک شد.",
+     "en": "It has got dark."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k26",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Licht wird angemacht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Das Licht ist angemacht worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Das Licht ist angemacht worden.",
+     "fa": "چراغ را روشن کردند.",
+     "en": "The light has been switched on."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "angemacht=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k27",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Oma wird 80 Jahre alt.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Oma ist 80 Jahre alt geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Oma ist 80 Jahre alt geworden.",
+     "fa": "مادربزرگ ۸۰ ساله شد.",
+     "en": "Grandma has turned 80."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k28",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ein Kuchen wird gebacken.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Ein Kuchen ist gebacken worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Ein Kuchen ist gebacken worden.",
+     "fa": "یک کیک پختند.",
+     "en": "A cake has been baked."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gebacken=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k29",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Kaffee wird kalt.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Der Kaffee ist kalt geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Der Kaffee ist kalt geworden.",
+     "fa": "قهوه سرد شد.",
+     "en": "The coffee has gone cold."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k30",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Neuer Kaffee wird gekocht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Neuer Kaffee ist gekocht worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Neuer Kaffee ist gekocht worden.",
+     "fa": "قهوه‌ی تازه درست کردند.",
+     "en": "Fresh coffee has been made."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gekocht=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k31",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er wird nervös.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Er ist nervös geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Er ist nervös geworden.",
+     "fa": "مضطرب شد.",
+     "en": "He got nervous."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k32",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er wird geprüft.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Er ist geprüft worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Er ist geprüft worden.",
+     "fa": "از او امتحان گرفتند.",
+     "en": "He has been examined."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geprüft=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k33",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind wird müde.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Das Kind ist müde geworden."
+   },
+   "explanationAfterAnswerDE": "Veränderung im Perfekt: sein … geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر در Perfekt با sein و geworden ساخته می‌شود.",
+     "en": "A change in the Perfekt uses sein and geworden."
+    },
+    {
+     "de": "Das Kind ist müde geworden.",
+     "fa": "بچه خسته شد.",
+     "en": "The child has got tired."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k34",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind wird ins Bett gebracht.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Das Kind ist ins Bett gebracht worden."
+   },
+   "explanationAfterAnswerDE": "Passiv im Perfekt: sein … Partizip II + worden",
+   "erklaerung": [
+    {
+     "fa": "مجهول در Perfekt با sein، Partizip II و worden ساخته می‌شود.",
+     "en": "The passive in the Perfekt uses sein, the Partizip II and worden."
+    },
+    {
+     "de": "Das Kind ist ins Bett gebracht worden.",
+     "fa": "بچه را به تخت بردند.",
+     "en": "The child has been put to bed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gebracht=v.h.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k35",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Er wird fragen.“ Was bedeutet das?",
+   "promptFA": "این جمله یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Jemand stellt ihm eine Frage.",
+     "Er hat schon eine Frage gestellt.",
+     "Er stellt später eine Frage."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Er wird fragen.",
+     "fa": "او سؤال خواهد کرد.",
+     "en": "He will ask."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k36",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Er wird gefragt.“ Was bedeutet das?",
+   "promptFA": "این جمله یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er stellt später eine Frage.",
+     "Er ist unsicher.",
+     "Jemand stellt ihm eine Frage."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Er wird gefragt.",
+     "fa": "از او سؤال می‌کنند.",
+     "en": "He is being asked."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gefragt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k37",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Lehrerin wird anrufen.“ Was bedeutet das?",
+   "promptFA": "این جمله یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Jemand telefoniert mit der Lehrerin.",
+     "Die Lehrerin telefoniert später.",
+     "Die Lehrerin hat schon telefoniert."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "werden + Infinitiv: Zukunft oder Vermutung",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با مصدر یعنی آینده یا حدس.",
+     "en": "werden with an infinitive: future or guess."
+    },
+    {
+     "de": "Die Lehrerin wird anrufen.",
+     "fa": "معلم زنگ خواهد زد.",
+     "en": "The teacher will call."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "anrufen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k38",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Lehrerin wird angerufen.“ Was bedeutet das?",
+   "promptFA": "این جمله یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Lehrerin telefoniert später.",
+     "Die Lehrerin braucht ein Telefon.",
+     "Jemand telefoniert mit der Lehrerin."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "werden + Partizip II ist Passiv.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با Partizip II مجهول است.",
+     "en": "werden with a Partizip II is passive."
+    },
+    {
+     "de": "Die Lehrerin wird angerufen.",
+     "fa": "به معلم زنگ می‌زنند.",
+     "en": "The teacher is being called."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "angerufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k39",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "mein Sohn · Koch werden · wollen",
+    "instructionDE": "Bilde einen Satz mit dem Modalverb im Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی یک جمله در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence with the modal verb in the present. Write the whole sentence.",
+    "correctAnswer": "Mein Sohn will Koch werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb steht werden im Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی werden بدون تغییر آخر جمله می‌آید.",
+     "en": "With a modal verb, werden stands unchanged at the end."
+    },
+    {
+     "de": "Mein Sohn will Koch werden.",
+     "fa": "پسرم می‌خواهد آشپز شود.",
+     "en": "My son wants to become a cook."
+    }
+   ],
+   "symbole": [
+    "will=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-werden-drei-aufgaben-k40",
+   "lessonSlug": "werden-drei-aufgaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Fenster · putzen · müssen",
+    "instructionDE": "Bilde einen Satz im Passiv mit dem Modalverb im Präsens. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی یک جمله‌ی مجهول در زمان حال بساز. کل جمله را بنویس.",
+    "instructionEN": "Make a passive sentence with the modal verb in the present. Write the whole sentence.",
+    "correctAnswer": "Das Fenster muss geputzt werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb steht werden im Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی werden بدون تغییر آخر جمله می‌آید.",
+     "en": "With a modal verb, werden stands unchanged at the end."
+    },
+    {
+     "de": "Das Fenster muss geputzt werden.",
+     "fa": "پنجره باید تمیز شود.",
+     "en": "The window has to be cleaned."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "geputzt=v.k.p2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k1",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern ist das Bad geputzt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Gestern ist das Bad geputzt worden.",
+     "fa": "دیروز حمام را تمیز کردند.",
+     "en": "The bathroom was cleaned yesterday."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geputzt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k2",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Tochter ist schon zwölf ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Unsere Tochter ist schon zwölf geworden.",
+     "fa": "دخترمان دیگر دوازده ساله شد.",
+     "en": "Our daughter has already turned twelve."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k3",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin leider nicht angerufen ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Ich bin leider nicht angerufen worden.",
+     "fa": "متأسفانه به من زنگ نزدند.",
+     "en": "Unfortunately I wasn't called."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl",
+    "angerufen=v.w.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k4",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier sind früher Schuhe hergestellt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Hier sind früher Schuhe hergestellt worden.",
+     "fa": "اینجا قبلاً کفش تولید می‌کردند.",
+     "en": "Shoes used to be made here."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "hergestellt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k5",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sein Bruder ist Polizist ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Sein Bruder ist Polizist geworden.",
+     "fa": "برادرش پلیس شد.",
+     "en": "His brother became a policeman."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k6",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Milch ist sauer ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Die Milch ist sauer geworden.",
+     "fa": "شیر ترش شده است.",
+     "en": "The milk has gone sour."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k7",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "2019 ist sie Direktorin ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "2019 ist sie Direktorin geworden.",
+     "fa": "سال ۲۰۱۹ مدیر شد.",
+     "en": "She became director in 2019."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k8",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است: worden یا geworden؟ کامل کن.",
+   "promptEN": "Which is right: worden or geworden? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Später ist der Zeuge noch einmal befragt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Später ist der Zeuge noch einmal befragt worden.",
+     "fa": "بعداً یک بار دیگر از شاهد بازجویی کردند.",
+     "en": "The witness was questioned again later."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "befragt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k9",
+   "lessonSlug": "zwei-partizipien",
+   "type": "matching",
+   "promptDE": "Welches Wort fehlt am Ende? Ordne zu.",
+   "promptFA": "آخر جمله کدام کلمه می‌آید؟ وصل کن.",
+   "promptEN": "Which word is missing at the end? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Es ist warm …",
+      "right": "geworden"
+     },
+     {
+      "left": "Das Bild ist gemalt …",
+      "right": "worden"
+     },
+     {
+      "left": "Er ist reich …",
+      "right": "geworden"
+     },
+     {
+      "left": "Sie ist gewählt …",
+      "right": "worden"
+     },
+     {
+      "left": "Er ist Vater …",
+      "right": "geworden"
+     },
+     {
+      "left": "Das Haus ist verkauft …",
+      "right": "worden"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    }
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k10",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als Mädchen wollte Nora Sängerin ___.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "geworden",
+     "worden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach einem Modalverb und im Präsens Passiv: werden",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل وجهی و در مجهول زمان حال werden می‌آید.",
+     "en": "After a modal verb and in the present passive: werden."
+    },
+    {
+     "de": "Als Mädchen wollte Nora Sängerin werden.",
+     "fa": "نورا وقتی دختربچه بود می‌خواست خواننده شود.",
+     "en": "As a girl Nora wanted to become a singer."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k11",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf der Bühne ist sie aber immer rot ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Auf der Bühne ist sie aber immer rot geworden.",
+     "fa": "ولی روی صحنه همیشه سرخ می‌شد.",
+     "en": "But she always went red on stage."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k12",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Von der Jury ist sie nie ausgewählt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Von der Jury ist sie nie ausgewählt worden.",
+     "fa": "هیئت داوران هیچ‌وقت انتخابش نکرد.",
+     "en": "She was never chosen by the jury."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "ausgewählt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k13",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auch ihre Stimme ist nicht besser ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Auch ihre Stimme ist nicht besser geworden.",
+     "fa": "صدایش هم بهتر نشد.",
+     "en": "Her voice didn't get any better either."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k14",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Später ist sie in einer Bäckerei eingestellt ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: Neben worden steht immer ein anderes Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: کنار worden همیشه یک Partizip II دیگر هست.",
+     "en": "Passive: next to worden there is always another Partizip II."
+    },
+    {
+     "de": "Später ist sie in einer Bäckerei eingestellt worden.",
+     "fa": "بعدها در یک نانوایی استخدام شد.",
+     "en": "Later she was hired by a bakery."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "eingestellt=v.k.p2",
+    "worden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k15",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort ___ gute Leute ordentlich bezahlt.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "worden",
+     "geworden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach einem Modalverb und im Präsens Passiv: werden",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل وجهی و در مجهول زمان حال werden می‌آید.",
+     "en": "After a modal verb and in the present passive: werden."
+    },
+    {
+     "de": "Dort werden gute Leute ordentlich bezahlt.",
+     "fa": "آنجا به آدم‌های خوب حقوق مناسبی می‌دهند.",
+     "en": "Good people are paid decently there."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "bezahlt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-zwei-partizipien-k16",
+   "lessonSlug": "zwei-partizipien",
+   "type": "fillBlank",
+   "promptDE": "werden, worden oder geworden? Ergänze.",
+   "promptFA": "کدام درست است؟ کامل کن.",
+   "promptEN": "Which one is right? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute ist das Singen ihr Hobby ___.",
+    "correctAnswer": "geworden",
+    "alternatives": [
+     "worden",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Veränderung mit Nomen oder Adjektiv: geworden",
+   "erklaerung": [
+    {
+     "fa": "تغییر با اسم یا صفت: geworden.",
+     "en": "A change with a noun or adjective: geworden."
+    },
+    {
+     "de": "Heute ist das Singen ihr Hobby geworden.",
+     "fa": "امروز آواز خواندن سرگرمی‌اش شده است.",
+     "en": "Today singing has become her hobby."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geworden=v.w.p2"
    ]
   }
  ]

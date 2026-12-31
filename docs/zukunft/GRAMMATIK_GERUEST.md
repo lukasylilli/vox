@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۴ ✅ (2026-12-31):** فصل‌های A57 تا A60 (مجهول، Futur I، سه کار werden) کامل شد؛ دو درس تازه: `passiv-vergangenheit` (A58، فصل خالی بود؛ گذشته از `vorgangspassiv` جدا و هر دو از نو نوشته شد) و `werden-drei-aufgaben` (A60). پنج تمرین با `key` جابه‌جا شد. ۲۱۵ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۱۳ ✅ (2026-12-31):** فصل‌های A53 تا A56 (فعل با حرف اضافه، dafür / wofür، Konjunktiv II) کامل شد؛ درس تازه: `daneben-danach-dabei` (A54)، چون مکان و زمان با da در هیچ درسی نبود. ۱۷۰ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۱۲ ✅ (2026-12-31):** فصل‌های A49 تا A52 (Präteritum، Plusquamperfekt، mich یا mir، فعل جداشدنی و جدانشدنی) کامل شد؛ درس تازه لازم نبود: ۱۵ بخش توضیح، یک جدول «دو فعل در همه‌ی شکل‌ها» و ۲۳۸ تمرین در هفت درس موجود.
@@ -242,10 +244,10 @@
 | A54 | Präpositionaladverbien (dafür, wofür) | B1 | 128 | ✅ | ✅ | ✅ |
 | A55 | Konjunktiv II: Formen | B1 | 130 | ✅ | ✅ | ✅ |
 | A56 | Konjunktiv II: Gebrauch | B1 | 132 | ✅ | ✅ | ✅ |
-| A57 | Passiv, Teil 1 (Präsens) | B1 | 134 | ✅ | ✅ | [ ] |
-| A58 | Passiv, Teil 2 (Vergangenheit) | B1 | 136 | ✅ | خالی | [ ] |
-| A59 | Futur I: Zukunft und Vermutung | B1 | 138 | ✅ | ✅ | [ ] |
-| A60 | Funktionen von werden | B1 | 140 | ✅ | ✅ | [ ] |
+| A57 | Passiv, Teil 1 (Präsens) | B1 | 134 | ✅ | ✅ | ✅ |
+| A58 | Passiv, Teil 2 (Vergangenheit) | B1 | 136 | ✅ | ✅ | ✅ |
+| A59 | Futur I: Zukunft und Vermutung | B1 | 138 | ✅ | ✅ | ✅ |
+| A60 | Funktionen von werden | B1 | 140 | ✅ | ✅ | ✅ |
 | A61 | Das Verb lassen | B1 | 142 | ✅ | خالی | [ ] |
 | A62 | Positions- und Richtungsverben | B1 | 144 | ✅ | ✅ | [ ] |
 
@@ -522,8 +524,9 @@
 | A55 Konjunktiv II: Formen | B1 | 130، 131 | `konjunktiv-2-gegenwart` |
 | A56 Konjunktiv II: Gebrauch | B1 | 132، 133 | `hoeflichkeit-konjunktiv` (A2 ⇐ حالا B1) · `modalverben-rat-konjunktiv` · `irreale-bedingungssaetze` |
 | A57 Passiv, Teil 1 (Präsens) | B1 | 134، 135 | `vorgangspassiv` |
+| A58 Passiv, Teil 2 (Vergangenheit) | B1 | 136، 137 | `passiv-vergangenheit` (تازه، دور ۱۴) |
 | A59 Futur I: Zukunft und Vermutung | B1 | 138، 139 | `futur-1` |
-| A60 Funktionen von werden | B1 | 140، 141 | `zwei-partizipien` |
+| A60 Funktionen von werden | B1 | 140، 141 | `werden-drei-aufgaben` (تازه، دور ۱۴) · `zwei-partizipien` |
 | A62 Positions- und Richtungsverben | B1 | 144، 145 | `positionsverben` (A1 ⇐ حالا B1) · `positionsverben-wohin` (A2 ⇐ حالا B1) · `liegen-oder-legen` (A2 ⇐ حالا B1) · `liegen-oder-stehen` (A2 ⇐ حالا B1) · `positionsverben-perfekt` (A2 ⇐ حالا B1) · `positionsverben-praeteritum` · `haengen-gehangen-gehaengt` · `positionsverben-fehler` |
 | A63 Genitiv | B1 | 148، 149 | `genitiv` |
 | A64 n-Deklination | B1 | 150، 151 | `n-deklination` |
@@ -546,7 +549,7 @@
 **برای مرحله‌ی ۴ یادت باشد (از خود صفحه‌ها):**
 - در فصل‌های A1 بعضی تمرین‌ها کنارشان علامت A2 دارند (مثلاً A9 تمرین ۵ تا ۸). درس همان سطح فصل را دارد.
 - `relativpronomen-relativsaetze` هر دو فصل A70 و A71 را دارد ⇒ بخش آسان به A70.
-- `passiv-mit-modalverb`: زمان حالش در A57 و گذشته‌اش در A58 هم هست؛ برای B15 نگه داشته شد.
+- `passiv-mit-modalverb`: برای B15 نگه داشته شد. پایه‌اش (زمان حال و Präteritum) از دور ۱۴ در `vorgangspassiv` و `passiv-vergangenheit` هست.
 - اختلاف خود کتاب: A17 (Dativ) در فهرست بی‌علامت = A1، ولی بالای صفحه‌ی ۴۴ علامت A2 دارد · A40 در فهرست A2، ولی صفحه‌ی ۹۸ بی‌علامت است. تصمیم Lukas: طبق فهرست.
 - ترتیب داخل فصل از ترتیب کاتالوگ می‌آید؛ در A42 باید `nebensaetze-einfuehrung` اول و `modalverben-nebensatz` آخر باشد، در A49 `praeteritum` اول. در پایان مرحله‌ی ۲، همراه شماره‌ی Lektion بر اساس فصل، درست شود.
 - بعضی صفحه‌های تمرین در PDF سروته اسکن شده‌اند (۷۷، ۱۲۳، ۱۲۵، ۱۲۷، ۱۳۱، ۱۳۳، ۱۳۷، ۱۳۹، ۱۴۱، ۱۴۳، ۱۴۵، ۱۴۹، ۱۵۱، ۱۵۵، ۱۵۹)؛ قبل از خواندن بچرخان.
@@ -828,4 +831,8 @@
 | **A54** | 59 | 27 | 100 |
 | **A55** | 47 | 11 | 57 |
 | **A56** | 38 | 32 | 75 |
+| **A57** | 40 | 11 | 58 |
+| **A58** | 64 | 0 | 76 |
+| **A59** | 38 | 11 | 47 |
+| **A60** | 87 | 12 | 97 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

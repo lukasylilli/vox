@@ -248,8 +248,10 @@ void main() {
       await tester.tap(find.text('Niveau › Kapitel'));
       await tester.pumpAndSettle();
       await tippen('grammatik_filter_anzeigen');
-      final leer = katalog.kapitel.firstWhere(
-          (k) => !katalog.eintraege.any((e) => e.kapitel == k.id));
+      // Leer heißt: keine Lektion und keine häufige Frage (A61 hat eine).
+      final leer = katalog.kapitel.firstWhere((k) =>
+          !katalog.eintraege.any((e) => e.kapitel == k.id) &&
+          !katalog.fragen.any((f) => f.kapitel.contains(k.id)));
       for (final o in [leer.niveaus.first, leer.teil, leer.id]) {
         await tippen('ordner_$o');
       }

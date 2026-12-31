@@ -2839,10 +2839,10 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Das Futur I wird mit 'werden' (konjugiert) + Infinitiv gebildet. Es drückt eine Zukunftshandlung oder eine Vermutung aus. Im Alltag wird oft einfach das Präsens mit einer Zeitangabe verwendet.",
+     "headingDE": "werden + Infinitiv",
+     "headingFA": "ساخت: werden + مصدر",
+     "headingEN": "werden + infinitive",
+     "bodyDE": "Das Futur I bildest du mit werden + Infinitiv. Es hat zwei Bedeutungen: Zukunft oder Vermutung.",
      "teile": [
       {
        "fa": "زمان Futur I آینده یا حدس را می‌گوید. ساختش werden + مصدر است:",
@@ -2879,15 +2879,6 @@
         "wird=v.wl",
         "sein=v.wl"
        ]
-      },
-      {
-       "fa": "در گفت‌وگو معمولاً زمان حال با یک کلمه‌ی زمان کافی است:",
-       "en": "In conversation the present with a time word is usually enough:"
-      },
-      {
-       "de": "**Morgen rufe** ich dich an.",
-       "fa": "فردا به تو زنگ می‌زنم.",
-       "en": "I'll call you tomorrow."
       }
      ]
     },
@@ -2938,60 +2929,124 @@
     },
     {
      "id": "block-3",
-     "headingDE": "Ein Verb, drei Aufgaben",
-     "headingFA": "یک فعل، سه کار",
-     "headingEN": "One verb, three jobs",
-     "bodyDE": "werden allein bedeutet eine Veränderung. werden + Infinitiv ist Futur, werden + Partizip II ist Passiv.",
+     "headingDE": "Vermutung: wohl, wahrscheinlich, vielleicht",
+     "headingFA": "حدس: wohl، wahrscheinlich، vielleicht",
+     "headingEN": "Guesses: wohl, wahrscheinlich, vielleicht",
+     "bodyDE": "Mit werden + Infinitiv sagst du oft, was du vermutest, auch für jetzt. Ein kleines Wort zeigt, wie sicher du bist: bestimmt, wahrscheinlich, wohl, vielleicht. Der Satz bedeutet dasselbe wie: Ich glaube, dass …",
      "teile": [
       {
-       "fa": "به کلمه‌ی کنار werden نگاه کن:",
-       "en": "Look at the word that goes with werden:"
+       "fa": "با werden + مصدر خیلی وقت‌ها حدس می‌زنی، حتی درباره‌ی همین الان. یک کلمه‌ی کوچک نشان می‌دهد چقدر مطمئنی:",
+       "en": "With werden + infinitive you often make a guess, even about right now. A small word shows how sure you are:"
       },
       {
-       "de": "Er **wird Koch**.",
-       "fa": "او آشپز می‌شود.",
-       "en": "He is becoming a cook.",
        "analyse": [
         {
-         "de": "Koch",
-         "fa": "اسم: تغییر، «شدن»",
-         "en": "noun: change, to become"
+         "de": "bestimmt",
+         "fa": "تقریباً مطمئن",
+         "en": "almost certain"
+        },
+        {
+         "de": "wahrscheinlich",
+         "fa": "به احتمال زیاد",
+         "en": "probably"
+        },
+        {
+         "de": "wohl",
+         "fa": "حدس عادی",
+         "en": "a normal guess"
+        },
+        {
+         "de": "vielleicht",
+         "fa": "شاید",
+         "en": "perhaps"
+        }
+       ]
+      },
+      {
+       "de": "Ich glaube, dass sie im Stau steht.",
+       "fa": "فکر می‌کنم در ترافیک مانده.",
+       "en": "I think she is stuck in traffic."
+      },
+      {
+       "de": "Sie **wird wohl** im Stau **stehen**.",
+       "fa": "لابد در ترافیک مانده.",
+       "en": "She is probably stuck in traffic.",
+       "analyse": [
+        {
+         "de": "wohl",
+         "fa": "همان حدس، کوتاه‌تر",
+         "en": "the same guess, shorter"
         }
        ],
+       "symbole": [
+        "wird=v.wl",
+        "stehen=v.w"
+       ]
+      },
+      {
+       "de": "Es klingelt. Das **wird** der Nachbar **sein**.",
+       "fa": "زنگ می‌زنند. حتماً همسایه است.",
+       "en": "The doorbell is ringing. That will be the neighbour.",
        "symbole": [
         "wird=v.wl"
        ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Zukunft: Nachrichten oder Alltag?",
+     "headingFA": "آینده: خبر رسمی یا گفت‌وگوی روزمره؟",
+     "headingEN": "The future: news or everyday talk?",
+     "bodyDE": "In Nachrichten, Reden und offiziellen Texten steht für die Zukunft oft das Futur I. Mit Freunden nimmst du das Präsens und ein Zeitwort: morgen, am Samstag, nächstes Jahr.",
+     "teile": [
+      {
+       "fa": "در خبر، سخنرانی و نوشته‌ی رسمی برای آینده Futur I می‌آید:",
+       "en": "News, speeches and official texts use the Futur I for the future:"
       },
       {
-       "de": "Er **wird kochen**.",
-       "fa": "او آشپزی خواهد کرد.",
-       "en": "He will cook.",
+       "de": "Die Kanzlerin **wird** im Juni nach Japan **reisen**.",
+       "fa": "صدراعظم ماه ژوئن به ژاپن سفر خواهد کرد.",
+       "en": "The chancellor will travel to Japan in June.",
        "analyse": [
         {
-         "de": "kochen",
-         "fa": "مصدر: آینده",
-         "en": "infinitive: future"
+         "de": "Nachrichten",
+         "fa": "رسمی",
+         "en": "formal"
         }
        ],
        "symbole": [
         "wird=v.wl",
-        "kochen=v.k"
+        "reisen=v.k"
        ]
       },
       {
-       "de": "Die Suppe **wird gekocht**.",
-       "fa": "سوپ پخته می‌شود.",
-       "en": "The soup is being cooked.",
+       "fa": "با دوستان زمان حال و یک کلمه‌ی زمان کافی است:",
+       "en": "With friends the present and a time word are enough:"
+      },
+      {
+       "de": "Im Juni **fliege** ich nach Japan!",
+       "fa": "ژوئن می‌روم ژاپن!",
+       "en": "I'm flying to Japan in June!",
        "analyse": [
         {
-         "de": "gekocht",
-         "fa": "Partizip II: مجهول",
-         "en": "Partizip II: passive"
+         "de": "im Gespräch",
+         "fa": "خودمانی",
+         "en": "informal"
         }
-       ],
+       ]
+      },
+      {
+       "fa": "برای قول و پیش‌بینی در گفت‌وگو هم Futur I طبیعی است:",
+       "en": "For promises and predictions the Futur I is natural in conversation too:"
+      },
+      {
+       "de": "Ich **werde** dir **helfen**, versprochen!",
+       "fa": "کمکت می‌کنم، قول می‌دهم!",
+       "en": "I'll help you, I promise!",
        "symbole": [
-        "wird=v.wl",
-        "gekocht=v.k.p2"
+        "werde=v.wl",
+        "helfen=v.w"
        ]
       }
      ]
@@ -3123,6 +3178,7 @@
     }
    ],
    "relatedSlugs": [
+    "werden-drei-aufgaben",
     "futur-2"
    ],
    "exerciseSlugs": [
@@ -3132,8 +3188,43 @@
     "ex-fut1-4",
     "ex-futur-1-5",
     "ex-futur-1-6",
-    "ex-futur-1-7",
-    "ex-futur-1-8"
+    "ex-futur-1-8",
+    "ex-futur-1-k1",
+    "ex-futur-1-k2",
+    "ex-futur-1-k3",
+    "ex-futur-1-k4",
+    "ex-futur-1-k5",
+    "ex-futur-1-k6",
+    "ex-futur-1-k7",
+    "ex-futur-1-k8",
+    "ex-futur-1-k9",
+    "ex-futur-1-k10",
+    "ex-futur-1-k11",
+    "ex-futur-1-k12",
+    "ex-futur-1-k13",
+    "ex-futur-1-k14",
+    "ex-futur-1-k15",
+    "ex-futur-1-k16",
+    "ex-futur-1-k17",
+    "ex-futur-1-k18",
+    "ex-futur-1-k19",
+    "ex-futur-1-k20",
+    "ex-futur-1-k21",
+    "ex-futur-1-k22",
+    "ex-futur-1-k23",
+    "ex-futur-1-k24",
+    "ex-futur-1-k25",
+    "ex-futur-1-k26",
+    "ex-futur-1-k27",
+    "ex-futur-1-k28",
+    "ex-futur-1-k29",
+    "ex-futur-1-k30",
+    "ex-futur-1-k31",
+    "ex-futur-1-k32",
+    "ex-futur-1-k33",
+    "ex-futur-1-k34",
+    "ex-futur-1-k35",
+    "ex-futur-1-k36"
    ]
   },
   {
@@ -5378,42 +5469,6 @@
    "symbole": [
     "kommen=v.w",
     "wird=v.wl"
-   ]
-  },
-  {
-   "id": "ex-futur-1-7",
-   "lessonSlug": "futur-1",
-   "type": "matching",
-   "promptDE": "Was passt zusammen? Ordne zu.",
-   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
-   "promptEN": "What goes together? Match.",
-   "payload": {
-    "type": "matching",
-    "pairs": [
-     {
-      "left": "Er wird Koch.",
-      "right": "werden + Nomen"
-     },
-     {
-      "left": "Er wird kochen.",
-      "right": "werden + Infinitiv (Futur)"
-     },
-     {
-      "left": "Die Suppe wird gekocht.",
-      "right": "werden + Partizip II (Passiv)"
-     },
-     {
-      "left": "Die Suppe wird kalt.",
-      "right": "werden + Adjektiv"
-     }
-    ]
-   },
-   "explanationAfterAnswerDE": "Er wird Koch. – werden + Nomen · Er wird kochen. – werden + Infinitiv (Futur) · Die Suppe wird gekocht. – werden + Partizip II (Passiv) · Die Suppe wird kalt. – werden + Adjektiv",
-   "erklaerung": [
-    {
-     "fa": "کلمه‌ی کنار werden نشان می‌دهد معنی چیست.",
-     "en": "The word that goes with werden shows the meaning."
-    }
    ]
   },
   {
@@ -13292,6 +13347,1146 @@
    "symbole": [
     "gewandert=v.k.p2",
     "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k1",
+   "lessonSlug": "futur-1",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Achte auf die Form von werden.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ به شکل werden نگاه کن.",
+   "promptEN": "What goes together? Look at the form of werden.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mein Bruder",
+      "right": "wird uns am Bahnhof abholen."
+     },
+     {
+      "left": "Ich",
+      "right": "werde dir morgen schreiben."
+     },
+     {
+      "left": "Du",
+      "right": "wirst das bestimmt schaffen."
+     },
+     {
+      "left": "Ihr",
+      "right": "werdet sicher Hunger haben."
+     },
+     {
+      "left": "Meine Eltern",
+      "right": "werden bald umziehen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt, der Infinitiv bleibt am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید و مصدر آخر جمله می‌ماند.",
+     "en": "werden agrees with the subject, and the infinitive stays at the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k2",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Der",
+     "kommen",
+     "Bus",
+     "wieder",
+     "spät",
+     "wird",
+     "zu",
+     "wohl"
+    ],
+    "correctSentence": "Der Bus wird wohl wieder zu spät kommen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Der Bus wird wohl wieder zu spät kommen.",
+     "fa": "لابد اتوبوس باز دیر می‌آید.",
+     "en": "The bus will probably be late again."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "kommen=v.w"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k3",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Platz",
+     "finden",
+     "bestimmt",
+     "Ich",
+     "keinen",
+     "werde"
+    ],
+    "correctSentence": "Ich werde bestimmt keinen Platz finden."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Ich werde bestimmt keinen Platz finden.",
+     "fa": "حتماً جا پیدا نمی‌کنم.",
+     "en": "I certainly won't find a seat."
+    }
+   ],
+   "symbole": [
+    "werde=v.wl",
+    "finden=v.w"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k4",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Meine",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Meine",
+   "promptEN": "Put the words in order. Start with: Meine",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wird",
+     "sauer",
+     "Chefin",
+     "wahrscheinlich",
+     "sein",
+     "Meine"
+    ],
+    "correctSentence": "Meine Chefin wird wahrscheinlich sauer sein."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Meine Chefin wird wahrscheinlich sauer sein.",
+     "fa": "رئیسم احتمالاً عصبانی می‌شود.",
+     "en": "My boss will probably be annoyed."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k5",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "anfangen",
+     "werden",
+     "Die",
+     "Kollegen",
+     "mich",
+     "ohne"
+    ],
+    "correctSentence": "Die Kollegen werden ohne mich anfangen."
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt, der Infinitiv bleibt am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید و مصدر آخر جمله می‌ماند.",
+     "en": "werden agrees with the subject, and the infinitive stays at the end."
+    },
+    {
+     "de": "Die Kollegen werden ohne mich anfangen.",
+     "fa": "همکارها بدون من شروع می‌کنند.",
+     "en": "My colleagues will start without me."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "anfangen=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k6",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Das",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Das",
+   "promptEN": "Put the words in order. Start with: Das",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wird",
+     "reichen",
+     "Das",
+     "Essen",
+     "nicht",
+     "vielleicht"
+    ],
+    "correctSentence": "Das Essen wird vielleicht nicht reichen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Das Essen wird vielleicht nicht reichen.",
+     "fa": "شاید غذا کم بیاید.",
+     "en": "Perhaps there won't be enough food."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k7",
+   "lessonSlug": "futur-1",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ihr",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ihr",
+   "promptEN": "Put the words in order. Start with: Ihr",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "lange",
+     "warten",
+     "mich",
+     "werdet",
+     "Ihr",
+     "auf"
+    ],
+    "correctSentence": "Ihr werdet lange auf mich warten."
+   },
+   "explanationAfterAnswerDE": "werden richtet sich nach dem Subjekt, der Infinitiv bleibt am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل werden با فاعل جور می‌آید و مصدر آخر جمله می‌ماند.",
+     "en": "werden agrees with the subject, and the infinitive stays at the end."
+    },
+    {
+     "de": "Ihr werdet lange auf mich warten.",
+     "fa": "مدت زیادی منتظرم می‌مانید.",
+     "en": "You will wait for me for a long time."
+    }
+   ],
+   "symbole": [
+    "werdet=v.wl",
+    "warten=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k8",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass der Zug Verspätung hat.",
+    "instructionDE": "Sag es als Vermutung mit werden und wahrscheinlich, ohne „Ich glaube“. Schreib den ganzen Satz.",
+    "instructionFA": "با werden و wahrscheinlich حدس بزن، بدون Ich glaube. کل جمله را بنویس.",
+    "instructionEN": "Say it as a guess with werden and wahrscheinlich, without \"Ich glaube\". Write the whole sentence.",
+    "correctAnswer": "Der Zug wird wahrscheinlich Verspätung haben."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Der Zug wird wahrscheinlich Verspätung haben.",
+     "fa": "قطار احتمالاً تأخیر دارد.",
+     "en": "The train will probably be late."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k9",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass die Nachbarn im Urlaub sind.",
+    "instructionDE": "Sag es als Vermutung mit werden und wahrscheinlich, ohne „Ich glaube“. Schreib den ganzen Satz.",
+    "instructionFA": "با werden و wahrscheinlich حدس بزن، بدون Ich glaube. کل جمله را بنویس.",
+    "instructionEN": "Say it as a guess with werden and wahrscheinlich, without \"Ich glaube\". Write the whole sentence.",
+    "correctAnswer": "Die Nachbarn werden wahrscheinlich im Urlaub sein."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Die Nachbarn werden wahrscheinlich im Urlaub sein.",
+     "fa": "همسایه‌ها احتمالاً در سفرند.",
+     "en": "The neighbours are probably on holiday."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k10",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass Anna den Job bekommt.",
+    "instructionDE": "Sag es als Vermutung mit werden und wahrscheinlich, ohne „Ich glaube“. Schreib den ganzen Satz.",
+    "instructionFA": "با werden و wahrscheinlich حدس بزن، بدون Ich glaube. کل جمله را بنویس.",
+    "instructionEN": "Say it as a guess with werden and wahrscheinlich, without \"Ich glaube\". Write the whole sentence.",
+    "correctAnswer": "Anna wird wahrscheinlich den Job bekommen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Anna wird wahrscheinlich den Job bekommen.",
+     "fa": "احتمالاً این کار را به آنا می‌دهند.",
+     "en": "Anna will probably get the job."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "bekommen=v.w.u"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k11",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass wir lange warten.",
+    "instructionDE": "Sag es als Vermutung mit werden und wahrscheinlich, ohne „Ich glaube“. Schreib den ganzen Satz.",
+    "instructionFA": "با werden و wahrscheinlich حدس بزن، بدون Ich glaube. کل جمله را بنویس.",
+    "instructionEN": "Say it as a guess with werden and wahrscheinlich, without \"Ich glaube\". Write the whole sentence.",
+    "correctAnswer": "Wir werden wahrscheinlich lange warten."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Wir werden wahrscheinlich lange warten.",
+     "fa": "احتمالاً مدت زیادی صبر می‌کنیم.",
+     "en": "We will probably wait a long time."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "warten=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k12",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass du müde bist.",
+    "instructionDE": "Sag es als Vermutung mit werden und wahrscheinlich, ohne „Ich glaube“. Schreib den ganzen Satz.",
+    "instructionFA": "با werden و wahrscheinlich حدس بزن، بدون Ich glaube. کل جمله را بنویس.",
+    "instructionEN": "Say it as a guess with werden and wahrscheinlich, without \"Ich glaube\". Write the whole sentence.",
+    "correctAnswer": "Du wirst wahrscheinlich müde sein."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Du wirst wahrscheinlich müde sein.",
+     "fa": "احتمالاً خسته‌ای.",
+     "en": "You are probably tired."
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k13",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Krankenhaus arbeiten",
+    "instructionDE": "Ein Mann sitzt im Zug. Schreib eine Vermutung mit werden und wohl. Beginne mit: Er. Schreib den ganzen Satz.",
+    "instructionFA": "مردی در قطار نشسته است. با werden و wohl درباره‌اش حدس بزن. با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A man is sitting on the train. Make a guess with werden and wohl. Begin with: Er. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl im Krankenhaus arbeiten."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Er wird wohl im Krankenhaus arbeiten.",
+     "fa": "لابد در بیمارستان کار می‌کند.",
+     "en": "He probably works in a hospital."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "arbeiten=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k14",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ungefähr fünfzig sein",
+    "instructionDE": "Ein Mann sitzt im Zug. Schreib eine Vermutung mit werden und wohl. Beginne mit: Er. Schreib den ganzen Satz.",
+    "instructionFA": "مردی در قطار نشسته است. با werden و wohl درباره‌اش حدس بزن. با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A man is sitting on the train. Make a guess with werden and wohl. Begin with: Er. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl ungefähr fünfzig sein."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Er wird wohl ungefähr fünfzig sein.",
+     "fa": "لابد حدود پنجاه سال دارد.",
+     "en": "He is probably about fifty."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k15",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "aus Italien kommen",
+    "instructionDE": "Ein Mann sitzt im Zug. Schreib eine Vermutung mit werden und wohl. Beginne mit: Er. Schreib den ganzen Satz.",
+    "instructionFA": "مردی در قطار نشسته است. با werden و wohl درباره‌اش حدس بزن. با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A man is sitting on the train. Make a guess with werden and wohl. Begin with: Er. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl aus Italien kommen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Er wird wohl aus Italien kommen.",
+     "fa": "لابد ایتالیایی است.",
+     "en": "He probably comes from Italy."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "kommen=v.w"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k16",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "viel reisen",
+    "instructionDE": "Ein Mann sitzt im Zug. Schreib eine Vermutung mit werden und wohl. Beginne mit: Er. Schreib den ganzen Satz.",
+    "instructionFA": "مردی در قطار نشسته است. با werden و wohl درباره‌اش حدس بزن. با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A man is sitting on the train. Make a guess with werden and wohl. Begin with: Er. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl viel reisen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Er wird wohl viel reisen.",
+     "fa": "لابد زیاد سفر می‌رود.",
+     "en": "He probably travels a lot."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "reisen=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k17",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "einen Hund haben",
+    "instructionDE": "Ein Mann sitzt im Zug. Schreib eine Vermutung mit werden und wohl. Beginne mit: Er. Schreib den ganzen Satz.",
+    "instructionFA": "مردی در قطار نشسته است. با werden و wohl درباره‌اش حدس بزن. با Er شروع کن. کل جمله را بنویس.",
+    "instructionEN": "A man is sitting on the train. Make a guess with werden and wohl. Begin with: Er. Write the whole sentence.",
+    "correctAnswer": "Er wird wohl einen Hund haben."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Er wird wohl einen Hund haben.",
+     "fa": "لابد سگ دارد.",
+     "en": "He probably has a dog."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k18",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Der Minister wird am Donnerstag nach Paris reisen.“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in den Nachrichten",
+     "im Gespräch mit Freunden"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Der Minister wird am Donnerstag nach Paris reisen.",
+     "fa": "وزیر روز پنج‌شنبه به پاریس سفر خواهد کرد.",
+     "en": "The minister will travel to Paris on Thursday."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "reisen=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k19",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Am Donnerstag fahre ich nach Paris, kommst du mit?“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in den Nachrichten",
+     "im Gespräch mit Freunden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Am Donnerstag fahre ich nach Paris, kommst du mit?",
+     "fa": "پنج‌شنبه می‌روم پاریس، تو هم می‌آیی؟",
+     "en": "I'm going to Paris on Thursday, are you coming too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k20",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Die Autobahn wird ab Montag gesperrt sein.“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in den Nachrichten",
+     "im Gespräch mit Freunden"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Die Autobahn wird ab Montag gesperrt sein.",
+     "fa": "بزرگراه از دوشنبه بسته خواهد بود.",
+     "en": "The motorway will be closed from Monday."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "gesperrt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k21",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Du, ab Montag ist die Autobahn zu!“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in den Nachrichten",
+     "im Gespräch mit Freunden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Du, ab Montag ist die Autobahn zu!",
+     "fa": "راستی، از دوشنبه بزرگراه بسته است!",
+     "en": "Hey, the motorway is shut from Monday!"
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k22",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Die Strompreise werden im kommenden Jahr sinken.“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "im Gespräch mit Freunden",
+     "in den Nachrichten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Die Strompreise werden im kommenden Jahr sinken.",
+     "fa": "قیمت برق سال آینده پایین خواهد آمد.",
+     "en": "Electricity prices will fall in the coming year."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k23",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Strom ist nächstes Jahr billiger, super!“ Wo liest oder hörst du das?",
+   "promptFA": "این را کجا می‌خوانی یا می‌شنوی؟",
+   "promptEN": "Where would you read or hear this?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "in den Nachrichten",
+     "im Gespräch mit Freunden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Strom ist nächstes Jahr billiger, super!",
+     "fa": "سال بعد برق ارزان‌تر می‌شود، عالی!",
+     "en": "Electricity is cheaper next year, great!"
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k24",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "morgen: ins Kino gehen",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Morgen geht sie ins Kino."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Morgen geht sie ins Kino.",
+     "fa": "فردا می‌رود سینما.",
+     "en": "She's going to the cinema tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k25",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "am Samstag: Freunde einladen",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Am Samstag lädt sie Freunde ein."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Am Samstag lädt sie Freunde ein.",
+     "fa": "شنبه دوست‌هایش را دعوت می‌کند.",
+     "en": "She's inviting friends on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k26",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "nächste Woche: eine Prüfung schreiben",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Nächste Woche schreibt sie eine Prüfung."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Nächste Woche schreibt sie eine Prüfung.",
+     "fa": "هفته‌ی بعد امتحان دارد.",
+     "en": "She has an exam next week."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k27",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Sommer: in Linz arbeiten",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Im Sommer arbeitet sie in Linz."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Im Sommer arbeitet sie in Linz.",
+     "fa": "تابستان در لینتس کار می‌کند.",
+     "en": "She's working in Linz in the summer."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k28",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "nächstes Jahr: das Studium beenden",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Nächstes Jahr beendet sie das Studium."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "Nächstes Jahr beendet sie das Studium.",
+     "fa": "سال بعد درسش را تمام می‌کند.",
+     "en": "She's finishing her degree next year."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k29",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in drei Jahren: eine eigene Praxis haben",
+    "instructionDE": "Was macht Lea? Sag es wie unter Freunden, im Präsens mit sie. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "لئا چه کار می‌کند؟ خودمانی بگو، در زمان حال و با sie. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What is Lea doing? Say it as you would to friends, in the present with sie. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "In drei Jahren hat sie eine eigene Praxis."
+   },
+   "explanationAfterAnswerDE": "Im Alltag genügt das Präsens mit einem Zeitwort.",
+   "erklaerung": [
+    {
+     "fa": "در گفت‌وگوی روزمره زمان حال با یک کلمه‌ی زمان کافی است.",
+     "en": "In everyday talk the present with a time word is enough."
+    },
+    {
+     "de": "In drei Jahren hat sie eine eigene Praxis.",
+     "fa": "سه سال دیگر مطب خودش را دارد.",
+     "en": "In three years she'll have her own practice."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-1-k30",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "am kommenden Sonntag · die Stadt · ein neues Museum eröffnen",
+    "instructionDE": "Schreib eine Nachricht im Futur I. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "یک خبر رسمی در Futur I بنویس. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a news sentence in the Futur I. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Am kommenden Sonntag wird die Stadt ein neues Museum eröffnen."
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Am kommenden Sonntag wird die Stadt ein neues Museum eröffnen.",
+     "fa": "یکشنبه‌ی آینده شهرداری موزه‌ی تازه‌ای افتتاح خواهد کرد.",
+     "en": "The city will open a new museum next Sunday."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "eröffnen=v.k.u"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k31",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "nächstes Jahr · die Bahn · neue Züge kaufen",
+    "instructionDE": "Schreib eine Nachricht im Futur I. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "یک خبر رسمی در Futur I بنویس. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a news sentence in the Futur I. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Nächstes Jahr wird die Bahn neue Züge kaufen."
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Nächstes Jahr wird die Bahn neue Züge kaufen.",
+     "fa": "راه‌آهن سال آینده قطارهای تازه خواهد خرید.",
+     "en": "The railway will buy new trains next year."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "kaufen=v.k"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k32",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Juli · die Arbeiten · beginnen",
+    "instructionDE": "Schreib eine Nachricht im Futur I. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "یک خبر رسمی در Futur I بنویس. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a news sentence in the Futur I. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Im Juli werden die Arbeiten beginnen."
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Im Juli werden die Arbeiten beginnen.",
+     "fa": "کارها در ماه ژوئیه شروع خواهد شد.",
+     "en": "The work will begin in July."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "beginnen=v.w.u"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k33",
+   "lessonSlug": "futur-1",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "morgen · die Ministerin · eine Schule besuchen",
+    "instructionDE": "Schreib eine Nachricht im Futur I. Beginne mit der Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "یک خبر رسمی در Futur I بنویس. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a news sentence in the Futur I. Begin with the time. Write the whole sentence.",
+    "correctAnswer": "Morgen wird die Ministerin eine Schule besuchen."
+   },
+   "explanationAfterAnswerDE": "In Nachrichten steht für die Zukunft oft das Futur I.",
+   "erklaerung": [
+    {
+     "fa": "در خبر رسمی برای آینده بیشتر Futur I می‌آید.",
+     "en": "News often uses the Futur I for the future."
+    },
+    {
+     "de": "Morgen wird die Ministerin eine Schule besuchen.",
+     "fa": "خانم وزیر فردا از یک مدرسه بازدید خواهد کرد.",
+     "en": "The minister will visit a school tomorrow."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "besuchen=v.k.u"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k34",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Es ist zehn, er wird jetzt wohl im Büro sein.“ Zukunft oder Vermutung?",
+   "promptFA": "آینده یا حدس؟",
+   "promptEN": "Future or guess?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Zukunft"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Es ist zehn, er wird jetzt wohl im Büro sein.",
+     "fa": "ساعت ده است، الان لابد در دفتر است.",
+     "en": "It's ten o'clock, he will be in the office now."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k35",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Das Konzert wird am 3. Mai stattfinden.“ Zukunft oder Vermutung?",
+   "promptFA": "آینده یا حدس؟",
+   "promptEN": "Future or guess?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Zukunft"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Datum oder ein Plan zeigt: Es geht um die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "تاریخ یا برنامه نشان می‌دهد که حرف از آینده است.",
+     "en": "A date or a plan shows that it is about the future."
+    },
+    {
+     "de": "Das Konzert wird am 3. Mai stattfinden.",
+     "fa": "کنسرت روز سوم مه برگزار خواهد شد.",
+     "en": "The concert will take place on 3 May."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-1-k36",
+   "lessonSlug": "futur-1",
+   "type": "multipleChoice",
+   "promptDE": "„Hörst du das? Das wird der Briefträger sein.“ Zukunft oder Vermutung?",
+   "promptFA": "آینده یا حدس؟",
+   "promptEN": "Future or guess?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vermutung",
+     "Zukunft"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden, ein Wort wie wohl oder wahrscheinlich, am Ende der Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden، کلمه‌ای مثل wohl یا wahrscheinlich و آخر جمله مصدر.",
+     "en": "A guess: werden, a word like wohl or wahrscheinlich, and the infinitive at the end."
+    },
+    {
+     "de": "Hörst du das? Das wird der Briefträger sein.",
+     "fa": "می‌شنوی؟ لابد پستچی است.",
+     "en": "Can you hear that? That will be the postman."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
    ]
   }
  ]
