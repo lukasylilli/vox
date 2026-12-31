@@ -221,6 +221,86 @@
      ]
     },
     {
+     "id": "block-8",
+     "headingDE": "Wo? und Wohin? in Bildern",
+     "headingFA": "کجا و به کجا، با شکل",
+     "headingEN": "Where and where to in pictures",
+     "bodyDE": "Der Punkt zeigt den Ort: vorne, hinten, links, rechts. Der Pfeil zeigt die Richtung: nach vorne, nach hinten, nach rechts, nach unten.",
+     "teile": [
+      {
+       "fa": "نقطه می‌گوید کجا. شکل پهن پایین نزدیک است و شکل باریک بالا دور:",
+       "en": "The dot shows where. The wide bottom is near, the narrow top is far away:"
+      },
+      {
+       "de": "Ich sitze **vorne**.",
+       "fa": "من جلو می‌نشینم.",
+       "en": "I'm sitting at the front.",
+       "symbole": [
+        "vorne=adverb_grundform"
+       ],
+       "bild": "vorne"
+      },
+      {
+       "de": "Mein Bruder sitzt **hinten**.",
+       "fa": "برادرم عقب می‌نشیند.",
+       "en": "My brother is sitting at the back.",
+       "symbole": [
+        "hinten=adverb_grundform"
+       ],
+       "bild": "hinten"
+      },
+      {
+       "de": "Das Bad ist **links**.",
+       "fa": "حمام سمت چپ است.",
+       "en": "The bathroom is on the left.",
+       "symbole": [
+        "links=adverb_grundform"
+       ],
+       "bild": "links"
+      },
+      {
+       "de": "Die Küche ist **rechts**.",
+       "fa": "آشپزخانه سمت راست است.",
+       "en": "The kitchen is on the right.",
+       "symbole": [
+        "rechts=adverb_grundform"
+       ],
+       "bild": "rechts"
+      },
+      {
+       "fa": "پیکان می‌گوید به کجا:",
+       "en": "The arrow shows where to:"
+      },
+      {
+       "de": "Kommen Sie bitte **nach vorne**!",
+       "fa": "لطفاً بیایید جلو!",
+       "en": "Please come to the front!",
+       "symbole": [
+        "nach vorne=adverb_grundform"
+       ],
+       "bild": "nach_vorne"
+      },
+      {
+       "de": "Ich gehe **nach hinten**.",
+       "fa": "من می‌روم عقب.",
+       "en": "I'm going to the back.",
+       "symbole": [
+        "nach hinten=adverb_grundform"
+       ],
+       "bild": "nach_hinten"
+      },
+      {
+       "de": "Der Bus fährt **nach rechts**.",
+       "fa": "اتوبوس به سمت راست می‌رود.",
+       "en": "The bus is going right.",
+       "symbole": [
+        "nach rechts=adverb_grundform"
+       ],
+       "bild": "nach_rechts"
+      }
+     ]
+    },
+    {
      "id": "block-4",
      "headingDE": "Welche Verben passen?",
      "headingFA": "کدام فعل‌ها می‌آیند؟",
@@ -261,7 +341,8 @@
        "en": "The lift is going down.",
        "symbole": [
         "nach unten=adverb_grundform"
-       ]
+       ],
+       "bild": "nach_unten"
       },
       {
        "fa": "این فعل‌ها جای ثابت را می‌گویند، پس nach نمی‌آید:",
@@ -594,7 +675,19 @@
     "ex-lokaladverbien-k36",
     "ex-lokaladverbien-k37",
     "ex-lokaladverbien-k38",
-    "ex-lokaladverbien-k39"
+    "ex-lokaladverbien-k39",
+    "ex-lokaladverbien-k40",
+    "ex-lokaladverbien-k41",
+    "ex-lokaladverbien-k42",
+    "ex-lokaladverbien-k43",
+    "ex-lokaladverbien-k44",
+    "ex-lokaladverbien-k45",
+    "ex-lokaladverbien-k46",
+    "ex-lokaladverbien-k47",
+    "ex-lokaladverbien-k48",
+    "ex-lokaladverbien-k49",
+    "ex-lokaladverbien-k50",
+    "ex-lokaladverbien-k51"
    ]
   },
   {
@@ -2757,6 +2850,88 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "mal: nicht so fest",
+     "headingFA": "کلمه‌ی mal: قول قطعی نیست",
+     "headingEN": "mal: not so definite",
+     "bodyDE": "Mit mal klingt ein Satz weniger fest. Ohne mal ist es ein Plan oder ein Versprechen, mit mal ist es nur vielleicht.",
+     "teile": [
+      {
+       "fa": "جمله با mal کمتر قطعی است. این دو را مقایسه کن:",
+       "en": "With mal a sentence sounds less definite. Compare these two:"
+      },
+      {
+       "de": "Ich besuche dich am Sonntag.",
+       "fa": "یکشنبه به دیدنت می‌آیم.",
+       "en": "I'll visit you on Sunday.",
+       "analyse": [
+        {
+         "de": "ohne mal",
+         "fa": "حتماً می‌آیم",
+         "en": "I will definitely come"
+        }
+       ]
+      },
+      {
+       "de": "Ich besuche dich **mal**.",
+       "fa": "یک وقتی به دیدنت می‌آیم.",
+       "en": "I'll visit you some time.",
+       "analyse": [
+        {
+         "de": "mal",
+         "fa": "شاید، اگر وقت شد",
+         "en": "maybe, if there is time"
+        }
+       ],
+       "symbole": [
+        "mal=partikel"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "doch: Du weißt das auch",
+     "headingFA": "کلمه‌ی doch: تو هم می‌دانی",
+     "headingEN": "doch: you know this too",
+     "bodyDE": "Mit doch zeigt man manchmal: Ich denke, du weißt das, und ich finde es nicht gut. Oft steht doch viel zu vor einem Adjektiv.",
+     "teile": [
+      {
+       "fa": "گاهی doch یک گله‌ی کوچک است: گوینده فکر می‌کند طرف مقابل موضوع را می‌داند و از چیزی راضی نیست.",
+       "en": "Sometimes doch is a small complaint: the speaker thinks the other person knows this and is not happy."
+      },
+      {
+       "de": "Das habe ich dir **doch** gestern erklärt.",
+       "fa": "این را که دیروز برایت توضیح دادم.",
+       "en": "But I explained that to you yesterday.",
+       "symbole": [
+        "doch=partikel"
+       ]
+      },
+      {
+       "de": "Das ist **doch** viel zu weit!",
+       "fa": "این که خیلی دور است!",
+       "en": "But that's far too far!",
+       "symbole": [
+        "doch=partikel"
+       ]
+      },
+      {
+       "fa": "در جمله‌ی امری doch دوستانه است و اغلب با mal می‌آید:",
+       "en": "In a command doch is friendly and often comes with mal:"
+      },
+      {
+       "de": "Ruf **doch mal** deine Tante an!",
+       "fa": "خب یک زنگ به خاله‌ات بزن!",
+       "en": "Why not give your aunt a call?",
+       "symbole": [
+        "doch=partikel",
+        "mal=partikel"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-3",
      "headingDE": "Der Platz im Satz",
      "headingFA": "جایشان در جمله",
@@ -2780,6 +2955,80 @@
        "fa": "",
        "en": "",
        "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Zwei Wörter, zwei Aufgaben: denn und doch",
+     "headingFA": "دو کلمه با دو کار: denn و doch",
+     "headingEN": "Two words, two jobs: denn and doch",
+     "bodyDE": "denn kann auch eine Konjunktion sein: Es nennt den Grund und verbindet zwei Sätze. doch kann auch eine Antwort auf eine negative Frage sein. Dann betont man es.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی denn داخل سؤال Partikel است. اگر دو جمله را وصل کند، یعنی «چون»:",
+       "en": "In a question denn is a particle. If it joins two sentences, it means \"because\":"
+      },
+      {
+       "de": "Wo bist du **denn**?",
+       "fa": "کجایی؟",
+       "en": "Where are you then?",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "داخل سؤال: Partikel",
+         "en": "in a question: particle"
+        }
+       ],
+       "symbole": [
+        "denn=partikel"
+       ]
+      },
+      {
+       "de": "Ich bleibe hier, **denn** ich bin müde.",
+       "fa": "اینجا می‌مانم، چون خسته‌ام.",
+       "en": "I'm staying here because I'm tired.",
+       "analyse": [
+        {
+         "de": "denn",
+         "fa": "یعنی چون: Konjunktion",
+         "en": "because: conjunction"
+        }
+       ],
+       "symbole": [
+        "denn=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "fa": "کلمه‌ی doch وسط جمله Partikel است. اول جواب، یعنی «چرا» و با تأکید گفته می‌شود:",
+       "en": "In the middle of a sentence doch is a particle. At the start of an answer it contradicts a negative question and is stressed:"
+      },
+      {
+       "de": "Trinken Sie **doch** einen Tee!",
+       "fa": "خب یک چای بخورید!",
+       "en": "Do have a tea!",
+       "analyse": [
+        {
+         "de": "doch",
+         "fa": "وسط جمله: Partikel",
+         "en": "in the middle: particle"
+        }
+       ],
+       "symbole": [
+        "doch=partikel"
+       ]
+      },
+      {
+       "de": "Magst du keinen Tee? – **Doch**, sehr gern.",
+       "fa": "چای دوست نداری؟ چرا، خیلی.",
+       "en": "Don't you like tea? Yes, I do, very much.",
+       "analyse": [
+        {
+         "de": "Doch",
+         "fa": "جواب: چرا",
+         "en": "answer: yes, I do"
+        }
+       ]
       }
      ]
     }
@@ -2913,7 +3162,41 @@
     "ex-partikeln-5",
     "ex-partikeln-6",
     "ex-partikeln-7",
-    "ex-partikeln-8"
+    "ex-partikeln-8",
+    "ex-partikeln-k1",
+    "ex-partikeln-k2",
+    "ex-partikeln-k3",
+    "ex-partikeln-k4",
+    "ex-partikeln-k5",
+    "ex-partikeln-k6",
+    "ex-partikeln-k7",
+    "ex-partikeln-k8",
+    "ex-partikeln-k9",
+    "ex-partikeln-k10",
+    "ex-partikeln-k11",
+    "ex-partikeln-k12",
+    "ex-partikeln-k13",
+    "ex-partikeln-k14",
+    "ex-partikeln-k15",
+    "ex-partikeln-k16",
+    "ex-partikeln-k17",
+    "ex-partikeln-k18",
+    "ex-partikeln-k19",
+    "ex-partikeln-k20",
+    "ex-partikeln-k21",
+    "ex-partikeln-k22",
+    "ex-partikeln-k23",
+    "ex-partikeln-k24",
+    "ex-partikeln-k25",
+    "ex-partikeln-k26",
+    "ex-partikeln-k27",
+    "ex-partikeln-k28",
+    "ex-partikeln-k29",
+    "ex-partikeln-k30",
+    "ex-partikeln-k31",
+    "ex-partikeln-k32",
+    "ex-partikeln-k33",
+    "ex-partikeln-k34"
    ]
   },
   {
@@ -6933,6 +7216,1464 @@
    ],
    "symbole": [
     "da=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-lokaladverbien-k40",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "vorne",
+    "alternatives": [
+     "hinten",
+     "nach vorne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist vorne.",
+     "fa": "نقطه جلو است.",
+     "en": "The dot is at the front."
+    }
+   ],
+   "symbole": [
+    "vorne=adverb_grundform"
+   ],
+   "bild": "vorne"
+  },
+  {
+   "id": "ex-lokaladverbien-k41",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "hinten",
+    "alternatives": [
+     "vorne",
+     "nach hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist hinten.",
+     "fa": "نقطه عقب است.",
+     "en": "The dot is at the back."
+    }
+   ],
+   "symbole": [
+    "hinten=adverb_grundform"
+   ],
+   "bild": "hinten"
+  },
+  {
+   "id": "ex-lokaladverbien-k42",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "oben",
+    "alternatives": [
+     "unten",
+     "nach oben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist oben.",
+     "fa": "نقطه بالاست.",
+     "en": "The dot is above."
+    }
+   ],
+   "symbole": [
+    "oben=adverb_grundform"
+   ],
+   "bild": "oben"
+  },
+  {
+   "id": "ex-lokaladverbien-k43",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "unten",
+    "alternatives": [
+     "oben",
+     "nach unten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist unten.",
+     "fa": "نقطه پایین است.",
+     "en": "The dot is below."
+    }
+   ],
+   "symbole": [
+    "unten=adverb_grundform"
+   ],
+   "bild": "unten"
+  },
+  {
+   "id": "ex-lokaladverbien-k44",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "links",
+    "alternatives": [
+     "rechts",
+     "nach links"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist links.",
+     "fa": "نقطه سمت چپ است.",
+     "en": "The dot is on the left."
+    }
+   ],
+   "symbole": [
+    "links=adverb_grundform"
+   ],
+   "bild": "links"
+  },
+  {
+   "id": "ex-lokaladverbien-k45",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wo ist der Punkt? Schau auf das Bild.",
+   "promptFA": "نقطه کجاست؟ به شکل نگاه کن.",
+   "promptEN": "Where is the dot? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Punkt ist ___.",
+    "correctAnswer": "rechts",
+    "alternatives": [
+     "links",
+     "nach rechts"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wo? ohne nach",
+   "erklaerung": [
+    {
+     "fa": "برای «کجا؟» nach نمی‌آید.",
+     "en": "For \"where?\" there is no nach."
+    },
+    {
+     "de": "Der Punkt ist rechts.",
+     "fa": "نقطه سمت راست است.",
+     "en": "The dot is on the right."
+    }
+   ],
+   "symbole": [
+    "rechts=adverb_grundform"
+   ],
+   "bild": "rechts"
+  },
+  {
+   "id": "ex-lokaladverbien-k46",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach vorne",
+    "alternatives": [
+     "nach hinten",
+     "vorne"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach vorne.",
+     "fa": "پیکان به جلو می‌رود.",
+     "en": "The arrow goes to the front."
+    }
+   ],
+   "symbole": [
+    "nach vorne=adverb_grundform"
+   ],
+   "bild": "nach_vorne"
+  },
+  {
+   "id": "ex-lokaladverbien-k47",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach hinten",
+    "alternatives": [
+     "nach vorne",
+     "hinten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach hinten.",
+     "fa": "پیکان به عقب می‌رود.",
+     "en": "The arrow goes to the back."
+    }
+   ],
+   "symbole": [
+    "nach hinten=adverb_grundform"
+   ],
+   "bild": "nach_hinten"
+  },
+  {
+   "id": "ex-lokaladverbien-k48",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach oben",
+    "alternatives": [
+     "nach unten",
+     "oben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach oben.",
+     "fa": "پیکان بالا می‌رود.",
+     "en": "The arrow goes up."
+    }
+   ],
+   "symbole": [
+    "nach oben=adverb_grundform"
+   ],
+   "bild": "nach_oben"
+  },
+  {
+   "id": "ex-lokaladverbien-k49",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach unten",
+    "alternatives": [
+     "nach oben",
+     "unten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach unten.",
+     "fa": "پیکان پایین می‌رود.",
+     "en": "The arrow goes down."
+    }
+   ],
+   "symbole": [
+    "nach unten=adverb_grundform"
+   ],
+   "bild": "nach_unten"
+  },
+  {
+   "id": "ex-lokaladverbien-k50",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach links",
+    "alternatives": [
+     "nach rechts",
+     "links"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach links.",
+     "fa": "پیکان به چپ می‌رود.",
+     "en": "The arrow goes to the left."
+    }
+   ],
+   "symbole": [
+    "nach links=adverb_grundform"
+   ],
+   "bild": "nach_links"
+  },
+  {
+   "id": "ex-lokaladverbien-k51",
+   "lessonSlug": "lokaladverbien",
+   "type": "fillBlank",
+   "promptDE": "Wohin zeigt der Pfeil? Schau auf das Bild.",
+   "promptFA": "پیکان به کدام طرف می‌رود؟ به شکل نگاه کن.",
+   "promptEN": "Which way does the arrow go? Look at the picture.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Pfeil geht ___.",
+    "correctAnswer": "nach rechts",
+    "alternatives": [
+     "nach links",
+     "rechts"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wohin? mit nach",
+   "erklaerung": [
+    {
+     "fa": "برای «به کجا؟» nach می‌آید.",
+     "en": "For \"where to?\" you need nach."
+    },
+    {
+     "de": "Der Pfeil geht nach rechts.",
+     "fa": "پیکان به راست می‌رود.",
+     "en": "The arrow goes to the right."
+    }
+   ],
+   "symbole": [
+    "nach rechts=adverb_grundform"
+   ],
+   "bild": "nach_rechts"
+  },
+  {
+   "id": "ex-partikeln-k1",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Wo wohnst du denn jetzt?“ Welches Wort betont man nicht?",
+   "promptFA": "کدام کلمه بدون تأکید گفته می‌شود؟",
+   "promptEN": "Which word is not stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "denn",
+     "wohnst",
+     "jetzt"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Partikeln betont man nie.",
+   "erklaerung": [
+    {
+     "fa": "روی Partikel هرگز تأکید نمی‌شود.",
+     "en": "Particles are never stressed."
+    },
+    {
+     "de": "Wo wohnst du denn jetzt?",
+     "fa": "حالا کجا زندگی می‌کنی؟",
+     "en": "So where do you live now?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k2",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Nehmen Sie doch den Aufzug.“ Welches Wort betont man nicht?",
+   "promptFA": "کدام کلمه بدون تأکید گفته می‌شود؟",
+   "promptEN": "Which word is not stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Nehmen",
+     "doch",
+     "Aufzug"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Partikeln betont man nie.",
+   "erklaerung": [
+    {
+     "fa": "روی Partikel هرگز تأکید نمی‌شود.",
+     "en": "Particles are never stressed."
+    },
+    {
+     "de": "Nehmen Sie doch den Aufzug.",
+     "fa": "خب با آسانسور بروید.",
+     "en": "Why not take the lift?"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k3",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Schau mal aus dem Fenster!“ Welches Wort betont man nicht?",
+   "promptFA": "کدام کلمه بدون تأکید گفته می‌شود؟",
+   "promptEN": "Which word is not stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mal",
+     "Schau",
+     "Fenster"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Partikeln betont man nie.",
+   "erklaerung": [
+    {
+     "fa": "روی Partikel هرگز تأکید نمی‌شود.",
+     "en": "Particles are never stressed."
+    },
+    {
+     "de": "Schau mal aus dem Fenster!",
+     "fa": "یک نگاه از پنجره بینداز!",
+     "en": "Take a look out of the window!"
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k4",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Warum lachst du denn?“ Welches Wort betont man nicht?",
+   "promptFA": "کدام کلمه بدون تأکید گفته می‌شود؟",
+   "promptEN": "Which word is not stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "denn",
+     "Warum",
+     "lachst"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Partikeln betont man nie.",
+   "erklaerung": [
+    {
+     "fa": "روی Partikel هرگز تأکید نمی‌شود.",
+     "en": "Particles are never stressed."
+    },
+    {
+     "de": "Warum lachst du denn?",
+     "fa": "چرا می‌خندی؟",
+     "en": "Why are you laughing?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k5",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Das ist doch kein Problem.“ Welches Wort betont man nicht?",
+   "promptFA": "کدام کلمه بدون تأکید گفته می‌شود؟",
+   "promptEN": "Which word is not stressed?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kein",
+     "Problem",
+     "doch"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Partikeln betont man nie.",
+   "erklaerung": [
+    {
+     "fa": "روی Partikel هرگز تأکید نمی‌شود.",
+     "en": "Particles are never stressed."
+    },
+    {
+     "de": "Das ist doch kein Problem.",
+     "fa": "این که مشکلی نیست.",
+     "en": "That's no problem at all."
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k6",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Kannst du mal das Radio leiser machen?“ Welches Wort ist die Partikel?",
+   "promptFA": "کدام کلمه Partikel است؟",
+   "promptEN": "Which word is the particle?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mal",
+     "leiser",
+     "machen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne die Partikel bleibt der Sinn gleich; der Satz klingt nur anders.",
+   "erklaerung": [
+    {
+     "fa": "بدون Partikel معنی جمله همان است؛ فقط لحن فرق می‌کند.",
+     "en": "Without the particle the meaning is the same; only the tone changes."
+    },
+    {
+     "de": "Kannst du mal das Radio leiser machen?",
+     "fa": "می‌شود صدای رادیو را کم کنی؟",
+     "en": "Could you turn the radio down?"
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k7",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Ich wusste doch nicht, dass du schläfst.“ Welches Wort ist die Partikel?",
+   "promptFA": "کدام کلمه Partikel است؟",
+   "promptEN": "Which word is the particle?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "doch",
+     "nicht",
+     "dass"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne die Partikel bleibt der Sinn gleich; der Satz klingt nur anders.",
+   "erklaerung": [
+    {
+     "fa": "بدون Partikel معنی جمله همان است؛ فقط لحن فرق می‌کند.",
+     "en": "Without the particle the meaning is the same; only the tone changes."
+    },
+    {
+     "de": "Ich wusste doch nicht, dass du schläfst.",
+     "fa": "من که نمی‌دانستم خوابی.",
+     "en": "I didn't know you were asleep."
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k8",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Hast du denn etwas gegessen?“ Welches Wort ist die Partikel?",
+   "promptFA": "کدام کلمه Partikel است؟",
+   "promptEN": "Which word is the particle?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "etwas",
+     "denn",
+     "gegessen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ohne die Partikel bleibt der Sinn gleich; der Satz klingt nur anders.",
+   "erklaerung": [
+    {
+     "fa": "بدون Partikel معنی جمله همان است؛ فقط لحن فرق می‌کند.",
+     "en": "Without the particle the meaning is the same; only the tone changes."
+    },
+    {
+     "de": "Hast du denn etwas gegessen?",
+     "fa": "اصلاً چیزی خورده‌ای؟",
+     "en": "Have you eaten anything?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k9",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Bring doch deine Schwester mit.“ Welches Wort ist die Partikel?",
+   "promptFA": "کدام کلمه Partikel است؟",
+   "promptEN": "Which word is the particle?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "deine",
+     "doch",
+     "mit"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ohne die Partikel bleibt der Sinn gleich; der Satz klingt nur anders.",
+   "erklaerung": [
+    {
+     "fa": "بدون Partikel معنی جمله همان است؛ فقط لحن فرق می‌کند.",
+     "en": "Without the particle the meaning is the same; only the tone changes."
+    },
+    {
+     "de": "Bring doch deine Schwester mit.",
+     "fa": "خب خواهرت را هم بیاور.",
+     "en": "Why not bring your sister along?"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k10",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Sag mal, wo ist Tom?“ Welches Wort ist die Partikel?",
+   "promptFA": "کدام کلمه Partikel است؟",
+   "promptEN": "Which word is the particle?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "mal",
+     "wo",
+     "ist"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne die Partikel bleibt der Sinn gleich; der Satz klingt nur anders.",
+   "erklaerung": [
+    {
+     "fa": "بدون Partikel معنی جمله همان است؛ فقط لحن فرق می‌کند.",
+     "en": "Without the particle the meaning is the same; only the tone changes."
+    },
+    {
+     "de": "Sag mal, wo ist Tom?",
+     "fa": "بگو ببینم، تام کجاست؟",
+     "en": "Tell me, where is Tom?"
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k11",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Antwort.",
+   "promptFA": "جواب را کامل کن.",
+   "promptEN": "Complete the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nehmen wir das Zelt für 900 Euro? – Nein, das ist ___!",
+    "correctAnswer": "doch viel zu teuer",
+    "alternatives": [
+     "viel doch zu teuer",
+     "denn viel zu teuer"
+    ]
+   },
+   "explanationAfterAnswerDE": "doch viel zu … zeigt: Ich finde das nicht gut, und du weißt es auch.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب doch viel zu نشان می‌دهد که گوینده موافق نیست و فکر می‌کند طرف مقابل هم می‌داند.",
+     "en": "doch viel zu shows that the speaker disagrees and thinks the other person knows it too."
+    },
+    {
+     "de": "Nehmen wir das Zelt für 900 Euro? – Nein, das ist doch viel zu teuer!",
+     "fa": "چادر ۹۰۰ یورویی را بخریم؟ نه، این که خیلی گران است!",
+     "en": "Shall we take the tent for 900 euros? No, that's far too expensive!"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k12",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Antwort.",
+   "promptFA": "جواب را کامل کن.",
+   "promptEN": "Complete the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sollen wir um vier Uhr aufstehen? – Nein, das ist ___!",
+    "correctAnswer": "doch viel zu früh",
+    "alternatives": [
+     "zu viel doch früh",
+     "denn viel zu früh"
+    ]
+   },
+   "explanationAfterAnswerDE": "doch viel zu … zeigt: Ich finde das nicht gut, und du weißt es auch.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب doch viel zu نشان می‌دهد که گوینده موافق نیست و فکر می‌کند طرف مقابل هم می‌داند.",
+     "en": "doch viel zu shows that the speaker disagrees and thinks the other person knows it too."
+    },
+    {
+     "de": "Sollen wir um vier Uhr aufstehen? – Nein, das ist doch viel zu früh!",
+     "fa": "ساعت چهار بیدار شویم؟ نه، این که خیلی زود است!",
+     "en": "Shall we get up at four? No, that's far too early!"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k13",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Antwort.",
+   "promptFA": "جواب را کامل کن.",
+   "promptEN": "Complete the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Passt der Schrank in die Küche? – Nein, er ist ___!",
+    "correctAnswer": "doch viel zu groß",
+    "alternatives": [
+     "viel doch zu groß",
+     "mal viel zu groß"
+    ]
+   },
+   "explanationAfterAnswerDE": "doch viel zu … zeigt: Ich finde das nicht gut, und du weißt es auch.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب doch viel zu نشان می‌دهد که گوینده موافق نیست و فکر می‌کند طرف مقابل هم می‌داند.",
+     "en": "doch viel zu shows that the speaker disagrees and thinks the other person knows it too."
+    },
+    {
+     "de": "Passt der Schrank in die Küche? – Nein, er ist doch viel zu groß!",
+     "fa": "کمد در آشپزخانه جا می‌شود؟ نه، خیلی بزرگ است!",
+     "en": "Will the cupboard fit in the kitchen? No, it's far too big!"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k14",
+   "lessonSlug": "partikeln",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Antwort.",
+   "promptFA": "جواب را کامل کن.",
+   "promptEN": "Complete the answer.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gehen wir zu Fuß nach Bregenz? – Nein, das ist ___!",
+    "correctAnswer": "doch viel zu weit",
+    "alternatives": [
+     "zu viel doch weit",
+     "mal viel zu weit"
+    ]
+   },
+   "explanationAfterAnswerDE": "doch viel zu … zeigt: Ich finde das nicht gut, und du weißt es auch.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب doch viel zu نشان می‌دهد که گوینده موافق نیست و فکر می‌کند طرف مقابل هم می‌داند.",
+     "en": "doch viel zu shows that the speaker disagrees and thinks the other person knows it too."
+    },
+    {
+     "de": "Gehen wir zu Fuß nach Bregenz? – Nein, das ist doch viel zu weit!",
+     "fa": "پیاده به برگنتس برویم؟ نه، خیلی دور است!",
+     "en": "Shall we walk to Bregenz? No, that's far too far!"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k15",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wie lange lernst du schon Deutsch?",
+    "instructionDE": "Frag persönlicher: Setz 'denn' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "سؤال را صمیمی‌تر کن: «denn» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more personal: put 'denn' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Wie lange lernst du denn schon Deutsch?"
+   },
+   "explanationAfterAnswerDE": "denn macht eine Frage persönlicher. Es steht nach dem Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn سؤال را صمیمی‌تر می‌کند و بعد از ضمیر می‌آید.",
+     "en": "denn makes a question more personal. It comes after the pronoun."
+    },
+    {
+     "de": "Wie lange lernst du denn schon Deutsch?",
+     "fa": "چند وقت است آلمانی یاد می‌گیری؟",
+     "en": "So how long have you been learning German?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k16",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Woher kommen Sie?",
+    "instructionDE": "Frag persönlicher: Setz 'denn' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "سؤال را صمیمی‌تر کن: «denn» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more personal: put 'denn' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Woher kommen Sie denn?"
+   },
+   "explanationAfterAnswerDE": "denn macht eine Frage persönlicher. Es steht nach dem Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn سؤال را صمیمی‌تر می‌کند و بعد از ضمیر می‌آید.",
+     "en": "denn makes a question more personal. It comes after the pronoun."
+    },
+    {
+     "de": "Woher kommen Sie denn?",
+     "fa": "شما اهل کجا هستید؟",
+     "en": "So where are you from?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k17",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was macht ihr am Wochenende?",
+    "instructionDE": "Frag persönlicher: Setz 'denn' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "سؤال را صمیمی‌تر کن: «denn» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more personal: put 'denn' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Was macht ihr denn am Wochenende?"
+   },
+   "explanationAfterAnswerDE": "denn macht eine Frage persönlicher. Es steht nach dem Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn سؤال را صمیمی‌تر می‌کند و بعد از ضمیر می‌آید.",
+     "en": "denn makes a question more personal. It comes after the pronoun."
+    },
+    {
+     "de": "Was macht ihr denn am Wochenende?",
+     "fa": "آخر هفته چه می‌کنید؟",
+     "en": "So what are you doing at the weekend?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k18",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wo warst du gestern?",
+    "instructionDE": "Frag persönlicher: Setz 'denn' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "سؤال را صمیمی‌تر کن: «denn» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more personal: put 'denn' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Wo warst du denn gestern?"
+   },
+   "explanationAfterAnswerDE": "denn macht eine Frage persönlicher. Es steht nach dem Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی denn سؤال را صمیمی‌تر می‌کند و بعد از ضمیر می‌آید.",
+     "en": "denn makes a question more personal. It comes after the pronoun."
+    },
+    {
+     "de": "Wo warst du denn gestern?",
+     "fa": "دیروز کجا بودی؟",
+     "en": "So where were you yesterday?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k19",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nehmen Sie einen Stuhl.",
+    "instructionDE": "Sag es freundlicher: Setz 'doch' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "دوستانه‌تر بگو: «doch» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it friendlier: put 'doch' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Nehmen Sie doch einen Stuhl."
+   },
+   "explanationAfterAnswerDE": "doch macht den Imperativ freundlicher.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی doch جمله‌ی امری را دوستانه‌تر می‌کند.",
+     "en": "doch makes a command friendlier."
+    },
+    {
+     "de": "Nehmen Sie doch einen Stuhl.",
+     "fa": "خب یک صندلی بردارید.",
+     "en": "Do take a chair."
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k20",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Fragt euren Lehrer.",
+    "instructionDE": "Sag es freundlicher: Setz 'doch' direkt nach dem Verb ein. Schreib den ganzen Satz.",
+    "instructionFA": "دوستانه‌تر بگو: «doch» را درست بعد از فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it friendlier: put 'doch' right after the verb. Write the whole sentence.",
+    "correctAnswer": "Fragt doch euren Lehrer."
+   },
+   "explanationAfterAnswerDE": "doch macht den Imperativ freundlicher.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی doch جمله‌ی امری را دوستانه‌تر می‌کند.",
+     "en": "doch makes a command friendlier."
+    },
+    {
+     "de": "Fragt doch euren Lehrer.",
+     "fa": "خب از معلمتان بپرسید.",
+     "en": "Why don't you ask your teacher?"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k21",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Iss noch ein Brot.",
+    "instructionDE": "Sag es freundlicher: Setz 'doch' direkt nach dem Verb ein. Schreib den ganzen Satz.",
+    "instructionFA": "دوستانه‌تر بگو: «doch» را درست بعد از فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it friendlier: put 'doch' right after the verb. Write the whole sentence.",
+    "correctAnswer": "Iss doch noch ein Brot."
+   },
+   "explanationAfterAnswerDE": "doch macht den Imperativ freundlicher.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی doch جمله‌ی امری را دوستانه‌تر می‌کند.",
+     "en": "doch makes a command friendlier."
+    },
+    {
+     "de": "Iss doch noch ein Brot.",
+     "fa": "خب یک نان دیگر بخور.",
+     "en": "Do have another piece of bread."
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k22",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Kommen Sie herein.",
+    "instructionDE": "Sag es freundlicher: Setz 'doch' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "دوستانه‌تر بگو: «doch» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it friendlier: put 'doch' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Kommen Sie doch herein."
+   },
+   "explanationAfterAnswerDE": "doch macht den Imperativ freundlicher.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی doch جمله‌ی امری را دوستانه‌تر می‌کند.",
+     "en": "doch makes a command friendlier."
+    },
+    {
+     "de": "Kommen Sie doch herein.",
+     "fa": "بفرمایید داخل.",
+     "en": "Do come in."
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k23",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schau in den Kühlschrank.",
+    "instructionDE": "Sag es lockerer: Setz 'mal' direkt nach dem Verb ein. Schreib den ganzen Satz.",
+    "instructionFA": "ملایم‌تر بگو: «mal» را درست بعد از فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more casual: put 'mal' right after the verb. Write the whole sentence.",
+    "correctAnswer": "Schau mal in den Kühlschrank."
+   },
+   "explanationAfterAnswerDE": "mal macht den Imperativ lockerer.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی mal جمله‌ی امری را ملایم‌تر می‌کند.",
+     "en": "mal makes a command more casual."
+    },
+    {
+     "de": "Schau mal in den Kühlschrank.",
+     "fa": "یک نگاه به یخچال بینداز.",
+     "en": "Have a look in the fridge."
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k24",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Lesen Sie den Text.",
+    "instructionDE": "Sag es lockerer: Setz 'mal' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "ملایم‌تر بگو: «mal» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more casual: put 'mal' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Lesen Sie mal den Text."
+   },
+   "explanationAfterAnswerDE": "mal macht den Imperativ lockerer.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی mal جمله‌ی امری را ملایم‌تر می‌کند.",
+     "en": "mal makes a command more casual."
+    },
+    {
+     "de": "Lesen Sie mal den Text.",
+     "fa": "متن را یک بار بخوانید.",
+     "en": "Have a read of the text."
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k25",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Öffne das Fenster.",
+    "instructionDE": "Sag es lockerer: Setz 'mal' direkt nach dem Verb ein. Schreib den ganzen Satz.",
+    "instructionFA": "ملایم‌تر بگو: «mal» را درست بعد از فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more casual: put 'mal' right after the verb. Write the whole sentence.",
+    "correctAnswer": "Öffne mal das Fenster."
+   },
+   "explanationAfterAnswerDE": "mal macht den Imperativ lockerer.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی mal جمله‌ی امری را ملایم‌تر می‌کند.",
+     "en": "mal makes a command more casual."
+    },
+    {
+     "de": "Öffne mal das Fenster.",
+     "fa": "پنجره را باز کن لطفاً.",
+     "en": "Could you open the window?"
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k26",
+   "lessonSlug": "partikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Besucht uns im Sommer.",
+    "instructionDE": "Sag es lockerer: Setz 'mal' direkt nach dem Pronomen ein. Schreib den ganzen Satz.",
+    "instructionFA": "ملایم‌تر بگو: «mal» را درست بعد از ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Make it more casual: put 'mal' right after the pronoun. Write the whole sentence.",
+    "correctAnswer": "Besucht uns mal im Sommer."
+   },
+   "explanationAfterAnswerDE": "mal macht den Imperativ lockerer.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی mal جمله‌ی امری را ملایم‌تر می‌کند.",
+     "en": "mal makes a command more casual."
+    },
+    {
+     "de": "Besucht uns mal im Sommer.",
+     "fa": "تابستان یک سری به ما بزنید.",
+     "en": "Come and visit us some time in summer."
+    }
+   ],
+   "symbole": [
+    "mal=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k27",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Ich esse heute nichts, denn mein Bauch tut weh.“ Was ist „denn“ hier?",
+   "promptFA": "کلمه‌ی denn اینجا چه نقشی دارد؟",
+   "promptEN": "What is „denn“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Konjunktion"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Als Konjunktion nennt denn den Grund und verbindet zwei Sätze.",
+   "erklaerung": [
+    {
+     "fa": "وقتی denn دو جمله را وصل می‌کند و دلیل می‌آورد، Konjunktion است.",
+     "en": "When denn joins two sentences and gives a reason, it is a conjunction."
+    },
+    {
+     "de": "Ich esse heute nichts, denn mein Bauch tut weh.",
+     "fa": "امروز چیزی نمی‌خورم، چون شکمم درد می‌کند.",
+     "en": "I'm not eating anything today because my stomach hurts."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k28",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Was kostet das denn?“ Was ist „denn“ hier?",
+   "promptFA": "کلمه‌ی denn اینجا چه نقشی دارد؟",
+   "promptEN": "What is „denn“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Konjunktion",
+     "Partikel"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "In einer Frage ist denn eine Partikel.",
+   "erklaerung": [
+    {
+     "fa": "داخل سؤال، denn یک Partikel است.",
+     "en": "In a question denn is a particle."
+    },
+    {
+     "de": "Was kostet das denn?",
+     "fa": "این چند است؟",
+     "en": "So how much is that?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k29",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Ich konnte nicht kommen, denn ich hatte Dienst.“ Was ist „denn“ hier?",
+   "promptFA": "کلمه‌ی denn اینجا چه نقشی دارد؟",
+   "promptEN": "What is „denn“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Konjunktion"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Als Konjunktion nennt denn den Grund und verbindet zwei Sätze.",
+   "erklaerung": [
+    {
+     "fa": "وقتی denn دو جمله را وصل می‌کند و دلیل می‌آورد، Konjunktion است.",
+     "en": "When denn joins two sentences and gives a reason, it is a conjunction."
+    },
+    {
+     "de": "Ich konnte nicht kommen, denn ich hatte Dienst.",
+     "fa": "نتوانستم بیایم، چون شیفت بودم.",
+     "en": "I couldn't come because I was on duty."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k30",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Wie geht es dir denn, Sara?“ Was ist „denn“ hier?",
+   "promptFA": "کلمه‌ی denn اینجا چه نقشی دارد؟",
+   "promptEN": "What is „denn“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Konjunktion"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In einer Frage ist denn eine Partikel.",
+   "erklaerung": [
+    {
+     "fa": "داخل سؤال، denn یک Partikel است.",
+     "en": "In a question denn is a particle."
+    },
+    {
+     "de": "Wie geht es dir denn, Sara?",
+     "fa": "حالت چطور است، سارا؟",
+     "en": "So how are you, Sara?"
+    }
+   ],
+   "symbole": [
+    "denn=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k31",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Hast du keinen Hunger? – Doch, ich esse gleich etwas.“ Was ist „doch“ hier?",
+   "promptFA": "کلمه‌ی doch اینجا چه نقشی دارد؟",
+   "promptEN": "What is „doch“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Antwort"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Als Antwort auf eine negative Frage heißt doch: Das stimmt nicht.",
+   "erklaerung": [
+    {
+     "fa": "وقتی doch جواب یک سؤال منفی است، یعنی «چرا».",
+     "en": "As the answer to a negative question doch means \"yes, I do\"."
+    },
+    {
+     "de": "Hast du keinen Hunger? – Doch, ich esse gleich etwas.",
+     "fa": "گرسنه نیستی؟ چرا، الان چیزی می‌خورم.",
+     "en": "Aren't you hungry? Yes, I am. I'll eat something in a minute."
+    }
+   ]
+  },
+  {
+   "id": "ex-partikeln-k32",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Ruf doch morgen noch einmal an.“ Was ist „doch“ hier?",
+   "promptFA": "کلمه‌ی doch اینجا چه نقشی دارد؟",
+   "promptEN": "What is „doch“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Antwort"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In der Satzmitte ist doch eine Partikel.",
+   "erklaerung": [
+    {
+     "fa": "وسط جمله، doch یک Partikel است.",
+     "en": "In the middle of a sentence doch is a particle."
+    },
+    {
+     "de": "Ruf doch morgen noch einmal an.",
+     "fa": "خب فردا یک بار دیگر زنگ بزن.",
+     "en": "Why not call again tomorrow?"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k33",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Du wolltest doch heute kochen!“ Was ist „doch“ hier?",
+   "promptFA": "کلمه‌ی doch اینجا چه نقشی دارد؟",
+   "promptEN": "What is „doch“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Antwort",
+     "Partikel"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "In der Satzmitte ist doch eine Partikel.",
+   "erklaerung": [
+    {
+     "fa": "وسط جمله، doch یک Partikel است.",
+     "en": "In the middle of a sentence doch is a particle."
+    },
+    {
+     "de": "Du wolltest doch heute kochen!",
+     "fa": "تو که می‌خواستی امروز آشپزی کنی!",
+     "en": "But you wanted to cook today!"
+    }
+   ],
+   "symbole": [
+    "doch=partikel"
+   ]
+  },
+  {
+   "id": "ex-partikeln-k34",
+   "lessonSlug": "partikeln",
+   "type": "multipleChoice",
+   "promptDE": "„Kommt Anna heute nicht? – Doch, sie kommt um drei.“ Was ist „doch“ hier?",
+   "promptFA": "کلمه‌ی doch اینجا چه نقشی دارد؟",
+   "promptEN": "What is „doch“ here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Partikel",
+     "Antwort"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Als Antwort auf eine negative Frage heißt doch: Das stimmt nicht.",
+   "erklaerung": [
+    {
+     "fa": "وقتی doch جواب یک سؤال منفی است، یعنی «چرا».",
+     "en": "As the answer to a negative question doch means \"yes, I do\"."
+    },
+    {
+     "de": "Kommt Anna heute nicht? – Doch, sie kommt um drei.",
+     "fa": "آنا امروز نمی‌آید؟ چرا، ساعت سه می‌آید.",
+     "en": "Isn't Anna coming today? Yes, she is. She's coming at three."
+    }
    ]
   }
  ]

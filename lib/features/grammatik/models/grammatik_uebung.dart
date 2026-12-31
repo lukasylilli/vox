@@ -103,6 +103,7 @@ class GrammatikUebung {
     required this.erklaerungDe,
     this.erklaerung = const [],
     this.symbole = const [],
+    this.bild = '',
     this.satz = '',
     this.optionen = const [],
     this.loesung = '',
@@ -152,6 +153,7 @@ class GrammatikUebung {
       erklaerungDe: text(j['explanationAfterAnswerDE']),
       erklaerung: GrammatikTeil.liste(j['erklaerung']),
       symbole: symboleAusJson(j['symbole']),
+      bild: text(j['bild']),
     );
 
     switch (art) {
@@ -245,6 +247,7 @@ class GrammatikUebung {
         erklaerungDe: erklaerungDe,
         erklaerung: erklaerung,
         symbole: symbole,
+        bild: bild,
         satz: satz,
         optionen: optionen,
         loesung: loesung,
@@ -279,6 +282,10 @@ class GrammatikUebung {
 
   /// Wortsymbole des gelösten Satzes, erst nach der Antwort gezeigt.
   final List<String> symbole;
+
+  /// Kleine Zeichnung zur Aufgabe, nach der gefragt wird (Code aus
+  /// lage_bild.dart, docs/zukunft/BILDER.md); leer = keine.
+  final String bild;
 
   /// multipleChoice/fillBlank: Satz mit `___` · transform: Ausgangssatz.
   final String satz;

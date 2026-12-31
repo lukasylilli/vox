@@ -9,7 +9,9 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vox/features/grammatik/models/grammatik_lektion.dart';
+import 'package:vox/features/grammatik/models/grammatik_uebung.dart';
 import 'package:vox/features/grammatik/widgets/lage_bild.dart';
+import 'package:vox/features/grammatik/widgets/uebung_karte.dart';
 
 const _form = {
   'in': {'in', 'im', 'ins'},
@@ -73,7 +75,10 @@ void main() {
       'innerhalb': 'innerhalb', 'ausserhalb': 'außerhalb',
       'her': 'her', 'hin': 'hin', 'rein': 'herein|rein', 'raus': 'raus',
       'oben': 'oben', 'unten': 'unten', 'nach_oben': 'nach oben',
-      'nach_links': 'nach links', 'ueberall': 'überall',
+      'nach_unten': 'nach unten', 'nach_links': 'nach links',
+      'nach_rechts': 'nach rechts', 'nach_vorne': 'nach vorne',
+      'nach_hinten': 'nach hinten', 'links': 'links', 'rechts': 'rechts',
+      'vorne': 'vorne', 'hinten': 'hinten', 'ueberall': 'überall',
       'irgendwo': 'irgendwo', 'nirgendwo': 'nirgendwo',
       'zeit_bis': 'bis', 'zeit_ab': 'ab', 'zeit_seit': 'seit|seitdem',
       'zeit_von_bis': 'vo[nm] .* bis', 'zeit_zwischen': 'zwischen',
@@ -108,6 +113,34 @@ void main() {
         expect(t.de, endsWith('**.'), reason: ort);
       }
     }
+  });
+
+  test('Übung mit Bild: das Bild gibt es, die Lösung passt dazu', () {
+    var n = 0;
+    for (final f in Directory('assets/data/grammatik').listSync()) {
+      if (!f.path.endsWith('.json')) continue;
+      final alle = (jsonDecode(File(f.path).readAsStringSync())
+          as Map)['exercises'] as List;
+      for (final e in alle.cast<Map<String, dynamic>>()) {
+        if (!e.containsKey('bild')) continue;
+        final u = GrammatikUebung.ausJson(e)!;
+        expect(LageBild.gibtEs(u.bild), isTrue, reason: u.id);
+        expect(u.loesung, u.bild.replaceAll('_', ' '), reason: u.id);
+        n++;
+      }
+    }
+    expect(n, greaterThanOrEqualTo(12));
+  });
+
+  testWidgets('Übung mit Bild zeigt es', (tester) async {
+    const u = GrammatikUebung(
+      id: 'x', lektionSlug: 'x', art: UebungsArt.fillBlank, bild: 'vorne', //
+      aufgabeDe: 'a', aufgabeFa: 'a', aufgabeEn: 'a', erklaerungDe: '',
+      satz: 'Er sitzt ___.', optionen: ['vorne', 'hinten'], loesung: 'vorne',
+    );
+    await tester.pumpWidget(MaterialApp(
+        home: Scaffold(body: UebungKarte(uebung: u, onGeprueft: (_) {}))));
+    expect(find.byType(LageBild), findsOneWidget);
   });
 
   testWidgets('unbekannter Code zeichnet nichts, alle anderen etwas',

@@ -217,6 +217,16 @@ extension on _Stift {
         schwarz);
   }
 
+  /// Boden eines Raums, der nach hinten schmaler wird.
+  void raum() => c.drawPath(
+      Path()
+        ..moveTo(42, 12)
+        ..lineTo(70, 12)
+        ..lineTo(98, 66)
+        ..lineTo(14, 66)
+        ..close(),
+      schwarz);
+
   /// Ein Bild an einem Nagel.
   void haengt() {
     c.drawPath(
@@ -661,6 +671,39 @@ final Map<String, _Zeichner> _bilder = {
   'nach_links': (s) {
     s.punkt(92, 38, 5);
     s.pfeil(82, 38, 22, 38);
+  },
+  'nach_unten': (s) {
+    s.strich(20, 10, 92, 10);
+    s.pfeil(56, 16, 56, 64);
+  },
+  'nach_rechts': (s) {
+    s.punkt(20, 38, 5);
+    s.pfeil(30, 38, 90, 38);
+  },
+  'links': (s) {
+    s.strich(56, 10, 56, 66);
+    s.punkt(32, 38, 6);
+  },
+  'rechts': (s) {
+    s.strich(56, 10, 56, 66);
+    s.punkt(80, 38, 6);
+  },
+  // Ein Raum von vorne gesehen: unten und breit = nah, oben und schmal = weit
+  'vorne': (s) {
+    s.raum();
+    s.punkt(56, 54, 8);
+  },
+  'hinten': (s) {
+    s.raum();
+    s.punkt(56, 22, 4);
+  },
+  'nach_vorne': (s) {
+    s.raum();
+    s.pfeil(56, 18, 56, 58);
+  },
+  'nach_hinten': (s) {
+    s.raum();
+    s.pfeil(56, 60, 56, 20);
   },
   'ueberall': (s) {
     s.kasten(const Rect.fromLTWH(22, 8, 68, 60));

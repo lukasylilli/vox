@@ -11,6 +11,7 @@ hinein und kommt nicht ins Repo. Eine Zeile = eine Übung, Felder mit « | »:
     @lektion slug                     alles danach gehört zu dieser Lektion
     @auftrag k | de | fa | en         Arbeitsauftrag k
     @regel k | de | fa | en           Erklärung nach der Antwort
+    @bild code                        Zeichnung (BILDER.md) für die nächste Übung
     F auftrag | regel | Satz mit ___ (Hinweis) | Lösung | falsch;falsch | fa | en | Symbol
     S regel | richtiger Satz | falsch;falsch | fa | en | Symbol
     W regel | Satz | fa | en | Symbol                   Wörter ordnen
@@ -84,6 +85,7 @@ def baue(datei):
     dateien = alle()
     wo = {l['slug']: (f, l) for f, d in dateien.items() for l in d['lessons']}
     auftrag, regel, slug, neu, n = {}, {}, None, 0, 0
+    bild = None
     for nr, z in enumerate(open(datei, encoding='utf-8'), 1):
         z = z.strip()
         if not z or z.startswith('#'):
@@ -100,6 +102,9 @@ def baue(datei):
         if art in ('@auftrag', '@regel'):
             assert len(t) == 4, ort
             (auftrag if art == '@auftrag' else regel)[t[0]] = t[1:]
+            continue
+        if art == '@bild':
+            bild = t[0]
             continue
         n += 1
         while f'ex-{slug}-k{n}' in vorhanden:
@@ -182,6 +187,9 @@ def baue(datei):
                     {'pairs': [{'left': x, 'right': y} for x, y in p]})
         else:
             raise SystemExit(f'{ort}: unbekannt {art}')
+        if bild:
+            e['bild'] = bild
+            bild = None
         f, l = wo[slug]
         dateien[f]['exercises'].append(e)
         l['exerciseSlugs'].append(e['id'])

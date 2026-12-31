@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۱ ✅ (2026-12-31):** فصل‌های A44 تا A48 (Partikeln و ساختن کلمه) کامل شد؛ سه درس تازه: `nomen-chen-er-in` و `nomen-ung-infinitiv` (A46) و `an-aus-weg-dabei` (A47)، چون هر دو فصل خالی بودند. A43 هشت شکل و ۱۲ تمرین تصویری گرفت (`BILDER.md` بند ۴).
+
 **مرحله‌ی ۴، دور ۱۰ ✅ (2026-12-31):** فصل‌های A40 تا A43 (وصل کردن جمله‌ها، قید مکان) کامل شد؛ درس تازه لازم نبود. sonst در درس `deshalb-trotzdem-dann` آمد (اسم درس هم عوض شد، نشانی نه)، wann یا wenn در `konditionalsaetze`، da و dorthin در `lokaladverbien`.
 
 **مرحله‌ی ۴، دور ۹ ✅ (2026-12-29):** فصل‌های A36 تا A39 (صفت‌ها) کامل شد؛ درس تازه `adjektivendungen-dativ` (A37، چون صفت در Dativ درس نداشت). صفحه‌ی دونفره‌ی ۹۶ در Sprechen است.
@@ -213,16 +215,16 @@
 | A41 | Hauptsätze verbinden: Position 1 | A2 | 100 | ✅ | ✅ | ✅ |
 | A42 | Nebensätze mit weil, dass, wenn | A2 | 102 | ✅ | ✅ | ✅ |
 | A43 | Adverbien: Ort und Richtung | A2 | 104 | ✅ | ✅ | ✅ |
-| A44 | Modalpartikeln | A2 | 106 | ✅ | ✅ | [ ] |
+| A44 | Modalpartikeln | A2 | 106 | ✅ | ✅ | ✅ |
 
 #### A-8. Wortbildung
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| A45 | Komposita | A1 | 110 | ✅ | ✅ | [ ] |
-| A46 | Ableitung mit Endungen | A2 | 112 | ✅ | خالی | [ ] |
-| A47 | Zusammengesetzte Verben | A1 | 114 | ✅ | خالی | [ ] |
-| A48 | Genusregeln | A1 | 116 | ✅ | ✅ | [ ] |
+| A45 | Komposita | A1 | 110 | ✅ | ✅ | ✅ |
+| A46 | Ableitung mit Endungen | A2 | 112 | ✅ | ✅ | ✅ |
+| A47 | Zusammengesetzte Verben | A1 | 114 | ✅ | ✅ | ✅ |
+| A48 | Genusregeln | A1 | 116 | ✅ | ✅ | ✅ |
 
 #### A-9. Verben 3
 
@@ -504,6 +506,8 @@
 | A43 Adverbien: Ort und Richtung | A2 | 104، 105 | `lokaladverbien` (A1 ⇐ حالا A2) |
 | A44 Modalpartikeln | A2 | 106، 107 | `partikeln` (B1 ⇐ حالا A2) |
 | A45 Komposita | A1 | 110، 111 | `komposita` (A2 ⇐ حالا A1) · `komposita-genauer` |
+| A46 Ableitung mit Endungen | A2 | 112، 113 | `nomen-chen-er-in` · `nomen-ung-infinitiv` (هر دو تازه، دور ۱۱) |
+| A47 Zusammengesetzte Verben | A1 | 114، 115 | `an-aus-weg-dabei` (تازه، دور ۱۱) |
 | A48 Genusregeln | A1 | 116، 117 | `genusbestimmung` · `genus-endungen` (A2 ⇐ حالا A1) · `genus-gruppen` (A2 ⇐ حالا A1) |
 | A49 Präteritum | B1 | 118، 119 | `praeteritum` (A2 ⇐ حالا B1) · `unregelmaessige-verben` (A2 ⇐ حالا B1) · `ablaut-gruppen` · `gemischte-verben` · `praeteritum-unregelmaessig` |
 | A50 Plusquamperfekt | B1 | 120، 121 | `plusquamperfekt` |
@@ -806,5 +810,10 @@
 | **A40** | 30 | 19 | 49 |
 | **A41** | 29 | 8 | 41 |
 | **A42** | 43 | 42 | 87 |
-| **A43** | 42 | 12 | 51 |
+| **A43** | 42 | 12 | 63 |
+| **A44** | 36 | 11 | 45 |
+| **A45** | 47 | 26 | 71 |
+| **A46** | 39 | 0 | 58 |
+| **A47** | 34 | 0 | 41 |
+| **A48** | 96 | 53 | 105 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

@@ -22,6 +22,7 @@ import '../models/beispiel_uebungen.dart';
 import '../models/grammatik_uebung.dart';
 import '../../../core/widgets/deutsch_text.dart';
 import 'erklaerung_teile.dart';
+import 'lage_bild.dart';
 import 'satz_symbole.dart';
 
 /// Schlüssel des „Prüfen"-Knopfs (für Tests).
@@ -124,6 +125,11 @@ class _UebungKarteState extends State<UebungKarte> {
               ?.copyWith(color: cs.onSurfaceVariant),
         ),
         const SizedBox(height: AppSizes.md),
+
+        if (LageBild.gibtEs(u.bild)) ...[
+          Center(child: LageBild(u.bild)),
+          const SizedBox(height: AppSizes.md),
+        ],
 
         // ── Übung ──────────────────────────────────────────────────────
         switch (u.art) {

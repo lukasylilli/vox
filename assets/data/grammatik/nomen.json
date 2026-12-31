@@ -624,6 +624,74 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "Neutral: -o am Ende und Ge- am Anfang",
+     "headingFA": "خنثی: -o در آخر و Ge- در اول",
+     "headingEN": "Neuter: -o at the end and Ge- at the beginning",
+     "bodyDE": "Wörter auf -o sind meistens neutral: das Radio, das Büro, das Foto. Auch die meisten Wörter mit Ge- am Anfang: das Geschenk, das Getränk, das Gebäude. Ausnahmen: die Disko, die Geschichte, die Gebühr.",
+     "teile": [
+      {
+       "fa": "بیشتر کلمه‌هایی که آخرشان -o است das دارند. کلمه‌هایی که با Ge- شروع می‌شوند هم معمولاً das هستند:",
+       "en": "Most words ending in -o take das. Words beginning with Ge- are usually das too:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "das Radio",
+         "fa": "رادیو",
+         "en": "radio"
+        },
+        {
+         "de": "das Büro",
+         "fa": "دفتر کار",
+         "en": "office"
+        },
+        {
+         "de": "das Geschenk",
+         "fa": "هدیه",
+         "en": "present"
+        },
+        {
+         "de": "das Gebäude",
+         "fa": "ساختمان",
+         "en": "building"
+        }
+       ]
+      },
+      {
+       "fa": "این‌ها استثنا هستند:",
+       "en": "These are exceptions:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Disko",
+         "fa": "دیسکو",
+         "en": "disco"
+        },
+        {
+         "de": "die Geschichte",
+         "fa": "داستان، تاریخ",
+         "en": "story, history"
+        },
+        {
+         "de": "die Gebühr",
+         "fa": "هزینه‌ی اداری",
+         "en": "fee"
+        }
+       ]
+      },
+      {
+       "de": "**Das** Büro ist im dritten Stock.",
+       "fa": "دفتر در طبقه‌ی سوم است.",
+       "en": "The office is on the third floor.",
+       "symbole": [
+        "Das Büro=nNan"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-4",
      "headingDE": "-er und -e: oft, aber nicht immer",
      "headingFA": "-er و -e: اغلب، نه همیشه",
@@ -832,6 +900,14 @@
        ]
       },
       {
+       "rowLabel": "-o, Ge- am Anfang",
+       "cells": [
+        "das",
+        "meistens",
+        "die Disko, die Geschichte, die Gebühr"
+       ]
+      },
+      {
        "rowLabel": "-ling, -ismus, -ist (Person)",
        "cells": [
         "der",
@@ -872,7 +948,23 @@
     "ex-genus-endungen-6",
     "ex-genus-endungen-7",
     "ex-genus-endungen-8",
-    "ex-genus-endungen-9"
+    "ex-genus-endungen-9",
+    "ex-genus-endungen-k1",
+    "ex-genus-endungen-k2",
+    "ex-genus-endungen-k3",
+    "ex-genus-endungen-k4",
+    "ex-genus-endungen-k5",
+    "ex-genus-endungen-k6",
+    "ex-genus-endungen-k7",
+    "ex-genus-endungen-k8",
+    "ex-genus-endungen-k9",
+    "ex-genus-endungen-k10",
+    "ex-genus-endungen-k11",
+    "ex-genus-endungen-k12",
+    "ex-genus-endungen-k13",
+    "ex-genus-endungen-k14",
+    "ex-genus-endungen-k15",
+    "ex-genus-endungen-k16"
    ]
   },
   {
@@ -962,6 +1054,69 @@
        "symbole": [
         "Der Sommer=mNan",
         "dieses Jahr=nAqn"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Lange Zeiten, Autos und Motorräder",
+     "headingFA": "زمان‌های بلند، ماشین و موتور",
+     "headingEN": "Longer periods, cars and motorbikes",
+     "bodyDE": "der Tag und der Monat sind maskulin, aber: die Woche, das Jahr, die Stunde. Automarken sind maskulin: der Opel, der Fiat. Motorradmarken sind feminin: die Yamaha. Das Wort Auto selbst ist neutral: das Auto.",
+     "teile": [
+      {
+       "fa": "روز و ماه der دارند، ولی این‌ها نه:",
+       "en": "Day and month take der, but not these:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Tag, der Monat",
+         "fa": "روز، ماه",
+         "en": "day, month"
+        },
+        {
+         "de": "die Woche",
+         "fa": "هفته",
+         "en": "week"
+        },
+        {
+         "de": "das Jahr",
+         "fa": "سال",
+         "en": "year"
+        }
+       ]
+      },
+      {
+       "fa": "مارک ماشین der و مارک موتور die دارد. خود کلمه‌ی ماشین das است:",
+       "en": "Car makes take der and motorbike makes take die. The word for car itself takes das:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Opel, der Fiat",
+         "fa": "مارک ماشین",
+         "en": "makes of car"
+        },
+        {
+         "de": "die Yamaha",
+         "fa": "مارک موتور",
+         "en": "a make of motorbike"
+        },
+        {
+         "de": "das Auto",
+         "fa": "ماشین",
+         "en": "car"
+        }
+       ]
+      },
+      {
+       "de": "**Die** Woche war lang.",
+       "fa": "هفته‌ی طولانی‌ای بود.",
+       "en": "It was a long week.",
+       "symbole": [
+        "Die Woche=fNan"
        ]
       }
      ]
@@ -1224,6 +1379,14 @@
        ]
       },
       {
+       "rowLabel": "Automarken, Alkohol",
+       "cells": [
+        "der",
+        "der Opel, der Wein, der Rum",
+        "das Bier"
+       ]
+      },
+      {
        "rowLabel": "Zahlen als Nomen",
        "cells": [
         "die",
@@ -1271,7 +1434,17 @@
     "ex-genus-gruppen-6",
     "ex-genus-gruppen-7",
     "ex-genus-gruppen-8",
-    "ex-genus-gruppen-9"
+    "ex-genus-gruppen-9",
+    "ex-genus-gruppen-k1",
+    "ex-genus-gruppen-k2",
+    "ex-genus-gruppen-k3",
+    "ex-genus-gruppen-k4",
+    "ex-genus-gruppen-k5",
+    "ex-genus-gruppen-k6",
+    "ex-genus-gruppen-k7",
+    "ex-genus-gruppen-k8",
+    "ex-genus-gruppen-k9",
+    "ex-genus-gruppen-k10"
    ]
   },
   {
@@ -2834,6 +3007,41 @@
      ]
     },
     {
+     "id": "block-4",
+     "headingDE": "Auch drei oder mehr Wörter",
+     "headingFA": "سه کلمه یا بیشتر هم ممکن است",
+     "headingEN": "Three or more words are possible too",
+     "bodyDE": "Man kann auch drei oder mehr Wörter verbinden. Es bleibt ein Wort, und der Artikel kommt immer vom letzten Teil: die Hand + der Ball + das Spiel = das Handballspiel.",
+     "teile": [
+      {
+       "fa": "هر چند کلمه که باشد، قاعده همان است: آرتیکل از آخرین بخش می‌آید.",
+       "en": "However many words there are, the rule is the same: the article comes from the last part."
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Hand + der Ball + das Spiel · das Handballspiel",
+         "fa": "مسابقه‌ی هندبال",
+         "en": "handball match"
+        },
+        {
+         "de": "das Haus + die Tür + das Schloss · das Haustürschloss",
+         "fa": "قفلِ در خانه",
+         "en": "front door lock"
+        }
+       ]
+      },
+      {
+       "de": "**Das Handballspiel** beginnt um acht.",
+       "fa": "مسابقه‌ی هندبال ساعت هشت شروع می‌شود.",
+       "en": "The handball match starts at eight.",
+       "symbole": [
+        "Das Handballspiel=nNan"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-2",
      "headingDE": "Von hinten lesen",
      "headingFA": "از آخر بخوان",
@@ -2918,7 +3126,7 @@
     },
     {
      "id": "ex-2",
-     "german": "der Arbeit(s) + der Platz → der Arbeitsplatz",
+     "german": "die Arbeit(s) + der Platz → der Arbeitsplatz",
      "meaningFA": "کار + مکان → محل کار",
      "meaningEN": "work + place → workplace",
      "noteDE": "Fugenelement -s-.",
@@ -3047,7 +3255,24 @@
     "ex-komposita-5",
     "ex-komposita-6",
     "ex-komposita-7",
-    "ex-komposita-8"
+    "ex-komposita-8",
+    "ex-komposita-k1",
+    "ex-komposita-k2",
+    "ex-komposita-k3",
+    "ex-komposita-k4",
+    "ex-komposita-k5",
+    "ex-komposita-k6",
+    "ex-komposita-k7",
+    "ex-komposita-k8",
+    "ex-komposita-k9",
+    "ex-komposita-k10",
+    "ex-komposita-k11",
+    "ex-komposita-k12",
+    "ex-komposita-k13",
+    "ex-komposita-k14",
+    "ex-komposita-k15",
+    "ex-komposita-k16",
+    "ex-komposita-k17"
    ]
   },
   {
@@ -3308,7 +3533,11 @@
     "ex-komposita-genauer-5",
     "ex-komposita-genauer-6",
     "ex-komposita-genauer-7",
-    "ex-komposita-genauer-8"
+    "ex-komposita-genauer-8",
+    "ex-komposita-genauer-k1",
+    "ex-komposita-genauer-k2",
+    "ex-komposita-genauer-k3",
+    "ex-komposita-genauer-k4"
    ]
   },
   {
@@ -5667,6 +5896,664 @@
     "ex-nominalstil-umformen-6",
     "ex-nominalstil-umformen-7",
     "ex-nominalstil-umformen-8"
+   ]
+  },
+  {
+   "id": "nomen-chen-er-in",
+   "slug": "nomen-chen-er-in",
+   "titleDE": "-chen, -er, -in: aus Wörtern neue Wörter machen",
+   "titleFA": "ساختن کلمه‌ی تازه با -chen، -er و -in",
+   "titleEN": "-chen, -er, -in: making new words",
+   "levels": [
+    "A2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "-chen und -lein: klein",
+     "headingFA": "کوچک کردن: -chen و -lein",
+     "headingEN": "-chen and -lein: small",
+     "bodyDE": "Mit -chen oder -lein macht man eine Sache klein. Der Artikel ist immer das, der Plural bleibt gleich. Oft kommt ein Umlaut dazu: die Katze – das Kätzchen. Ein -e am Ende fällt weg.",
+     "teile": [
+      {
+       "fa": "با این دو پسوند هر چیزی کوچک می‌شود. آرتیکل همیشه das است و شکل جمع عوض نمی‌شود. اغلب Umlaut می‌آید و -e آخر حذف می‌شود:",
+       "en": "These two endings make a thing small. The article is always das and the plural does not change. There is often an umlaut, and a final -e is dropped:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Katze · das Kätzchen",
+         "fa": "گربه، بچه‌گربه",
+         "en": "cat, kitten"
+        },
+        {
+         "de": "der Vogel · das Vögelchen",
+         "fa": "پرنده، پرنده‌ی کوچک",
+         "en": "bird, little bird"
+        },
+        {
+         "de": "das Buch · das Büchlein",
+         "fa": "کتاب، کتابچه",
+         "en": "book, little book"
+        }
+       ]
+      },
+      {
+       "de": "**Das Kätzchen** schläft im Korb.",
+       "fa": "بچه‌گربه در سبد خوابیده است.",
+       "en": "The kitten is asleep in the basket.",
+       "symbole": [
+        "Das Kätzchen=nNan"
+       ]
+      },
+      {
+       "fa": "در زبان روزمره -chen خیلی بیشتر از -lein است.",
+       "en": "In everyday language -chen is much more common than -lein."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Verb + -er: Person oder Gerät",
+     "headingFA": "فعل با -er: شخص یا دستگاه",
+     "headingEN": "Verb + -er: a person or a device",
+     "bodyDE": "Verb ohne -en und dann -er: fahren – der Fahrer, kochen – der Wasserkocher. Das ist ein Mann oder ein Gerät. Der Artikel ist immer der, der Plural bleibt gleich. Manchmal gibt es einen Umlaut: verkaufen – der Verkäufer.",
+     "teile": [
+      {
+       "fa": "از فعل -en را برمی‌داریم و -er می‌گذاریم. نتیجه یک مرد یا یک دستگاه است، همیشه با der. جمع آن هم عوض نمی‌شود:",
+       "en": "Take -en off the verb and add -er. The result is a man or a device, always with der. The plural stays the same:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "fahren · der Fahrer",
+         "fa": "راننده",
+         "en": "driver"
+        },
+        {
+         "de": "verkaufen · der Verkäufer",
+         "fa": "فروشنده، با Umlaut",
+         "en": "shop assistant, with an umlaut"
+        },
+        {
+         "de": "Wasser kochen · der Wasserkocher",
+         "fa": "کتری برقی",
+         "en": "kettle"
+        },
+        {
+         "de": "Staub saugen · der Staubsauger",
+         "fa": "جاروبرقی",
+         "en": "vacuum cleaner"
+        }
+       ]
+      },
+      {
+       "de": "**Der Wasserkocher** steht in der Küche.",
+       "fa": "کتری برقی در آشپزخانه است.",
+       "en": "The kettle is in the kitchen.",
+       "symbole": [
+        "Der Wasserkocher=mNan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "-in: eine Frau",
+     "headingFA": "زن: با -in",
+     "headingEN": "-in: a woman",
+     "bodyDE": "Aus dem Wort für einen Mann wird mit -in das Wort für eine Frau: der Fahrer – die Fahrerin. Der Artikel ist immer die, der Plural hat -nen: die Fahrerinnen. Manchmal kommt ein Umlaut dazu: der Arzt – die Ärztin.",
+     "teile": [
+      {
+       "fa": "برای زن -in به کلمه اضافه می‌شود. آرتیکل همیشه die است و جمع با -innen ساخته می‌شود:",
+       "en": "For a woman you add -in. The article is always die, and the plural ends in -innen:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Fahrer · die Fahrerin",
+         "fa": "راننده‌ی مرد، راننده‌ی زن",
+         "en": "male driver, female driver"
+        },
+        {
+         "de": "der Arzt · die Ärztin",
+         "fa": "پزشک مرد، پزشک زن",
+         "en": "male doctor, female doctor"
+        },
+        {
+         "de": "die Ärztin · die Ärztinnen",
+         "fa": "یک نفر، چند نفر",
+         "en": "one, several"
+        }
+       ]
+      },
+      {
+       "de": "Meine **Kolleginnen** sind sehr nett.",
+       "fa": "همکارهای زن من خیلی مهربان‌اند.",
+       "en": "My female colleagues are very nice.",
+       "symbole": [
+        "Kolleginnen=pNn"
+       ]
+      },
+      {
+       "fa": "کلمه‌ی der Gast (مهمان) معمولاً برای زن هم همین‌طور می‌ماند.",
+       "en": "der Gast (guest) normally stays the same for a woman too."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Menschen aus einem Land",
+     "headingFA": "اهل یک کشور",
+     "headingEN": "People from a country",
+     "bodyDE": "Viele Länder bekommen auch -er: der Österreicher, der Iraner, der Engländer. Die Frau hat -in: die Iranerin. Andere Wörter sind anders: der Pole – die Polin. Und: der Deutsche – die Deutsche, wie ein Adjektiv.",
+     "teile": [
+      {
+       "fa": "برای اهل خیلی از کشورها هم -er می‌آید و برای زن -in:",
+       "en": "For people from many countries you also use -er, and -in for a woman:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Österreich · der Österreicher, die Österreicherin",
+         "fa": "اتریشی",
+         "en": "Austrian"
+        },
+        {
+         "de": "der Iran · der Iraner, die Iranerin",
+         "fa": "ایرانی",
+         "en": "Iranian"
+        },
+        {
+         "de": "England · der Engländer, die Engländerin",
+         "fa": "انگلیسی، با Umlaut",
+         "en": "English, with an umlaut"
+        }
+       ]
+      },
+      {
+       "fa": "بعضی‌ها فرق دارند. کلمه‌ی آلمانی مثل صفت است و -in نمی‌گیرد:",
+       "en": "Some are different. The word for a German works like an adjective and never takes -in:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Polen · der Pole, die Polin",
+         "fa": "لهستانی",
+         "en": "Pole"
+        },
+        {
+         "de": "Deutschland · der Deutsche, die Deutsche",
+         "fa": "آلمانی",
+         "en": "German"
+        }
+       ]
+      },
+      {
+       "de": "Meine Nachbarin ist **Deutsche**.",
+       "fa": "همسایه‌ام آلمانی است.",
+       "en": "My neighbour is German.",
+       "symbole": [
+        "Meine Nachbarin=fNun",
+        "Deutsche=fNs"
+       ]
+      },
+      {
+       "de": "Meine Nachbarin ist **Deutscherin**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Das Mädchen hat ein weißes Kätzchen.",
+     "meaningFA": "دختر یک بچه‌گربه‌ی سفید دارد.",
+     "meaningEN": "The girl has a white kitten.",
+     "symbole": [
+      "Das Mädchen=nNan",
+      "ein weißes Kätzchen=nAuen"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Verkäufer hilft einer Kundin.",
+     "meaningFA": "فروشنده به یک مشتری زن کمک می‌کند.",
+     "meaningEN": "The shop assistant is helping a customer.",
+     "symbole": [
+      "Der Verkäufer=mNan",
+      "einer Kundin=fDun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Unser Staubsauger ist sehr laut.",
+     "meaningFA": "جاروبرقی ما خیلی پر سروصداست.",
+     "meaningEN": "Our vacuum cleaner is very loud.",
+     "symbole": [
+      "Unser Staubsauger=mNun"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Ärztin kommt aus Graz.",
+     "meaningFA": "پزشک اهل گراتس است.",
+     "meaningEN": "The doctor comes from Graz.",
+     "symbole": [
+      "Die Ärztin=fNan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Zwei Spielerinnen sind verletzt.",
+     "meaningFA": "دو بازیکن زن مصدوم‌اند.",
+     "meaningEN": "Two female players are injured.",
+     "symbole": [
+      "Spielerinnen=pNn"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Mein Mann ist Schweizer.",
+     "meaningFA": "شوهرم سوئیسی است.",
+     "meaningEN": "My husband is Swiss.",
+     "symbole": [
+      "Mein Mann=mNun",
+      "Schweizer=mNn"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Endung, Artikel und Plural",
+     "titleFA": "پسوند، آرتیکل و جمع",
+     "titleEN": "Ending, article and plural",
+     "style": "simple",
+     "columns": [
+      "Artikel",
+      "Plural",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "-chen, -lein",
+       "cells": [
+        "das",
+        "gleich",
+        "das Kätzchen, die Kätzchen"
+       ]
+      },
+      {
+       "rowLabel": "-er (Person)",
+       "cells": [
+        "der",
+        "gleich",
+        "der Fahrer, die Fahrer"
+       ]
+      },
+      {
+       "rowLabel": "-er (Gerät)",
+       "cells": [
+        "der",
+        "gleich",
+        "der Wasserkocher, die Wasserkocher"
+       ]
+      },
+      {
+       "rowLabel": "-in",
+       "cells": [
+        "die",
+        "-nen",
+        "die Fahrerin, die Fahrerinnen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nomen-ung-infinitiv",
+    "genus-endungen",
+    "komposita"
+   ],
+   "exerciseSlugs": [
+    "ex-nomen-chen-er-in-k1",
+    "ex-nomen-chen-er-in-k2",
+    "ex-nomen-chen-er-in-k3",
+    "ex-nomen-chen-er-in-k4",
+    "ex-nomen-chen-er-in-k5",
+    "ex-nomen-chen-er-in-k6",
+    "ex-nomen-chen-er-in-k7",
+    "ex-nomen-chen-er-in-k8",
+    "ex-nomen-chen-er-in-k9",
+    "ex-nomen-chen-er-in-k10",
+    "ex-nomen-chen-er-in-k11",
+    "ex-nomen-chen-er-in-k12",
+    "ex-nomen-chen-er-in-k13",
+    "ex-nomen-chen-er-in-k14",
+    "ex-nomen-chen-er-in-k15",
+    "ex-nomen-chen-er-in-k16",
+    "ex-nomen-chen-er-in-k17",
+    "ex-nomen-chen-er-in-k18",
+    "ex-nomen-chen-er-in-k19",
+    "ex-nomen-chen-er-in-k20",
+    "ex-nomen-chen-er-in-k21",
+    "ex-nomen-chen-er-in-k22",
+    "ex-nomen-chen-er-in-k23",
+    "ex-nomen-chen-er-in-k24"
+   ]
+  },
+  {
+   "id": "nomen-ung-infinitiv",
+   "slug": "nomen-ung-infinitiv",
+   "titleDE": "die Übung, das Schwimmen: Nomen aus Verben",
+   "titleFA": "اسم از روی فعل: die Übung، das Schwimmen",
+   "titleEN": "die Übung, das Schwimmen: nouns from verbs",
+   "levels": [
+    "A2"
+   ],
+   "category": "nomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Verb + -ung",
+     "headingFA": "فعل با -ung",
+     "headingEN": "Verb + -ung",
+     "bodyDE": "Verb ohne -en und dann -ung: üben – die Übung, bestellen – die Bestellung. Der Artikel ist immer die, der Plural hat -en. Trennbare Verben bleiben zusammen: einladen – die Einladung.",
+     "teile": [
+      {
+       "fa": "از فعل -en را برمی‌داریم و -ung می‌گذاریم. آرتیکل همیشه die است و جمع آن -en می‌گیرد:",
+       "en": "Take -en off the verb and add -ung. The article is always die and the plural takes -en:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "üben · die Übung, die Übungen",
+         "fa": "تمرین",
+         "en": "exercise"
+        },
+        {
+         "de": "bestellen · die Bestellung, die Bestellungen",
+         "fa": "سفارش",
+         "en": "order"
+        },
+        {
+         "de": "einladen · die Einladung, die Einladungen",
+         "fa": "دعوت؛ فعل جداشدنی یک کلمه می‌ماند",
+         "en": "invitation; a separable verb stays one word"
+        }
+       ]
+      },
+      {
+       "de": "**Die Einladung** liegt auf dem Tisch.",
+       "fa": "دعوت‌نامه روی میز است.",
+       "en": "The invitation is on the table.",
+       "symbole": [
+        "Die Einladung=fNan"
+       ]
+      },
+      {
+       "fa": "از هر فعلی نمی‌شود اسم با -ung ساخت. مثلاً برای lernen فقط das Lernen داریم. پس این اسم‌ها را با فعلشان یاد بگیر.",
+       "en": "Not every verb has a noun in -ung. For lernen, for example, there is only das Lernen. So learn these nouns together with their verb."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der Infinitiv als Nomen",
+     "headingFA": "مصدر به‌صورت اسم",
+     "headingEN": "The infinitive as a noun",
+     "bodyDE": "Jeden Infinitiv kann man als Nomen benutzen: schwimmen – das Schwimmen. Man schreibt ihn groß, der Artikel ist immer das, es gibt keinen Plural. Oft steht er ohne Artikel: Schwimmen ist gesund.",
+     "teile": [
+      {
+       "fa": "هر مصدری می‌تواند اسم شود. فقط حرف اولش بزرگ می‌شود. آرتیکل همیشه das است و جمع ندارد:",
+       "en": "Every infinitive can become a noun. Only the first letter changes to a capital. The article is always das, and there is no plural:"
+      },
+      {
+       "de": "**Das Schwimmen** macht den Kindern Spaß.",
+       "fa": "شنا برای بچه‌ها لذت‌بخش است.",
+       "en": "The children enjoy swimming.",
+       "symbole": [
+        "Das Schwimmen=nNav"
+       ]
+      },
+      {
+       "fa": "خیلی وقت‌ها بدون آرتیکل می‌آید:",
+       "en": "It often comes without an article:"
+      },
+      {
+       "de": "Ich finde **Kochen** langweilig.",
+       "fa": "به نظرم آشپزی خسته‌کننده است.",
+       "en": "I find cooking boring.",
+       "symbole": [
+        "Kochen=nAv"
+       ]
+      },
+      {
+       "de": "Ich finde **kochen** langweilig.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "beim und zum",
+     "headingFA": "کاربرد beim و zum",
+     "headingEN": "beim and zum",
+     "bodyDE": "Der Infinitiv als Nomen steht oft nach beim und zum. beim sagt, wann etwas passiert: in dieser Zeit. zum sagt, wofür man etwas braucht.",
+     "teile": [
+      {
+       "fa": "با beim می‌گوییم «هنگام این کار» و با zum می‌گوییم «برای این کار»:",
+       "en": "beim means \"while doing this\", zum means \"for doing this\":"
+      },
+      {
+       "de": "**Beim Bügeln** höre ich Podcasts.",
+       "fa": "هنگام اتو کردن پادکست گوش می‌دهم.",
+       "en": "I listen to podcasts while ironing.",
+       "analyse": [
+        {
+         "de": "beim",
+         "fa": "کی؟",
+         "en": "when?"
+        }
+       ],
+       "symbole": [
+        "Beim Bügeln=praep_artikel_dativ:n+nDv"
+       ]
+      },
+      {
+       "de": "**Zum Nähen** brauche ich gutes Licht.",
+       "fa": "برای خیاطی نور خوب لازم دارم.",
+       "en": "I need good light for sewing.",
+       "analyse": [
+        {
+         "de": "zum",
+         "fa": "برای چه کاری؟",
+         "en": "what for?"
+        }
+       ],
+       "symbole": [
+        "Zum Nähen=praep_artikel_dativ:n+nDv"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Verb oder Nomen?",
+     "headingFA": "فعل یا اسم؟",
+     "headingEN": "Verb or noun?",
+     "bodyDE": "Nach einem Artikel steht das Nomen, groß geschrieben: die Wohnung. Nach einem Modalverb steht das Verb, klein geschrieben: Wir wollen hier wohnen.",
+     "teile": [
+      {
+       "fa": "بعد از آرتیکل اسم می‌آید، با حرف بزرگ. بعد از فعل وجهی مصدر می‌آید، با حرف کوچک:",
+       "en": "After an article comes the noun, with a capital. After a modal verb comes the infinitive, with a small letter:"
+      },
+      {
+       "de": "Die **Reparatur** ist teuer, aber die **Lösung** ist gut.",
+       "fa": "تعمیر گران است، ولی راه‌حل خوبی است.",
+       "en": "The repair is expensive, but the solution is good.",
+       "symbole": [
+        "Die Reparatur=fNan",
+        "die Lösung=fNan"
+       ]
+      },
+      {
+       "de": "Das Problem kann ich nicht **lösen**.",
+       "fa": "این مشکل را نمی‌توانم حل کنم.",
+       "en": "I can't solve this problem.",
+       "symbole": [
+        "Das Problem=nAan"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Prüfung beginnt um neun Uhr.",
+     "meaningFA": "امتحان ساعت نه شروع می‌شود.",
+     "meaningEN": "The exam starts at nine.",
+     "symbole": [
+      "Die Prüfung=fNan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Vielen Dank für deine Einladung!",
+     "meaningFA": "خیلی ممنون بابت دعوتت!",
+     "meaningEN": "Many thanks for your invitation!",
+     "symbole": [
+      "deine Einladung=fAun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Das Warten macht mich nervös.",
+     "meaningFA": "منتظر ماندن مرا عصبی می‌کند.",
+     "meaningEN": "Waiting makes me nervous.",
+     "symbole": [
+      "Das Warten=nNav"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Beim Essen spricht er nicht viel.",
+     "meaningFA": "هنگام غذا زیاد حرف نمی‌زند.",
+     "meaningEN": "He doesn't talk much while eating.",
+     "symbole": [
+      "Beim Essen=praep_artikel_dativ:n+nDv"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Zum Putzen ziehe ich Handschuhe an.",
+     "meaningFA": "برای نظافت دستکش می‌پوشم.",
+     "meaningEN": "I put on gloves for cleaning.",
+     "symbole": [
+      "Zum Putzen=praep_artikel_dativ:n+nDv"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die neue Heizung ist sehr leise.",
+     "meaningFA": "شوفاژ تازه خیلی بی‌صداست.",
+     "meaningEN": "The new heating is very quiet.",
+     "symbole": [
+      "Die neue Heizung=fNaen"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Wege vom Verb zum Nomen",
+     "titleFA": "دو راه از فعل به اسم",
+     "titleEN": "Two ways from verb to noun",
+     "style": "simple",
+     "columns": [
+      "Artikel",
+      "Plural",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Verb + -ung",
+       "cells": [
+        "die",
+        "-en",
+        "die Übung, die Übungen"
+       ]
+      },
+      {
+       "rowLabel": "Infinitiv",
+       "cells": [
+        "das",
+        "kein Plural",
+        "das Üben"
+       ]
+      },
+      {
+       "rowLabel": "beim + Infinitiv",
+       "cells": [
+        "(dem)",
+        "—",
+        "beim Üben: in dieser Zeit"
+       ]
+      },
+      {
+       "rowLabel": "zum + Infinitiv",
+       "cells": [
+        "(dem)",
+        "—",
+        "zum Üben: für diesen Zweck"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "nomen-chen-er-in",
+    "nominalisierung",
+    "genus-endungen"
+   ],
+   "exerciseSlugs": [
+    "ex-nomen-ung-infinitiv-k1",
+    "ex-nomen-ung-infinitiv-k2",
+    "ex-nomen-ung-infinitiv-k3",
+    "ex-nomen-ung-infinitiv-k4",
+    "ex-nomen-ung-infinitiv-k5",
+    "ex-nomen-ung-infinitiv-k6",
+    "ex-nomen-ung-infinitiv-k7",
+    "ex-nomen-ung-infinitiv-k8",
+    "ex-nomen-ung-infinitiv-k9",
+    "ex-nomen-ung-infinitiv-k10",
+    "ex-nomen-ung-infinitiv-k11",
+    "ex-nomen-ung-infinitiv-k12",
+    "ex-nomen-ung-infinitiv-k13",
+    "ex-nomen-ung-infinitiv-k14",
+    "ex-nomen-ung-infinitiv-k15",
+    "ex-nomen-ung-infinitiv-k16",
+    "ex-nomen-ung-infinitiv-k17",
+    "ex-nomen-ung-infinitiv-k18",
+    "ex-nomen-ung-infinitiv-k19",
+    "ex-nomen-ung-infinitiv-k20",
+    "ex-nomen-ung-infinitiv-k21",
+    "ex-nomen-ung-infinitiv-k22",
+    "ex-nomen-ung-infinitiv-k23",
+    "ex-nomen-ung-infinitiv-k24",
+    "ex-nomen-ung-infinitiv-k25",
+    "ex-nomen-ung-infinitiv-k26",
+    "ex-nomen-ung-infinitiv-k27"
    ]
   }
  ],
@@ -10875,6 +11762,3194 @@
      "de": "Unsere zwei Kolleginnen kommen aus Ungarn.",
      "fa": "دو همکار خانم ما اهل مجارستان‌اند.",
      "en": "Our two female colleagues come from Hungary."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-k1",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "der Apfel + der Saft = ___.",
+    "correctAnswer": "der Apfelsaft",
+    "alternatives": [
+     "das Apfelsaft",
+     "der Saftapfel"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "der Apfel + der Saft = der Apfelsaft.",
+     "fa": "آب سیب.",
+     "en": "Apple juice."
+    }
+   ],
+   "symbole": [
+    "der Apfelsaft=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k2",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "das Haus + der Schuh = ___.",
+    "correctAnswer": "der Hausschuh",
+    "alternatives": [
+     "das Hausschuh",
+     "der Schuhhaus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "das Haus + der Schuh = der Hausschuh.",
+     "fa": "دمپایی.",
+     "en": "Slipper."
+    }
+   ],
+   "symbole": [
+    "der Hausschuh=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k3",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "das Buch + der Laden = ___.",
+    "correctAnswer": "der Buchladen",
+    "alternatives": [
+     "das Buchladen",
+     "das Ladenbuch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "das Buch + der Laden = der Buchladen.",
+     "fa": "کتاب‌فروشی.",
+     "en": "Bookshop."
+    }
+   ],
+   "symbole": [
+    "der Buchladen=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k4",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Hand + die Creme = ___.",
+    "correctAnswer": "die Handcreme",
+    "alternatives": [
+     "der Handcreme",
+     "die Cremehand"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "die Hand + die Creme = die Handcreme.",
+     "fa": "کرم دست.",
+     "en": "Hand cream."
+    }
+   ],
+   "symbole": [
+    "die Handcreme=fNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k5",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "der Computer + das Spiel = ___.",
+    "correctAnswer": "das Computerspiel",
+    "alternatives": [
+     "der Computerspiel",
+     "der Spielcomputer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "der Computer + das Spiel = das Computerspiel.",
+     "fa": "بازی کامپیوتری.",
+     "en": "Computer game."
+    }
+   ],
+   "symbole": [
+    "das Computerspiel=nNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k6",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "das Auto + die Tür = ___.",
+    "correctAnswer": "die Autotür",
+    "alternatives": [
+     "das Autotür",
+     "das Türauto"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "das Auto + die Tür = die Autotür.",
+     "fa": "درِ ماشین.",
+     "en": "Car door."
+    }
+   ],
+   "symbole": [
+    "die Autotür=fNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k7",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Hand + der Ball + das Spiel = ___.",
+    "correctAnswer": "das Handballspiel",
+    "alternatives": [
+     "der Handballspiel",
+     "die Handballspiel"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "die Hand + der Ball + das Spiel = das Handballspiel.",
+     "fa": "مسابقه‌ی هندبال.",
+     "en": "Handball match."
+    }
+   ],
+   "symbole": [
+    "das Handballspiel=nNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k8",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "der Winter + der Mantel + die Tasche = ___.",
+    "correctAnswer": "die Wintermanteltasche",
+    "alternatives": [
+     "der Wintermanteltasche",
+     "das Wintermanteltasche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort gibt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل از کلمه‌ی آخر می‌آید.",
+     "en": "The last word gives the article."
+    },
+    {
+     "de": "der Winter + der Mantel + die Tasche = die Wintermanteltasche.",
+     "fa": "جیب پالتوی زمستانی.",
+     "en": "Winter coat pocket."
+    }
+   ],
+   "symbole": [
+    "die Wintermanteltasche=fNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k9",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Blume + der Laden = ___.",
+    "correctAnswer": "der Blumenladen",
+    "alternatives": [
+     "der Blumeladen",
+     "die Blumenladen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Viele Wörter auf -e bekommen in der Mitte ein -n-.",
+   "erklaerung": [
+    {
+     "fa": "خیلی از کلمه‌هایی که آخرشان -e است، وسط یک -n- می‌گیرند.",
+     "en": "Many words in -e take an -n- in the middle."
+    },
+    {
+     "de": "die Blume + der Laden = der Blumenladen.",
+     "fa": "گل‌فروشی.",
+     "en": "Flower shop."
+    }
+   ],
+   "symbole": [
+    "der Blumenladen=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k10",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Küche + der Tisch = ___.",
+    "correctAnswer": "der Küchentisch",
+    "alternatives": [
+     "der Küchetisch",
+     "die Küchentisch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Viele Wörter auf -e bekommen in der Mitte ein -n-.",
+   "erklaerung": [
+    {
+     "fa": "خیلی از کلمه‌هایی که آخرشان -e است، وسط یک -n- می‌گیرند.",
+     "en": "Many words in -e take an -n- in the middle."
+    },
+    {
+     "de": "die Küche + der Tisch = der Küchentisch.",
+     "fa": "میز آشپزخانه.",
+     "en": "Kitchen table."
+    }
+   ],
+   "symbole": [
+    "der Küchentisch=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k11",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Suppe + der Löffel = ___.",
+    "correctAnswer": "der Suppenlöffel",
+    "alternatives": [
+     "der Suppelöffel",
+     "die Suppenlöffel"
+    ]
+   },
+   "explanationAfterAnswerDE": "Viele Wörter auf -e bekommen in der Mitte ein -n-.",
+   "erklaerung": [
+    {
+     "fa": "خیلی از کلمه‌هایی که آخرشان -e است، وسط یک -n- می‌گیرند.",
+     "en": "Many words in -e take an -n- in the middle."
+    },
+    {
+     "de": "die Suppe + der Löffel = der Suppenlöffel.",
+     "fa": "قاشق سوپ‌خوری.",
+     "en": "Soup spoon."
+    }
+   ],
+   "symbole": [
+    "der Suppenlöffel=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k12",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Arbeit + die Zeit = ___.",
+    "correctAnswer": "die Arbeitszeit",
+    "alternatives": [
+     "die Arbeitzeit",
+     "die Arbeitenzeit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach -ung, Arbeit und Geburtstag steht ein -s-.",
+   "erklaerung": [
+    {
+     "fa": "بعد از -ung، Arbeit و Geburtstag وسط کلمه -s- می‌آید.",
+     "en": "After -ung, Arbeit and Geburtstag there is an -s-."
+    },
+    {
+     "de": "die Arbeit + die Zeit = die Arbeitszeit.",
+     "fa": "ساعت کاری.",
+     "en": "Working hours."
+    }
+   ],
+   "symbole": [
+    "die Arbeitszeit=fNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k13",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Wohnung + der Schlüssel = ___.",
+    "correctAnswer": "der Wohnungsschlüssel",
+    "alternatives": [
+     "der Wohnungschlüssel",
+     "die Wohnungsschlüssel"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach -ung, Arbeit und Geburtstag steht ein -s-.",
+   "erklaerung": [
+    {
+     "fa": "بعد از -ung، Arbeit و Geburtstag وسط کلمه -s- می‌آید.",
+     "en": "After -ung, Arbeit and Geburtstag there is an -s-."
+    },
+    {
+     "de": "die Wohnung + der Schlüssel = der Wohnungsschlüssel.",
+     "fa": "کلید خانه.",
+     "en": "Flat key."
+    }
+   ],
+   "symbole": [
+    "der Wohnungsschlüssel=mNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k14",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Versicherung + die Karte = ___.",
+    "correctAnswer": "die Versicherungskarte",
+    "alternatives": [
+     "die Versicherungkarte",
+     "die Versicherungenkarte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach -ung, Arbeit und Geburtstag steht ein -s-.",
+   "erklaerung": [
+    {
+     "fa": "بعد از -ung، Arbeit و Geburtstag وسط کلمه -s- می‌آید.",
+     "en": "After -ung, Arbeit and Geburtstag there is an -s-."
+    },
+    {
+     "de": "die Versicherung + die Karte = die Versicherungskarte.",
+     "fa": "کارت بیمه.",
+     "en": "Insurance card."
+    }
+   ],
+   "symbole": [
+    "die Versicherungskarte=fNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k15",
+   "lessonSlug": "komposita",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Wort. Wähle Artikel und Nomen.",
+   "promptFA": "از این‌ها یک کلمه بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make one word. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "der Geburtstag + das Geschenk = ___.",
+    "correctAnswer": "das Geburtstagsgeschenk",
+    "alternatives": [
+     "das Geburtstaggeschenk",
+     "der Geburtstagsgeschenk"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach -ung, Arbeit und Geburtstag steht ein -s-.",
+   "erklaerung": [
+    {
+     "fa": "بعد از -ung، Arbeit و Geburtstag وسط کلمه -s- می‌آید.",
+     "en": "After -ung, Arbeit and Geburtstag there is an -s-."
+    },
+    {
+     "de": "der Geburtstag + das Geschenk = das Geburtstagsgeschenk.",
+     "fa": "هدیه‌ی تولد.",
+     "en": "Birthday present."
+    }
+   ],
+   "symbole": [
+    "das Geburtstagsgeschenk=nNan"
+   ]
+  },
+  {
+   "id": "ex-komposita-k16",
+   "lessonSlug": "komposita",
+   "type": "matching",
+   "promptDE": "Kann man das essen?",
+   "promptFA": "این خوردنی است؟",
+   "promptEN": "Can you eat this?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Apfelkuchen",
+      "right": "ja"
+     },
+     {
+      "left": "Kuchenteller",
+      "right": "nein"
+     },
+     {
+      "left": "Tomatensuppe",
+      "right": "ja"
+     },
+     {
+      "left": "Suppentopf",
+      "right": "nein"
+     },
+     {
+      "left": "Käsebrot",
+      "right": "ja"
+     },
+     {
+      "left": "Brotkorb",
+      "right": "nein"
+     },
+     {
+      "left": "Nusseis",
+      "right": "ja"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-k17",
+   "lessonSlug": "komposita",
+   "type": "matching",
+   "promptDE": "Kann man das essen?",
+   "promptFA": "این خوردنی است؟",
+   "promptEN": "Can you eat this?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Obstsalat",
+      "right": "ja"
+     },
+     {
+      "left": "Salatschüssel",
+      "right": "nein"
+     },
+     {
+      "left": "Fischbrötchen",
+      "right": "ja"
+     },
+     {
+      "left": "Zuckerdose",
+      "right": "nein"
+     },
+     {
+      "left": "Gemüsegarten",
+      "right": "nein"
+     },
+     {
+      "left": "Gartengemüse",
+      "right": "ja"
+     },
+     {
+      "left": "Hühnerei",
+      "right": "ja"
+     },
+     {
+      "left": "Eierbecher",
+      "right": "nein"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-k1",
+   "lessonSlug": "komposita-genauer",
+   "type": "matching",
+   "promptDE": "Welche Teile bilden zusammen ein Wort?",
+   "promptFA": "کدام دو بخش با هم یک کلمه می‌سازند؟",
+   "promptEN": "Which parts make one word together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Regen",
+      "right": "mantel"
+     },
+     {
+      "left": "Zahn",
+      "right": "arzt"
+     },
+     {
+      "left": "Schreib",
+      "right": "tisch"
+     },
+     {
+      "left": "Kühl",
+      "right": "schrank"
+     },
+     {
+      "left": "Brief",
+      "right": "kasten"
+     },
+     {
+      "left": "Sonnen",
+      "right": "untergang"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-k2",
+   "lessonSlug": "komposita-genauer",
+   "type": "matching",
+   "promptDE": "Welche Karte ist das?",
+   "promptFA": "این کدام کارت است؟",
+   "promptEN": "Which card is this?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Fahrkarte",
+      "right": "für den Zug"
+     },
+     {
+      "left": "Speisekarte",
+      "right": "im Restaurant"
+     },
+     {
+      "left": "Landkarte",
+      "right": "zeigt Länder und Flüsse"
+     },
+     {
+      "left": "Postkarte",
+      "right": "ein Gruß aus dem Urlaub"
+     },
+     {
+      "left": "Kreditkarte",
+      "right": "zum Bezahlen"
+     },
+     {
+      "left": "Eintrittskarte",
+      "right": "für das Museum"
+     },
+     {
+      "left": "Visitenkarte",
+      "right": "mit Name und Telefonnummer"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    }
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-k3",
+   "lessonSlug": "komposita-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Das ist ein Weinglas.“ Was ist das?",
+   "promptFA": "این چیست؟",
+   "promptEN": "What is it?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein Wein im Glas",
+     "eine Flasche",
+     "ein Glas für Wein"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    },
+    {
+     "de": "Das ist ein Weinglas.",
+     "fa": "این یک لیوان شراب است.",
+     "en": "This is a wine glass."
+    }
+   ],
+   "symbole": [
+    "ein Weinglas=nNun"
+   ]
+  },
+  {
+   "id": "ex-komposita-genauer-k4",
+   "lessonSlug": "komposita-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Das ist ein Jagdhund.“ Was ist das?",
+   "promptFA": "این چیست؟",
+   "promptEN": "What is it?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein Hund für die Jagd",
+     "eine Jagd mit Hunden",
+     "ein Mann mit Hund"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das letzte Wort sagt, was es ist.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی آخر می‌گوید که آن چیز چیست.",
+     "en": "The last word says what it is."
+    },
+    {
+     "de": "Das ist ein Jagdhund.",
+     "fa": "این یک سگ شکاری است.",
+     "en": "This is a hunting dog."
+    }
+   ],
+   "symbole": [
+    "ein Jagdhund=mNun"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k1",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "ein kleiner Vogel = ___.",
+    "correctAnswer": "das Vögelchen",
+    "alternatives": [
+     "der Vögelchen",
+     "das Vogelchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "ein kleiner Vogel = das Vögelchen.",
+     "fa": "پرنده‌ی کوچک.",
+     "en": "A little bird."
+    }
+   ],
+   "symbole": [
+    "das Vögelchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k2",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "eine kleine Katze = ___.",
+    "correctAnswer": "das Kätzchen",
+    "alternatives": [
+     "die Kätzchen",
+     "das Katzechen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "eine kleine Katze = das Kätzchen.",
+     "fa": "بچه‌گربه.",
+     "en": "A kitten."
+    }
+   ],
+   "symbole": [
+    "das Kätzchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k3",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "eine kleine Blume = ___.",
+    "correctAnswer": "das Blümchen",
+    "alternatives": [
+     "die Blümchen",
+     "das Blumechen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "eine kleine Blume = das Blümchen.",
+     "fa": "گل کوچک.",
+     "en": "A little flower."
+    }
+   ],
+   "symbole": [
+    "das Blümchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k4",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "eine kleine Tasse = ___.",
+    "correctAnswer": "das Tässchen",
+    "alternatives": [
+     "die Tässchen",
+     "das Tassechen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "eine kleine Tasse = das Tässchen.",
+     "fa": "فنجان کوچک.",
+     "en": "A little cup."
+    }
+   ],
+   "symbole": [
+    "das Tässchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k5",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "ein kleiner Tisch = ___.",
+    "correctAnswer": "das Tischchen",
+    "alternatives": [
+     "der Tischchen",
+     "das Tischechen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "ein kleiner Tisch = das Tischchen.",
+     "fa": "میز کوچک.",
+     "en": "A little table."
+    }
+   ],
+   "symbole": [
+    "das Tischchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k6",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Mach es klein. Wähle Artikel und Nomen.",
+   "promptFA": "کوچکش کن. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make it small. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "ein kleiner Bär = ___.",
+    "correctAnswer": "das Bärchen",
+    "alternatives": [
+     "der Bärchen",
+     "das Bärechen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -chen: immer das, oft mit Umlaut.",
+   "erklaerung": [
+    {
+     "fa": "با -chen همیشه das می‌آید و اغلب Umlaut می‌گیرد.",
+     "en": "With -chen: always das, often with an umlaut."
+    },
+    {
+     "de": "ein kleiner Bär = das Bärchen.",
+     "fa": "خرس کوچولو.",
+     "en": "A little bear."
+    }
+   ],
+   "symbole": [
+    "das Bärchen=nNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k7",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "matching",
+   "promptDE": "Wer ist das?",
+   "promptFA": "این کلمه درباره‌ی چه کسی است؟",
+   "promptEN": "Who is this?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Köchin",
+      "right": "eine Frau"
+     },
+     {
+      "left": "Arzt",
+      "right": "ein Mann"
+     },
+     {
+      "left": "Kolleginnen",
+      "right": "mehrere Frauen"
+     },
+     {
+      "left": "Ärzte",
+      "right": "Männer oder eine gemischte Gruppe"
+     },
+     {
+      "left": "Sängerin",
+      "right": "eine Frau"
+     },
+     {
+      "left": "Polizistinnen",
+      "right": "mehrere Frauen"
+     },
+     {
+      "left": "Koch",
+      "right": "ein Mann"
+     },
+     {
+      "left": "Kollegen",
+      "right": "Männer oder eine gemischte Gruppe"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -in: eine Frau, immer die. Plural: -innen.",
+   "erklaerung": [
+    {
+     "fa": "با -in یک زن است و همیشه die می‌گیرد. جمع آن -innen است.",
+     "en": "With -in: a woman, always die. The plural is -innen."
+    }
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k8",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "شکل جمع را بنویس.",
+   "promptEN": "Complete with the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Lehrerin ist krank, zwei ___ sind da.",
+    "correctAnswer": "Lehrerinnen",
+    "alternatives": [
+     "Lehrerins",
+     "Lehrerinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -in: eine Frau, immer die. Plural: -innen.",
+   "erklaerung": [
+    {
+     "fa": "با -in یک زن است و همیشه die می‌گیرد. جمع آن -innen است.",
+     "en": "With -in: a woman, always die. The plural is -innen."
+    },
+    {
+     "de": "Eine Lehrerin ist krank, zwei Lehrerinnen sind da.",
+     "fa": "یک معلم زن مریض است، دو نفر هستند.",
+     "en": "One teacher is ill, two teachers are here."
+    }
+   ],
+   "symbole": [
+    "Lehrerinnen=pNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k9",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "شکل جمع را بنویس.",
+   "promptEN": "Complete with the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Team sind fünf ___. (Ärztin)",
+    "correctAnswer": "Ärztinnen",
+    "alternatives": [
+     "Ärztins",
+     "Ärztinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit -in: eine Frau, immer die. Plural: -innen.",
+   "erklaerung": [
+    {
+     "fa": "با -in یک زن است و همیشه die می‌گیرد. جمع آن -innen است.",
+     "en": "With -in: a woman, always die. The plural is -innen."
+    },
+    {
+     "de": "Im Team sind fünf Ärztinnen.",
+     "fa": "در تیم پنج پزشک زن هستند.",
+     "en": "There are five female doctors in the team."
+    }
+   ],
+   "symbole": [
+    "Ärztinnen=pNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k10",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "شکل جمع را بنویس.",
+   "promptEN": "Complete with the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Firma sucht drei ___. (Männer, fahren)",
+    "correctAnswer": "Fahrer",
+    "alternatives": [
+     "Fahrers",
+     "Fahreren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -er und -chen bleiben im Plural gleich.",
+   "erklaerung": [
+    {
+     "fa": "اسم‌هایی با -er و -chen در جمع عوض نمی‌شوند.",
+     "en": "Nouns in -er and -chen stay the same in the plural."
+    },
+    {
+     "de": "Die Firma sucht drei Fahrer.",
+     "fa": "شرکت دنبال سه راننده می‌گردد.",
+     "en": "The company is looking for three drivers."
+    }
+   ],
+   "symbole": [
+    "Fahrer=pAn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k11",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Plural.",
+   "promptFA": "شکل جمع را بنویس.",
+   "promptEN": "Complete with the plural.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich nehme vier ___. (kleine Brote)",
+    "correctAnswer": "Brötchen",
+    "alternatives": [
+     "Brötchens",
+     "Brötchenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nomen auf -er und -chen bleiben im Plural gleich.",
+   "erklaerung": [
+    {
+     "fa": "اسم‌هایی با -er و -chen در جمع عوض نمی‌شوند.",
+     "en": "Nouns in -er and -chen stay the same in the plural."
+    },
+    {
+     "de": "Ich nehme vier Brötchen.",
+     "fa": "چهار نان کوچک برمی‌دارم.",
+     "en": "I'll have four rolls."
+    }
+   ],
+   "symbole": [
+    "Brötchen=pAn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k12",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Damit trocknet man die Haare. Das ist ein ___.",
+    "correctAnswer": "Haartrockner",
+    "alternatives": [
+     "Haartrocknerin",
+     "Haartrocknung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb ohne -en, dann -er: Person oder Gerät, immer der.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -er شخص یا دستگاه می‌سازد و همیشه der می‌گیرد.",
+     "en": "Verb stem plus -er: a person or a device, always der."
+    },
+    {
+     "de": "Damit trocknet man die Haare. Das ist ein Haartrockner.",
+     "fa": "با این مو را خشک می‌کنند. این سشوار است.",
+     "en": "You dry your hair with it. It is a hairdryer."
+    }
+   ],
+   "symbole": [
+    "Haartrockner=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k13",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Damit kocht man Wasser. Das ist ein ___.",
+    "correctAnswer": "Wasserkocher",
+    "alternatives": [
+     "Wasserkochen",
+     "Wasserköchin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb ohne -en, dann -er: Person oder Gerät, immer der.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -er شخص یا دستگاه می‌سازد و همیشه der می‌گیرد.",
+     "en": "Verb stem plus -er: a person or a device, always der."
+    },
+    {
+     "de": "Damit kocht man Wasser. Das ist ein Wasserkocher.",
+     "fa": "با این آب جوش می‌آورند. این کتری برقی است.",
+     "en": "You boil water with it. It is a kettle."
+    }
+   ],
+   "symbole": [
+    "Wasserkocher=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k14",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Damit öffnet man Dosen. Das ist ein ___.",
+    "correctAnswer": "Dosenöffner",
+    "alternatives": [
+     "Dosenöffnung",
+     "Dosenöffnerin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb ohne -en, dann -er: Person oder Gerät, immer der.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -er شخص یا دستگاه می‌سازد و همیشه der می‌گیرد.",
+     "en": "Verb stem plus -er: a person or a device, always der."
+    },
+    {
+     "de": "Damit öffnet man Dosen. Das ist ein Dosenöffner.",
+     "fa": "با این قوطی باز می‌کنند. این در قوطی بازکن است.",
+     "en": "You open tins with it. It is a tin opener."
+    }
+   ],
+   "symbole": [
+    "Dosenöffner=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k15",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er malt Bilder. Er ist ein ___.",
+    "correctAnswer": "Maler",
+    "alternatives": [
+     "Malerin",
+     "Malung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb ohne -en, dann -er: Person oder Gerät, immer der.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -er شخص یا دستگاه می‌سازد و همیشه der می‌گیرد.",
+     "en": "Verb stem plus -er: a person or a device, always der."
+    },
+    {
+     "de": "Er malt Bilder. Er ist ein Maler.",
+     "fa": "او نقاشی می‌کشد. نقاش است.",
+     "en": "He paints pictures. He is a painter."
+    }
+   ],
+   "symbole": [
+    "Maler=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k16",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er schwimmt sehr schnell. Er ist ein guter ___.",
+    "correctAnswer": "Schwimmer",
+    "alternatives": [
+     "Schwimmerin",
+     "Schwimmen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb ohne -en, dann -er: Person oder Gerät, immer der.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -er شخص یا دستگاه می‌سازد و همیشه der می‌گیرد.",
+     "en": "Verb stem plus -er: a person or a device, always der."
+    },
+    {
+     "de": "Er schwimmt sehr schnell. Er ist ein guter Schwimmer.",
+     "fa": "او خیلی سریع شنا می‌کند. شناگر خوبی است.",
+     "en": "He swims very fast. He is a good swimmer."
+    }
+   ],
+   "symbole": [
+    "Schwimmer=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k17",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie verkauft Schuhe. Sie ist ___.",
+    "correctAnswer": "Verkäuferin",
+    "alternatives": [
+     "Verkäufer",
+     "Verkaufin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Für eine Frau kommt noch -in dazu.",
+   "erklaerung": [
+    {
+     "fa": "برای زن، یک -in هم اضافه می‌شود.",
+     "en": "For a woman you add -in as well."
+    },
+    {
+     "de": "Sie verkauft Schuhe. Sie ist Verkäuferin.",
+     "fa": "او کفش می‌فروشد. فروشنده است.",
+     "en": "She sells shoes. She is a shop assistant."
+    }
+   ],
+   "symbole": [
+    "Verkäuferin=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k18",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie tanzt im Theater. Sie ist ___.",
+    "correctAnswer": "Tänzerin",
+    "alternatives": [
+     "Tänzer",
+     "Tanzin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Für eine Frau kommt noch -in dazu.",
+   "erklaerung": [
+    {
+     "fa": "برای زن، یک -in هم اضافه می‌شود.",
+     "en": "For a woman you add -in as well."
+    },
+    {
+     "de": "Sie tanzt im Theater. Sie ist Tänzerin.",
+     "fa": "او در تئاتر می‌رقصد. رقصنده است.",
+     "en": "She dances at the theatre. She is a dancer."
+    }
+   ],
+   "symbole": [
+    "Tänzerin=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k19",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ahmad kommt aus dem Iran. Er ist ___.",
+    "correctAnswer": "Iraner",
+    "alternatives": [
+     "Iranerin",
+     "Iranisch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Land und -er: ein Mann aus diesem Land. Manche Wörter sind anders.",
+   "erklaerung": [
+    {
+     "fa": "اسم کشور با -er مردی از آن کشور است. بعضی کلمه‌ها فرق دارند.",
+     "en": "Country plus -er: a man from that country. Some words are different."
+    },
+    {
+     "de": "Ahmad kommt aus dem Iran. Er ist Iraner.",
+     "fa": "احمد اهل ایران است. او ایرانی است.",
+     "en": "Ahmad comes from Iran. He is Iranian."
+    }
+   ],
+   "symbole": [
+    "Iraner=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k20",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eva kommt aus Österreich. Sie ist ___.",
+    "correctAnswer": "Österreicherin",
+    "alternatives": [
+     "Österreicher",
+     "Österreichin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Land und -er: ein Mann aus diesem Land. Manche Wörter sind anders.",
+   "erklaerung": [
+    {
+     "fa": "اسم کشور با -er مردی از آن کشور است. بعضی کلمه‌ها فرق دارند.",
+     "en": "Country plus -er: a man from that country. Some words are different."
+    },
+    {
+     "de": "Eva kommt aus Österreich. Sie ist Österreicherin.",
+     "fa": "اوا اهل اتریش است. او اتریشی است.",
+     "en": "Eva comes from Austria. She is Austrian."
+    }
+   ],
+   "symbole": [
+    "Österreicherin=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k21",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "John kommt aus England. Er ist ___.",
+    "correctAnswer": "Engländer",
+    "alternatives": [
+     "Englander",
+     "Engländerin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Land und -er: ein Mann aus diesem Land. Manche Wörter sind anders.",
+   "erklaerung": [
+    {
+     "fa": "اسم کشور با -er مردی از آن کشور است. بعضی کلمه‌ها فرق دارند.",
+     "en": "Country plus -er: a man from that country. Some words are different."
+    },
+    {
+     "de": "John kommt aus England. Er ist Engländer.",
+     "fa": "جان اهل انگلستان است. او انگلیسی است.",
+     "en": "John comes from England. He is English."
+    }
+   ],
+   "symbole": [
+    "Engländer=mNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k22",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Olga kommt aus Polen. Sie ist ___.",
+    "correctAnswer": "Polin",
+    "alternatives": [
+     "Polerin",
+     "Pole"
+    ]
+   },
+   "explanationAfterAnswerDE": "Land und -er: ein Mann aus diesem Land. Manche Wörter sind anders.",
+   "erklaerung": [
+    {
+     "fa": "اسم کشور با -er مردی از آن کشور است. بعضی کلمه‌ها فرق دارند.",
+     "en": "Country plus -er: a man from that country. Some words are different."
+    },
+    {
+     "de": "Olga kommt aus Polen. Sie ist Polin.",
+     "fa": "اولگا اهل لهستان است. او لهستانی است.",
+     "en": "Olga comes from Poland. She is Polish."
+    }
+   ],
+   "symbole": [
+    "Polin=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k23",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Anna kommt aus Deutschland. Sie ist ___.",
+    "correctAnswer": "Deutsche",
+    "alternatives": [
+     "Deutscherin",
+     "Deutschin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Land und -er: ein Mann aus diesem Land. Manche Wörter sind anders.",
+   "erklaerung": [
+    {
+     "fa": "اسم کشور با -er مردی از آن کشور است. بعضی کلمه‌ها فرق دارند.",
+     "en": "Country plus -er: a man from that country. Some words are different."
+    },
+    {
+     "de": "Anna kommt aus Deutschland. Sie ist Deutsche.",
+     "fa": "آنا اهل آلمان است. او آلمانی است.",
+     "en": "Anna comes from Germany. She is German."
+    }
+   ],
+   "symbole": [
+    "Deutsche=fNs"
+   ]
+  },
+  {
+   "id": "ex-nomen-chen-er-in-k24",
+   "lessonSlug": "nomen-chen-er-in",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Unsere",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Unsere",
+   "promptEN": "Put the words in order. Start with: Unsere",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Unsere",
+     "ist",
+     "neue",
+     "Nachbarin",
+     "Ärztin"
+    ],
+    "correctSentence": "Unsere neue Nachbarin ist Ärztin."
+   },
+   "explanationAfterAnswerDE": "Für eine Frau kommt noch -in dazu.",
+   "erklaerung": [
+    {
+     "fa": "برای زن، یک -in هم اضافه می‌شود.",
+     "en": "For a woman you add -in as well."
+    },
+    {
+     "de": "Unsere neue Nachbarin ist Ärztin.",
+     "fa": "همسایه‌ی جدید ما پزشک است.",
+     "en": "Our new neighbour is a doctor."
+    }
+   ],
+   "symbole": [
+    "Unsere neue Nachbarin=fNuen",
+    "Ärztin=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k1",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "üben = ___.",
+    "correctAnswer": "die Übung",
+    "alternatives": [
+     "das Übung",
+     "die Übenung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "üben = die Übung.",
+     "fa": "تمرین.",
+     "en": "Exercise."
+    }
+   ],
+   "symbole": [
+    "die Übung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k2",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "buchen = ___.",
+    "correctAnswer": "die Buchung",
+    "alternatives": [
+     "der Buchung",
+     "die Buchenung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "buchen = die Buchung.",
+     "fa": "رزرو.",
+     "en": "Booking."
+    }
+   ],
+   "symbole": [
+    "die Buchung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k3",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "heizen = ___.",
+    "correctAnswer": "die Heizung",
+    "alternatives": [
+     "das Heizung",
+     "die Heizenung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "heizen = die Heizung.",
+     "fa": "شوفاژ.",
+     "en": "Heating."
+    }
+   ],
+   "symbole": [
+    "die Heizung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k4",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "reservieren = ___.",
+    "correctAnswer": "die Reservierung",
+    "alternatives": [
+     "das Reservierung",
+     "die Reservierenung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "reservieren = die Reservierung.",
+     "fa": "رزرو.",
+     "en": "Reservation."
+    }
+   ],
+   "symbole": [
+    "die Reservierung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k5",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "ändern = ___.",
+    "correctAnswer": "die Änderung",
+    "alternatives": [
+     "der Änderung",
+     "die Ändernung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "ändern = die Änderung.",
+     "fa": "تغییر.",
+     "en": "Change."
+    }
+   ],
+   "symbole": [
+    "die Änderung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k6",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Bilde ein Nomen mit -ung. Wähle Artikel und Nomen.",
+   "promptFA": "با -ung اسم بساز. آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "Make a noun with -ung. Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "bestellen = ___.",
+    "correctAnswer": "die Bestellung",
+    "alternatives": [
+     "das Bestellung",
+     "die Bestellenung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "bestellen = die Bestellung.",
+     "fa": "سفارش.",
+     "en": "Order."
+    }
+   ],
+   "symbole": [
+    "die Bestellung=fNan"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k7",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kann man hier einen Tisch ___?",
+    "correctAnswer": "reservieren",
+    "alternatives": [
+     "Reservierung",
+     "die Reservierung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach einem Modalverb steht der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل وجهی، مصدر آخر جمله می‌آید.",
+     "en": "After a modal verb the infinitive goes to the end."
+    },
+    {
+     "de": "Kann man hier einen Tisch reservieren?",
+     "fa": "می‌شود اینجا میز رزرو کرد؟",
+     "en": "Can you book a table here?"
+    }
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k8",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe eine ___ für zwei Personen.",
+    "correctAnswer": "Reservierung",
+    "alternatives": [
+     "reservieren",
+     "Reserviert"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem Artikel steht ein Nomen. Es beginnt groß.",
+   "erklaerung": [
+    {
+     "fa": "بعد از آرتیکل اسم می‌آید و با حرف بزرگ شروع می‌شود.",
+     "en": "After the article comes a noun. It starts with a capital letter."
+    },
+    {
+     "de": "Ich habe eine Reservierung für zwei Personen.",
+     "fa": "برای دو نفر رزرو دارم.",
+     "en": "I have a reservation for two."
+    }
+   ],
+   "symbole": [
+    "Reservierung=fAn"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k9",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ im Bad ist kaputt.",
+    "correctAnswer": "Heizung",
+    "alternatives": [
+     "heizen",
+     "heizt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem Artikel steht ein Nomen. Es beginnt groß.",
+   "erklaerung": [
+    {
+     "fa": "بعد از آرتیکل اسم می‌آید و با حرف بزرگ شروع می‌شود.",
+     "en": "After the article comes a noun. It starts with a capital letter."
+    },
+    {
+     "de": "Die Heizung im Bad ist kaputt.",
+     "fa": "شوفاژ حمام خراب است.",
+     "en": "The heating in the bathroom is broken."
+    }
+   ],
+   "symbole": [
+    "Heizung=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k10",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im April müssen wir nicht mehr ___.",
+    "correctAnswer": "heizen",
+    "alternatives": [
+     "Heizung",
+     "die Heizung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach einem Modalverb steht der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل وجهی، مصدر آخر جمله می‌آید.",
+     "en": "After a modal verb the infinitive goes to the end."
+    },
+    {
+     "de": "Im April müssen wir nicht mehr heizen.",
+     "fa": "در آوریل دیگر لازم نیست شوفاژ روشن کنیم.",
+     "en": "In April we don't have to heat any more."
+    }
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k11",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir möchten bitte ___.",
+    "correctAnswer": "bestellen",
+    "alternatives": [
+     "Bestellung",
+     "die Bestellung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach einem Modalverb steht der Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "بعد از فعل وجهی، مصدر آخر جمله می‌آید.",
+     "en": "After a modal verb the infinitive goes to the end."
+    },
+    {
+     "de": "Wir möchten bitte bestellen.",
+     "fa": "می‌خواهیم سفارش بدهیم، لطفاً.",
+     "en": "We'd like to order, please."
+    }
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k12",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb oder Nomen?",
+   "promptFA": "فعل می‌آید یا اسم؟",
+   "promptEN": "Verb or noun?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihre ___ kommt in zehn Minuten.",
+    "correctAnswer": "Bestellung",
+    "alternatives": [
+     "bestellen",
+     "bestellt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem Artikel steht ein Nomen. Es beginnt groß.",
+   "erklaerung": [
+    {
+     "fa": "بعد از آرتیکل اسم می‌آید و با حرف بزرگ شروع می‌شود.",
+     "en": "After the article comes a noun. It starts with a capital letter."
+    },
+    {
+     "de": "Ihre Bestellung kommt in zehn Minuten.",
+     "fa": "سفارش شما ده دقیقه‌ی دیگر می‌آید.",
+     "en": "Your order will be here in ten minutes."
+    }
+   ],
+   "symbole": [
+    "Bestellung=fNn"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k13",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb als Nomen: Was passt?",
+   "promptFA": "فعل به‌صورت اسم: کدام درست است؟",
+   "promptEN": "A verb used as a noun: which one is right?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich koche jeden Tag. ___ macht mir Spaß.",
+    "correctAnswer": "Das Kochen",
+    "alternatives": [
+     "Die Kochung",
+     "Das kochen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv als Nomen: immer das, immer groß.",
+   "erklaerung": [
+    {
+     "fa": "مصدری که اسم شده، همیشه das و حرف بزرگ دارد.",
+     "en": "An infinitive used as a noun: always das, always a capital letter."
+    },
+    {
+     "de": "Ich koche jeden Tag. Das Kochen macht mir Spaß.",
+     "fa": "هر روز آشپزی می‌کنم. آشپزی برایم لذت‌بخش است.",
+     "en": "I cook every day. I enjoy cooking."
+    }
+   ],
+   "symbole": [
+    "Das Kochen=nNav"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k14",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb als Nomen: Was passt?",
+   "promptFA": "فعل به‌صورت اسم: کدام درست است؟",
+   "promptEN": "A verb used as a noun: which one is right?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er schwimmt gern. ___ tut ihm gut.",
+    "correctAnswer": "Das Schwimmen",
+    "alternatives": [
+     "Die Schwimmung",
+     "Das schwimmen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv als Nomen: immer das, immer groß.",
+   "erklaerung": [
+    {
+     "fa": "مصدری که اسم شده، همیشه das و حرف بزرگ دارد.",
+     "en": "An infinitive used as a noun: always das, always a capital letter."
+    },
+    {
+     "de": "Er schwimmt gern. Das Schwimmen tut ihm gut.",
+     "fa": "شنا را دوست دارد. شنا برایش خوب است.",
+     "en": "He likes swimming. Swimming does him good."
+    }
+   ],
+   "symbole": [
+    "Das Schwimmen=nNav"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k15",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb als Nomen: Was passt?",
+   "promptFA": "فعل به‌صورت اسم: کدام درست است؟",
+   "promptEN": "A verb used as a noun: which one is right?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wandert viel. ___ hält sie fit.",
+    "correctAnswer": "Das Wandern",
+    "alternatives": [
+     "Der Wandern",
+     "Das wandern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv als Nomen: immer das, immer groß.",
+   "erklaerung": [
+    {
+     "fa": "مصدری که اسم شده، همیشه das و حرف بزرگ دارد.",
+     "en": "An infinitive used as a noun: always das, always a capital letter."
+    },
+    {
+     "de": "Sie wandert viel. Das Wandern hält sie fit.",
+     "fa": "او زیاد به کوه می‌رود. کوه‌پیمایی او را سرحال نگه می‌دارد.",
+     "en": "She hikes a lot. Hiking keeps her fit."
+    }
+   ],
+   "symbole": [
+    "Das Wandern=nNav"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k16",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Verb als Nomen: Was passt?",
+   "promptFA": "فعل به‌صورت اسم: کدام درست است؟",
+   "promptEN": "A verb used as a noun: which one is right?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier darf niemand rauchen. ___ ist verboten.",
+    "correctAnswer": "Das Rauchen",
+    "alternatives": [
+     "Die Rauchung",
+     "Das rauchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv als Nomen: immer das, immer groß.",
+   "erklaerung": [
+    {
+     "fa": "مصدری که اسم شده، همیشه das و حرف بزرگ دارد.",
+     "en": "An infinitive used as a noun: always das, always a capital letter."
+    },
+    {
+     "de": "Hier darf niemand rauchen. Das Rauchen ist verboten.",
+     "fa": "اینجا هیچ‌کس نباید سیگار بکشد. سیگار کشیدن ممنوع است.",
+     "en": "Nobody may smoke here. Smoking is forbidden."
+    }
+   ],
+   "symbole": [
+    "Das Rauchen=nNav"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k17",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum ___ brauche ich einen Topf.",
+    "correctAnswer": "Kochen",
+    "alternatives": [
+     "Schlafen",
+     "Telefonieren"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Zum Kochen brauche ich einen Topf.",
+     "fa": "برای آشپزی قابلمه لازم دارم.",
+     "en": "I need a pot for cooking."
+    }
+   ],
+   "symbole": [
+    "Kochen=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k18",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beim ___ trägt sie einen Helm.",
+    "correctAnswer": "Radfahren",
+    "alternatives": [
+     "Lesen",
+     "Frühstücken"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Beim Radfahren trägt sie einen Helm.",
+     "fa": "هنگام دوچرخه‌سواری کلاه ایمنی می‌گذارد.",
+     "en": "She wears a helmet when cycling."
+    }
+   ],
+   "symbole": [
+    "Radfahren=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k19",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum ___ brauche ich ein dunkles Zimmer.",
+    "correctAnswer": "Schlafen",
+    "alternatives": [
+     "Kochen",
+     "Joggen"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Zum Schlafen brauche ich ein dunkles Zimmer.",
+     "fa": "برای خوابیدن اتاق تاریک لازم دارم.",
+     "en": "I need a dark room for sleeping."
+    }
+   ],
+   "symbole": [
+    "Schlafen=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k20",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beim ___ darf man nicht telefonieren.",
+    "correctAnswer": "Autofahren",
+    "alternatives": [
+     "Kochen",
+     "Aufräumen"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Beim Autofahren darf man nicht telefonieren.",
+     "fa": "هنگام رانندگی نباید با تلفن حرف زد.",
+     "en": "You must not use your phone while driving."
+    }
+   ],
+   "symbole": [
+    "Autofahren=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k21",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum ___ nehme ich Seife.",
+    "correctAnswer": "Händewaschen",
+    "alternatives": [
+     "Schreiben",
+     "Lernen"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Zum Händewaschen nehme ich Seife.",
+     "fa": "برای شستن دست صابون برمی‌دارم.",
+     "en": "I use soap for washing my hands."
+    }
+   ],
+   "symbole": [
+    "Händewaschen=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k22",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "Welches Nomen passt?",
+   "promptFA": "کدام اسم می‌آید؟",
+   "promptEN": "Which noun fits?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beim ___ vergleiche ich die Preise.",
+    "correctAnswer": "Einkaufen",
+    "alternatives": [
+     "Schlafen",
+     "Duschen"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Beim Einkaufen vergleiche ich die Preise.",
+     "fa": "هنگام خرید قیمت‌ها را مقایسه می‌کنم.",
+     "en": "I compare prices when shopping."
+    }
+   ],
+   "symbole": [
+    "Einkaufen=nDv"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k23",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "beim oder zum? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام می‌آید: beim یا zum؟ راهنمای داخل پرانتز کمک می‌کند.",
+   "promptEN": "beim or zum? The hint in brackets helps.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Frühstücken höre ich Nachrichten. (Zeit)",
+    "correctAnswer": "Beim",
+    "alternatives": [
+     "Zum",
+     "Am"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Beim Frühstücken höre ich Nachrichten.",
+     "fa": "هنگام صبحانه خبر گوش می‌دهم.",
+     "en": "I listen to the news while having breakfast."
+    }
+   ],
+   "symbole": [
+    "Beim=praep_artikel_dativ:n"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k24",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "beim oder zum? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام می‌آید: beim یا zum؟ راهنمای داخل پرانتز کمک می‌کند.",
+   "promptEN": "beim or zum? The hint in brackets helps.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma braucht ___ Lesen eine Brille. (Zweck)",
+    "correctAnswer": "zum",
+    "alternatives": [
+     "beim",
+     "am"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Meine Oma braucht zum Lesen eine Brille.",
+     "fa": "مادربزرگم برای خواندن عینک لازم دارد.",
+     "en": "My grandma needs glasses for reading."
+    }
+   ],
+   "symbole": [
+    "zum=praep_artikel_dativ:n"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k25",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "fillBlank",
+   "promptDE": "beim oder zum? Der Hinweis in Klammern hilft.",
+   "promptFA": "کدام می‌آید: beim یا zum؟ راهنمای داخل پرانتز کمک می‌کند.",
+   "promptEN": "beim or zum? The hint in brackets helps.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Aufräumen habe ich deinen Ring gefunden. (Zeit)",
+    "correctAnswer": "Beim",
+    "alternatives": [
+     "Zum",
+     "Am"
+    ]
+   },
+   "explanationAfterAnswerDE": "beim: in dieser Zeit. zum: für diesen Zweck.",
+   "erklaerung": [
+    {
+     "fa": "beim یعنی «هنگامِ» و zum یعنی «برایِ».",
+     "en": "beim means \"while doing\", zum means \"for doing\"."
+    },
+    {
+     "de": "Beim Aufräumen habe ich deinen Ring gefunden.",
+     "fa": "هنگام مرتب کردن، انگشترت را پیدا کردم.",
+     "en": "I found your ring while tidying up."
+    }
+   ],
+   "symbole": [
+    "Beim=praep_artikel_dativ:n"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k26",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das lernen fällt ihm leicht.",
+     "Das Lernen fällt ihm leicht.",
+     "Die Lernen fällt ihm leicht."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Infinitiv als Nomen: immer das, immer groß.",
+   "erklaerung": [
+    {
+     "fa": "مصدری که اسم شده، همیشه das و حرف بزرگ دارد.",
+     "en": "An infinitive used as a noun: always das, always a capital letter."
+    },
+    {
+     "de": "Das Lernen fällt ihm leicht.",
+     "fa": "یاد گرفتن برایش آسان است.",
+     "en": "Learning comes easily to him."
+    }
+   ],
+   "symbole": [
+    "Das Lernen=nNav"
+   ]
+  },
+  {
+   "id": "ex-nomen-ung-infinitiv-k27",
+   "lessonSlug": "nomen-ung-infinitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Prüfung war nicht schwer.",
+     "Die prüfung war nicht schwer.",
+     "Die Prüfung war nicht schwer."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Verbstamm und -ung: immer die, Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "ریشه‌ی فعل با -ung همیشه die می‌گیرد و جمعش -en دارد.",
+     "en": "Verb stem plus -ung: always die, plural -en."
+    },
+    {
+     "de": "Die Prüfung war nicht schwer.",
+     "fa": "امتحان سخت نبود.",
+     "en": "The exam wasn't difficult."
+    }
+   ],
+   "symbole": [
+    "Die Prüfung=fNan"
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k1",
+   "lessonSlug": "genus-endungen",
+   "type": "matching",
+   "promptDE": "der, die oder das?",
+   "promptFA": "کدام آرتیکل: der، die یا das؟",
+   "promptEN": "der, die or das?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Hoffnung",
+      "right": "die"
+     },
+     {
+      "left": "Station",
+      "right": "die"
+     },
+     {
+      "left": "Radio",
+      "right": "das"
+     },
+     {
+      "left": "Kätzchen",
+      "right": "das"
+     },
+     {
+      "left": "Gebäude",
+      "right": "das"
+     },
+     {
+      "left": "Nachbarin",
+      "right": "die"
+     },
+     {
+      "left": "Krankheit",
+      "right": "die"
+     },
+     {
+      "left": "Schule",
+      "right": "die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k2",
+   "lessonSlug": "genus-endungen",
+   "type": "matching",
+   "promptDE": "Warum hat das Wort diesen Artikel?",
+   "promptFA": "چرا این کلمه این آرتیکل را دارد؟",
+   "promptEN": "Why does the word have this article?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "das Geschenk",
+      "right": "beginnt mit Ge-"
+     },
+     {
+      "left": "die Situation",
+      "right": "endet auf -ion"
+     },
+     {
+      "left": "das Tischlein",
+      "right": "endet auf -lein"
+     },
+     {
+      "left": "die Rechnung",
+      "right": "endet auf -ung"
+     },
+     {
+      "left": "die Ärztin",
+      "right": "endet auf -in"
+     },
+     {
+      "left": "die Straße",
+      "right": "endet auf -e"
+     },
+     {
+      "left": "die Dunkelheit",
+      "right": "endet auf -heit"
+     },
+     {
+      "left": "das Büro",
+      "right": "endet auf -o"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k3",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Büros – Singular: ___.",
+    "correctAnswer": "das Büro",
+    "alternatives": [
+     "der Büro",
+     "die Büro"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Büros – Singular: das Büro.",
+     "fa": "دفتر کار.",
+     "en": "Office."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k4",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Stationen – Singular: ___.",
+    "correctAnswer": "die Station",
+    "alternatives": [
+     "der Station",
+     "das Station"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Stationen – Singular: die Station.",
+     "fa": "ایستگاه.",
+     "en": "Station."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k5",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Kolleginnen – Singular: ___.",
+    "correctAnswer": "die Kollegin",
+    "alternatives": [
+     "der Kollegin",
+     "das Kollegin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Kolleginnen – Singular: die Kollegin.",
+     "fa": "همکار زن.",
+     "en": "Female colleague."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k6",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Getränke – Singular: ___.",
+    "correctAnswer": "das Getränk",
+    "alternatives": [
+     "der Getränk",
+     "die Getränk"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Getränke – Singular: das Getränk.",
+     "fa": "نوشیدنی.",
+     "en": "Drink."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k7",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Taschen – Singular: ___.",
+    "correctAnswer": "die Tasche",
+    "alternatives": [
+     "der Tasche",
+     "das Tasche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Taschen – Singular: die Tasche.",
+     "fa": "کیف.",
+     "en": "Bag."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k8",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Brötchen – Singular: ___.",
+    "correctAnswer": "das Brötchen",
+    "alternatives": [
+     "der Brötchen",
+     "die Brötchen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Brötchen – Singular: das Brötchen.",
+     "fa": "نان کوچک.",
+     "en": "Bread roll."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k9",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Schwierigkeiten – Singular: ___.",
+    "correctAnswer": "die Schwierigkeit",
+    "alternatives": [
+     "der Schwierigkeit",
+     "das Schwierigkeit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Schwierigkeiten – Singular: die Schwierigkeit.",
+     "fa": "مشکل.",
+     "en": "Difficulty."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k10",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Wie heißt der Singular? Wähle Artikel und Nomen.",
+   "promptFA": "مفرد این کلمه چیست؟ آرتیکل و اسم را انتخاب کن.",
+   "promptEN": "What is the singular? Choose article and noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "die Zeitungen – Singular: ___.",
+    "correctAnswer": "die Zeitung",
+    "alternatives": [
+     "der Zeitung",
+     "das Zeitung"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "die Zeitungen – Singular: die Zeitung.",
+     "fa": "روزنامه.",
+     "en": "Newspaper."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k11",
+   "lessonSlug": "genus-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Straße",
+     "Käse",
+     "Lampe",
+     "Schule"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k12",
+   "lessonSlug": "genus-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gemüse",
+     "Geschenk",
+     "Geschichte",
+     "Gesicht"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k13",
+   "lessonSlug": "genus-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Disko",
+     "Kino",
+     "Büro",
+     "Konto"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k14",
+   "lessonSlug": "genus-endungen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Thema",
+     "Klima",
+     "Drama",
+     "Firma"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k15",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Wohnung, Meinung, Nation, Freundin.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "Die: Wohnung, Meinung, Nation, Freundin.",
+     "fa": "خانه، نظر، ملت، دوست دختر.",
+     "en": "Flat, opinion, nation, girlfriend."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-endungen-k16",
+   "lessonSlug": "genus-endungen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Mädchen, Büchlein, Foto, Gepäck.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Endung zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "پایان کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The ending shows the article."
+    },
+    {
+     "de": "Das: Mädchen, Büchlein, Foto, Gepäck.",
+     "fa": "دختر، کتابچه، عکس، بار سفر.",
+     "en": "Girl, little book, photo, luggage."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k1",
+   "lessonSlug": "genus-gruppen",
+   "type": "matching",
+   "promptDE": "der, die oder das?",
+   "promptFA": "کدام آرتیکل: der، die یا das؟",
+   "promptEN": "der, die or das?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Dienstag",
+      "right": "der"
+     },
+     {
+      "left": "Juli",
+      "right": "der"
+     },
+     {
+      "left": "Nebel",
+      "right": "der"
+     },
+     {
+      "left": "Wodka",
+      "right": "der"
+     },
+     {
+      "left": "Sonne",
+      "right": "die"
+     },
+     {
+      "left": "Woche",
+      "right": "die"
+     },
+     {
+      "left": "Jahr",
+      "right": "das"
+     },
+     {
+      "left": "Winter",
+      "right": "der"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k2",
+   "lessonSlug": "genus-gruppen",
+   "type": "matching",
+   "promptDE": "Warum hat das Wort diesen Artikel?",
+   "promptFA": "چرا این کلمه این آرتیکل را دارد؟",
+   "promptEN": "Why does the word have this article?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Herbst",
+      "right": "Jahreszeit"
+     },
+     {
+      "left": "der April",
+      "right": "Monat"
+     },
+     {
+      "left": "der Sturm",
+      "right": "Wetter"
+     },
+     {
+      "left": "der Opel",
+      "right": "Automarke"
+     },
+     {
+      "left": "die Yamaha",
+      "right": "Motorradmarke"
+     },
+     {
+      "left": "der Rum",
+      "right": "Alkohol"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k3",
+   "lessonSlug": "genus-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Abend",
+     "Morgen",
+     "Mittag",
+     "Nacht"
+    ],
+    "correctIndex": 3
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k4",
+   "lessonSlug": "genus-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wein",
+     "Bier",
+     "Sekt",
+     "Schnaps"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k5",
+   "lessonSlug": "genus-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Regen",
+     "Gewitter",
+     "Schnee",
+     "Wind"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k6",
+   "lessonSlug": "genus-gruppen",
+   "type": "multipleChoice",
+   "promptDE": "Welches Wort hat einen anderen Artikel?",
+   "promptFA": "کدام کلمه آرتیکل دیگری دارد؟",
+   "promptEN": "Which word has a different article?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Opel",
+     "Auto",
+     "Fiat",
+     "Audi"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Drei Wörter folgen der Regel, eins ist die Ausnahme.",
+   "erklaerung": [
+    {
+     "fa": "سه کلمه طبق قاعده‌اند و یکی استثناست.",
+     "en": "Three words follow the rule, one is the exception."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k7",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Donnerstag, Oktober, Frühling.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Die",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    },
+    {
+     "de": "Der: Donnerstag, Oktober, Frühling.",
+     "fa": "پنجشنبه، اکتبر، بهار.",
+     "en": "Thursday, October, spring."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k8",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Sturm, Regen, Hagel.",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Die",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    },
+    {
+     "de": "Der: Sturm, Regen, Hagel.",
+     "fa": "توفان، باران، تگرگ.",
+     "en": "Storm, rain, hail."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k9",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Tulpe, Rose, Tanne.",
+    "correctAnswer": "Die",
+    "alternatives": [
+     "Der",
+     "Das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    },
+    {
+     "de": "Die: Tulpe, Rose, Tanne.",
+     "fa": "لاله، رز، صنوبر.",
+     "en": "Tulip, rose, fir."
+    }
+   ]
+  },
+  {
+   "id": "ex-genus-gruppen-k10",
+   "lessonSlug": "genus-gruppen",
+   "type": "fillBlank",
+   "promptDE": "Welcher Artikel passt zu allen Wörtern?",
+   "promptFA": "کدام آرتیکل برای همه‌ی این کلمه‌ها درست است؟",
+   "promptEN": "Which article fits all these words?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___: Gold, Silber, Kupfer.",
+    "correctAnswer": "Das",
+    "alternatives": [
+     "Der",
+     "Die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Gruppe zeigt den Artikel.",
+   "erklaerung": [
+    {
+     "fa": "گروه معنایی کلمه آرتیکل را نشان می‌دهد.",
+     "en": "The group of meaning shows the article."
+    },
+    {
+     "de": "Das: Gold, Silber, Kupfer.",
+     "fa": "طلا، نقره، مس.",
+     "en": "Gold, silver, copper."
     }
    ]
   }

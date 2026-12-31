@@ -58,6 +58,8 @@ const _ohneDeck = {
   'modaladverbien',
   'n-deklination-genauer',
   'negation-verneinung',
+  'nomen-chen-er-in',
+  'nomen-ung-infinitiv',
   'nicht-passivfaehige-verben',
   'nullartikel',
   'ordnungszahlen-datum',
