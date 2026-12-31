@@ -4677,7 +4677,13 @@
     "ex-reflpraep-6",
     "ex-reflpraep-7",
     "ex-reflpraep-8",
-    "ex-reflpraep-9"
+    "ex-reflpraep-9",
+    "ex-reflexiv-praepositionen-k1",
+    "ex-reflexiv-praepositionen-k2",
+    "ex-reflexiv-praepositionen-k3",
+    "ex-reflexiv-praepositionen-k4",
+    "ex-reflexiv-praepositionen-k5",
+    "ex-reflexiv-praepositionen-k6"
    ]
   },
   {
@@ -16897,6 +16903,47 @@
        "en": "sollen and wollen take no umlaut; sollte and wollte look the same in both cases."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Rat oder Vorschlag?",
+     "headingFA": "توصیه یا پیشنهاد؟",
+     "headingEN": "Advice or suggestion?",
+     "bodyDE": "Hat jemand ein Problem und du weißt eine Lösung, gibst du einen Rat mit 'sollte'. Sucht ihr zusammen eine Idee oder bietest du Hilfe an, machst du einen Vorschlag mit 'könnte'.",
+     "teile": [
+      {
+       "fa": "کسی مشکلی دارد و راه‌حلی می‌شناسی، پس توصیه می‌کنی:",
+       "en": "Someone has a problem and you know a solution, so you give advice:"
+      },
+      {
+       "de": "Du hast Fieber? Du **solltest** im Bett bleiben.",
+       "fa": "تب داری؟ بهتر است در رختخواب بمانی.",
+       "en": "You have a temperature? You should stay in bed.",
+       "symbole": [
+        "solltest=v.w.k2"
+       ]
+      },
+      {
+       "fa": "دنبال یک ایده هستید یا می‌خواهی کمک کنی، پس پیشنهاد می‌دهی:",
+       "en": "You are looking for an idea or offering help, so you make a suggestion:"
+      },
+      {
+       "de": "Wir **könnten** am Abend etwas spielen.",
+       "fa": "می‌توانیم شب یک بازی کنیم.",
+       "en": "We could play something in the evening.",
+       "symbole": [
+        "könnten=v.w.k2"
+       ]
+      },
+      {
+       "de": "Ich **könnte** dich zum Bahnhof fahren.",
+       "fa": "می‌توانم تو را به ایستگاه برسانم.",
+       "en": "I could drive you to the station.",
+       "symbole": [
+        "könnte=v.w.k2"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -17070,7 +17117,18 @@
     "ex-mvrat-6",
     "ex-mvrat-7",
     "ex-mvrat-8",
-    "ex-mvrat-9"
+    "ex-mvrat-9",
+    "ex-modalverben-rat-konjunktiv-k1",
+    "ex-modalverben-rat-konjunktiv-k2",
+    "ex-modalverben-rat-konjunktiv-k3",
+    "ex-modalverben-rat-konjunktiv-k4",
+    "ex-modalverben-rat-konjunktiv-k5",
+    "ex-modalverben-rat-konjunktiv-k6",
+    "ex-modalverben-rat-konjunktiv-k7",
+    "ex-modalverben-rat-konjunktiv-k8",
+    "ex-modalverben-rat-konjunktiv-k9",
+    "ex-modalverben-rat-konjunktiv-k10",
+    "ex-modalverben-rat-konjunktiv-k11"
    ]
   },
   {
@@ -60879,6 +60937,521 @@
    ],
    "symbole": [
     "entschlossen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k1",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag kommt Besuch. Ich freue mich schon ___ den Abend.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "über",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen auf: Es kommt noch.",
+   "erklaerung": [
+    {
+     "fa": "با auf: هنوز نیامده و در آینده است.",
+     "en": "With auf: it is still to come."
+    },
+    {
+     "de": "Am Samstag kommt Besuch. Ich freue mich schon auf den Abend.",
+     "fa": "شنبه مهمان می‌آید. از الان برای آن شب ذوق دارم.",
+     "en": "We're having visitors on Saturday. I'm already looking forward to the evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k2",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hast so viele Karten bekommen. ___ hast du dich am meisten gefreut?",
+    "correctAnswer": "Worüber",
+    "alternatives": [
+     "Worauf",
+     "Wofür"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen über: Es ist schon da.",
+   "erklaerung": [
+    {
+     "fa": "با über: الان هست یا گذشته است.",
+     "en": "With über: it is already here or has happened."
+    },
+    {
+     "de": "Du hast so viele Karten bekommen. Worüber hast du dich am meisten gefreut?",
+     "fa": "این‌همه کارت گرفتی. از کدام بیشتر خوشحال شدی؟",
+     "en": "You got so many cards. Which one made you happiest?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k3",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bald sind Ferien. ___ freust du dich am meisten?",
+    "correctAnswer": "Worauf",
+    "alternatives": [
+     "Worüber",
+     "Wofür"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen auf: Es kommt noch.",
+   "erklaerung": [
+    {
+     "fa": "با auf: هنوز نیامده و در آینده است.",
+     "en": "With auf: it is still to come."
+    },
+    {
+     "de": "Bald sind Ferien. Worauf freust du dich am meisten?",
+     "fa": "به‌زودی تعطیلات است. برای چه بیشتر ذوق داری؟",
+     "en": "It'll be the holidays soon. What are you looking forward to most?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k4",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danke für dein Paket! Ich habe mich sehr ___ die Schokolade gefreut.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "auf",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen über: Es ist schon da.",
+   "erklaerung": [
+    {
+     "fa": "با über: الان هست یا گذشته است.",
+     "en": "With über: it is already here or has happened."
+    },
+    {
+     "de": "Danke für dein Paket! Ich habe mich sehr über die Schokolade gefreut.",
+     "fa": "ممنون از بسته‌ات! از شکلات خیلی خوشحال شدم.",
+     "en": "Thanks for your parcel! I was very happy about the chocolate."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k5",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nächstes Jahr ziehen wir um. Die Kinder freuen sich schon ___ das große Zimmer.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "über",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen auf: Es kommt noch.",
+   "erklaerung": [
+    {
+     "fa": "با auf: هنوز نیامده و در آینده است.",
+     "en": "With auf: it is still to come."
+    },
+    {
+     "de": "Nächstes Jahr ziehen wir um. Die Kinder freuen sich schon auf das große Zimmer.",
+     "fa": "سال بعد اسباب‌کشی می‌کنیم. بچه‌ها از الان برای اتاق بزرگ ذوق دارند.",
+     "en": "We're moving next year. The children are already looking forward to the big room."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-praepositionen-k6",
+   "lessonSlug": "reflexiv-praepositionen",
+   "type": "fillBlank",
+   "promptDE": "sich freuen auf oder über? Ergänze die Präposition oder das Fragewort.",
+   "promptFA": "حرف اضافه‌ی auf یا über؟ حرف اضافه یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "auf or über with sich freuen? Fill in the preposition or question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Endlich schneit es! Alle freuen sich ___ den Schnee.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "auf",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "sich freuen über: Es ist schon da.",
+   "erklaerung": [
+    {
+     "fa": "با über: الان هست یا گذشته است.",
+     "en": "With über: it is already here or has happened."
+    },
+    {
+     "de": "Endlich schneit es! Alle freuen sich über den Schnee.",
+     "fa": "بالاخره برف می‌آید! همه از برف خوشحال‌اند.",
+     "en": "It's snowing at last! Everyone is happy about the snow."
+    }
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k1",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin immer müde. (früher schlafen gehen)",
+    "instructionDE": "Gib einen Rat mit „du“ und sollen im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با du و فعل sollen در Konjunktiv II توصیه کن. کل جمله را بنویس.",
+    "instructionEN": "Give advice with \"du\" and sollen in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du solltest früher schlafen gehen."
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest früher schlafen gehen.",
+     "fa": "بهتر است زودتر بخوابی.",
+     "en": "You should go to bed earlier."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k2",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe Rückenschmerzen. (mehr schwimmen)",
+    "instructionDE": "Gib einen Rat mit „du“ und sollen im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با du و فعل sollen در Konjunktiv II توصیه کن. کل جمله را بنویس.",
+    "instructionEN": "Give advice with \"du\" and sollen in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du solltest mehr schwimmen."
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest mehr schwimmen.",
+     "fa": "بهتر است بیشتر شنا کنی.",
+     "en": "You should swim more."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k3",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich finde keinen Job. (mehr Bewerbungen schreiben)",
+    "instructionDE": "Gib einen Rat mit „du“ und sollen im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با du و فعل sollen در Konjunktiv II توصیه کن. کل جمله را بنویس.",
+    "instructionEN": "Give advice with \"du\" and sollen in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du solltest mehr Bewerbungen schreiben."
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest mehr Bewerbungen schreiben.",
+     "fa": "بهتر است درخواست کار بیشتری بفرستی.",
+     "en": "You should write more applications."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k4",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe viel Stress. (öfter Pausen machen)",
+    "instructionDE": "Gib einen Rat mit „du“ und sollen im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با du و فعل sollen در Konjunktiv II توصیه کن. کل جمله را بنویس.",
+    "instructionEN": "Give advice with \"du\" and sollen in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du solltest öfter Pausen machen."
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest öfter Pausen machen.",
+     "fa": "بهتر است بیشتر استراحت کنی.",
+     "en": "You should take breaks more often."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k5",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Morgen ist meine Fahrprüfung. (dich gut ausruhen)",
+    "instructionDE": "Gib einen Rat mit „du“ und sollen im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با du و فعل sollen در Konjunktiv II توصیه کن. کل جمله را بنویس.",
+    "instructionEN": "Give advice with \"du\" and sollen in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du solltest dich gut ausruhen."
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest dich gut ausruhen.",
+     "fa": "بهتر است خوب استراحت کنی.",
+     "en": "You should get a good rest."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k6",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Was machen wir am Samstag? (wir · ins Museum gehen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Wir könnten ins Museum gehen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Wir könnten ins Museum gehen.",
+     "fa": "می‌توانیم به موزه برویم.",
+     "en": "We could go to the museum."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k7",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Tasche ist so schwer! (ich · sie tragen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Ich könnte sie tragen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Ich könnte sie tragen.",
+     "fa": "می‌توانم آن را بیاورم.",
+     "en": "I could carry it."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k8",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mir ist langweilig. (du · ein Buch lesen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Du könntest ein Buch lesen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Du könntest ein Buch lesen.",
+     "fa": "می‌توانی کتاب بخوانی.",
+     "en": "You could read a book."
+    }
+   ],
+   "symbole": [
+    "könntest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k9",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle haben Hunger. (wir · Nudeln kochen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Wir könnten Nudeln kochen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Wir könnten Nudeln kochen.",
+     "fa": "می‌توانیم ماکارونی درست کنیم.",
+     "en": "We could cook some pasta."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k10",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Unser Sofa ist zu alt. (ihr · ein neues kaufen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Ihr könntet ein neues kaufen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Ihr könntet ein neues kaufen.",
+     "fa": "می‌توانید یکی نو بخرید.",
+     "en": "You could buy a new one."
+    }
+   ],
+   "symbole": [
+    "könntet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-modalverben-rat-konjunktiv-k11",
+   "lessonSlug": "modalverben-rat-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus kommt nicht. (wir · ein Taxi nehmen)",
+    "instructionDE": "Mach einen Vorschlag mit können im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل können در Konjunktiv II پیشنهاد بده. کل جمله را بنویس.",
+    "instructionEN": "Make a suggestion with können in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Wir könnten ein Taxi nehmen."
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Wir könnten ein Taxi nehmen.",
+     "fa": "می‌توانیم تاکسی بگیریم.",
+     "en": "We could take a taxi."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
    ]
   }
  ]

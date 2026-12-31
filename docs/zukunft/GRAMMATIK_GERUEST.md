@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۳ ✅ (2026-12-31):** فصل‌های A53 تا A56 (فعل با حرف اضافه، dafür / wofür، Konjunktiv II) کامل شد؛ درس تازه: `daneben-danach-dabei` (A54)، چون مکان و زمان با da در هیچ درسی نبود. ۱۷۰ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۱۲ ✅ (2026-12-31):** فصل‌های A49 تا A52 (Präteritum، Plusquamperfekt، mich یا mir، فعل جداشدنی و جدانشدنی) کامل شد؛ درس تازه لازم نبود: ۱۵ بخش توضیح، یک جدول «دو فعل در همه‌ی شکل‌ها» و ۲۳۸ تمرین در هفت درس موجود.
 
 **مرحله‌ی ۴، دور ۱۱ ✅ (2026-12-31):** فصل‌های A44 تا A48 (Partikeln و ساختن کلمه) کامل شد؛ سه درس تازه: `nomen-chen-er-in` و `nomen-ung-infinitiv` (A46) و `an-aus-weg-dabei` (A47)، چون هر دو فصل خالی بودند. A43 هشت شکل و ۱۲ تمرین تصویری گرفت (`BILDER.md` بند ۴).
@@ -236,10 +238,10 @@
 | A50 | Plusquamperfekt | B1 | 120 | ✅ | ✅ | ✅ |
 | A51 | Reflexivpronomen im Dativ | B1 | 122 | ✅ | ✅ | ✅ |
 | A52 | Trennbare und untrennbare Verben | B1 | 124 | ✅ | ✅ | ✅ |
-| A53 | Verben mit Präpositionen | B1 | 126 | ✅ | ✅ | [ ] |
-| A54 | Präpositionaladverbien (dafür, wofür) | B1 | 128 | ✅ | ✅ | [ ] |
-| A55 | Konjunktiv II: Formen | B1 | 130 | ✅ | ✅ | [ ] |
-| A56 | Konjunktiv II: Gebrauch | B1 | 132 | ✅ | ✅ | [ ] |
+| A53 | Verben mit Präpositionen | B1 | 126 | ✅ | ✅ | ✅ |
+| A54 | Präpositionaladverbien (dafür, wofür) | B1 | 128 | ✅ | ✅ | ✅ |
+| A55 | Konjunktiv II: Formen | B1 | 130 | ✅ | ✅ | ✅ |
+| A56 | Konjunktiv II: Gebrauch | B1 | 132 | ✅ | ✅ | ✅ |
 | A57 | Passiv, Teil 1 (Präsens) | B1 | 134 | ✅ | ✅ | [ ] |
 | A58 | Passiv, Teil 2 (Vergangenheit) | B1 | 136 | ✅ | خالی | [ ] |
 | A59 | Futur I: Zukunft und Vermutung | B1 | 138 | ✅ | ✅ | [ ] |
@@ -516,7 +518,7 @@
 | A51 Reflexivpronomen im Dativ | B1 | 122، 123 | `reflexivpronomen-dativ` (A2 ⇐ حالا B1) |
 | A52 Trennbare und untrennbare Verben | B1 | 124، 125 | `trennbar-oder-untrennbar` (A2 ⇐ حالا B1) · `trennbar-nebensatz-zu` |
 | A53 Verben mit Präpositionen | B1 | 126، 127 | `verb-praep-erste` (A1 ⇐ حالا B1) · `verb-praep-akkusativ` (A2 ⇐ حالا B1) · `verb-praep-dativ` (A2 ⇐ حالا B1) · `verb-praep-fragen` (A2 ⇐ حالا B1) · `praepositionalergaenzung` · `verb-praep-person-und-sache` · `verb-praep-fehler` · `reflexiv-praepositionen` |
-| A54 Präpositionaladverbien (dafür, wofür) | B1 | 128، 129 | `verb-praep-darauf` (A2 ⇐ حالا B1) · `verb-praep-dass-zu` |
+| A54 Präpositionaladverbien (dafür, wofür) | B1 | 128، 129 | `daneben-danach-dabei` (تازه، دور ۱۳) · `verb-praep-darauf` (A2 ⇐ حالا B1) · `verb-praep-dass-zu` |
 | A55 Konjunktiv II: Formen | B1 | 130، 131 | `konjunktiv-2-gegenwart` |
 | A56 Konjunktiv II: Gebrauch | B1 | 132، 133 | `hoeflichkeit-konjunktiv` (A2 ⇐ حالا B1) · `modalverben-rat-konjunktiv` · `irreale-bedingungssaetze` |
 | A57 Passiv, Teil 1 (Präsens) | B1 | 134، 135 | `vorgangspassiv` |
@@ -822,4 +824,8 @@
 | **A50** | 57 | 11 | 72 |
 | **A51** | 66 | 12 | 83 |
 | **A52** | 61 | 29 | 97 |
+| **A53** | 57 | 112 | 170 |
+| **A54** | 59 | 27 | 100 |
+| **A55** | 47 | 11 | 57 |
+| **A56** | 38 | 32 | 75 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

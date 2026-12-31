@@ -208,6 +208,170 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "würde: So baust du den Satz",
+     "headingFA": "ساخت جمله با würde",
+     "headingEN": "How to build a sentence with würde",
+     "bodyDE": "'würde' steht auf Position 2, der Infinitiv am Ende: Wir würden am Abend gern draußen essen. Im Nebensatz steht 'würde' ganz am Ende: …, wenn du mich fragen würdest.",
+     "teile": [
+      {
+       "fa": "در جمله‌ی اصلی würde جای دوم است و مصدر آخر جمله:",
+       "en": "In a main clause würde is in position 2 and the infinitive at the end:"
+      },
+      {
+       "de": "Wir **würden** am Abend gern draußen **essen**.",
+       "fa": "دلمان می‌خواهد شب بیرون غذا بخوریم.",
+       "en": "We'd like to eat outside in the evening.",
+       "analyse": [
+        {
+         "de": "würden",
+         "fa": "جای دوم",
+         "en": "position 2"
+        },
+        {
+         "de": "essen",
+         "fa": "آخر",
+         "en": "end"
+        }
+       ],
+       "symbole": [
+        "würden=v.w.k2"
+       ]
+      },
+      {
+       "fa": "در جمله‌ی وابسته würde آخرین کلمه است:",
+       "en": "In a subordinate clause würde is the last word:"
+      },
+      {
+       "de": "Ich käme sofort, wenn du mich **fragen würdest**.",
+       "fa": "اگر از من می‌پرسیدی، فوراً می‌آمدم.",
+       "en": "I'd come at once if you asked me.",
+       "symbole": [
+        "käme=v.w.k2",
+        "würdest=v.w.k2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Lieber kurz: wäre, hätte, könnte",
+     "headingFA": "کوتاه بهتر است: wäre، hätte، könnte",
+     "headingEN": "Better short: wäre, hätte, könnte",
+     "bodyDE": "Bei sein, haben und Modalverben sagt man nicht 'würde sein' oder 'würde haben', sondern wäre, hätte, könnte, müsste, dürfte, sollte. Auch 'es gibt' hat eine kurze Form: es gäbe.",
+     "teile": [
+      {
+       "fa": "با sein، haben و فعل‌های وجهی معمولاً würde نمی‌آید:",
+       "en": "sein, haben and the modal verbs normally do not take würde:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "wäre",
+         "fa": "به‌جای würde sein",
+         "en": "instead of würde sein"
+        },
+        {
+         "de": "hätte",
+         "fa": "به‌جای würde haben",
+         "en": "instead of würde haben"
+        },
+        {
+         "de": "könnte",
+         "fa": "به‌جای würde können",
+         "en": "instead of würde können"
+        },
+        {
+         "de": "es gäbe",
+         "fa": "از es gibt",
+         "en": "from es gibt"
+        }
+       ]
+      },
+      {
+       "de": "Ich **wäre** jetzt gern am Strand.",
+       "fa": "دلم می‌خواهد الان کنار ساحل باشم.",
+       "en": "I'd like to be on the beach now.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
+      },
+      {
+       "de": "Wenn ich Klavier spielen **könnte**, **hätte** ich viel Spaß.",
+       "fa": "اگر پیانو بلد بودم، خیلی به من خوش می‌گذشت.",
+       "en": "If I could play the piano, I'd have a lot of fun.",
+       "symbole": [
+        "könnte=v.w.k2",
+        "hätte=v.w.k2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Konjunktiv II oder Präteritum?",
+     "headingFA": "Konjunktiv II یا Präteritum؟",
+     "headingEN": "Konjunktiv II or Präteritum?",
+     "bodyDE": "Ohne Umlaut ist es Präteritum: Es war wirklich so. Mit Umlaut ist es Konjunktiv II: Es ist nur gedacht. Bei sollte und wollte hilft nur der Satz: gestern, damals = Präteritum; wenn, gern, Rat = Konjunktiv II.",
+     "teile": [
+      {
+       "fa": "بدون Umlaut یعنی واقعاً اتفاق افتاده است:",
+       "en": "Without an umlaut it really happened:"
+      },
+      {
+       "de": "Gestern **hatte** ich keine Zeit.",
+       "fa": "دیروز وقت نداشتم.",
+       "en": "I didn't have time yesterday.",
+       "symbole": [
+        "hatte=v.w.pt"
+       ]
+      },
+      {
+       "fa": "با Umlaut یعنی فقط یک فکر یا آرزو است:",
+       "en": "With an umlaut it is only an idea or a wish:"
+      },
+      {
+       "de": "Ich **hätte** gern mehr Zeit.",
+       "fa": "دلم وقت بیشتری می‌خواهد.",
+       "en": "I'd like to have more time.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
+      },
+      {
+       "fa": "شکل sollte و wollte در هر دو یکی است. از کلمه‌های دیگر جمله می‌فهمیم:",
+       "en": "sollte and wollte look the same in both. The rest of the sentence tells you:"
+      },
+      {
+       "de": "Gestern **sollte** ich früher kommen.",
+       "fa": "دیروز قرار بود زودتر بیایم.",
+       "en": "Yesterday I was supposed to come earlier.",
+       "analyse": [
+        {
+         "de": "Gestern",
+         "fa": "گذشته: Präteritum",
+         "en": "past: Präteritum"
+        }
+       ]
+      },
+      {
+       "de": "Du **solltest** mehr trinken.",
+       "fa": "بهتر است بیشتر آب بخوری.",
+       "en": "You should drink more.",
+       "analyse": [
+        {
+         "de": "solltest",
+         "fa": "توصیه: Konjunktiv II",
+         "en": "advice: Konjunktiv II"
+        }
+       ],
+       "symbole": [
+        "solltest=v.w.k2"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -350,6 +514,62 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "werden und sollen im Konjunktiv II",
+     "titleFA": "فعل‌های werden و sollen در Konjunktiv II",
+     "titleEN": "werden and sollen in the Konjunktiv II",
+     "style": "simple",
+     "columns": [
+      "",
+      "werden",
+      "sollen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ich",
+       "cells": [
+        "würde",
+        "sollte"
+       ]
+      },
+      {
+       "rowLabel": "du",
+       "cells": [
+        "würdest",
+        "solltest"
+       ]
+      },
+      {
+       "rowLabel": "er/sie/es",
+       "cells": [
+        "würde",
+        "sollte"
+       ]
+      },
+      {
+       "rowLabel": "wir",
+       "cells": [
+        "würden",
+        "sollten"
+       ]
+      },
+      {
+       "rowLabel": "ihr",
+       "cells": [
+        "würdet",
+        "solltet"
+       ]
+      },
+      {
+       "rowLabel": "sie/Sie",
+       "cells": [
+        "würden",
+        "sollten"
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -365,7 +585,49 @@
     "ex-konjunktiv-2-gegenwart-5",
     "ex-konjunktiv-2-gegenwart-6",
     "ex-konjunktiv-2-gegenwart-7",
-    "ex-konjunktiv-2-gegenwart-8"
+    "ex-konjunktiv-2-gegenwart-8",
+    "ex-konjunktiv-2-gegenwart-k1",
+    "ex-konjunktiv-2-gegenwart-k2",
+    "ex-konjunktiv-2-gegenwart-k3",
+    "ex-konjunktiv-2-gegenwart-k4",
+    "ex-konjunktiv-2-gegenwart-k5",
+    "ex-konjunktiv-2-gegenwart-k6",
+    "ex-konjunktiv-2-gegenwart-k7",
+    "ex-konjunktiv-2-gegenwart-k8",
+    "ex-konjunktiv-2-gegenwart-k9",
+    "ex-konjunktiv-2-gegenwart-k10",
+    "ex-konjunktiv-2-gegenwart-k11",
+    "ex-konjunktiv-2-gegenwart-k12",
+    "ex-konjunktiv-2-gegenwart-k13",
+    "ex-konjunktiv-2-gegenwart-k14",
+    "ex-konjunktiv-2-gegenwart-k15",
+    "ex-konjunktiv-2-gegenwart-k16",
+    "ex-konjunktiv-2-gegenwart-k17",
+    "ex-konjunktiv-2-gegenwart-k18",
+    "ex-konjunktiv-2-gegenwart-k19",
+    "ex-konjunktiv-2-gegenwart-k20",
+    "ex-konjunktiv-2-gegenwart-k21",
+    "ex-konjunktiv-2-gegenwart-k22",
+    "ex-konjunktiv-2-gegenwart-k23",
+    "ex-konjunktiv-2-gegenwart-k24",
+    "ex-konjunktiv-2-gegenwart-k25",
+    "ex-konjunktiv-2-gegenwart-k26",
+    "ex-konjunktiv-2-gegenwart-k27",
+    "ex-konjunktiv-2-gegenwart-k28",
+    "ex-konjunktiv-2-gegenwart-k29",
+    "ex-konjunktiv-2-gegenwart-k30",
+    "ex-konjunktiv-2-gegenwart-k31",
+    "ex-konjunktiv-2-gegenwart-k32",
+    "ex-konjunktiv-2-gegenwart-k33",
+    "ex-konjunktiv-2-gegenwart-k34",
+    "ex-konjunktiv-2-gegenwart-k35",
+    "ex-konjunktiv-2-gegenwart-k36",
+    "ex-konjunktiv-2-gegenwart-k37",
+    "ex-konjunktiv-2-gegenwart-k38",
+    "ex-konjunktiv-2-gegenwart-k39",
+    "ex-konjunktiv-2-gegenwart-k40",
+    "ex-konjunktiv-2-gegenwart-k41",
+    "ex-konjunktiv-2-gegenwart-k42"
    ]
   },
   {
@@ -772,6 +1034,89 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Wünsche: gern, lieber, am liebsten",
+     "headingFA": "آرزو: gern، lieber، am liebsten",
+     "headingEN": "Wishes: gern, lieber, am liebsten",
+     "bodyDE": "Mit dem Konjunktiv II und 'gern' sagt man, was man sich wünscht: Er wäre gern Pilot. 'lieber' vergleicht zwei Dinge, 'am liebsten' nennt den größten Wunsch.",
+     "teile": [
+      {
+       "fa": "با Konjunktiv II و gern می‌گوییم چه آرزویی داریم:",
+       "en": "With the Konjunktiv II and gern you say what you wish for:"
+      },
+      {
+       "de": "Mein Neffe **wäre gern** Pilot.",
+       "fa": "برادرزاده‌ام دلش می‌خواهد خلبان باشد.",
+       "en": "My nephew would like to be a pilot.",
+       "symbole": [
+        "wäre=v.w.k2"
+       ]
+      },
+      {
+       "fa": "کلمه‌ی lieber دو چیز را مقایسه می‌کند، am liebsten بزرگ‌ترین آرزو را می‌گوید:",
+       "en": "lieber compares two things, am liebsten names the biggest wish:"
+      },
+      {
+       "de": "Ich **würde lieber** zu Hause bleiben.",
+       "fa": "ترجیح می‌دهم خانه بمانم.",
+       "en": "I'd rather stay at home.",
+       "symbole": [
+        "würde=v.w.k2"
+       ]
+      },
+      {
+       "de": "**Am liebsten hätte** ich jeden Tag frei.",
+       "fa": "بیشتر از همه دلم می‌خواهد هر روز تعطیل باشم.",
+       "en": "Most of all I'd like to have every day off.",
+       "symbole": [
+        "hätte=v.w.k2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Eine Form, fünf Aufgaben",
+     "headingFA": "یک شکل، پنج کار",
+     "headingEN": "One form, five jobs",
+     "bodyDE": "Der Konjunktiv II hat fünf wichtige Aufgaben: Wunsch, irreale Bedingung, höfliche Bitte, Rat und Vorschlag. Wörter wie gern, wenn, bitte und das Modalverb zeigen, was gemeint ist.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها کمک می‌کنند بفهمی منظور چیست:",
+       "en": "These words help you see what is meant:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gern, lieber",
+         "fa": "آرزو",
+         "en": "wish"
+        },
+        {
+         "de": "wenn",
+         "fa": "شرط غیرواقعی",
+         "en": "unreal condition"
+        },
+        {
+         "de": "bitte",
+         "fa": "خواهش مؤدبانه",
+         "en": "polite request"
+        },
+        {
+         "de": "sollte",
+         "fa": "توصیه",
+         "en": "advice"
+        },
+        {
+         "de": "könnte",
+         "fa": "پیشنهاد",
+         "en": "suggestion"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -880,6 +1225,49 @@
        ]
       }
      ]
+    },
+    {
+     "id": "table-2",
+     "titleDE": "Die fünf Aufgaben",
+     "titleFA": "پنج کار Konjunktiv II",
+     "titleEN": "The five jobs",
+     "style": "simple",
+     "columns": [
+      "Aufgabe",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Wunsch",
+       "cells": [
+        "Sie hätte gern ein Boot."
+       ]
+      },
+      {
+       "rowLabel": "irreale Bedingung",
+       "cells": [
+        "Wenn es warm wäre, würden wir baden."
+       ]
+      },
+      {
+       "rowLabel": "höfliche Bitte",
+       "cells": [
+        "Könnten Sie das bitte buchstabieren?"
+       ]
+      },
+      {
+       "rowLabel": "Rat",
+       "cells": [
+        "Du solltest weniger rauchen."
+       ]
+      },
+      {
+       "rowLabel": "Vorschlag",
+       "cells": [
+        "Wir könnten Tee kochen."
+       ]
+      }
+     ]
     }
    ],
    "relatedSlugs": [
@@ -893,7 +1281,26 @@
     "ex-hoefl-5",
     "ex-hoefl-6",
     "ex-hoefl-7",
-    "ex-hoefl-8"
+    "ex-hoefl-8",
+    "ex-hoeflichkeit-konjunktiv-k1",
+    "ex-hoeflichkeit-konjunktiv-k2",
+    "ex-hoeflichkeit-konjunktiv-k3",
+    "ex-hoeflichkeit-konjunktiv-k4",
+    "ex-hoeflichkeit-konjunktiv-k5",
+    "ex-hoeflichkeit-konjunktiv-k6",
+    "ex-hoeflichkeit-konjunktiv-k7",
+    "ex-hoeflichkeit-konjunktiv-k8",
+    "ex-hoeflichkeit-konjunktiv-k9",
+    "ex-hoeflichkeit-konjunktiv-k10",
+    "ex-hoeflichkeit-konjunktiv-k11",
+    "ex-hoeflichkeit-konjunktiv-k12",
+    "ex-hoeflichkeit-konjunktiv-k13",
+    "ex-hoeflichkeit-konjunktiv-k14",
+    "ex-hoeflichkeit-konjunktiv-k15",
+    "ex-hoeflichkeit-konjunktiv-k16",
+    "ex-hoeflichkeit-konjunktiv-k17",
+    "ex-hoeflichkeit-konjunktiv-k18",
+    "ex-hoeflichkeit-konjunktiv-k19"
    ]
   },
   {
@@ -1389,7 +1796,15 @@
     "ex-irreale-bedingungssaetze-5",
     "ex-irreale-bedingungssaetze-6",
     "ex-irreale-bedingungssaetze-7",
-    "ex-irreale-bedingungssaetze-8"
+    "ex-irreale-bedingungssaetze-8",
+    "ex-irreale-bedingungssaetze-k1",
+    "ex-irreale-bedingungssaetze-k2",
+    "ex-irreale-bedingungssaetze-k3",
+    "ex-irreale-bedingungssaetze-k4",
+    "ex-irreale-bedingungssaetze-k5",
+    "ex-irreale-bedingungssaetze-k6",
+    "ex-irreale-bedingungssaetze-k7",
+    "ex-irreale-bedingungssaetze-k8"
    ]
   },
   {
@@ -6837,6 +7252,2225 @@
    ],
    "symbole": [
     "Seien=v.w.k1"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k1",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze werden im Konjunktiv II.",
+   "promptFA": "فعل werden را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in werden in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ gern einmal auf einen Vulkan steigen.",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wurde",
+     "würdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Ich würde gern einmal auf einen Vulkan steigen.",
+     "fa": "دلم می‌خواهد یک بار از یک آتشفشان بالا بروم.",
+     "en": "I'd love to climb a volcano one day."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k2",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze werden im Konjunktiv II.",
+   "promptFA": "فعل werden را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in werden in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du nächste Woche mitkommen?",
+    "correctAnswer": "Würdest",
+    "alternatives": [
+     "Wurdest",
+     "Würde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Würdest du nächste Woche mitkommen?",
+     "fa": "هفته‌ی بعد همراه ما می‌آیی؟",
+     "en": "Would you come along next week?"
+    }
+   ],
+   "symbole": [
+    "Würdest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k3",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze werden im Konjunktiv II.",
+   "promptFA": "فعل werden را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in werden in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Eltern ___ am liebsten das ganze Haus renovieren, aber das ist zu teuer.",
+    "correctAnswer": "würden",
+    "alternatives": [
+     "würde",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Meine Eltern würden am liebsten das ganze Haus renovieren, aber das ist zu teuer.",
+     "fa": "پدر و مادرم بیشتر از همه دوست دارند کل خانه را بازسازی کنند، ولی خیلی گران است.",
+     "en": "My parents would really like to renovate the whole house, but it's too expensive."
+    }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k4",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze werden im Konjunktiv II.",
+   "promptFA": "فعل werden را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in werden in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ihr mir beim Umzug helfen?",
+    "correctAnswer": "Würdet",
+    "alternatives": [
+     "Würden",
+     "Wurdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Würdet ihr mir beim Umzug helfen?",
+     "fa": "در اسباب‌کشی کمکم می‌کنید؟",
+     "en": "Would you help me move?"
+    }
+   ],
+   "symbole": [
+    "Würdet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k5",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze werden im Konjunktiv II.",
+   "promptFA": "فعل werden را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in werden in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Sohn ___ lieber allein wohnen, aber er verdient noch nichts.",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wurde",
+     "würden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Mein Sohn würde lieber allein wohnen, aber er verdient noch nichts.",
+     "fa": "پسرم ترجیح می‌دهد تنها زندگی کند، ولی هنوز درآمدی ندارد.",
+     "en": "My son would rather live alone, but he isn't earning anything yet."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k6",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Er",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Er",
+   "promptEN": "Put the words in order. Start with: Er",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Er",
+     "kaufen",
+     "Motorrad",
+     "würde",
+     "gern",
+     "ein"
+    ],
+    "correctSentence": "Er würde gern ein Motorrad kaufen."
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Er würde gern ein Motorrad kaufen.",
+     "fa": "دوست دارد یک موتور بخرد.",
+     "en": "He'd like to buy a motorbike."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k7",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Ich",
+     "dir",
+     "helfen",
+     "würde",
+     "gern"
+    ],
+    "correctSentence": "Ich würde dir gern helfen."
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Ich würde dir gern helfen.",
+     "fa": "خوشحال می‌شوم کمکت کنم.",
+     "en": "I'd be glad to help you."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k8",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "würden",
+     "in",
+     "nie",
+     "der",
+     "Sie",
+     "Stadt",
+     "leben"
+    ],
+    "correctSentence": "Sie würden nie in der Stadt leben."
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben: würde + Infinitiv am Ende",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها: würde و مصدر در آخر جمله.",
+     "en": "Most verbs: würde plus the infinitive at the end."
+    },
+    {
+     "de": "Sie würden nie in der Stadt leben.",
+     "fa": "آن‌ها هیچ‌وقت در شهر زندگی نمی‌کردند.",
+     "en": "They would never live in the city."
+    }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k9",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze sein oder haben im Konjunktiv II.",
+   "promptFA": "فعل sein یا haben را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in sein or haben in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne meinen Wecker ___ ich jeden Tag zu spät. (sein)",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "war",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: wäre. haben: hätte. Ohne würde.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein می‌شود wäre و haben می‌شود hätte، بدون würde.",
+     "en": "sein becomes wäre and haben becomes hätte, without würde."
+    },
+    {
+     "de": "Ohne meinen Wecker wäre ich jeden Tag zu spät.",
+     "fa": "بدون ساعت زنگ‌دارم هر روز دیر می‌رسیدم.",
+     "en": "Without my alarm clock I'd be late every day."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k10",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze sein oder haben im Konjunktiv II.",
+   "promptFA": "فعل sein یا haben را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in sein or haben in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne deine Hilfe ___ wir jetzt ein großes Problem. (haben)",
+    "correctAnswer": "hätten",
+    "alternatives": [
+     "hatten",
+     "wären"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: wäre. haben: hätte. Ohne würde.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein می‌شود wäre و haben می‌شود hätte، بدون würde.",
+     "en": "sein becomes wäre and haben becomes hätte, without würde."
+    },
+    {
+     "de": "Ohne deine Hilfe hätten wir jetzt ein großes Problem.",
+     "fa": "بدون کمک تو الان مشکل بزرگی داشتیم.",
+     "en": "Without your help we'd have a big problem now."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k11",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze sein oder haben im Konjunktiv II.",
+   "promptFA": "فعل sein یا haben را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in sein or haben in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Internet ___ du viel mehr Zeit. (haben)",
+    "correctAnswer": "hättest",
+    "alternatives": [
+     "hattest",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: wäre. haben: hätte. Ohne würde.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein می‌شود wäre و haben می‌شود hätte، بدون würde.",
+     "en": "sein becomes wäre and haben becomes hätte, without würde."
+    },
+    {
+     "de": "Ohne Internet hättest du viel mehr Zeit.",
+     "fa": "بدون اینترنت خیلی بیشتر وقت داشتی.",
+     "en": "Without the internet you'd have much more time."
+    }
+   ],
+   "symbole": [
+    "hättest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k12",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze sein oder haben im Konjunktiv II.",
+   "promptFA": "فعل sein یا haben را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in sein or haben in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne den Hund ___ die Großeltern oft allein. (sein)",
+    "correctAnswer": "wären",
+    "alternatives": [
+     "waren",
+     "wäre"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: wäre. haben: hätte. Ohne würde.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein می‌شود wäre و haben می‌شود hätte، بدون würde.",
+     "en": "sein becomes wäre and haben becomes hätte, without würde."
+    },
+    {
+     "de": "Ohne den Hund wären die Großeltern oft allein.",
+     "fa": "بدون سگ، پدربزرگ و مادربزرگ خیلی وقت‌ها تنها بودند.",
+     "en": "Without the dog the grandparents would often be alone."
+    }
+   ],
+   "symbole": [
+    "wären=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k13",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze sein oder haben im Konjunktiv II.",
+   "promptFA": "فعل sein یا haben را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in sein or haben in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Kaffee ___ ihr den ganzen Tag müde. (sein)",
+    "correctAnswer": "wärt",
+    "alternatives": [
+     "wart",
+     "wärst"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein: wäre. haben: hätte. Ohne würde.",
+   "erklaerung": [
+    {
+     "fa": "فعل sein می‌شود wäre و haben می‌شود hätte، بدون würde.",
+     "en": "sein becomes wäre and haben becomes hätte, without würde."
+    },
+    {
+     "de": "Ohne Kaffee wärt ihr den ganzen Tag müde.",
+     "fa": "بدون قهوه تمام روز خسته بودید.",
+     "en": "Without coffee you'd be tired all day."
+    }
+   ],
+   "symbole": [
+    "wärt=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k14",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb im Konjunktiv II.",
+   "promptFA": "فعل وجهی را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in the modal verb in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ihr ___ jetzt eigentlich aufräumen, aber ihr spielt lieber. (müssen)",
+    "correctAnswer": "müsstet",
+    "alternatives": [
+     "musstet",
+     "müssten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverben haben eigene Formen: könnte, müsste, dürfte, sollte.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های وجهی شکل خودشان را دارند: könnte، müsste، dürfte، sollte.",
+     "en": "Modal verbs have their own forms: könnte, müsste, dürfte, sollte."
+    },
+    {
+     "de": "Ihr müsstet jetzt eigentlich aufräumen, aber ihr spielt lieber.",
+     "fa": "در واقع الان باید مرتب کنید، ولی ترجیح می‌دهید بازی کنید.",
+     "en": "You should really be tidying up now, but you'd rather play."
+    }
+   ],
+   "symbole": [
+    "müsstet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k15",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb im Konjunktiv II.",
+   "promptFA": "فعل وجهی را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in the modal verb in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ sehr gut Klavier spielen, aber sie übt zu wenig. (können)",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "konnte",
+     "könntet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverben haben eigene Formen: könnte, müsste, dürfte, sollte.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های وجهی شکل خودشان را دارند: könnte، müsste، dürfte، sollte.",
+     "en": "Modal verbs have their own forms: könnte, müsste, dürfte, sollte."
+    },
+    {
+     "de": "Sie könnte sehr gut Klavier spielen, aber sie übt zu wenig.",
+     "fa": "می‌توانست خیلی خوب پیانو بزند، ولی کم تمرین می‌کند.",
+     "en": "She could play the piano very well, but she doesn't practise enough."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k16",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb im Konjunktiv II.",
+   "promptFA": "فعل وجهی را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in the modal verb in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ___ heute länger bleiben, aber wir sind zu müde. (dürfen)",
+    "correctAnswer": "dürften",
+    "alternatives": [
+     "durften",
+     "dürfte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverben haben eigene Formen: könnte, müsste, dürfte, sollte.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های وجهی شکل خودشان را دارند: könnte، müsste، dürfte، sollte.",
+     "en": "Modal verbs have their own forms: könnte, müsste, dürfte, sollte."
+    },
+    {
+     "de": "Wir dürften heute länger bleiben, aber wir sind zu müde.",
+     "fa": "امروز اجازه داریم بیشتر بمانیم، ولی خیلی خسته‌ایم.",
+     "en": "We'd be allowed to stay longer today, but we're too tired."
+    }
+   ],
+   "symbole": [
+    "dürften=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k17",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb im Konjunktiv II.",
+   "promptFA": "فعل وجهی را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in the modal verb in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hustest schon lange. Du ___ zum Arzt gehen. (sollen)",
+    "correctAnswer": "solltest",
+    "alternatives": [
+     "söllst",
+     "sollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverben haben eigene Formen: könnte, müsste, dürfte, sollte.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های وجهی شکل خودشان را دارند: könnte، müsste، dürfte، sollte.",
+     "en": "Modal verbs have their own forms: könnte, müsste, dürfte, sollte."
+    },
+    {
+     "de": "Du hustest schon lange. Du solltest zum Arzt gehen.",
+     "fa": "مدت زیادی است سرفه می‌کنی. بهتر است پیش دکتر بروی.",
+     "en": "You've been coughing for a long time. You should go to the doctor."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k18",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Modalverb im Konjunktiv II.",
+   "promptFA": "فعل وجهی را در Konjunktiv II بنویس.",
+   "promptEN": "Fill in the modal verb in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ natürlich mitspielen, aber mein Fuß tut weh. (können)",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "konnte",
+     "könnten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverben haben eigene Formen: könnte, müsste, dürfte, sollte.",
+   "erklaerung": [
+    {
+     "fa": "فعل‌های وجهی شکل خودشان را دارند: könnte، müsste، dürfte، sollte.",
+     "en": "Modal verbs have their own forms: könnte, müsste, dürfte, sollte."
+    },
+    {
+     "de": "Ich könnte natürlich mitspielen, aber mein Fuß tut weh.",
+     "fa": "البته می‌توانستم بازی کنم، ولی پایم درد می‌کند.",
+     "en": "I could play too, of course, but my foot hurts."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k19",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Jahr Schnee: Ergänze den Konjunktiv II.",
+   "promptFA": "یک سال برف: Konjunktiv II را بنویس.",
+   "promptEN": "A year of snow: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es ein Jahr lang schneien würde, ___ alle Dächer weiß. (sein)",
+    "correctAnswer": "wären",
+    "alternatives": [
+     "waren",
+     "wäre"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn es ein Jahr lang schneien würde, wären alle Dächer weiß.",
+     "fa": "اگر یک سال برف می‌آمد، همه‌ی پشت‌بام‌ها سفید بودند.",
+     "en": "If it snowed for a year, all the roofs would be white."
+    }
+   ],
+   "symbole": [
+    "wären=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k20",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Jahr Schnee: Ergänze den Konjunktiv II.",
+   "promptFA": "یک سال برف: Konjunktiv II را بنویس.",
+   "promptEN": "A year of snow: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es ein Jahr lang schneien würde, ___ man jeden Morgen den Weg frei machen. (müssen)",
+    "correctAnswer": "müsste",
+    "alternatives": [
+     "musste",
+     "müssten"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn es ein Jahr lang schneien würde, müsste man jeden Morgen den Weg frei machen.",
+     "fa": "اگر یک سال برف می‌آمد، آدم باید هر روز صبح راه را باز می‌کرد.",
+     "en": "If it snowed for a year, you'd have to clear the path every morning."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k21",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Jahr Schnee: Ergänze den Konjunktiv II.",
+   "promptFA": "یک سال برف: Konjunktiv II را بنویس.",
+   "promptEN": "A year of snow: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es ein Jahr lang schneien würde, ___ wir auf Skiern zur Arbeit fahren. (können)",
+    "correctAnswer": "könnten",
+    "alternatives": [
+     "konnten",
+     "könnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn es ein Jahr lang schneien würde, könnten wir auf Skiern zur Arbeit fahren.",
+     "fa": "اگر یک سال برف می‌آمد، می‌توانستیم با اسکی سر کار برویم.",
+     "en": "If it snowed for a year, we could ski to work."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k22",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Jahr Schnee: Ergänze den Konjunktiv II.",
+   "promptFA": "یک سال برف: Konjunktiv II را بنویس.",
+   "promptEN": "A year of snow: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es ein Jahr lang schneien würde, ___ die Kinder viel Spaß. (haben)",
+    "correctAnswer": "hätten",
+    "alternatives": [
+     "hatten",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn es ein Jahr lang schneien würde, hätten die Kinder viel Spaß.",
+     "fa": "اگر یک سال برف می‌آمد، به بچه‌ها خیلی خوش می‌گذشت.",
+     "en": "If it snowed for a year, the children would have a lot of fun."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k23",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Jahr Schnee: Ergänze den Konjunktiv II.",
+   "promptFA": "یک سال برف: Konjunktiv II را بنویس.",
+   "promptEN": "A year of snow: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn es ein Jahr lang schneien würde, ___ ihr bestimmt in den Süden ziehen. (werden)",
+    "correctAnswer": "würdet",
+    "alternatives": [
+     "wurdet",
+     "würden"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn es ein Jahr lang schneien würde, würdet ihr bestimmt in den Süden ziehen.",
+     "fa": "اگر یک سال برف می‌آمد، حتماً به جنوب می‌رفتید.",
+     "en": "If it snowed for a year, you'd definitely move south."
+    }
+   ],
+   "symbole": [
+    "würdet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k24",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Leben ohne Handy: Ergänze den Konjunktiv II.",
+   "promptFA": "زندگی بدون موبایل: Konjunktiv II را بنویس.",
+   "promptEN": "A life without a phone: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich kein Handy hätte, ___ ich viel ruhiger. (sein)",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "war",
+     "wären"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich kein Handy hätte, wäre ich viel ruhiger.",
+     "fa": "اگر موبایل نداشتم، خیلی آرام‌تر بودم.",
+     "en": "If I didn't have a phone, I'd be much calmer."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k25",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Leben ohne Handy: Ergänze den Konjunktiv II.",
+   "promptFA": "زندگی بدون موبایل: Konjunktiv II را بنویس.",
+   "promptEN": "A life without a phone: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich kein Handy hätte, ___ mich niemand im Bus anrufen. (können)",
+    "correctAnswer": "könnte",
+    "alternatives": [
+     "konnte",
+     "könnten"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich kein Handy hätte, könnte mich niemand im Bus anrufen.",
+     "fa": "اگر موبایل نداشتم، کسی نمی‌توانست در اتوبوس به من زنگ بزند.",
+     "en": "If I didn't have a phone, nobody could call me on the bus."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k26",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Leben ohne Handy: Ergänze den Konjunktiv II.",
+   "promptFA": "زندگی بدون موبایل: Konjunktiv II را بنویس.",
+   "promptEN": "A life without a phone: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich kein Handy hätte, ___ ich alle Termine aufschreiben. (müssen)",
+    "correctAnswer": "müsste",
+    "alternatives": [
+     "musste",
+     "müssten"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich kein Handy hätte, müsste ich alle Termine aufschreiben.",
+     "fa": "اگر موبایل نداشتم، باید همه‌ی قرارها را می‌نوشتم.",
+     "en": "If I didn't have a phone, I'd have to write down all my appointments."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k27",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Leben ohne Handy: Ergänze den Konjunktiv II.",
+   "promptFA": "زندگی بدون موبایل: Konjunktiv II را بنویس.",
+   "promptEN": "A life without a phone: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich kein Handy hätte, ___ ich mehr Bücher lesen. (werden)",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wurde",
+     "würden"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich kein Handy hätte, würde ich mehr Bücher lesen.",
+     "fa": "اگر موبایل نداشتم، بیشتر کتاب می‌خواندم.",
+     "en": "If I didn't have a phone, I'd read more books."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k28",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "fillBlank",
+   "promptDE": "Ein Leben ohne Handy: Ergänze den Konjunktiv II.",
+   "promptFA": "زندگی بدون موبایل: Konjunktiv II را بنویس.",
+   "promptEN": "A life without a phone: Fill in the Konjunktiv II.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ich kein Handy hätte, ___ meine Freunde mir Briefe schreiben. (werden)",
+    "correctAnswer": "würden",
+    "alternatives": [
+     "wurden",
+     "würde"
+    ]
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich kein Handy hätte, würden meine Freunde mir Briefe schreiben.",
+     "fa": "اگر موبایل نداشتم، دوستانم برایم نامه می‌نوشتند.",
+     "en": "If I didn't have a phone, my friends would write me letters."
+    }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k29",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe kein Geld. Ich kann keine Reise machen.",
+    "instructionDE": "Sag das Gegenteil im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را در Konjunktiv II بگو. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn ich Geld hätte, könnte ich eine Reise machen."
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ich Geld hätte, könnte ich eine Reise machen.",
+     "fa": "اگر پول داشتم، می‌توانستم سفر بروم.",
+     "en": "If I had money, I could go on a trip."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k30",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat kein Auto. Er muss zu Fuß gehen.",
+    "instructionDE": "Sag das Gegenteil im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را در Konjunktiv II بگو. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn er ein Auto hätte, müsste er nicht zu Fuß gehen."
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn er ein Auto hätte, müsste er nicht zu Fuß gehen.",
+     "fa": "اگر ماشین داشت، مجبور نبود پیاده برود.",
+     "en": "If he had a car, he wouldn't have to walk."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "müsste=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k31",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist nicht gesund. Sie kann nicht mitkommen.",
+    "instructionDE": "Sag das Gegenteil im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را در Konjunktiv II بگو. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn sie gesund wäre, könnte sie mitkommen."
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn sie gesund wäre, könnte sie mitkommen.",
+     "fa": "اگر سالم بود، می‌توانست بیاید.",
+     "en": "If she were well, she could come along."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k32",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben keinen Garten. Wir können nicht grillen.",
+    "instructionDE": "Sag das Gegenteil im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را در Konjunktiv II بگو. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn wir einen Garten hätten, könnten wir grillen."
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn wir einen Garten hätten, könnten wir grillen.",
+     "fa": "اگر حیاط داشتیم، می‌توانستیم کباب درست کنیم.",
+     "en": "If we had a garden, we could have a barbecue."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k33",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr seid nicht da. Ich bin allein.",
+    "instructionDE": "Sag das Gegenteil im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "برعکسش را در Konjunktiv II بگو. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the opposite in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn ihr da wärt, wäre ich nicht allein."
+   },
+   "explanationAfterAnswerDE": "In beiden Teilen steht der Konjunktiv II.",
+   "erklaerung": [
+    {
+     "fa": "در هر دو قسمت جمله Konjunktiv II می‌آید.",
+     "en": "The Konjunktiv II is used in both parts."
+    },
+    {
+     "de": "Wenn ihr da wärt, wäre ich nicht allein.",
+     "fa": "اگر شما اینجا بودید، تنها نبودم.",
+     "en": "If you were here, I wouldn't be alone."
+    }
+   ],
+   "symbole": [
+    "wärt=v.w.k2",
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k34",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Ich hätte gern eine größere Küche.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Präteritum",
+     "Konjunktiv II"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit Umlaut: nur gedacht, also Konjunktiv II",
+   "erklaerung": [
+    {
+     "fa": "با Umlaut: فقط یک فکر است، پس Konjunktiv II.",
+     "en": "With an umlaut: only imagined, so Konjunktiv II."
+    },
+    {
+     "de": "Ich hätte gern eine größere Küche.",
+     "fa": "دلم آشپزخانه‌ی بزرگ‌تری می‌خواهد.",
+     "en": "I'd like a bigger kitchen."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k35",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Gestern hatte ich Kopfschmerzen.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Präteritum",
+     "Konjunktiv II"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne Umlaut: Es war wirklich so, also Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "بدون Umlaut: واقعاً این‌طور بوده، پس Präteritum.",
+     "en": "Without an umlaut: it really was so, so Präteritum."
+    },
+    {
+     "de": "Gestern hatte ich Kopfschmerzen.",
+     "fa": "دیروز سردرد داشتم.",
+     "en": "I had a headache yesterday."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k36",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Wir mussten am Samstag arbeiten.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Konjunktiv II",
+     "Präteritum"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ohne Umlaut: Es war wirklich so, also Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "بدون Umlaut: واقعاً این‌طور بوده، پس Präteritum.",
+     "en": "Without an umlaut: it really was so, so Präteritum."
+    },
+    {
+     "de": "Wir mussten am Samstag arbeiten.",
+     "fa": "شنبه مجبور بودیم کار کنیم.",
+     "en": "We had to work on Saturday."
+    }
+   ],
+   "symbole": [
+    "mussten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k37",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Ihr müsstet mal zum Friseur gehen.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Präteritum",
+     "Konjunktiv II"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit Umlaut: nur gedacht, also Konjunktiv II",
+   "erklaerung": [
+    {
+     "fa": "با Umlaut: فقط یک فکر است، پس Konjunktiv II.",
+     "en": "With an umlaut: only imagined, so Konjunktiv II."
+    },
+    {
+     "de": "Ihr müsstet mal zum Friseur gehen.",
+     "fa": "باید یک سر به آرایشگاه بزنید.",
+     "en": "You ought to go to the hairdresser's."
+    }
+   ],
+   "symbole": [
+    "müsstet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k38",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Damals konnte ich kein Wort Deutsch.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Konjunktiv II",
+     "Präteritum"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ohne Umlaut: Es war wirklich so, also Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "بدون Umlaut: واقعاً این‌طور بوده، پس Präteritum.",
+     "en": "Without an umlaut: it really was so, so Präteritum."
+    },
+    {
+     "de": "Damals konnte ich kein Wort Deutsch.",
+     "fa": "آن موقع یک کلمه هم آلمانی بلد نبودم.",
+     "en": "Back then I couldn't speak a word of German."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k39",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Wir könnten nachher Pizza bestellen.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Konjunktiv II",
+     "Präteritum"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Mit Umlaut: nur gedacht, also Konjunktiv II",
+   "erklaerung": [
+    {
+     "fa": "با Umlaut: فقط یک فکر است، پس Konjunktiv II.",
+     "en": "With an umlaut: only imagined, so Konjunktiv II."
+    },
+    {
+     "de": "Wir könnten nachher Pizza bestellen.",
+     "fa": "می‌توانیم بعداً پیتزا سفارش بدهیم.",
+     "en": "We could order pizza later."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k40",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Im Urlaub war alles ruhig.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Präteritum",
+     "Konjunktiv II"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne Umlaut: Es war wirklich so, also Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "بدون Umlaut: واقعاً این‌طور بوده، پس Präteritum.",
+     "en": "Without an umlaut: it really was so, so Präteritum."
+    },
+    {
+     "de": "Im Urlaub war alles ruhig.",
+     "fa": "در تعطیلات همه چیز آرام بود.",
+     "en": "Everything was quiet on holiday."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k41",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "multipleChoice",
+   "promptDE": "„Ein Tee wäre jetzt schön.“ Konjunktiv II oder Präteritum?",
+   "promptFA": "زمان Präteritum است یا Konjunktiv II؟",
+   "promptEN": "Konjunktiv II or Präteritum?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Präteritum",
+     "Konjunktiv II"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Mit Umlaut: nur gedacht, also Konjunktiv II",
+   "erklaerung": [
+    {
+     "fa": "با Umlaut: فقط یک فکر است، پس Konjunktiv II.",
+     "en": "With an umlaut: only imagined, so Konjunktiv II."
+    },
+    {
+     "de": "Ein Tee wäre jetzt schön.",
+     "fa": "الان یک چای می‌چسبد.",
+     "en": "A tea would be nice now."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-konjunktiv-2-gegenwart-k42",
+   "lessonSlug": "konjunktiv-2-gegenwart",
+   "type": "matching",
+   "promptDE": "Präteritum und Konjunktiv II: Verbinde.",
+   "promptFA": "شکل Präteritum را به Konjunktiv II وصل کن.",
+   "promptEN": "Präteritum and Konjunktiv II: Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ich war",
+      "right": "ich wäre"
+     },
+     {
+      "left": "du hattest",
+      "right": "du hättest"
+     },
+     {
+      "left": "er konnte",
+      "right": "er könnte"
+     },
+     {
+      "left": "wir mussten",
+      "right": "wir müssten"
+     },
+     {
+      "left": "ihr wurdet",
+      "right": "ihr würdet"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Umlaut: nur gedacht, also Konjunktiv II",
+   "erklaerung": [
+    {
+     "fa": "با Umlaut: فقط یک فکر است، پس Konjunktiv II.",
+     "en": "With an umlaut: only imagined, so Konjunktiv II."
+    }
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k1",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat ein kleines Zimmer. (ein größeres Zimmer)",
+    "instructionDE": "Was wünscht sich die Person? Nimm den Konjunktiv II mit „gern“. Schreib den ganzen Satz.",
+    "instructionFA": "این آدم چه آرزویی دارد؟ با Konjunktiv II و gern بگو. کل جمله را بنویس.",
+    "instructionEN": "What does the person wish for? Use the Konjunktiv II with \"gern\". Write the whole sentence.",
+    "correctAnswer": "Sie hätte gern ein größeres Zimmer."
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Sie hätte gern ein größeres Zimmer.",
+     "fa": "دلش اتاق بزرگ‌تری می‌خواهد.",
+     "en": "She'd like a bigger room."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k2",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist arm. (reich)",
+    "instructionDE": "Was wünscht sich die Person? Nimm den Konjunktiv II mit „gern“. Schreib den ganzen Satz.",
+    "instructionFA": "این آدم چه آرزویی دارد؟ با Konjunktiv II و gern بگو. کل جمله را بنویس.",
+    "instructionEN": "What does the person wish for? Use the Konjunktiv II with \"gern\". Write the whole sentence.",
+    "correctAnswer": "Er wäre gern reich."
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Er wäre gern reich.",
+     "fa": "دلش می‌خواهد پولدار باشد.",
+     "en": "He'd like to be rich."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k3",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wohnen in der Stadt. (auf dem Land wohnen)",
+    "instructionDE": "Was wünscht sich die Person? Nimm den Konjunktiv II mit „gern“. Schreib den ganzen Satz.",
+    "instructionFA": "این آدم چه آرزویی دارد؟ با Konjunktiv II و gern بگو. کل جمله را بنویس.",
+    "instructionEN": "What does the person wish for? Use the Konjunktiv II with \"gern\". Write the whole sentence.",
+    "correctAnswer": "Wir würden gern auf dem Land wohnen."
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Wir würden gern auf dem Land wohnen.",
+     "fa": "دلمان می‌خواهد در روستا زندگی کنیم.",
+     "en": "We'd like to live in the country."
+    }
+   ],
+   "symbole": [
+    "würden=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k4",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich stehe früh auf. (länger schlafen)",
+    "instructionDE": "Was wünscht sich die Person? Nimm den Konjunktiv II mit „gern“. Schreib den ganzen Satz.",
+    "instructionFA": "این آدم چه آرزویی دارد؟ با Konjunktiv II و gern بگو. کل جمله را بنویس.",
+    "instructionEN": "What does the person wish for? Use the Konjunktiv II with \"gern\". Write the whole sentence.",
+    "correctAnswer": "Ich würde gern länger schlafen."
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Ich würde gern länger schlafen.",
+     "fa": "دلم می‌خواهد بیشتر بخوابم.",
+     "en": "I'd like to sleep longer."
+    }
+   ],
+   "symbole": [
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k5",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr habt eine Katze. (einen Hund)",
+    "instructionDE": "Was wünscht sich die Person? Nimm den Konjunktiv II mit „gern“. Schreib den ganzen Satz.",
+    "instructionFA": "این آدم چه آرزویی دارد؟ با Konjunktiv II و gern بگو. کل جمله را بنویس.",
+    "instructionEN": "What does the person wish for? Use the Konjunktiv II with \"gern\". Write the whole sentence.",
+    "correctAnswer": "Ihr hättet gern einen Hund."
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Ihr hättet gern einen Hund.",
+     "fa": "دلتان یک سگ می‌خواهد.",
+     "en": "You'd like a dog."
+    }
+   ],
+   "symbole": [
+    "hättet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k6",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "den Weg zeigen",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie mir bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie mir bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie mir bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie mir bitte den Weg zeigen?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie mir bitte den Weg zeigen?",
+     "fa": "می‌شود لطفاً راه را به من نشان بدهید؟",
+     "en": "Could you please show me the way?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k7",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "mit dem Koffer helfen",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie mir bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie mir bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie mir bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie mir bitte mit dem Koffer helfen?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie mir bitte mit dem Koffer helfen?",
+     "fa": "می‌شود لطفاً در بردن چمدان کمکم کنید؟",
+     "en": "Could you please help me with the suitcase?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k8",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "sagen, wann der Zug kommt",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie mir bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie mir bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie mir bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie mir bitte sagen, wann der Zug kommt?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie mir bitte sagen, wann der Zug kommt?",
+     "fa": "می‌شود لطفاً بگویید قطار کی می‌آید؟",
+     "en": "Could you please tell me when the train is coming?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k9",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Fenster aufmachen",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie bitte das Fenster aufmachen?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie bitte das Fenster aufmachen?",
+     "fa": "می‌شود لطفاً پنجره را باز کنید؟",
+     "en": "Could you please open the window?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k10",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "etwas leiser sein",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie bitte etwas leiser sein?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie bitte etwas leiser sein?",
+     "fa": "می‌شود لطفاً کمی آرام‌تر باشید؟",
+     "en": "Could you please be a little quieter?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k11",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "einen Moment warten",
+    "instructionDE": "Bitte höflich. Beginne mit „Könnten Sie bitte“. Schreib die ganze Frage.",
+    "instructionFA": "مؤدبانه خواهش کن. با Könnten Sie bitte شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Ask politely. Begin with \"Könnten Sie bitte\". Write the whole question.",
+    "correctAnswer": "Könnten Sie bitte einen Moment warten?"
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnten Sie bitte einen Moment warten?",
+     "fa": "می‌شود لطفاً یک لحظه صبر کنید؟",
+     "en": "Could you please wait a moment?"
+    }
+   ],
+   "symbole": [
+    "Könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k12",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Würden Sie bitte hier unterschreiben?“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Rat",
+     "höfliche Bitte",
+     "Wunsch"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Würden Sie bitte hier unterschreiben?",
+     "fa": "لطفاً اینجا را امضا می‌کنید؟",
+     "en": "Would you please sign here?"
+    }
+   ],
+   "symbole": [
+    "Würden=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k13",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Du solltest einen Schal tragen.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Rat",
+     "Wunsch",
+     "höfliche Bitte"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Du solltest einen Schal tragen.",
+     "fa": "بهتر است شال‌گردن بیندازی.",
+     "en": "You should wear a scarf."
+    }
+   ],
+   "symbole": [
+    "solltest=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k14",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Wir könnten am Sonntag wandern gehen.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vorschlag",
+     "Wunsch",
+     "irreale Bedingung"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Vorschlag: könnte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "پیشنهاد: könnte با مصدر در آخر.",
+     "en": "Suggestion: könnte plus the infinitive."
+    },
+    {
+     "de": "Wir könnten am Sonntag wandern gehen.",
+     "fa": "می‌توانیم یکشنبه کوه‌پیمایی برویم.",
+     "en": "We could go hiking on Sunday."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k15",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Ich hätte gern grüne Augen.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vorschlag",
+     "Wunsch",
+     "Rat"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Ich hätte gern grüne Augen.",
+     "fa": "دلم چشم سبز می‌خواهد.",
+     "en": "I'd like to have green eyes."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k16",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Wenn ich Flügel hätte, würde ich zu dir fliegen.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Rat",
+     "irreale Bedingung",
+     "höfliche Bitte"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn ich Flügel hätte, würde ich zu dir fliegen.",
+     "fa": "اگر بال داشتم، پیش تو پرواز می‌کردم.",
+     "en": "If I had wings, I would fly to you."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "würde=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k17",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Sie wäre am liebsten schon im Urlaub.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wunsch",
+     "Rat",
+     "Vorschlag"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Wunsch: Konjunktiv II mit gern, lieber oder am liebsten",
+   "erklaerung": [
+    {
+     "fa": "آرزو: Konjunktiv II با gern، lieber یا am liebsten.",
+     "en": "Wish: Konjunktiv II with gern, lieber or am liebsten."
+    },
+    {
+     "de": "Sie wäre am liebsten schon im Urlaub.",
+     "fa": "بیشتر از همه دلش می‌خواهد همین حالا در تعطیلات باشد.",
+     "en": "She'd love to be on holiday already."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k18",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Ihr solltet früher losfahren.“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wunsch",
+     "irreale Bedingung",
+     "Rat"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Rat: sollte + Infinitiv",
+   "erklaerung": [
+    {
+     "fa": "توصیه: sollte با مصدر در آخر.",
+     "en": "Advice: sollte plus the infinitive."
+    },
+    {
+     "de": "Ihr solltet früher losfahren.",
+     "fa": "بهتر است زودتر راه بیفتید.",
+     "en": "You should leave earlier."
+    }
+   ],
+   "symbole": [
+    "solltet=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-hoeflichkeit-konjunktiv-k19",
+   "lessonSlug": "hoeflichkeit-konjunktiv",
+   "type": "multipleChoice",
+   "promptDE": "„Könnte ich bitte kurz telefonieren?“ Welche Bedeutung hat der Konjunktiv II hier?",
+   "promptFA": "اینجا Konjunktiv II چه معنایی دارد؟",
+   "promptEN": "What does the Konjunktiv II express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "höfliche Bitte",
+     "Vorschlag",
+     "Rat"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Bitte: Mit dem Konjunktiv II klingt sie höflicher.",
+   "erklaerung": [
+    {
+     "fa": "خواهش: با Konjunktiv II مؤدبانه‌تر است.",
+     "en": "Request: the Konjunktiv II makes it more polite."
+    },
+    {
+     "de": "Könnte ich bitte kurz telefonieren?",
+     "fa": "می‌شود لطفاً یک تلفن کوتاه بزنم؟",
+     "en": "Could I please make a quick phone call?"
+    }
+   ],
+   "symbole": [
+    "Könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k1",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "matching",
+   "promptDE": "Fantasie: Was passt zusammen? Verbinde.",
+   "promptFA": "خیال‌پردازی: کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "Fantasy: What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wenn Hunde sprechen könnten,",
+      "right": "wäre es im Park sehr laut."
+     },
+     {
+      "left": "Wenn es keine Uhren gäbe,",
+      "right": "würde niemand pünktlich kommen."
+     },
+     {
+      "left": "Wenn Busse fliegen könnten,",
+      "right": "hätten wir keinen Stau."
+     },
+     {
+      "left": "Wenn der Winter warm wäre,",
+      "right": "müsste man nie heizen."
+     },
+     {
+      "left": "Wenn wir Fische wären,",
+      "right": "würden wir im Meer leben."
+     },
+     {
+      "left": "Wenn Geld auf Bäumen wachsen würde,",
+      "right": "hätte jeder gern einen Garten."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    }
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k2",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hunde können sprechen. Im Park ist es laut.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn Hunde sprechen könnten, wäre es im Park laut."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn Hunde sprechen könnten, wäre es im Park laut.",
+     "fa": "اگر سگ‌ها می‌توانستند حرف بزنند، پارک شلوغ و پرسروصدا بود.",
+     "en": "If dogs could talk, it would be noisy in the park."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2",
+    "wäre=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k3",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle Katzen sind Freunde von Mäusen. Mäuse müssen keine Angst haben.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn alle Katzen Freunde von Mäusen wären, müssten Mäuse keine Angst haben."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn alle Katzen Freunde von Mäusen wären, müssten Mäuse keine Angst haben.",
+     "fa": "اگر همه‌ی گربه‌ها دوست موش‌ها بودند، موش‌ها نباید می‌ترسیدند.",
+     "en": "If all cats were friends with mice, mice wouldn't have to be afraid."
+    }
+   ],
+   "symbole": [
+    "wären=v.w.k2",
+    "müssten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k4",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Häuser können laufen. Wir haben jeden Tag eine neue Aussicht.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn Häuser laufen könnten, hätten wir jeden Tag eine neue Aussicht."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn Häuser laufen könnten, hätten wir jeden Tag eine neue Aussicht.",
+     "fa": "اگر خانه‌ها می‌توانستند راه بروند، هر روز منظره‌ی تازه‌ای داشتیم.",
+     "en": "If houses could walk, we'd have a new view every day."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2",
+    "hätten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k5",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Jeder Tag ist ein Sonntag. Die Kinder müssen nicht lernen.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn jeder Tag ein Sonntag wäre, müssten die Kinder nicht lernen."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn jeder Tag ein Sonntag wäre, müssten die Kinder nicht lernen.",
+     "fa": "اگر هر روز یکشنبه بود، بچه‌ها مجبور نبودند درس بخوانند.",
+     "en": "If every day were a Sunday, the children wouldn't have to study."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "müssten=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k6",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Meer ist süß. Man kann es trinken.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn das Meer süß wäre, könnte man es trinken."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn das Meer süß wäre, könnte man es trinken.",
+     "fa": "اگر آب دریا شیرین بود، می‌شد آن را خورد.",
+     "en": "If the sea were sweet, you could drink it."
+    }
+   ],
+   "symbole": [
+    "wäre=v.w.k2",
+    "könnte=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k7",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Roboter haben Gefühle. Sie sind manchmal traurig.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn Roboter Gefühle hätten, wären sie manchmal traurig."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn Roboter Gefühle hätten, wären sie manchmal traurig.",
+     "fa": "اگر ربات‌ها احساس داشتند، گاهی غمگین می‌شدند.",
+     "en": "If robots had feelings, they would sometimes be sad."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "wären=v.w.k2"
+   ]
+  },
+  {
+   "id": "ex-irreale-bedingungssaetze-k8",
+   "lessonSlug": "irreale-bedingungssaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe drei Hände. Ich kann schneller kochen.",
+    "instructionDE": "Verbinde im Konjunktiv II. Beginne mit „Wenn“. Schreib den ganzen Satz.",
+    "instructionFA": "در Konjunktiv II وصل کن. با Wenn شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Connect in the Konjunktiv II. Begin with \"Wenn\". Write the whole sentence.",
+    "correctAnswer": "Wenn ich drei Hände hätte, könnte ich schneller kochen."
+   },
+   "explanationAfterAnswerDE": "Irreale Bedingung: Konjunktiv II in beiden Teilen",
+   "erklaerung": [
+    {
+     "fa": "شرط غیرواقعی: در هر دو قسمت Konjunktiv II.",
+     "en": "Unreal condition: Konjunktiv II in both parts."
+    },
+    {
+     "de": "Wenn ich drei Hände hätte, könnte ich schneller kochen.",
+     "fa": "اگر سه تا دست داشتم، می‌توانستم تندتر آشپزی کنم.",
+     "en": "If I had three hands, I could cook faster."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "könnte=v.w.k2"
    ]
   }
  ]

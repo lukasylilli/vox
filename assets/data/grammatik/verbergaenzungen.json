@@ -3060,6 +3060,80 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Akkusativ, Dativ oder Präposition?",
+     "headingFA": "Akkusativ، Dativ یا حرف اضافه؟",
+     "headingEN": "Akkusativ, Dativ or preposition?",
+     "bodyDE": "Das Verb entscheidet, was im Satz noch fehlt. Viele Verben brauchen einen Akkusativ (suchen), einige eine Person im Dativ und eine Sache im Akkusativ (schenken), wenige nur einen Dativ (helfen). Und viele brauchen eine feste Präposition (träumen von).",
+     "teile": [
+      {
+       "fa": "این فعل است که تعیین می‌کند چه چیزی کنارش بیاید. چهار گروه داریم:",
+       "en": "The verb decides what goes with it. There are four groups:"
+      },
+      {
+       "de": "Ich **suche** einen Stift.",
+       "fa": "دنبال یک خودکار می‌گردم.",
+       "en": "I'm looking for a pen.",
+       "analyse": [
+        {
+         "de": "suchen",
+         "fa": "فقط Akkusativ",
+         "en": "Akkusativ only"
+        }
+       ],
+       "symbole": [
+        "einen Stift=mAun"
+       ]
+      },
+      {
+       "de": "Ich **schenke** meinem Bruder einen Ball.",
+       "fa": "به برادرم یک توپ هدیه می‌دهم.",
+       "en": "I'm giving my brother a ball.",
+       "analyse": [
+        {
+         "de": "schenken",
+         "fa": "آدم در Dativ، چیز در Akkusativ",
+         "en": "person in the Dativ, thing in the Akkusativ"
+        }
+       ],
+       "symbole": [
+        "meinem Bruder=mDun",
+        "einen Ball=mAun"
+       ]
+      },
+      {
+       "de": "Ich **helfe** meinem Vater.",
+       "fa": "به پدرم کمک می‌کنم.",
+       "en": "I'm helping my father.",
+       "analyse": [
+        {
+         "de": "helfen",
+         "fa": "فقط Dativ",
+         "en": "Dativ only"
+        }
+       ],
+       "symbole": [
+        "meinem Vater=mDun"
+       ]
+      },
+      {
+       "de": "Ich **träume von** einem Garten.",
+       "fa": "آرزوی یک باغچه دارم.",
+       "en": "I dream of a garden.",
+       "analyse": [
+        {
+         "de": "träumen von",
+         "fa": "حرف اضافه‌ی ثابت",
+         "en": "fixed preposition"
+        }
+       ],
+       "symbole": [
+        "von einem Garten=praep_dativ+mDun"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3262,7 +3336,31 @@
     "ex-praep-8",
     "ex-praep-9",
     "ex-praep-10",
-    "ex-praep-11"
+    "ex-praep-11",
+    "ex-praepositionalergaenzung-k1",
+    "ex-praepositionalergaenzung-k2",
+    "ex-praepositionalergaenzung-k3",
+    "ex-praepositionalergaenzung-k4",
+    "ex-praepositionalergaenzung-k5",
+    "ex-praepositionalergaenzung-k6",
+    "ex-praepositionalergaenzung-k7",
+    "ex-praepositionalergaenzung-k8",
+    "ex-praepositionalergaenzung-k9",
+    "ex-praepositionalergaenzung-k10",
+    "ex-praepositionalergaenzung-k11",
+    "ex-praepositionalergaenzung-k12",
+    "ex-praepositionalergaenzung-k13",
+    "ex-praepositionalergaenzung-k14",
+    "ex-praepositionalergaenzung-k15",
+    "ex-praepositionalergaenzung-k16",
+    "ex-praepositionalergaenzung-k17",
+    "ex-praepositionalergaenzung-k18",
+    "ex-praepositionalergaenzung-k19",
+    "ex-praepositionalergaenzung-k20",
+    "ex-praepositionalergaenzung-k21",
+    "ex-praepositionalergaenzung-k22",
+    "ex-praepositionalergaenzung-k23",
+    "ex-praepositionalergaenzung-k24"
    ]
   },
   {
@@ -7505,7 +7603,18 @@
     "ex-vpfrag-7",
     "ex-vpfrag-8",
     "ex-vpfrag-9",
-    "ex-vpfrag-10"
+    "ex-vpfrag-10",
+    "ex-verb-praep-fragen-k1",
+    "ex-verb-praep-fragen-k2",
+    "ex-verb-praep-fragen-k3",
+    "ex-verb-praep-fragen-k4",
+    "ex-verb-praep-fragen-k5",
+    "ex-verb-praep-fragen-k6",
+    "ex-verb-praep-fragen-k7",
+    "ex-verb-praep-fragen-k8",
+    "ex-verb-praep-fragen-k9",
+    "ex-verb-praep-fragen-k10",
+    "ex-verb-praep-fragen-k11"
    ]
   },
   {
@@ -7876,7 +7985,29 @@
     "ex-vpda-7",
     "ex-vpda-8",
     "ex-vpda-9",
-    "ex-vpda-10"
+    "ex-vpda-10",
+    "ex-verb-praep-darauf-k1",
+    "ex-verb-praep-darauf-k2",
+    "ex-verb-praep-darauf-k3",
+    "ex-verb-praep-darauf-k4",
+    "ex-verb-praep-darauf-k5",
+    "ex-verb-praep-darauf-k6",
+    "ex-verb-praep-darauf-k7",
+    "ex-verb-praep-darauf-k8",
+    "ex-verb-praep-darauf-k9",
+    "ex-verb-praep-darauf-k10",
+    "ex-verb-praep-darauf-k11",
+    "ex-verb-praep-darauf-k12",
+    "ex-verb-praep-darauf-k13",
+    "ex-verb-praep-darauf-k14",
+    "ex-verb-praep-darauf-k15",
+    "ex-verb-praep-darauf-k16",
+    "ex-verb-praep-darauf-k17",
+    "ex-verb-praep-darauf-k18",
+    "ex-verb-praep-darauf-k19",
+    "ex-verb-praep-darauf-k20",
+    "ex-verb-praep-darauf-k21",
+    "ex-verb-praep-darauf-k22"
    ]
   },
   {
@@ -10829,7 +10960,13 @@
     "ex-vpdass-7",
     "ex-vpdass-8",
     "ex-vpdass-9",
-    "ex-vpdass-10"
+    "ex-vpdass-10",
+    "ex-verb-praep-dass-zu-k1",
+    "ex-verb-praep-dass-zu-k2",
+    "ex-verb-praep-dass-zu-k3",
+    "ex-verb-praep-dass-zu-k4",
+    "ex-verb-praep-dass-zu-k5",
+    "ex-verb-praep-dass-zu-k6"
    ]
   },
   {
@@ -35640,6 +35777,1921 @@
    ],
    "symbole": [
     "unsere Freunde=pAun"
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k1",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Verbinde.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er interessiert sich",
+      "right": "für alte Züge."
+     },
+     {
+      "left": "Ich träume",
+      "right": "von einer langen Pause."
+     },
+     {
+      "left": "Wir hoffen",
+      "right": "auf besseres Wetter."
+     },
+     {
+      "left": "Frag den Kellner",
+      "right": "nach der Rechnung."
+     },
+     {
+      "left": "Sie glaubt",
+      "right": "an ihr Glück."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb und Präposition lernt man zusammen.",
+   "erklaerung": [
+    {
+     "fa": "فعل و حرف اضافه را با هم یاد می‌گیریم.",
+     "en": "Learn the verb and its preposition together."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k2",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "er · sich ärgern · die Verspätung",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Er ärgert sich über die Verspätung."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Er ärgert sich über die Verspätung.",
+     "fa": "از تأخیر حرص می‌خورد.",
+     "en": "He is annoyed about the delay."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k3",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · teilnehmen · die Sitzung",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Ich nehme an der Sitzung teil."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Ich nehme an der Sitzung teil.",
+     "fa": "در جلسه شرکت می‌کنم.",
+     "en": "I'm taking part in the meeting."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k4",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nora · sich kümmern · der Garten",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Nora kümmert sich um den Garten."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Nora kümmert sich um den Garten.",
+     "fa": "نورا به باغچه رسیدگی می‌کند.",
+     "en": "Nora looks after the garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k5",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wir · telefonieren · der Vermieter",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Wir telefonieren mit dem Vermieter."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Wir telefonieren mit dem Vermieter.",
+     "fa": "با صاحب‌خانه تلفنی حرف می‌زنیم.",
+     "en": "We're on the phone with the landlord."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k6",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "du · sich beschäftigen · die Geschichte von Wien",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Du beschäftigst dich mit der Geschichte von Wien."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Du beschäftigst dich mit der Geschichte von Wien.",
+     "fa": "تو با تاریخ وین سروکار داری.",
+     "en": "You are studying the history of Vienna."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k7",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ihr · warten · der Handwerker",
+    "instructionDE": "Schreib einen Satz im Präsens mit der richtigen Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در زمان حال با حرف اضافه‌ی درست بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write a sentence in the present with the right preposition. Write the whole sentence.",
+    "correctAnswer": "Ihr wartet auf den Handwerker."
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Ihr wartet auf den Handwerker.",
+     "fa": "شما منتظر تعمیرکار هستید.",
+     "en": "You are waiting for the repairman."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k8",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Auf das Gespräch muss ich mich gut vorbereiten.“ Welches Verb mit welcher Präposition steht hier?",
+   "promptFA": "اینجا کدام فعل با کدام حرف اضافه آمده است؟",
+   "promptEN": "Which verb with which preposition is used here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich vorbereiten auf + Dativ",
+     "sich vorbereiten auf + Akkusativ",
+     "sich vorbereiten für + Akkusativ"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Auf das Gespräch muss ich mich gut vorbereiten.",
+     "fa": "باید خودم را برای گفت‌وگو خوب آماده کنم.",
+     "en": "I have to prepare well for the interview."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k9",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Erinnerst du dich noch an unseren ersten Lehrer?“ Welches Verb mit welcher Präposition steht hier?",
+   "promptFA": "اینجا کدام فعل با کدام حرف اضافه آمده است؟",
+   "promptEN": "Which verb with which preposition is used here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich erinnern an + Dativ",
+     "sich erinnern von + Dativ",
+     "sich erinnern an + Akkusativ"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Erinnerst du dich noch an unseren ersten Lehrer?",
+     "fa": "اولین معلممان یادت هست؟",
+     "en": "Do you still remember our first teacher?"
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k10",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Opa erzählt gern von seiner Schulzeit.“ Welches Verb mit welcher Präposition steht hier?",
+   "promptFA": "اینجا کدام فعل با کدام حرف اضافه آمده است؟",
+   "promptEN": "Which verb with which preposition is used here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "erzählen von + Dativ",
+     "erzählen von + Akkusativ",
+     "erzählen über + Dativ"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Opa erzählt gern von seiner Schulzeit.",
+     "fa": "پدربزرگ دوست دارد از دوران مدرسه‌اش تعریف کند.",
+     "en": "Grandpa likes talking about his schooldays."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k11",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Über den Lärm haben sich alle beschwert.“ Welches Verb mit welcher Präposition steht hier?",
+   "promptFA": "اینجا کدام فعل با کدام حرف اضافه آمده است؟",
+   "promptEN": "Which verb with which preposition is used here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "sich beschweren über + Akkusativ",
+     "sich beschweren über + Dativ",
+     "sich beschweren für + Akkusativ"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Über den Lärm haben sich alle beschwert.",
+     "fa": "همه از سروصدا شکایت کردند.",
+     "en": "Everyone complained about the noise."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k12",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "multipleChoice",
+   "promptDE": "„Zum neuen Job gratulieren wir dir herzlich.“ Welches Verb mit welcher Präposition steht hier?",
+   "promptFA": "اینجا کدام فعل با کدام حرف اضافه آمده است؟",
+   "promptEN": "Which verb with which preposition is used here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "gratulieren zu + Akkusativ",
+     "gratulieren zu + Dativ",
+     "gratulieren für + Akkusativ"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Zum neuen Job gratulieren wir dir herzlich.",
+     "fa": "شغل تازه‌ات را از صمیم قلب تبریک می‌گوییم.",
+     "en": "Warm congratulations on your new job."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k13",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seit Monaten träumt Emil ___ einem Hund.",
+    "correctAnswer": "von",
+    "alternatives": [
+     "über",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Seit Monaten träumt Emil von einem Hund.",
+     "fa": "ماه‌هاست که امیل آرزوی یک سگ دارد.",
+     "en": "Emil has been dreaming of a dog for months."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k14",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Frau interessiert sich aber nur ___ Katzen.",
+    "correctAnswer": "für",
+    "alternatives": [
+     "an",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Seine Frau interessiert sich aber nur für Katzen.",
+     "fa": "ولی زنش فقط به گربه علاقه دارد.",
+     "en": "But his wife is only interested in cats."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k15",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie haben lange ___ das Thema diskutiert.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "an",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Sie haben lange über das Thema diskutiert.",
+     "fa": "مدت زیادی درباره‌ی این موضوع بحث کردند.",
+     "en": "They discussed the subject for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k16",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann hat Emil ___ einer Tierärztin telefoniert.",
+    "correctAnswer": "mit",
+    "alternatives": [
+     "zu",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Dann hat Emil mit einer Tierärztin telefoniert.",
+     "fa": "بعد امیل با یک دامپزشک تلفنی حرف زد.",
+     "en": "Then Emil talked to a vet on the phone."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k17",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat sie ___ einem ruhigen Hund gefragt.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "für",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Er hat sie nach einem ruhigen Hund gefragt.",
+     "fa": "سراغ یک سگ آرام را از او گرفت.",
+     "en": "He asked her about a calm dog."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k18",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Woche lang hat er ___ ihren Anruf gewartet.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "für",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Eine Woche lang hat er auf ihren Anruf gewartet.",
+     "fa": "یک هفته منتظر تلفن او ماند.",
+     "en": "He waited a week for her call."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k19",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt kümmert er sich jeden Tag ___ den alten Hund Bruno.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "für",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Jetzt kümmert er sich jeden Tag um den alten Hund Bruno.",
+     "fa": "حالا هر روز از برونو، سگ پیر، مراقبت می‌کند.",
+     "en": "Now he looks after the old dog Bruno every day."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k20",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sonntags nehmen beide ___ einem Kurs für Hunde teil.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "in",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Dativ می‌آید.",
+     "en": "This combination takes the Dativ."
+    },
+    {
+     "de": "Sonntags nehmen beide an einem Kurs für Hunde teil.",
+     "fa": "یکشنبه‌ها هر دو در یک کلاس سگ‌ها شرکت می‌کنند.",
+     "en": "On Sundays they both take part in a dog class."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k21",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Manchmal ärgert sich seine Frau ___ die Haare auf dem Sofa.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "für",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Manchmal ärgert sich seine Frau über die Haare auf dem Sofa.",
+     "fa": "گاهی زنش از موهای روی مبل حرص می‌خورد.",
+     "en": "Sometimes his wife gets annoyed about the hair on the sofa."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k22",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber sie denkt auch im Büro ___ den Hund.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "auf",
+     "für"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Aber sie denkt auch im Büro an den Hund.",
+     "fa": "ولی در دفتر هم به سگ فکر می‌کند.",
+     "en": "But she thinks of the dog at the office too."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k23",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Abends sprechen sie nur noch ___ ihn.",
+    "correctAnswer": "über",
+    "alternatives": [
+     "an",
+     "auf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Abends sprechen sie nur noch über ihn.",
+     "fa": "شب‌ها فقط درباره‌ی او حرف می‌زنند.",
+     "en": "In the evenings they talk about nothing but him."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionalergaenzung-k24",
+   "lessonSlug": "praepositionalergaenzung",
+   "type": "fillBlank",
+   "promptDE": "Emil und der Hund: Ergänze die Präposition.",
+   "promptFA": "امیل و سگ: حرف اضافه را بنویس.",
+   "promptEN": "Emil and the dog: Fill in the preposition.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und Bruno? Er wartet ___ sein Essen!",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "für",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dieser Verbindung steht der Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از این ترکیب Akkusativ می‌آید.",
+     "en": "This combination takes the Akkusativ."
+    },
+    {
+     "de": "Und Bruno? Er wartet auf sein Essen!",
+     "fa": "و برونو؟ منتظر غذایش است!",
+     "en": "And Bruno? He is waiting for his food!"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k1",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "matching",
+   "promptDE": "Frage nach einer Sache: Welches Fragewort passt? Verbinde.",
+   "promptFA": "سؤال درباره‌ی چیز: کدام کلمه‌ی پرسشی؟ وصل کن.",
+   "promptEN": "Asking about a thing: Which question word fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "denken",
+      "right": "woran?"
+     },
+     {
+      "left": "fragen",
+      "right": "wonach?"
+     },
+     {
+      "left": "diskutieren",
+      "right": "worüber?"
+     },
+     {
+      "left": "sich interessieren",
+      "right": "wofür?"
+     },
+     {
+      "left": "träumen",
+      "right": "wovon?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- + Präposition",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo یا wor، بعد حرف اضافه.",
+     "en": "Thing: wo or wor plus the preposition."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k2",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "matching",
+   "promptDE": "Frage nach einer Person: Was passt? Verbinde.",
+   "promptFA": "سؤال درباره‌ی آدم: کدام درست است؟ وصل کن.",
+   "promptEN": "Asking about a person: What fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "denken",
+      "right": "an wen?"
+     },
+     {
+      "left": "fragen",
+      "right": "nach wem?"
+     },
+     {
+      "left": "sich interessieren",
+      "right": "für wen?"
+     },
+     {
+      "left": "träumen",
+      "right": "von wem?"
+     },
+     {
+      "left": "telefonieren",
+      "right": "mit wem?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه، بعد wen یا wem.",
+     "en": "Person: preposition plus wen or wem."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k3",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "matching",
+   "promptDE": "Welche Antwort passt? Verbinde.",
+   "promptFA": "کدام جواب درست است؟ وصل کن.",
+   "promptEN": "Which answer fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mit wem spielt er?",
+      "right": "Mit seinem Bruder."
+     },
+     {
+      "left": "Womit spielt er?",
+      "right": "Mit einem Ball."
+     },
+     {
+      "left": "Über wen lacht ihr?",
+      "right": "Über den Clown."
+     },
+     {
+      "left": "Worüber lacht ihr?",
+      "right": "Über den Witz."
+     },
+     {
+      "left": "Auf wen freust du dich?",
+      "right": "Auf meine Tante."
+     },
+     {
+      "left": "Worauf freust du dich?",
+      "right": "Auf das Essen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)-. Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای چیز wo یا wor، برای آدم حرف اضافه با wen یا wem.",
+     "en": "Thing: wo or wor. Person: preposition with wen or wem."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k4",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie wartet auf eine E-Mail.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Worauf wartet sie?"
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- + Präposition",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo یا wor، بعد حرف اضافه.",
+     "en": "Thing: wo or wor plus the preposition."
+    },
+    {
+     "de": "Worauf wartet sie?",
+     "fa": "منتظر چیست؟",
+     "en": "What is she waiting for?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k5",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie wartet auf ihren Kollegen.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Auf wen wartet sie?"
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه، بعد wen یا wem.",
+     "en": "Person: preposition plus wen or wem."
+    },
+    {
+     "de": "Auf wen wartet sie?",
+     "fa": "منتظر کیست؟",
+     "en": "Who is she waiting for?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k6",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er freut sich auf den Sommer.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Worauf freut er sich?"
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- + Präposition",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo یا wor، بعد حرف اضافه.",
+     "en": "Thing: wo or wor plus the preposition."
+    },
+    {
+     "de": "Worauf freut er sich?",
+     "fa": "برای چه ذوق دارد؟",
+     "en": "What is he looking forward to?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k7",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er freut sich auf seine Enkel.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Auf wen freut er sich?"
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه، بعد wen یا wem.",
+     "en": "Person: preposition plus wen or wem."
+    },
+    {
+     "de": "Auf wen freut er sich?",
+     "fa": "از آمدن چه کسی خوشحال است؟",
+     "en": "Who is he looking forward to seeing?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k8",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie beschäftigt sich mit Kunst.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Womit beschäftigt sie sich?"
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- + Präposition",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo یا wor، بعد حرف اضافه.",
+     "en": "Thing: wo or wor plus the preposition."
+    },
+    {
+     "de": "Womit beschäftigt sie sich?",
+     "fa": "با چه چیزی سروکار دارد؟",
+     "en": "What does she occupy herself with?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k9",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie beschäftigt sich mit dem Baby.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Mit wem beschäftigt sie sich?"
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه، بعد wen یا wem.",
+     "en": "Person: preposition plus wen or wem."
+    },
+    {
+     "de": "Mit wem beschäftigt sie sich?",
+     "fa": "سرش با چه کسی گرم است؟",
+     "en": "Who is she busy with?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k10",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat an das Geld gedacht.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "Woran hat er gedacht?"
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- + Präposition",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo یا wor، بعد حرف اضافه.",
+     "en": "Thing: wo or wor plus the preposition."
+    },
+    {
+     "de": "Woran hat er gedacht?",
+     "fa": "به چه فکر کرده است؟",
+     "en": "What did he think of?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-fragen-k11",
+   "lessonSlug": "verb-praep-fragen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat an seine Eltern gedacht.",
+    "instructionDE": "Frag nach dem letzten Teil: Sache oder Person? Schreib die ganze Frage.",
+    "instructionFA": "درباره‌ی قسمت آخر سؤال کن: چیز است یا آدم؟ کل جمله را بنویس.",
+    "instructionEN": "Ask about the last part: thing or person? Write the whole question.",
+    "correctAnswer": "An wen hat er gedacht?"
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + wen oder wem",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه، بعد wen یا wem.",
+     "en": "Person: preposition plus wen or wem."
+    },
+    {
+     "de": "An wen hat er gedacht?",
+     "fa": "به چه کسی فکر کرده است؟",
+     "en": "Who did he think of?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k1",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "matching",
+   "promptDE": "Wie heißt das Wort mit da(r)-? Verbinde.",
+   "promptFA": "شکل با da یا dar کدام است؟ وصل کن.",
+   "promptEN": "What is the word with da or dar? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "um",
+      "right": "darum"
+     },
+     {
+      "left": "mit",
+      "right": "damit"
+     },
+     {
+      "left": "bei",
+      "right": "dabei"
+     },
+     {
+      "left": "von",
+      "right": "davon"
+     },
+     {
+      "left": "vor",
+      "right": "davor"
+     },
+     {
+      "left": "für",
+      "right": "dafür"
+     },
+     {
+      "left": "auf",
+      "right": "darauf"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Vokal kommt ein r dazwischen: darauf, worauf.",
+   "erklaerung": [
+    {
+     "fa": "اگر حرف اضافه با صدا شروع شود، یک r وسط می‌آید: darauf، worauf.",
+     "en": "Before a vowel an r is added: darauf, worauf."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k2",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "matching",
+   "promptDE": "Wie heißt das Fragewort mit wo(r)-? Verbinde.",
+   "promptFA": "کلمه‌ی پرسشی با wo یا wor کدام است؟ وصل کن.",
+   "promptEN": "What is the question word with wo or wor? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "um",
+      "right": "worum?"
+     },
+     {
+      "left": "mit",
+      "right": "womit?"
+     },
+     {
+      "left": "bei",
+      "right": "wobei?"
+     },
+     {
+      "left": "von",
+      "right": "wovon?"
+     },
+     {
+      "left": "vor",
+      "right": "wovor?"
+     },
+     {
+      "left": "für",
+      "right": "wofür?"
+     },
+     {
+      "left": "auf",
+      "right": "worauf?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Vokal kommt ein r dazwischen: darauf, worauf.",
+   "erklaerung": [
+    {
+     "fa": "اگر حرف اضافه با صدا شروع شود، یک r وسط می‌آید: darauf، worauf.",
+     "en": "Before a vowel an r is added: darauf, worauf."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k3",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "matching",
+   "promptDE": "Person: Welches Pronomen passt? Verbinde.",
+   "promptFA": "آدم: کدام ضمیر درست است؟ وصل کن.",
+   "promptEN": "Person: Which pronoun fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "warten auf",
+      "right": "auf ihn"
+     },
+     {
+      "left": "sprechen mit",
+      "right": "mit ihm"
+     },
+     {
+      "left": "sich kümmern um",
+      "right": "um ihn"
+     },
+     {
+      "left": "träumen von",
+      "right": "von ihm"
+     },
+     {
+      "left": "Angst haben vor",
+      "right": "vor ihm"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k4",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "matching",
+   "promptDE": "Person: wen oder wem? Verbinde.",
+   "promptFA": "آدم: کلمه‌ی wen یا wem؟ وصل کن.",
+   "promptEN": "Person: wen or wem? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sich interessieren für",
+      "right": "für wen?"
+     },
+     {
+      "left": "telefonieren mit",
+      "right": "mit wem?"
+     },
+     {
+      "left": "sich kümmern um",
+      "right": "um wen?"
+     },
+     {
+      "left": "sich bedanken bei",
+      "right": "bei wem?"
+     },
+     {
+      "left": "Angst haben vor",
+      "right": "vor wem?"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k5",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich interessiere mich für Geschichte. Interessierst du dich auch ___?",
+    "correctAnswer": "dafür",
+    "alternatives": [
+     "darfür",
+     "wofür"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ich interessiere mich für Geschichte. Interessierst du dich auch dafür?",
+     "fa": "من به تاریخ علاقه دارم. تو هم به آن علاقه داری؟",
+     "en": "I'm interested in history. Are you interested in it too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k6",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich interessiere mich für Geschichte. Und du? ___ interessierst du dich?",
+    "correctAnswer": "Wofür",
+    "alternatives": [
+     "Dafür",
+     "Worfür"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ich interessiere mich für Geschichte. Und du? Wofür interessierst du dich?",
+     "fa": "من به تاریخ علاقه دارم. تو چطور؟ به چه علاقه داری؟",
+     "en": "I'm interested in history. And you? What are you interested in?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k7",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir freuen uns auf die Ferien. Freut ihr euch auch ___?",
+    "correctAnswer": "darauf",
+    "alternatives": [
+     "daauf",
+     "worauf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Wir freuen uns auf die Ferien. Freut ihr euch auch darauf?",
+     "fa": "ما برای تعطیلات ذوق داریم. شما هم ذوق دارید؟",
+     "en": "We're looking forward to the holidays. Are you looking forward to them too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k8",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir freuen uns auf die Ferien. Und ihr? ___ freut ihr euch?",
+    "correctAnswer": "Worauf",
+    "alternatives": [
+     "Darauf",
+     "Woauf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Wir freuen uns auf die Ferien. Und ihr? Worauf freut ihr euch?",
+     "fa": "ما برای تعطیلات ذوق داریم. شما چطور؟ برای چه ذوق دارید؟",
+     "en": "We're looking forward to the holidays. And you? What are you looking forward to?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k9",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich beschäftige mich gern mit Pflanzen. Beschäftigen Sie sich auch ___?",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "darmit",
+     "womit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ich beschäftige mich gern mit Pflanzen. Beschäftigen Sie sich auch damit?",
+     "fa": "من دوست دارم با گیاهان سروکار داشته باشم. شما هم همین‌طور؟",
+     "en": "I like working with plants. Do you do that too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k10",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Fragewort oder Antwort? Ergänze das Wort mit wo- oder da-.",
+   "promptFA": "کلمه‌ی پرسشی یا جواب؟ کلمه‌ی با wo یا da را بنویس.",
+   "promptEN": "Question word or answer? Fill in the word with wo or da.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich beschäftige mich gern mit Pflanzen. Und Sie? ___ beschäftigen Sie sich?",
+    "correctAnswer": "Womit",
+    "alternatives": [
+     "Damit",
+     "Wormit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ich beschäftige mich gern mit Pflanzen. Und Sie? Womit beschäftigen Sie sich?",
+     "fa": "من دوست دارم با گیاهان سروکار داشته باشم. شما چطور؟ سرتان به چه گرم است؟",
+     "en": "I like working with plants. And you? What do you spend your time on?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k11",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er telefoniert oft mit seiner Oma. Telefonierst du auch oft mit ___?",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihm"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Er telefoniert oft mit seiner Oma. Telefonierst du auch oft mit ihr?",
+     "fa": "زیاد با مادربزرگش تلفنی حرف می‌زند. تو هم زیاد با او حرف می‌زنی؟",
+     "en": "He often calls his grandma. Do you often call her too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k12",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich warte auf Herrn Blum. Wartest du auch auf ___?",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ich warte auf Herrn Blum. Wartest du auch auf ihn?",
+     "fa": "من منتظر آقای بلوم هستم. تو هم منتظر او هستی؟",
+     "en": "I'm waiting for Mr Blum. Are you waiting for him too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k13",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat nach meinem Bruder gefragt. Hast du auch nach ___ gefragt?",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Sie hat nach meinem Bruder gefragt. Hast du auch nach ihm gefragt?",
+     "fa": "او سراغ برادرم را گرفت. تو هم سراغ او را گرفتی؟",
+     "en": "She asked about my brother. Did you ask about him too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k14",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich telefoniere viel mit meiner Tante. Mit ___ telefonierst du viel?",
+    "correctAnswer": "wem",
+    "alternatives": [
+     "wen",
+     "was"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ich telefoniere viel mit meiner Tante. Mit wem telefonierst du viel?",
+     "fa": "من زیاد با خاله‌ام تلفنی حرف می‌زنم. تو با چه کسی زیاد حرف می‌زنی؟",
+     "en": "I talk to my aunt a lot on the phone. Who do you talk to a lot?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k15",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich warte auf den Arzt. Auf ___ wartest du?",
+    "correctAnswer": "wen",
+    "alternatives": [
+     "wem",
+     "was"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ich warte auf den Arzt. Auf wen wartest du?",
+     "fa": "من منتظر دکتر هستم. تو منتظر چه کسی هستی؟",
+     "en": "I'm waiting for the doctor. Who are you waiting for?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k16",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "fillBlank",
+   "promptDE": "Es geht um eine Person. Ergänze das Pronomen oder das Fragewort.",
+   "promptFA": "حرف از یک آدم است. ضمیر یا کلمه‌ی پرسشی را بنویس.",
+   "promptEN": "It's about a person. Fill in the pronoun or the question word.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat nach Frau Blum gefragt. Nach ___ hast du gefragt?",
+    "correctAnswer": "wem",
+    "alternatives": [
+     "wen",
+     "was"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Er hat nach Frau Blum gefragt. Nach wem hast du gefragt?",
+     "fa": "او سراغ خانم بلوم را گرفت. تو سراغ چه کسی را گرفتی؟",
+     "en": "He asked for Ms Blum. Who did you ask for?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k17",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Interessierst du dich für das neue Buch?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich interessiere mich dafür."
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ja, ich interessiere mich dafür.",
+     "fa": "بله، به آن علاقه دارم.",
+     "en": "Yes, I'm interested in it."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k18",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Interessierst du dich für diesen Sänger?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich interessiere mich für ihn."
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ja, ich interessiere mich für ihn.",
+     "fa": "بله، به او علاقه دارم.",
+     "en": "Yes, I'm interested in him."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k19",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ärgerst du dich über den Stau?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich ärgere mich darüber."
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ja, ich ärgere mich darüber.",
+     "fa": "بله، از آن حرص می‌خورم.",
+     "en": "Yes, I'm annoyed about it."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k20",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ärgerst du dich über deine Chefin?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich ärgere mich über sie."
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ja, ich ärgere mich über sie.",
+     "fa": "بله، از دست او حرص می‌خورم.",
+     "en": "Yes, I'm annoyed with her."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k21",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wartest du auf deinen Bruder?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich warte auf ihn."
+   },
+   "explanationAfterAnswerDE": "Person: Präposition + Pronomen, nie da(r)-",
+   "erklaerung": [
+    {
+     "fa": "برای آدم: حرف اضافه با ضمیر، نه da.",
+     "en": "For people: preposition plus pronoun, not da."
+    },
+    {
+     "de": "Ja, ich warte auf ihn.",
+     "fa": "بله، منتظر او هستم.",
+     "en": "Yes, I'm waiting for him."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-darauf-k22",
+   "lessonSlug": "verb-praep-darauf",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hast du dich an die Kälte gewöhnt?",
+    "instructionDE": "Antworte mit „Ja, ich …“. Wiederhole das Nomen nicht. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja, ich جواب بده. اسم را تکرار نکن. کل جمله را بنویس.",
+    "instructionEN": "Answer with \"Ja, ich …\". Don't repeat the noun. Write the whole sentence.",
+    "correctAnswer": "Ja, ich habe mich daran gewöhnt."
+   },
+   "explanationAfterAnswerDE": "Sache: wo(r)- fragt, da(r)- antwortet.",
+   "erklaerung": [
+    {
+     "fa": "برای چیز: wo می‌پرسد و da جواب می‌دهد.",
+     "en": "For things: wo asks and da answers."
+    },
+    {
+     "de": "Ja, ich habe mich daran gewöhnt.",
+     "fa": "بله، به آن عادت کرده‌ام.",
+     "en": "Yes, I've got used to it."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k1",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Erinnerst du dich ___, wo wir das Auto geparkt haben?",
+    "correctAnswer": "daran",
+    "alternatives": [
+     "darauf",
+     "darüber"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Erinnerst du dich daran, wo wir das Auto geparkt haben?",
+     "fa": "یادت هست ماشین را کجا پارک کردیم؟",
+     "en": "Do you remember where we parked the car?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k2",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie sich auch ___ geärgert, dass der Zug zu spät war?",
+    "correctAnswer": "darüber",
+    "alternatives": [
+     "daran",
+     "darauf"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Haben Sie sich auch darüber geärgert, dass der Zug zu spät war?",
+     "fa": "شما هم از اینکه قطار دیر آمد حرص خوردید؟",
+     "en": "Were you annoyed too that the train was late?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k3",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Erzähl doch mal ___, wie du Deutsch gelernt hast!",
+    "correctAnswer": "davon",
+    "alternatives": [
+     "daran",
+     "dafür"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Erzähl doch mal davon, wie du Deutsch gelernt hast!",
+     "fa": "تعریف کن چطور آلمانی یاد گرفتی!",
+     "en": "Tell us how you learned German!"
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k4",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Winter muss man ___ achten, dass nachts alle Fenster zu sind.",
+    "correctAnswer": "darauf",
+    "alternatives": [
+     "daran",
+     "darüber"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Im Winter muss man darauf achten, dass nachts alle Fenster zu sind.",
+     "fa": "زمستان باید مواظب بود که شب همه‌ی پنجره‌ها بسته باشند.",
+     "en": "In winter you have to make sure that all the windows are shut at night."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k5",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie engagiert sich ___, dass alle Kinder schwimmen lernen.",
+    "correctAnswer": "dafür",
+    "alternatives": [
+     "darauf",
+     "daran"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Sie engagiert sich dafür, dass alle Kinder schwimmen lernen.",
+     "fa": "او فعالیت می‌کند تا همه‌ی بچه‌ها شنا یاد بگیرند.",
+     "en": "She is working to make sure that all children learn to swim."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-praep-dass-zu-k6",
+   "lessonSlug": "verb-praep-dass-zu",
+   "type": "fillBlank",
+   "promptDE": "Gleich kommt ein Satz. Ergänze das Wort mit da(r)-.",
+   "promptFA": "بعدش یک جمله می‌آید. کلمه‌ی با da یا dar را بنویس.",
+   "promptEN": "A clause follows. Fill in the word with da or dar.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Interessierst du dich ___, welche Berufe hier gesucht werden?",
+    "correctAnswer": "dafür",
+    "alternatives": [
+     "darüber",
+     "daran"
+    ]
+   },
+   "explanationAfterAnswerDE": "da(r)- zeigt auf den Satz, der gleich kommt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی با da به جمله‌ی بعد اشاره می‌کند.",
+     "en": "The word with da points to the clause that follows."
+    },
+    {
+     "de": "Interessierst du dich dafür, welche Berufe hier gesucht werden?",
+     "fa": "برایت جالب است که اینجا چه شغل‌هایی لازم دارند؟",
+     "en": "Are you interested in which jobs are in demand here?"
+    }
    ]
   }
  ]
