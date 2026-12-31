@@ -157,7 +157,7 @@ void main() {
       expect(groesse, {
         'A1': 1277, 'A2': 1058, 'B1': 708, 'B2': 1256, 'C1': 607, 'C2': 0,
       });
-      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 1200,
+      expect(niveauTest.vorrat('a1', lektionen, uebungen).length, 1277,
           reason: 'Kleinschreibung aus der Route');
       expect(niveauTest.vorrat('X9', lektionen, uebungen), isEmpty);
     });
