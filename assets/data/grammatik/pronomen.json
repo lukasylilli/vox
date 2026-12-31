@@ -2000,11 +2000,11 @@
    ]
   },
   {
-   "id": "relativpronomen-relativsaetze",
-   "slug": "relativpronomen-relativsaetze",
-   "titleDE": "Relativpronomen und Relativsätze",
-   "titleFA": "ضمیر موصولی و جملات موصولی",
-   "titleEN": "Relative Pronouns and Relative Clauses",
+   "id": "relativsaetze-nominativ",
+   "slug": "relativsaetze-nominativ",
+   "titleDE": "Relativsätze im Nominativ: der Mann, der dort steht",
+   "titleFA": "جمله‌ی موصولی ۱: ضمیر در Nominativ",
+   "titleEN": "Relative clauses 1: the pronoun in the Nominativ",
    "levels": [
     "B1"
    ],
@@ -2013,14 +2013,372 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Bildung",
-     "headingFA": "ساختار",
-     "headingEN": "How it is formed",
-     "bodyDE": "Relativsätze geben zusätzliche Informationen zu einem Nomen. Das Relativpronomen (der, die, das) stimmt in Genus und Numerus mit dem Bezugswort überein, sein Kasus hängt von seiner Funktion im Nebensatz ab. Das Verb steht am Satzende.",
+     "headingDE": "Aus zwei Sätzen wird einer",
+     "headingFA": "دو جمله یکی می‌شود",
+     "headingEN": "Two sentences become one",
+     "bodyDE": "Ein Relativsatz erklärt ein Nomen genauer. Aus er, sie, es wird das Relativpronomen der, die, das. Es steht direkt nach dem Komma, das Verb geht ans Ende.",
      "teile": [
       {
-       "fa": "جمله‌ی موصولی درباره‌ی یک اسم توضیح می‌دهد. فعلش آخر می‌آید و دو طرفش ویرگول هست.",
-       "en": "A relative clause gives more information about a noun. Its verb goes to the end, and it is set off by commas."
+       "fa": "جمله‌ی موصولی یک اسم را دقیق‌تر توضیح می‌دهد، مثل «که» در فارسی. دو جمله داریم:",
+       "en": "A relative clause tells you more about a noun. You start with two sentences:"
+      },
+      {
+       "de": "Das ist **der Arzt**. **Er** arbeitet in Linz.",
+       "fa": "این دکتر است. او در لینتس کار می‌کند.",
+       "en": "This is the doctor. He works in Linz."
+      },
+      {
+       "fa": "به‌جای er ضمیر موصولی der می‌آید و فعل به آخر می‌رود:",
+       "en": "The relative pronoun der replaces er, and the verb goes to the end:"
+      },
+      {
+       "de": "Das ist der Arzt, **der** in Linz **arbeitet**.",
+       "fa": "این دکتری است که در لینتس کار می‌کند.",
+       "en": "This is the doctor who works in Linz.",
+       "symbole": [
+        "der=mNp"
+       ]
+      },
+      {
+       "de": "Das ist der Arzt, der arbeitet in Linz.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "der, die oder das? Schau auf das Nomen",
+     "headingFA": "ضمیر der یا die یا das؟ به اسم نگاه کن",
+     "headingEN": "der, die or das? Look at the noun",
+     "bodyDE": "Das Relativpronomen hat dasselbe Genus wie das Nomen davor. Ist es im Relativsatz das Subjekt, heißt es der, die, das, im Plural die. Der Kasus des Nomens davor ist egal.",
+     "teile": [
+      {
+       "fa": "جنس و تعداد از اسمِ قبل می‌آید:",
+       "en": "Gender and number come from the noun before it:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Mann, der …",
+         "fa": "مذکر",
+         "en": "masculine"
+        },
+        {
+         "de": "die Frau, die …",
+         "fa": "مؤنث",
+         "en": "feminine"
+        },
+        {
+         "de": "das Kind, das …",
+         "fa": "خنثی",
+         "en": "neuter"
+        },
+        {
+         "de": "die Leute, die …",
+         "fa": "جمع",
+         "en": "plural"
+        }
+       ]
+      },
+      {
+       "fa": "حالت خود اسم مهم نیست. اینجا اسم در Dativ است، ولی ضمیر فاعل است:",
+       "en": "The case of the noun does not matter. Here the noun is in the Dativ, but the pronoun is the subject:"
+      },
+      {
+       "de": "Ich spiele mit **dem Kind**, **das** so laut lacht.",
+       "fa": "با بچه‌ای بازی می‌کنم که این‌قدر بلند می‌خندد.",
+       "en": "I am playing with the child who is laughing so loudly.",
+       "analyse": [
+        {
+         "de": "das",
+         "fa": "فاعلِ lacht",
+         "en": "subject of lacht"
+        }
+       ],
+       "symbole": [
+        "das=nNp"
+       ]
+      },
+      {
+       "de": "Ich helfe **den Leuten**, **die** neu hier sind.",
+       "fa": "به کسانی کمک می‌کنم که اینجا تازه‌واردند.",
+       "en": "I help the people who are new here.",
+       "analyse": [
+        {
+         "de": "die",
+         "fa": "فاعلِ sind",
+         "en": "subject of sind"
+        }
+       ],
+       "symbole": [
+        "die=pNp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Mitten im Satz: zwei Kommas",
+     "headingFA": "وسط جمله: دو ویرگول",
+     "headingEN": "In the middle of a sentence: two commas",
+     "bodyDE": "Der Relativsatz steht meistens direkt hinter seinem Nomen, oft also mitten im Hauptsatz. Dann hat er vorne und hinten ein Komma, und der Hauptsatz geht danach weiter.",
+     "teile": [
+      {
+       "fa": "جمله‌ی موصولی درست پشت اسم خودش می‌آید. اگر وسط جمله است، قبل و بعدش ویرگول می‌آید:",
+       "en": "The relative clause stands right after its noun. In the middle of a sentence it has a comma before and after it:"
+      },
+      {
+       "de": "Meine Tante, **die** in Shiraz wohnt, kommt morgen.",
+       "fa": "خاله‌ام که در شیراز زندگی می‌کند فردا می‌آید.",
+       "en": "My aunt, who lives in Shiraz, is coming tomorrow.",
+       "symbole": [
+        "die=fNp"
+       ]
+      },
+      {
+       "de": "Der Bus, **der** zum Bahnhof fährt, hat Verspätung.",
+       "fa": "اتوبوسی که به ایستگاه می‌رود تأخیر دارد.",
+       "en": "The bus that goes to the station is late.",
+       "symbole": [
+        "der=mNp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Das ganze Verb steht am Ende",
+     "headingFA": "همه‌ی فعل آخر می‌آید",
+     "headingEN": "The whole verb is at the end",
+     "bodyDE": "Es ist ein Nebensatz. Trennbare Verben stehen zusammen, im Perfekt kommt haben oder sein zuletzt, mit Modalverb das Modalverb.",
+     "teile": [
+      {
+       "fa": "این هم جمله‌ی فرعی است. فعل جداشدنی یک کلمه می‌شود و فعل کمکی یا وجهی آخر از همه می‌آید:",
+       "en": "This is a subordinate clause. A separable verb is one word, and the helping or modal verb comes last:"
+      },
+      {
+       "de": "Das ist der Zug, der um acht **abfährt**.",
+       "fa": "این قطاری است که ساعت هشت راه می‌افتد.",
+       "en": "This is the train that leaves at eight.",
+       "symbole": [
+        "der=mNp"
+       ]
+      },
+      {
+       "de": "Wo ist die Frau, die gerade **angerufen hat**?",
+       "fa": "خانمی که همین الان زنگ زد کجاست؟",
+       "en": "Where is the woman who just called?",
+       "symbole": [
+        "die=fNp"
+       ]
+      },
+      {
+       "de": "Wir suchen jemanden, der gut **kochen kann**.",
+       "fa": "دنبال کسی می‌گردیم که خوب آشپزی کند.",
+       "en": "We are looking for someone who can cook well.",
+       "symbole": [
+        "der=mNp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "So erklärst du Wörter",
+     "headingFA": "با همین کلمه‌ها را توضیح بده",
+     "headingEN": "How to explain words",
+     "bodyDE": "Kennst du ein Wort nicht, erkläre es mit einem Relativsatz: Ein Bäcker ist ein Mann, der Brot backt. Das hilft auch in der Prüfung.",
+     "teile": [
+      {
+       "fa": "اگر کلمه‌ای یادت نیست، با جمله‌ی موصولی توضیحش بده. در امتحان هم خیلی کمک می‌کند:",
+       "en": "If you cannot think of a word, explain it with a relative clause. This helps in exams too:"
+      },
+      {
+       "de": "Ein Tierarzt ist ein Arzt, **der** Tiere behandelt.",
+       "fa": "دامپزشک دکتری است که حیوان‌ها را درمان می‌کند.",
+       "en": "A vet is a doctor who treats animals.",
+       "symbole": [
+        "der=mNp"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Mann, der dort steht, ist mein Nachbar.",
+     "meaningFA": "مردی که آنجا ایستاده همسایهٔ من است.",
+     "meaningEN": "The man who is standing there is my neighbor.",
+     "noteDE": "'der' im Nominativ (Subjekt des Nebensatzes).",
+     "note": [
+      {
+       "fa": "«der» در Nominativ (فاعل جملهٔ پیرو).",
+       "en": "'der' in the Nominativ (subject of the clause)."
+      }
+     ],
+     "symbole": [
+      "der=mNp"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich suche ein Zimmer, das nicht zu teuer ist.",
+     "meaningFA": "دنبال اتاقی می‌گردم که خیلی گران نباشد.",
+     "meaningEN": "I am looking for a room that is not too expensive.",
+     "symbole": [
+      "das=nNp"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Frau, die neben mir sitzt, schläft.",
+     "meaningFA": "خانمی که کنارم نشسته خواب است.",
+     "meaningEN": "The woman sitting next to me is asleep.",
+     "symbole": [
+      "die=fNp"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich mag Menschen, die viel lachen.",
+     "meaningFA": "آدم‌هایی را که زیاد می‌خندند دوست دارم.",
+     "meaningEN": "I like people who laugh a lot.",
+     "symbole": [
+      "die=pNp"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Kennst du jemanden, der Umzüge macht?",
+     "meaningFA": "کسی را می‌شناسی که کار اسباب‌کشی بکند؟",
+     "meaningEN": "Do you know anyone who does removals?",
+     "symbole": [
+      "der=mNp"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Kind, das gestern krank war, ist wieder da.",
+     "meaningFA": "بچه‌ای که دیروز مریض بود دوباره آمده است.",
+     "meaningEN": "The child who was ill yesterday is back.",
+     "symbole": [
+      "das=nNp"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Das Relativpronomen als Subjekt",
+     "titleFA": "ضمیر موصولی به‌عنوان فاعل",
+     "titleEN": "The relative pronoun as subject",
+     "style": "simple",
+     "columns": [
+      "Pronomen",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "maskulin",
+       "cells": [
+        "der",
+        "der Mann, der singt"
+       ]
+      },
+      {
+       "rowLabel": "feminin",
+       "cells": [
+        "die",
+        "die Frau, die singt"
+       ]
+      },
+      {
+       "rowLabel": "neutrum",
+       "cells": [
+        "das",
+        "das Kind, das singt"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "die",
+        "die Leute, die singen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "relativpronomen-relativsaetze",
+    "relativsaetze-was-wer-wo",
+    "demonstrativpronomen"
+   ],
+   "exerciseSlugs": [
+    "ex-relsaetze-1",
+    "ex-relsaetze-8",
+    "ex-relativsaetze-nominativ-k1",
+    "ex-relativsaetze-nominativ-k2",
+    "ex-relativsaetze-nominativ-k3",
+    "ex-relativsaetze-nominativ-k4",
+    "ex-relativsaetze-nominativ-k5",
+    "ex-relativsaetze-nominativ-k6",
+    "ex-relativsaetze-nominativ-k7",
+    "ex-relativsaetze-nominativ-k8",
+    "ex-relativsaetze-nominativ-k9",
+    "ex-relativsaetze-nominativ-k10",
+    "ex-relativsaetze-nominativ-k11",
+    "ex-relativsaetze-nominativ-k12",
+    "ex-relativsaetze-nominativ-k13",
+    "ex-relativsaetze-nominativ-k14",
+    "ex-relativsaetze-nominativ-k15",
+    "ex-relativsaetze-nominativ-k16",
+    "ex-relativsaetze-nominativ-k17",
+    "ex-relativsaetze-nominativ-k18",
+    "ex-relativsaetze-nominativ-k19",
+    "ex-relativsaetze-nominativ-k20",
+    "ex-relativsaetze-nominativ-k21",
+    "ex-relativsaetze-nominativ-k22",
+    "ex-relativsaetze-nominativ-k23",
+    "ex-relativsaetze-nominativ-k24",
+    "ex-relativsaetze-nominativ-k25",
+    "ex-relativsaetze-nominativ-k26",
+    "ex-relativsaetze-nominativ-k27",
+    "ex-relativsaetze-nominativ-k28",
+    "ex-relativsaetze-nominativ-k29",
+    "ex-relativsaetze-nominativ-k30",
+    "ex-relativsaetze-nominativ-k31",
+    "ex-relativsaetze-nominativ-k32",
+    "ex-relativsaetze-nominativ-k33",
+    "ex-relativsaetze-nominativ-k34",
+    "ex-relativsaetze-nominativ-k35"
+   ]
+  },
+  {
+   "id": "relativpronomen-relativsaetze",
+   "slug": "relativpronomen-relativsaetze",
+   "titleDE": "Relativpronomen in allen Fällen: den, dem, mit denen",
+   "titleFA": "جمله‌ی موصولی ۲: همه‌ی حالت‌ها و حرف اضافه",
+   "titleEN": "Relative clauses 2: all the cases and prepositions",
+   "levels": [
+    "B1"
+   ],
+   "category": "pronomen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Genus vom Nomen, Kasus vom Verb",
+     "headingFA": "جنس از اسم، حالت از فعل",
+     "headingEN": "Gender from the noun, case from the verb",
+     "bodyDE": "Das Relativpronomen ist nicht immer Subjekt. Schritt 1: Genus und Zahl kommen vom Nomen davor. Schritt 2: Der Kasus kommt vom Verb im Relativsatz. suchen braucht den Akkusativ, helfen den Dativ.",
+     "teile": [
+      {
+       "fa": "ضمیر موصولی همیشه فاعل نیست. قدم ۱: جنس و تعداد از اسمِ قبل. قدم ۲: حالت از فعلِ جمله‌ی موصولی.",
+       "en": "The relative pronoun is not always the subject. Step 1: gender and number come from the noun before it. Step 2: the case comes from the verb in the relative clause."
       },
       {
        "de": "Der Film, **den** wir gesehen haben, war lustig.",
@@ -2029,10 +2387,6 @@
        "symbole": [
         "den=mAp"
        ]
-      },
-      {
-       "fa": "قدم ۱: جنس و تعداد ضمیر از اسمِ قبل می‌آید. قدم ۲: حالتش از نقشش در جمله‌ی موصولی.",
-       "en": "Step 1: the gender and number of the pronoun come from the noun before it. Step 2: its case comes from its role in the relative clause."
       },
       {
        "de": "Der Mann, **der** dort steht, ist mein Chef.",
@@ -2126,30 +2480,47 @@
     },
     {
      "id": "block-3",
-     "headingDE": "dessen und deren",
-     "headingFA": "مالِ او: dessen و deren",
-     "headingEN": "dessen and deren",
-     "bodyDE": "Im Genitiv heißt das Relativpronomen dessen (maskulin, neutrum) oder deren (feminin, Plural). Danach steht das Nomen ohne Artikel.",
+     "headingDE": "Fast wie der Artikel, nur denen ist neu",
+     "headingFA": "تقریباً مثل آرتیکل، فقط denen تازه است",
+     "headingEN": "Almost like the article, only denen is new",
+     "bodyDE": "Im Nominativ, Akkusativ und Dativ sehen die Relativpronomen aus wie der bestimmte Artikel. Nur im Dativ Plural heißt es denen statt den.",
      "teile": [
       {
-       "fa": "برای «که مالِ او» dessen یا deren می‌آید. اسم بعد از آن آرتیکل ندارد.",
-       "en": "dessen or deren means \"whose\". The noun after it has no article."
+       "fa": "شکل ضمیر همان آرتیکل معین است. تنها فرق در Dativ جمع است: denen به‌جای den:",
+       "en": "The pronoun looks like the definite article. The only difference is the Dativ plural: denen instead of den:"
       },
       {
-       "de": "Der Mann, **dessen** Auto rot ist, wohnt hier.",
-       "fa": "مردی که ماشینش قرمز است اینجا زندگی می‌کند.",
-       "en": "The man whose car is red lives here.",
-       "symbole": [
-        "dessen=mGp"
+       "de": "Ich danke **den Freunden**.",
+       "fa": "از دوستان تشکر می‌کنم.",
+       "en": "I thank the friends.",
+       "analyse": [
+        {
+         "de": "den",
+         "fa": "آرتیکل",
+         "en": "article"
+        }
        ]
       },
       {
-       "de": "Die Frau, **deren** Sohn krank ist, ruft an.",
-       "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
-       "en": "The woman whose son is ill is calling.",
+       "de": "Das sind die Freunde, **denen** ich danke.",
+       "fa": "این‌ها دوستانی‌اند که از آن‌ها تشکر می‌کنم.",
+       "en": "These are the friends I thank.",
+       "analyse": [
+        {
+         "de": "denen",
+         "fa": "ضمیر موصولی",
+         "en": "relative pronoun"
+        }
+       ],
        "symbole": [
-        "deren=fGp"
+        "denen=pDp"
        ]
+      },
+      {
+       "de": "Das sind die Freunde, den ich danke.",
+       "fa": "",
+       "en": "",
+       "richtig": false
       }
      ]
     },
@@ -2188,27 +2559,76 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "dessen und deren",
+     "headingFA": "مالِ او: dessen و deren",
+     "headingEN": "dessen and deren",
+     "bodyDE": "Im Genitiv heißt das Relativpronomen dessen (maskulin, neutrum) oder deren (feminin, Plural). Danach steht das Nomen ohne Artikel.",
+     "teile": [
+      {
+       "fa": "برای «که مالِ او» dessen یا deren می‌آید. اسم بعد از آن آرتیکل ندارد.",
+       "en": "dessen or deren means \"whose\". The noun after it has no article."
+      },
+      {
+       "de": "Der Mann, **dessen** Auto rot ist, wohnt hier.",
+       "fa": "مردی که ماشینش قرمز است اینجا زندگی می‌کند.",
+       "en": "The man whose car is red lives here.",
+       "symbole": [
+        "dessen=mGp"
+       ]
+      },
+      {
+       "de": "Die Frau, **deren** Sohn krank ist, ruft an.",
+       "fa": "خانمی که پسرش مریض است زنگ می‌زند.",
+       "en": "The woman whose son is ill is calling.",
+       "symbole": [
+        "deren=fGp"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Dinge erklären: ein Ding, mit dem man …",
+     "headingFA": "توضیح دادن چیزها: چیزی که با آن …",
+     "headingEN": "Explaining things: a thing you … with",
+     "bodyDE": "Mit Präposition und man kannst du jeden Gegenstand erklären: Ein Schlüssel ist ein Ding, mit dem man Türen öffnet.",
+     "teile": [
+      {
+       "fa": "اگر نام چیزی یادت نیست، بگو با آن چه می‌کنند:",
+       "en": "If you cannot remember what something is called, say what people do with it:"
+      },
+      {
+       "de": "Wie heißt das Ding, **mit dem** man Dosen aufmacht?",
+       "fa": "اسم آن چیزی که با آن قوطی باز می‌کنند چیست؟",
+       "en": "What do you call the thing you open tins with?",
+       "symbole": [
+        "mit dem=praep_dativ+nDp"
+       ]
+      },
+      {
+       "de": "Ein Bett ist ein Möbelstück, **in dem** man schläft.",
+       "fa": "تخت وسیله‌ای است که در آن می‌خوابند.",
+       "en": "A bed is a piece of furniture that you sleep in.",
+       "analyse": [
+        {
+         "de": "in",
+         "fa": "Wo? با Dativ",
+         "en": "Wo? with Dativ"
+        }
+       ],
+       "symbole": [
+        "dem=nDp"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
     {
      "id": "ex-1",
-     "german": "Der Mann, der dort steht, ist mein Nachbar.",
-     "meaningFA": "مردی که آنجا ایستاده همسایهٔ من است.",
-     "meaningEN": "The man who is standing there is my neighbor.",
-     "noteDE": "'der' im Nominativ (Subjekt des Nebensatzes).",
-     "note": [
-      {
-       "fa": "«der» در Nominativ (فاعل جملهٔ پیرو).",
-       "en": "'der' in the Nominativ (subject of the clause)."
-      }
-     ],
-     "symbole": [
-      "der=mNp"
-     ]
-    },
-    {
-     "id": "ex-2",
      "german": "Das Buch, das ich gerade lese, ist spannend.",
      "meaningFA": "کتابی که تازه می‌خوانم جذاب است.",
      "meaningFAFluessig": "کتابی که الان دارم می‌خوانم هیجان‌انگیز است.",
@@ -2218,7 +2638,7 @@
      ]
     },
     {
-     "id": "ex-3",
+     "id": "ex-2",
      "german": "Die Frau, der ich geholfen habe, hat sich bedankt.",
      "meaningFA": "زنی که به او کمک کردم تشکر کرد.",
      "meaningFAFluessig": "خانمی که کمکش کردم تشکر کرد.",
@@ -2235,7 +2655,7 @@
      ]
     },
     {
-     "id": "ex-4",
+     "id": "ex-3",
      "german": "Die Kollegen, mit denen ich arbeite, sind hilfsbereit.",
      "meaningFA": "همکارانی که با آن‌ها کار می‌کنم کمک‌کننده هستند.",
      "meaningFAFluessig": "همکارانی که با آن‌ها کار می‌کنم اهل کمک‌اند.",
@@ -2245,7 +2665,7 @@
      ]
     },
     {
-     "id": "ex-5",
+     "id": "ex-4",
      "german": "Das ist die Firma, deren Produkte sehr bekannt sind.",
      "meaningFA": "این شرکتی است که محصولاتش خیلی معروف است.",
      "meaningFAFluessig": "این همان شرکتی است که محصولاتش خیلی معروف است.",
@@ -2255,12 +2675,21 @@
      ]
     },
     {
-     "id": "ex-6",
+     "id": "ex-5",
      "german": "Der Film, den wir gestern gesehen haben, war toll.",
      "meaningFA": "فیلمی که دیروز دیدیم عالی بود.",
      "meaningEN": "The movie we watched yesterday was great.",
      "symbole": [
       "den=mAp"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Stuhl, auf dem du sitzt, ist kaputt.",
+     "meaningFA": "صندلی‌ای که رویش نشسته‌ای خراب است.",
+     "meaningEN": "The chair you are sitting on is broken.",
+     "symbole": [
+      "dem=mDp"
      ]
     }
    ],
@@ -2318,19 +2747,62 @@
     }
    ],
    "relatedSlugs": [
+    "relativsaetze-nominativ",
     "relativsaetze-was-wer-wo",
     "demonstrativpronomen",
     "verb-praep-relativsatz"
    ],
    "exerciseSlugs": [
-    "ex-relsaetze-1",
     "ex-relsaetze-2",
     "ex-relsaetze-3",
     "ex-relsaetze-4",
     "ex-relsaetze-5",
     "ex-relsaetze-6",
     "ex-relsaetze-7",
-    "ex-relsaetze-8"
+    "ex-relativpronomen-relativsaetze-k1",
+    "ex-relativpronomen-relativsaetze-k2",
+    "ex-relativpronomen-relativsaetze-k3",
+    "ex-relativpronomen-relativsaetze-k4",
+    "ex-relativpronomen-relativsaetze-k5",
+    "ex-relativpronomen-relativsaetze-k6",
+    "ex-relativpronomen-relativsaetze-k7",
+    "ex-relativpronomen-relativsaetze-k8",
+    "ex-relativpronomen-relativsaetze-k9",
+    "ex-relativpronomen-relativsaetze-k10",
+    "ex-relativpronomen-relativsaetze-k11",
+    "ex-relativpronomen-relativsaetze-k12",
+    "ex-relativpronomen-relativsaetze-k13",
+    "ex-relativpronomen-relativsaetze-k14",
+    "ex-relativpronomen-relativsaetze-k15",
+    "ex-relativpronomen-relativsaetze-k16",
+    "ex-relativpronomen-relativsaetze-k17",
+    "ex-relativpronomen-relativsaetze-k18",
+    "ex-relativpronomen-relativsaetze-k19",
+    "ex-relativpronomen-relativsaetze-k20",
+    "ex-relativpronomen-relativsaetze-k21",
+    "ex-relativpronomen-relativsaetze-k22",
+    "ex-relativpronomen-relativsaetze-k23",
+    "ex-relativpronomen-relativsaetze-k24",
+    "ex-relativpronomen-relativsaetze-k25",
+    "ex-relativpronomen-relativsaetze-k26",
+    "ex-relativpronomen-relativsaetze-k27",
+    "ex-relativpronomen-relativsaetze-k28",
+    "ex-relativpronomen-relativsaetze-k29",
+    "ex-relativpronomen-relativsaetze-k30",
+    "ex-relativpronomen-relativsaetze-k31",
+    "ex-relativpronomen-relativsaetze-k32",
+    "ex-relativpronomen-relativsaetze-k33",
+    "ex-relativpronomen-relativsaetze-k34",
+    "ex-relativpronomen-relativsaetze-k35",
+    "ex-relativpronomen-relativsaetze-k36",
+    "ex-relativpronomen-relativsaetze-k37",
+    "ex-relativpronomen-relativsaetze-k38",
+    "ex-relativpronomen-relativsaetze-k39",
+    "ex-relativpronomen-relativsaetze-k40",
+    "ex-relativpronomen-relativsaetze-k41",
+    "ex-relativpronomen-relativsaetze-k42",
+    "ex-relativpronomen-relativsaetze-k43",
+    "ex-relativpronomen-relativsaetze-k44"
    ]
   },
   {
@@ -4612,34 +5084,6 @@
    ]
   },
   {
-   "id": "ex-relsaetze-1",
-   "lessonSlug": "relativpronomen-relativsaetze",
-   "type": "multipleChoice",
-   "promptDE": "Der Mann, ___ dort steht, ist mein Nachbar.",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "den",
-     "der",
-     "dem",
-     "dessen"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "'der' ist hier Subjekt des Nebensatzes (Nominativ).",
-   "erklaerung": [
-    {
-     "fa": "«der» اینجا فاعل جملهٔ پیرو است (Nominativ).",
-     "en": "'der' here is the subject of the subordinate clause (Nominativ)."
-    }
-   ],
-   "symbole": [
-    "der=mNp"
-   ]
-  },
-  {
    "id": "ex-relsaetze-2",
    "lessonSlug": "relativpronomen-relativsaetze",
    "type": "fillBlank",
@@ -4822,33 +5266,6 @@
      "fa": "به فاعل، زمان و جای فعل دقت کن.",
      "en": "Watch the subject, the tense and the position of the verb."
     }
-   ]
-  },
-  {
-   "id": "ex-relsaetze-8",
-   "lessonSlug": "relativpronomen-relativsaetze",
-   "type": "transform",
-   "promptDE": "Forme den Satz um.",
-   "promptFA": "جمله را تغییر بده.",
-   "promptEN": "Rewrite the sentence.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Der Mann steht dort. Er ist mein Chef.",
-    "instructionDE": "Mach daraus einen Satz mit einem Relativsatz. Beginne mit 'Der Mann'. Schreib den ganzen Satz.",
-    "instructionFA": "با جمله‌ی موصولی یک جمله بساز و با «Der Mann» شروع کن. کل جمله را بنویس.",
-    "instructionEN": "Make one sentence with a relative clause. Start with 'Der Mann'. Write the whole sentence.",
-    "correctAnswer": "Der Mann, der dort steht, ist mein Chef."
-   },
-   "explanationAfterAnswerDE": "Der Mann, der dort steht, ist mein Chef.",
-   "erklaerung": [
-    {
-     "de": "Der Mann, der dort steht, ist mein Chef.",
-     "fa": "مردی که آنجا ایستاده رئیس من است.",
-     "en": "The man who is standing there is my boss."
-    }
-   ],
-   "symbole": [
-    "der=mNp"
    ]
   },
   {
@@ -8314,6 +8731,2572 @@
    ],
    "symbole": [
     "Ihnen=-Do"
+   ]
+  },
+  {
+   "id": "ex-relsaetze-1",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "multipleChoice",
+   "promptDE": "Der Mann, ___ dort steht, ist mein Nachbar.",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "den",
+     "der",
+     "dem",
+     "dessen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "'der' ist hier Subjekt des Nebensatzes (Nominativ).",
+   "erklaerung": [
+    {
+     "fa": "«der» اینجا فاعل جملهٔ پیرو است (Nominativ).",
+     "en": "'der' here is the subject of the subordinate clause (Nominativ)."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ],
+   "key": "relativpronomen-relativsaetze/ex-relsaetze-1"
+  },
+  {
+   "id": "ex-relsaetze-8",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann steht dort. Er ist mein Chef.",
+    "instructionDE": "Mach daraus einen Satz mit einem Relativsatz. Beginne mit 'Der Mann'. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی موصولی یک جمله بساز و با «Der Mann» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with a relative clause. Start with 'Der Mann'. Write the whole sentence.",
+    "correctAnswer": "Der Mann, der dort steht, ist mein Chef."
+   },
+   "explanationAfterAnswerDE": "Der Mann, der dort steht, ist mein Chef.",
+   "erklaerung": [
+    {
+     "de": "Der Mann, der dort steht, ist mein Chef.",
+     "fa": "مردی که آنجا ایستاده رئیس من است.",
+     "en": "The man who is standing there is my boss."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ],
+   "key": "relativpronomen-relativsaetze/ex-relsaetze-8"
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k1",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Achte auf der, die, das und das Verb.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ به ضمیر و فعل نگاه کن.",
+   "promptEN": "What goes together? Look at the pronoun and the verb.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich kenne das Mädchen,",
+      "right": "das so schnell läuft."
+     },
+     {
+      "left": "Das ist mein Bruder,",
+      "right": "der in Graz studiert."
+     },
+     {
+      "left": "Dort wohnt die Familie,",
+      "right": "die drei Hunde hat."
+     },
+     {
+      "left": "Ich helfe den Nachbarn,",
+      "right": "die gerade umziehen."
+     },
+     {
+      "left": "Da kommt endlich der Bus,",
+      "right": "der zum Bahnhof fährt."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k2",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wo",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wo",
+   "promptEN": "Put the words in order. Start with: Wo",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "das",
+     "das",
+     "zum",
+     "ist",
+     "Drucker",
+     "Kabel",
+     "gehört",
+     "Wo"
+    ],
+    "correctSentence": "Wo ist das Kabel, das zum Drucker gehört?"
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Wo ist das Kabel, das zum Drucker gehört?",
+     "fa": "کابلی که مال چاپگر است کجاست؟",
+     "en": "Where is the cable that belongs to the printer?"
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k3",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wem",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wem",
+   "promptEN": "Put the words in order. Start with: Wem",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "der",
+     "der",
+     "der",
+     "an",
+     "steht",
+     "Tür",
+     "Schirm",
+     "gehört",
+     "Wem"
+    ],
+    "correctSentence": "Wem gehört der Schirm, der an der Tür steht?"
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Wem gehört der Schirm, der an der Tür steht?",
+     "fa": "چتری که دم در است مال کیست؟",
+     "en": "Whose is the umbrella that is by the door?"
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k4",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wo",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wo",
+   "promptEN": "Put the words in order. Start with: Wo",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "die",
+     "die",
+     "hier",
+     "hat",
+     "Lampe",
+     "Wo",
+     "ist",
+     "gestanden"
+    ],
+    "correctSentence": "Wo ist die Lampe, die hier gestanden hat?"
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Wo ist die Lampe, die hier gestanden hat?",
+     "fa": "چراغی که اینجا بود کجاست؟",
+     "en": "Where is the lamp that used to be here?"
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k5",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Kennst",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Kennst",
+   "promptEN": "Put the words in order. Start with: Kennst",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "nebenan",
+     "die",
+     "die",
+     "du",
+     "Leute",
+     "Kennst",
+     "eingezogen"
+    ],
+    "correctSentence": "Kennst du die Leute, die nebenan eingezogen sind?"
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Kennst du die Leute, die nebenan eingezogen sind?",
+     "fa": "کسانی را که به خانه‌ی کناری آمده‌اند می‌شناسی؟",
+     "en": "Do you know the people who have moved in next door?"
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k6",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mozart, ___ 1756 in Salzburg geboren wurde, war ein Wunderkind.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Mozart, der 1756 in Salzburg geboren wurde, war ein Wunderkind.",
+     "fa": "موتسارت که سال ۱۷۵۶ در زالتسبورگ به دنیا آمد، نابغه‌ای خردسال بود.",
+     "en": "Mozart, who was born in Salzburg in 1756, was a child prodigy."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k7",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Marie Curie, ___ zwei Nobelpreise bekommen hat, kam aus Warschau.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Marie Curie, die zwei Nobelpreise bekommen hat, kam aus Warschau.",
+     "fa": "ماری کوری که دو جایزه‌ی نوبل گرفت اهل ورشو بود.",
+     "en": "Marie Curie, who won two Nobel Prizes, came from Warsaw."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k8",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Brüder Grimm, ___ viele Märchen gesammelt haben, lebten lange in Kassel.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "denen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Die Brüder Grimm, die viele Märchen gesammelt haben, lebten lange in Kassel.",
+     "fa": "برادران گریم که قصه‌های زیادی جمع کردند، مدت‌ها در کاسل زندگی می‌کردند.",
+     "en": "The Brothers Grimm, who collected many fairy tales, lived in Kassel for a long time."
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k9",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sigmund Freud, ___ fast sein ganzes Leben in Wien verbracht hat, war Arzt.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Sigmund Freud, der fast sein ganzes Leben in Wien verbracht hat, war Arzt.",
+     "fa": "زیگموند فروید که تقریباً تمام عمرش را در وین گذراند، پزشک بود.",
+     "en": "Sigmund Freud, who spent almost his whole life in Vienna, was a doctor."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k10",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ibn Sina, ___ ein berühmtes Buch über Medizin geschrieben hat, war auch Philosoph.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "dem",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Ibn Sina, der ein berühmtes Buch über Medizin geschrieben hat, war auch Philosoph.",
+     "fa": "ابن سینا که کتاب معروفی درباره‌ی پزشکی نوشت، فیلسوف هم بود.",
+     "en": "Ibn Sina, who wrote a famous book about medicine, was also a philosopher."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k11",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Riesenrad, ___ im Wiener Prater steht, ist über 120 Jahre alt.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "der",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Das Riesenrad, das im Wiener Prater steht, ist über 120 Jahre alt.",
+     "fa": "چرخ‌وفلکی که در پراتر وین است بیش از ۱۲۰ سال قدمت دارد.",
+     "en": "The giant wheel in the Vienna Prater is over 120 years old."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k12",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche den Zug, ___ nach Bregenz fährt.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Ich suche den Zug, der nach Bregenz fährt.",
+     "fa": "دنبال قطاری می‌گردم که به برگنتس می‌رود.",
+     "en": "I'm looking for the train that goes to Bregenz."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k13",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie spielt mit dem Kind, ___ neu in der Gruppe ist.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Sie spielt mit dem Kind, das neu in der Gruppe ist.",
+     "fa": "با بچه‌ای بازی می‌کند که تازه به گروه آمده است.",
+     "en": "She is playing with the child who is new in the group."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k14",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir danken der Kollegin, ___ uns geholfen hat.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Wir danken der Kollegin, die uns geholfen hat.",
+     "fa": "از همکاری که کمکمان کرد تشکر می‌کنیم.",
+     "en": "We thank the colleague who helped us."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k15",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hilft den Touristen, ___ den Weg nicht finden.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "denen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Er hilft den Touristen, die den Weg nicht finden.",
+     "fa": "به گردشگرهایی کمک می‌کند که راه را پیدا نمی‌کنند.",
+     "en": "He helps the tourists who can't find the way."
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k16",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Siehst du den Vogel, ___ auf dem Dach sitzt?",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Siehst du den Vogel, der auf dem Dach sitzt?",
+     "fa": "پرنده‌ای را که روی بام نشسته می‌بینی؟",
+     "en": "Can you see the bird that is sitting on the roof?"
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k17",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen.",
+   "promptFA": "ضمیر موصولی را کامل کن.",
+   "promptEN": "Fill in the relative pronoun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich telefoniere mit der Frau, ___ eine Wohnung vermietet.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genus und Zahl kommen vom Nomen davor. Als Subjekt steht das Pronomen im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "جنس و تعداد از اسمِ قبل می‌آید. ضمیر فاعل است، پس Nominativ.",
+     "en": "Gender and number come from the noun before it. As the subject the pronoun is Nominativ."
+    },
+    {
+     "de": "Ich telefoniere mit der Frau, die eine Wohnung vermietet.",
+     "fa": "با خانمی که خانه‌ای اجاره می‌دهد تلفنی حرف می‌زنم.",
+     "en": "I'm on the phone with the woman who is renting out a flat."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k18",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist Herr Novak. Er leitet die Küche.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist Herr Novak, der die Küche leitet."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist Herr Novak, der die Küche leitet.",
+     "fa": "این آقای نوواک است که آشپزخانه را اداره می‌کند.",
+     "en": "This is Mr Novak, who runs the kitchen."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k19",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist die Station. Sie ist immer voll.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist die Station, die immer voll ist."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist die Station, die immer voll ist.",
+     "fa": "این بخشی است که همیشه پر است.",
+     "en": "This is the ward that is always full."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k20",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist das Gerät. Es misst den Blutdruck.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist das Gerät, das den Blutdruck misst."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist das Gerät, das den Blutdruck misst.",
+     "fa": "این دستگاهی است که فشار خون را اندازه می‌گیرد.",
+     "en": "This is the device that measures blood pressure."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k21",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das sind zwei Schüler. Sie machen hier ein Praktikum.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das sind zwei Schüler, die hier ein Praktikum machen."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das sind zwei Schüler, die hier ein Praktikum machen.",
+     "fa": "این‌ها دو دانش‌آموزند که اینجا کارآموزی می‌کنند.",
+     "en": "These are two pupils who are doing work experience here."
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k22",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist der Kollege. Er ist gerade angekommen.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist der Kollege, der gerade angekommen ist."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist der Kollege, der gerade angekommen ist.",
+     "fa": "این همکاری است که همین الان رسیده است.",
+     "en": "This is the colleague who has just arrived."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k23",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist die Ärztin. Sie kann Persisch sprechen.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist die Ärztin, die Persisch sprechen kann."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist die Ärztin, die Persisch sprechen kann.",
+     "fa": "این دکتری است که می‌تواند فارسی حرف بزند.",
+     "en": "This is the doctor who can speak Persian."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k24",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Meine Oma wohnt in Shiraz. Sie kocht sehr gut.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Meine Oma, die sehr gut kocht, wohnt in Shiraz."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Meine Oma, die sehr gut kocht, wohnt in Shiraz.",
+     "fa": "مادربزرگم که خیلی خوب آشپزی می‌کند در شیراز زندگی می‌کند.",
+     "en": "My grandma, who cooks very well, lives in Shiraz."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k25",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Cousin heiratet im Mai. Er lebt in Graz.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Mein Cousin, der in Graz lebt, heiratet im Mai."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Mein Cousin, der in Graz lebt, heiratet im Mai.",
+     "fa": "پسرعمویم که در گراتس زندگی می‌کند ماه مه ازدواج می‌کند.",
+     "en": "My cousin, who lives in Graz, is getting married in May."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k26",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Meine Freunde kommen heute Abend. Sie haben eine Band.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Meine Freunde, die eine Band haben, kommen heute Abend."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Meine Freunde, die eine Band haben, kommen heute Abend.",
+     "fa": "دوستانم که یک گروه موسیقی دارند امشب می‌آیند.",
+     "en": "My friends, who have a band, are coming this evening."
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k27",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Café ist sehr gemütlich. Es hat gestern geöffnet.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das Café, das gestern geöffnet hat, ist sehr gemütlich."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Das Café, das gestern geöffnet hat, ist sehr gemütlich.",
+     "fa": "کافه‌ای که دیروز باز شد خیلی دنج است.",
+     "en": "The café that opened yesterday is very cosy."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k28",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus war voll. Er ist um acht abgefahren.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Der Bus, der um acht abgefahren ist, war voll."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Der Bus, der um acht abgefahren ist, war voll.",
+     "fa": "اتوبوسی که ساعت هشت راه افتاد پر بود.",
+     "en": "The bus that left at eight was full."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k29",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Nachbarin sucht ihre Katze. Sie ist neu im Haus.",
+    "instructionDE": "Der zweite Satz wird ein Relativsatz mitten im ersten. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ی دوم را به شکل جمله‌ی موصولی وسط جمله‌ی اول بگذار. کل جمله را بنویس.",
+    "instructionEN": "Put the second sentence into the middle of the first one as a relative clause. Write the whole sentence.",
+    "correctAnswer": "Die Nachbarin, die neu im Haus ist, sucht ihre Katze."
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Die Nachbarin, die neu im Haus ist, sucht ihre Katze.",
+     "fa": "همسایه‌ای که تازه به خانه آمده دنبال گربه‌اش می‌گردد.",
+     "en": "The neighbour who is new in the building is looking for her cat."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k30",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Bäcker · ein Mann · Brot backen",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Bäcker ist ein Mann, der Brot backt."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Ein Bäcker ist ein Mann, der Brot backt.",
+     "fa": "نانوا مردی است که نان می‌پزد.",
+     "en": "A baker is a man who bakes bread."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k31",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "eine Pilotin · eine Frau · Flugzeuge fliegen",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Eine Pilotin ist eine Frau, die Flugzeuge fliegt."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Eine Pilotin ist eine Frau, die Flugzeuge fliegt.",
+     "fa": "خلبان زنی است که هواپیما می‌راند.",
+     "en": "A pilot is a woman who flies planes."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k32",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Lkw · ein Auto · schwere Sachen transportieren",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Lkw ist ein Auto, das schwere Sachen transportiert."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Ein Lkw ist ein Auto, das schwere Sachen transportiert.",
+     "fa": "کامیون ماشینی است که بار سنگین می‌برد.",
+     "en": "A lorry is a vehicle that carries heavy things."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k33",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Rabe · ein Vogel · schwarze Federn haben",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Rabe ist ein Vogel, der schwarze Federn hat."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Ein Rabe ist ein Vogel, der schwarze Federn hat.",
+     "fa": "کلاغ پرنده‌ای است که پرهای سیاه دارد.",
+     "en": "A raven is a bird that has black feathers."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k34",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das ist der Arzt, der arbeitet in Linz.",
+     "Das ist der Arzt, der in Linz arbeitet.",
+     "Das ist der Arzt, er in Linz arbeitet."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی موصولی فعل آخر می‌آید.",
+     "en": "In a relative clause the verb is at the end."
+    },
+    {
+     "de": "Das ist der Arzt, der in Linz arbeitet.",
+     "fa": "این دکتری است که در لینتس کار می‌کند.",
+     "en": "This is the doctor who works in Linz."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativsaetze-nominativ-k35",
+   "lessonSlug": "relativsaetze-nominativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Kind, das spielt dort, ist meine Nichte.",
+     "Das Kind, dort spielt, ist meine Nichte.",
+     "Das Kind, das dort spielt, ist meine Nichte."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Relativsatz steht direkt hinter dem Nomen, zwischen zwei Kommas.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی موصولی درست پشت اسم و بین دو ویرگول می‌آید.",
+     "en": "The relative clause stands right after the noun, between two commas."
+    },
+    {
+     "de": "Das Kind, das dort spielt, ist meine Nichte.",
+     "fa": "بچه‌ای که آنجا بازی می‌کند خواهرزاده‌ی من است.",
+     "en": "The child playing there is my niece."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k1",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Kollege, ___ mir oft hilft.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Das ist mein Kollege, der mir oft hilft.",
+     "fa": "این همکار من است که زیاد کمکم می‌کند.",
+     "en": "This is my colleague who often helps me."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k2",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Kollege, ___ ich gestern angerufen habe.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist mein Kollege, den ich gestern angerufen habe.",
+     "fa": "این همکار من است که دیروز به او زنگ زدم.",
+     "en": "This is my colleague I called yesterday."
+    }
+   ],
+   "symbole": [
+    "den=mAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k3",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Kollege, ___ ich ein Buch geliehen habe.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das ist mein Kollege, dem ich ein Buch geliehen habe.",
+     "fa": "این همکار من است که به او کتابی قرض دادم.",
+     "en": "This is my colleague I lent a book to."
+    }
+   ],
+   "symbole": [
+    "dem=mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k4",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist mein Kollege, ___ ich immer Kaffee trinke. (mit)",
+    "correctAnswer": "mit dem",
+    "alternatives": [
+     "mit den",
+     "mit der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist mein Kollege, mit dem ich immer Kaffee trinke.",
+     "fa": "این همکار من است که همیشه با او قهوه می‌خورم.",
+     "en": "This is my colleague I always have coffee with."
+    }
+   ],
+   "symbole": [
+    "mit dem=praep_dativ+mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k5",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist unsere Ärztin, ___ auch am Samstag arbeitet.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Das ist unsere Ärztin, die auch am Samstag arbeitet.",
+     "fa": "این دکتر ماست که شنبه هم کار می‌کند.",
+     "en": "This is our doctor who also works on Saturdays."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k6",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist unsere Ärztin, ___ alle sehr mögen.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist unsere Ärztin, die alle sehr mögen.",
+     "fa": "این دکتر ماست که همه خیلی دوستش دارند.",
+     "en": "This is our doctor everybody likes very much."
+    }
+   ],
+   "symbole": [
+    "die=fAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k7",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist unsere Ärztin, ___ ich vertraue.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das ist unsere Ärztin, der ich vertraue.",
+     "fa": "این دکتر ماست که به او اعتماد دارم.",
+     "en": "This is our doctor I trust."
+    }
+   ],
+   "symbole": [
+    "der=fDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k8",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist unsere Ärztin, ___ ich dir erzählt habe. (von)",
+    "correctAnswer": "von der",
+    "alternatives": [
+     "von die",
+     "von dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist unsere Ärztin, von der ich dir erzählt habe.",
+     "fa": "این دکتر ماست که درباره‌اش برایت تعریف کردم.",
+     "en": "This is our doctor I told you about."
+    }
+   ],
+   "symbole": [
+    "von der=praep_dativ+fDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k9",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ein Hotel, ___ direkt am See liegt.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "dem",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Das ist ein Hotel, das direkt am See liegt.",
+     "fa": "این هتلی است که درست کنار دریاچه است.",
+     "en": "This is a hotel that is right by the lake."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k10",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ein Hotel, ___ wir gebucht haben.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "dem",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist ein Hotel, das wir gebucht haben.",
+     "fa": "این هتلی است که رزرو کرده‌ایم.",
+     "en": "This is a hotel we have booked."
+    }
+   ],
+   "symbole": [
+    "das=nAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k11",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ein Hotel, ___ sie vier Sterne gegeben haben.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "das",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das ist ein Hotel, dem sie vier Sterne gegeben haben.",
+     "fa": "این هتلی است که به آن چهار ستاره داده‌اند.",
+     "en": "This is a hotel they gave four stars."
+    }
+   ],
+   "symbole": [
+    "dem=nDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k12",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist ein Hotel, ___ ich oft träume. (von)",
+    "correctAnswer": "von dem",
+    "alternatives": [
+     "von das",
+     "von der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist ein Hotel, von dem ich oft träume.",
+     "fa": "این هتلی است که زیاد خوابش را می‌بینم.",
+     "en": "This is a hotel I often dream about."
+    }
+   ],
+   "symbole": [
+    "von dem=praep_dativ+nDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k13",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das sind meine Freunde, ___ immer gute Laune haben.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "denen",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Das sind meine Freunde, die immer gute Laune haben.",
+     "fa": "این‌ها دوستان من‌اند که همیشه سرحال‌اند.",
+     "en": "These are my friends who are always in a good mood."
+    }
+   ],
+   "symbole": [
+    "die=pNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k14",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das sind meine Freunde, ___ ich seit der Schule kenne.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "denen",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das sind meine Freunde, die ich seit der Schule kenne.",
+     "fa": "این‌ها دوستان من‌اند که از مدرسه می‌شناسمشان.",
+     "en": "These are my friends I have known since school."
+    }
+   ],
+   "symbole": [
+    "die=pAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k15",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das sind meine Freunde, ___ ich alles sagen kann.",
+    "correctAnswer": "denen",
+    "alternatives": [
+     "den",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das sind meine Freunde, denen ich alles sagen kann.",
+     "fa": "این‌ها دوستان من‌اند که می‌توانم همه چیز را به آن‌ها بگویم.",
+     "en": "These are my friends I can tell everything."
+    }
+   ],
+   "symbole": [
+    "denen=pDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k16",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das sind meine Freunde, ___ wir seit einer Stunde warten. (auf)",
+    "correctAnswer": "auf die",
+    "alternatives": [
+     "auf denen",
+     "auf den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das sind meine Freunde, auf die wir seit einer Stunde warten.",
+     "fa": "این‌ها دوستان من‌اند که یک ساعت است منتظرشانیم.",
+     "en": "These are my friends we have been waiting for for an hour."
+    }
+   ],
+   "symbole": [
+    "die=pAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k17",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Programm, ___ gestern nicht funktioniert hat, läuft wieder.",
+    "correctAnswer": "das",
+    "alternatives": [
+     "dem",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Das Programm, das gestern nicht funktioniert hat, läuft wieder.",
+     "fa": "برنامه‌ای که دیروز کار نمی‌کرد دوباره کار می‌کند.",
+     "en": "The program that didn't work yesterday is running again."
+    }
+   ],
+   "symbole": [
+    "das=nNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k18",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Laptop, ___ ich neu bekommen habe, ist sehr leise.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Der Laptop, den ich neu bekommen habe, ist sehr leise.",
+     "fa": "لپ‌تاپ تازه‌ای که گرفته‌ام خیلی بی‌صداست.",
+     "en": "The new laptop I got is very quiet."
+    }
+   ],
+   "symbole": [
+    "den=mAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k19",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kollege, ___ ich den Drucker erklärt habe, war sehr dankbar.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "der",
+     "denen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Der Kollege, dem ich den Drucker erklärt habe, war sehr dankbar.",
+     "fa": "همکاری که طرز کار چاپگر را برایش توضیح دادم خیلی ممنون شد.",
+     "en": "The colleague I explained the printer to was very grateful."
+    }
+   ],
+   "symbole": [
+    "dem=mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k20",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Lampe, ___ über dem Tisch hängt, ist kaputt.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Die Lampe, die über dem Tisch hängt, ist kaputt.",
+     "fa": "چراغی که بالای میز آویزان است خراب است.",
+     "en": "The lamp hanging over the table is broken."
+    }
+   ],
+   "symbole": [
+    "die=fNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k21",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist der Stift, ___ ich am besten schreiben kann. (mit)",
+    "correctAnswer": "mit dem",
+    "alternatives": [
+     "mit den",
+     "mit das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist der Stift, mit dem ich am besten schreiben kann.",
+     "fa": "این مدادی است که با آن از همه بهتر می‌نویسم.",
+     "en": "This is the pen I can write best with."
+    }
+   ],
+   "symbole": [
+    "mit dem=praep_dativ+mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k22",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Relativpronomen, wenn nötig mit Präposition.",
+   "promptFA": "ضمیر موصولی را کامل کن، اگر لازم است با حرف اضافه.",
+   "promptEN": "Fill in the relative pronoun, with a preposition if needed.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kunden, ___ wir morgen sprechen, kommen aus Japan. (mit)",
+    "correctAnswer": "mit denen",
+    "alternatives": [
+     "mit den",
+     "mit die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Die Kunden, mit denen wir morgen sprechen, kommen aus Japan.",
+     "fa": "مشتری‌هایی که فردا با آن‌ها حرف می‌زنیم از ژاپن‌اند.",
+     "en": "The customers we are talking to tomorrow are from Japan."
+    }
+   ],
+   "symbole": [
+    "mit denen=praep_dativ+pDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k23",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann, dem ich geholfen habe, ist Lehrer.",
+    "instructionDE": "Mach zwei Sätze: zuerst den Hauptsatz, dann den Relativsatz. Wiederhole das Nomen. Schreib die ganzen Sätze.",
+    "instructionFA": "آن را دو جمله کن: اول جمله‌ی اصلی، بعد جمله‌ی موصولی. اسم را تکرار کن و کل جمله را بنویس.",
+    "instructionEN": "Make two sentences: first the main clause, then the relative clause. Repeat the noun. Write the whole sentences.",
+    "correctAnswer": "Der Mann ist Lehrer. Ich habe dem Mann geholfen."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Der Mann ist Lehrer. Ich habe dem Mann geholfen.",
+     "fa": "آن مرد معلم است. به آن مرد کمک کردم.",
+     "en": "The man is a teacher. I helped the man."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k24",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Nachbarn, mit denen wir feiern, kommen aus Syrien.",
+    "instructionDE": "Mach zwei Sätze: zuerst den Hauptsatz, dann den Relativsatz. Wiederhole das Nomen. Schreib die ganzen Sätze.",
+    "instructionFA": "آن را دو جمله کن: اول جمله‌ی اصلی، بعد جمله‌ی موصولی. اسم را تکرار کن و کل جمله را بنویس.",
+    "instructionEN": "Make two sentences: first the main clause, then the relative clause. Repeat the noun. Write the whole sentences.",
+    "correctAnswer": "Die Nachbarn kommen aus Syrien. Wir feiern mit den Nachbarn."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Die Nachbarn kommen aus Syrien. Wir feiern mit den Nachbarn.",
+     "fa": "همسایه‌ها اهل سوریه‌اند. با همسایه‌ها جشن می‌گیریم.",
+     "en": "The neighbours come from Syria. We are celebrating with the neighbours."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k25",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Schlüssel, den ich suche, ist klein.",
+    "instructionDE": "Mach zwei Sätze: zuerst den Hauptsatz, dann den Relativsatz. Wiederhole das Nomen. Schreib die ganzen Sätze.",
+    "instructionFA": "آن را دو جمله کن: اول جمله‌ی اصلی، بعد جمله‌ی موصولی. اسم را تکرار کن و کل جمله را بنویس.",
+    "instructionEN": "Make two sentences: first the main clause, then the relative clause. Repeat the noun. Write the whole sentences.",
+    "correctAnswer": "Der Schlüssel ist klein. Ich suche den Schlüssel."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Der Schlüssel ist klein. Ich suche den Schlüssel.",
+     "fa": "کلید کوچک است. دنبال کلید می‌گردم.",
+     "en": "The key is small. I am looking for the key."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k26",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Stadt, aus der er kommt, liegt am Meer.",
+    "instructionDE": "Mach zwei Sätze: zuerst den Hauptsatz, dann den Relativsatz. Wiederhole das Nomen. Schreib die ganzen Sätze.",
+    "instructionFA": "آن را دو جمله کن: اول جمله‌ی اصلی، بعد جمله‌ی موصولی. اسم را تکرار کن و کل جمله را بنویس.",
+    "instructionEN": "Make two sentences: first the main clause, then the relative clause. Repeat the noun. Write the whole sentences.",
+    "correctAnswer": "Die Stadt liegt am Meer. Er kommt aus der Stadt."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Die Stadt liegt am Meer. Er kommt aus der Stadt.",
+     "fa": "شهر کنار دریاست. او اهل آن شهر است.",
+     "en": "The town is by the sea. He comes from the town."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k27",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Frau, der das Rad gehört, heißt Mia.",
+    "instructionDE": "Mach zwei Sätze: zuerst den Hauptsatz, dann den Relativsatz. Wiederhole das Nomen. Schreib die ganzen Sätze.",
+    "instructionFA": "آن را دو جمله کن: اول جمله‌ی اصلی، بعد جمله‌ی موصولی. اسم را تکرار کن و کل جمله را بنویس.",
+    "instructionEN": "Make two sentences: first the main clause, then the relative clause. Repeat the noun. Write the whole sentences.",
+    "correctAnswer": "Die Frau heißt Mia. Das Rad gehört der Frau."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Die Frau heißt Mia. Das Rad gehört der Frau.",
+     "fa": "آن خانم میا نام دارد. دوچرخه مال آن خانم است.",
+     "en": "The woman is called Mia. The bike belongs to the woman."
+    }
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k28",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist der Koch. Alle reden von dem Koch.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist der Koch, von dem alle reden."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist der Koch, von dem alle reden.",
+     "fa": "این آشپزی است که همه از او حرف می‌زنند.",
+     "en": "This is the cook everyone is talking about."
+    }
+   ],
+   "symbole": [
+    "von dem=praep_dativ+mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k29",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist die Tasche. Ich suche die Tasche seit gestern.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist die Tasche, die ich seit gestern suche."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist die Tasche, die ich seit gestern suche.",
+     "fa": "این کیفی است که از دیروز دنبالش می‌گردم.",
+     "en": "This is the bag I have been looking for since yesterday."
+    }
+   ],
+   "symbole": [
+    "die=fAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k30",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist das Kind. Ich passe auf das Kind auf.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist das Kind, auf das ich aufpasse."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist das Kind, auf das ich aufpasse.",
+     "fa": "این بچه‌ای است که مراقبش هستم.",
+     "en": "This is the child I am looking after."
+    }
+   ],
+   "symbole": [
+    "das=nAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k31",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das sind die Gäste. Das Essen schmeckt den Gästen.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das sind die Gäste, denen das Essen schmeckt."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das sind die Gäste, denen das Essen schmeckt.",
+     "fa": "این‌ها مهمان‌هایی‌اند که غذا به آن‌ها مزه می‌دهد.",
+     "en": "These are the guests who like the food."
+    }
+   ],
+   "symbole": [
+    "denen=pDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k32",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich gratuliere dem Kollegen. Der Kollege hat heute Geburtstag.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ich gratuliere dem Kollegen, der heute Geburtstag hat."
+   },
+   "explanationAfterAnswerDE": "Das Pronomen ist das Subjekt im Relativsatz: Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر در جمله‌ی موصولی فاعل است: Nominativ.",
+     "en": "The pronoun is the subject of the relative clause: Nominativ."
+    },
+    {
+     "de": "Ich gratuliere dem Kollegen, der heute Geburtstag hat.",
+     "fa": "به همکاری تبریک می‌گویم که امروز تولدش است.",
+     "en": "I congratulate the colleague whose birthday it is today."
+    }
+   ],
+   "symbole": [
+    "der=mNp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k33",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist der Film. Ich habe den Film schon gesehen.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist der Film, den ich schon gesehen habe."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist der Film, den ich schon gesehen habe.",
+     "fa": "این فیلمی است که قبلاً دیده‌ام.",
+     "en": "This is the film I have already seen."
+    }
+   ],
+   "symbole": [
+    "den=mAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k34",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist die Firma. Er arbeitet für die Firma.",
+    "instructionDE": "Verbinde die zwei Sätze mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با یک جمله‌ی موصولی به هم وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the two sentences with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Das ist die Firma, für die er arbeitet."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist die Firma, für die er arbeitet.",
+     "fa": "این شرکتی است که برایش کار می‌کند.",
+     "en": "This is the company he works for."
+    }
+   ],
+   "symbole": [
+    "für die=praep_akkusativ+fAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k35",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "multipleChoice",
+   "promptDE": "„Das ist der Saft, den ich am liebsten trinke.“ Welches Genus und welcher Kasus ist das Relativpronomen?",
+   "promptFA": "ضمیر موصولی چه جنس و چه حالتی دارد؟",
+   "promptEN": "Which gender and case is the relative pronoun?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "maskulin, Dativ",
+     "maskulin, Akkusativ",
+     "neutrum, Akkusativ"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Das ist der Saft, den ich am liebsten trinke.",
+     "fa": "این آبمیوه‌ای است که از همه بیشتر دوست دارم.",
+     "en": "This is the juice I like best."
+    }
+   ],
+   "symbole": [
+    "den=mAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k36",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "multipleChoice",
+   "promptDE": "„Kennst du die Friseurin, zu der ich immer gehe?“ Welches Genus und welcher Kasus ist das Relativpronomen?",
+   "promptFA": "ضمیر موصولی چه جنس و چه حالتی دارد؟",
+   "promptEN": "Which gender and case is the relative pronoun?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "feminin, Dativ",
+     "maskulin, Nominativ",
+     "feminin, Akkusativ"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Kennst du die Friseurin, zu der ich immer gehe?",
+     "fa": "آرایشگری را که همیشه پیشش می‌روم می‌شناسی؟",
+     "en": "Do you know the hairdresser I always go to?"
+    }
+   ],
+   "symbole": [
+    "zu der=praep_dativ+fDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k37",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "multipleChoice",
+   "promptDE": "„Das sind die Kinder, denen ich abends vorlese.“ Welches Genus und welcher Kasus ist das Relativpronomen?",
+   "promptFA": "ضمیر موصولی چه جنس و چه حالتی دارد؟",
+   "promptEN": "Which gender and case is the relative pronoun?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Plural, Dativ",
+     "Plural, Akkusativ",
+     "maskulin, Akkusativ"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Das sind die Kinder, denen ich abends vorlese.",
+     "fa": "این‌ها بچه‌هایی‌اند که شب‌ها برایشان کتاب می‌خوانم.",
+     "en": "These are the children I read to in the evening."
+    }
+   ],
+   "symbole": [
+    "denen=pDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k38",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "multipleChoice",
+   "promptDE": "„Das Dorf, in dem sie wohnt, ist winzig.“ Welches Genus und welcher Kasus ist das Relativpronomen?",
+   "promptFA": "ضمیر موصولی چه جنس و چه حالتی دارد؟",
+   "promptEN": "Which gender and case is the relative pronoun?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "neutrum, Dativ",
+     "maskulin, Dativ",
+     "neutrum, Akkusativ"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das Dorf, in dem sie wohnt, ist winzig.",
+     "fa": "روستایی که در آن زندگی می‌کند خیلی کوچک است.",
+     "en": "The village she lives in is tiny."
+    }
+   ],
+   "symbole": [
+    "dem=nDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k39",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "multipleChoice",
+   "promptDE": "„Das ist die Stelle, um die ich mich bewerbe.“ Welches Genus und welcher Kasus ist das Relativpronomen?",
+   "promptFA": "ضمیر موصولی چه جنس و چه حالتی دارد؟",
+   "promptEN": "Which gender and case is the relative pronoun?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "feminin, Dativ",
+     "feminin, Akkusativ",
+     "Plural, Nominativ"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Das ist die Stelle, um die ich mich bewerbe.",
+     "fa": "این شغلی است که برایش درخواست می‌دهم.",
+     "en": "This is the job I am applying for."
+    }
+   ],
+   "symbole": [
+    "um die=praep_akkusativ+fAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k40",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "eine Schere · ein Ding · Man schneidet Papier mit dem Ding.",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Eine Schere ist ein Ding, mit dem man Papier schneidet."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Eine Schere ist ein Ding, mit dem man Papier schneidet.",
+     "fa": "قیچی چیزی است که با آن کاغذ می‌برند.",
+     "en": "Scissors are a thing you cut paper with."
+    }
+   ],
+   "symbole": [
+    "mit dem=praep_dativ+nDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k41",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Stuhl · ein Möbelstück · Man sitzt auf dem Möbelstück.",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Stuhl ist ein Möbelstück, auf dem man sitzt."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Ein Stuhl ist ein Möbelstück, auf dem man sitzt.",
+     "fa": "صندلی وسیله‌ای است که رویش می‌نشینند.",
+     "en": "A chair is a piece of furniture you sit on."
+    }
+   ],
+   "symbole": [
+    "dem=nDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k42",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Schal · ein Kleidungsstück · Man trägt das Kleidungsstück am Hals.",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Schal ist ein Kleidungsstück, das man am Hals trägt."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Akkusativ می‌خواهد.",
+     "en": "The verb in the relative clause needs the Akkusativ."
+    },
+    {
+     "de": "Ein Schal ist ein Kleidungsstück, das man am Hals trägt.",
+     "fa": "شال لباسی است که دور گردن می‌اندازند.",
+     "en": "A scarf is a piece of clothing you wear round your neck."
+    }
+   ],
+   "symbole": [
+    "das=nAp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k43",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Nachbar · ein Mensch · Man wohnt neben dem Menschen.",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Nachbar ist ein Mensch, neben dem man wohnt."
+   },
+   "explanationAfterAnswerDE": "Die Präposition steht vor dem Relativpronomen und bestimmt den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه قبل از ضمیر موصولی می‌آید و حالت را تعیین می‌کند.",
+     "en": "The preposition stands before the relative pronoun and decides the case."
+    },
+    {
+     "de": "Ein Nachbar ist ein Mensch, neben dem man wohnt.",
+     "fa": "همسایه کسی است که کنارش زندگی می‌کنند.",
+     "en": "A neighbour is a person you live next to."
+    }
+   ],
+   "symbole": [
+    "dem=mDp"
+   ]
+  },
+  {
+   "id": "ex-relativpronomen-relativsaetze-k44",
+   "lessonSlug": "relativpronomen-relativsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ein Freund · ein Mensch · Man kann dem Menschen vertrauen.",
+    "instructionDE": "Erkläre das Wort mit einem Relativsatz. Schreib den ganzen Satz.",
+    "instructionFA": "کلمه را با یک جمله‌ی موصولی توضیح بده. کل جمله را بنویس.",
+    "instructionEN": "Explain the word with a relative clause. Write the whole sentence.",
+    "correctAnswer": "Ein Freund ist ein Mensch, dem man vertrauen kann."
+   },
+   "explanationAfterAnswerDE": "Das Verb im Relativsatz braucht den Dativ. Im Plural heißt es denen.",
+   "erklaerung": [
+    {
+     "fa": "فعلِ جمله‌ی موصولی Dativ می‌خواهد. در جمع denen می‌آید.",
+     "en": "The verb in the relative clause needs the Dativ. In the plural it is denen."
+    },
+    {
+     "de": "Ein Freund ist ein Mensch, dem man vertrauen kann.",
+     "fa": "دوست کسی است که می‌شود به او اعتماد کرد.",
+     "en": "A friend is a person you can trust."
+    }
+   ],
+   "symbole": [
+    "dem=mDp"
    ]
   }
  ]

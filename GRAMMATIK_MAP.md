@@ -181,7 +181,7 @@ Lekt. = Position im linearen Lernpfad („Lektionen"-Ansicht) · — = Vertiefun
 | 62 | `partizipien-als-adjektive` | Partizipien als Adjektive | Partizip به‌عنوان صفت | B1 | adjektive | attribute | LIVE → `/grammatik/lektion/partizipien-als-adjektive` |
 | 63 | `partikeln` | Partikeln (Modalpartikeln) | واژه‌های تأکیدی (Partikeln) | B1 | adverbien | angaben | LIVE → `/grammatik/lektion/partikeln` |
 | 64 | `demonstrativpronomen` | Demonstrativpronomen | ضمیر اشاره | B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/demonstrativpronomen` |
-| 65 | `relativpronomen-relativsaetze` | Relativpronomen und Relativsätze | ضمیر موصولی و جملات موصولی | B1 | pronomen | attribute | LIVE → `/grammatik/lektion/relativpronomen-relativsaetze` |
+| 65 | `relativpronomen-relativsaetze` | Relativpronomen in allen Fällen: den, dem, mit denen | جمله‌ی موصولی ۲: همه‌ی حالت‌ها و حرف اضافه | B1 | pronomen | attribute | LIVE → `/grammatik/lektion/relativpronomen-relativsaetze` |
 | 66 | `pronomen-es` | Das Pronomen 'es' | ضمیر «es» | B1 | pronomen | nominalgruppe | LIVE → `/grammatik/lektion/pronomen-es` |
 | 67 | `praepositionen-genitiv` | Präpositionen mit Genitiv | حرف‌اضافه با Genitiv | B1 | praepositionen | angaben | LIVE → `/grammatik/lektion/praepositionen-genitiv` |
 | 68 | `attribute` | Attribute | صفات و وابسته‌های توصیفی (Attribute) | B1 | satzlehre | attribute | LIVE → `/grammatik/lektion/attribute` |

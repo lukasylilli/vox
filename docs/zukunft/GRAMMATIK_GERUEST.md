@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۷ ✅ (2026-12-31):** فصل‌های A69 تا A72 (Infinitiv بدون zu، جمله‌ی موصولی ۱ و ۲، wenn و als) کامل شد؛ درس تازه: `relativsaetze-nominativ` (A70، فصل خالی بود؛ دو تمرین با `key` جابه‌جا شد)، `relativpronomen-relativsaetze` از نو مرتب شد. بدون تصویر.
+
 **مرحله‌ی ۴، دور ۱۶ ✅ (2026-12-31):** فصل‌های A65 تا A68 (صفت به‌جای اسم، سؤال غیرمستقیم، Infinitiv با zu) کامل شد؛ درس تازه لازم نبود. دو درس صفت مثل کتاب جدا شد: `adjektive-als-nomen` فقط آدم‌ها، `adjektive-als-nomen-genauer` فقط چیزها (۵ تمرین با `key` جابه‌جا شد). ۱۲ بخش توضیح تازه، ۱۷۲ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۱۵ ✅ (2026-12-31):** فصل‌های A61 تا A64 (lassen، فعل‌های وضعیت، Genitiv، n-Deklination) کامل شد؛ درس تازه: `lassen` (A61، فصل خالی بود). ۱۰ بخش توضیح تازه در درس‌های موجود (فهرست گروه‌های n-Deklination یکی شد)، ۱۸۴ تمرین، بدون تصویر.
@@ -270,10 +272,10 @@
 |---|---|---|---|---|---|---|
 | A67 | Indirekte Fragen | B1 | 158 | ✅ | ✅ | ✅ |
 | A68 | Infinitiv mit zu | B1 | 160 | ✅ | ✅ | ✅ |
-| A69 | Infinitiv ohne zu | B1 | 162 | ✅ | ✅ | [ ] |
-| A70 | Relativsätze, Teil 1 | B1 | 164 | ✅ | خالی | [ ] |
-| A71 | Relativsätze, Teil 2 (mit Präposition) | B1 | 166 | ✅ | ✅ | [ ] |
-| A72 | Temporalsätze: wenn und als | B1 | 168 | ✅ | ✅ | [ ] |
+| A69 | Infinitiv ohne zu | B1 | 162 | ✅ | ✅ | ✅ |
+| A70 | Relativsätze, Teil 1 | B1 | 164 | ✅ | ✅ | ✅ |
+| A71 | Relativsätze, Teil 2 (mit Präposition) | B1 | 166 | ✅ | ✅ | ✅ |
+| A72 | Temporalsätze: wenn und als | B1 | 168 | ✅ | ✅ | ✅ |
 | A73 | Temporalsätze: während, bevor, nachdem, seit | B1 | 170 | ✅ | ✅ | [ ] |
 | A74 | Finalsätze | B1 | 172 | ✅ | ✅ | [ ] |
 | A75 | Zweiteilige Konnektoren | B1 | 174 | ✅ | ✅ | [ ] |
@@ -540,6 +542,7 @@
 | A67 Indirekte Fragen | B1 | 158، 159 | `indirekte-fragesaetze` (A2 ⇐ حالا B1) · `indirekte-fragen-genauer` |
 | A68 Infinitiv mit zu | B1 | 160، 161 | `infinitivsaetze` · `zu-dass` |
 | A69 Infinitiv ohne zu | B1 | 162، 163 | `infinitiv-ohne-zu` |
+| A70 Relativsätze, Teil 1 | B1 | 164، 165 | `relativsaetze-nominativ` (تازه، دور ۱۷) |
 | A71 Relativsätze, Teil 2 (mit Präposition) | B1 | 166، 167 | `relativpronomen-relativsaetze` |
 | A72 Temporalsätze: wenn und als | B1 | 168، 169 | `wenn-als` (A2 ⇐ حالا B1) |
 | A73 Temporalsätze: während, bevor, nachdem, seit | B1 | 170، 171 | `waehrend-temporal` · `bevor-nachdem` · `seitdem-sobald` |
@@ -553,7 +556,7 @@
 
 **برای مرحله‌ی ۴ یادت باشد (از خود صفحه‌ها):**
 - در فصل‌های A1 بعضی تمرین‌ها کنارشان علامت A2 دارند (مثلاً A9 تمرین ۵ تا ۸). درس همان سطح فصل را دارد.
-- `relativpronomen-relativsaetze` هر دو فصل A70 و A71 را دارد ⇒ بخش آسان به A70.
+- `relativpronomen-relativsaetze`: بخش آسان در دور ۱۷ درس جدا شد: `relativsaetze-nominativ` (A70).
 - `passiv-mit-modalverb`: برای B15 نگه داشته شد. پایه‌اش (زمان حال و Präteritum) از دور ۱۴ در `vorgangspassiv` و `passiv-vergangenheit` هست.
 - اختلاف خود کتاب: A17 (Dativ) در فهرست بی‌علامت = A1، ولی بالای صفحه‌ی ۴۴ علامت A2 دارد · A40 در فهرست A2، ولی صفحه‌ی ۹۸ بی‌علامت است. تصمیم Lukas: طبق فهرست.
 - ترتیب داخل فصل از ترتیب کاتالوگ می‌آید؛ در A42 باید `nebensaetze-einfuehrung` اول و `modalverben-nebensatz` آخر باشد، در A49 `praeteritum` اول. در پایان مرحله‌ی ۲، همراه شماره‌ی Lektion بر اساس فصل، درست شود.
@@ -848,4 +851,8 @@
 | **A66** | 51 | 11 | 52 |
 | **A67** | 46 | 18 | 60 |
 | **A68** | 51 | 19 | 68 |
+| **A69** | 48 | 11 | 51 |
+| **A70** | 34 | 0 | 41 |
+| **A71** | 45 | 11 | 53 |
+| **A72** | 39 | 10 | 45 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

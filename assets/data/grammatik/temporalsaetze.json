@@ -145,6 +145,94 @@
        "en": "English \"if\" has two translations: wenn for a condition, ob for \"whether\"."
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Diese Wörter helfen bei der Wahl",
+     "headingFA": "کلمه‌های راهنما",
+     "headingEN": "Words that help you choose",
+     "bodyDE": "gestern, letztes Jahr, damals, mit zehn Jahren zeigen: einmal in der Vergangenheit, also als. immer, jedes Mal, oft, morgen, nächste Woche zeigen: wenn.",
+     "teile": [
+      {
+       "fa": "این کلمه‌ها نشان می‌دهند کدام درست است:",
+       "en": "These words show which one is right:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gestern, letzte Woche, 2015",
+         "fa": "با als",
+         "en": "with als"
+        },
+        {
+         "de": "damals, zum ersten Mal",
+         "fa": "با als",
+         "en": "with als"
+        },
+        {
+         "de": "immer, jedes Mal, oft",
+         "fa": "با wenn",
+         "en": "with wenn"
+        },
+        {
+         "de": "morgen, nächstes Jahr",
+         "fa": "با wenn",
+         "en": "with wenn"
+        }
+       ]
+      },
+      {
+       "de": "**Als** ich **gestern** nach Hause kam, war es dunkel.",
+       "fa": "دیروز وقتی به خانه رسیدم هوا تاریک بود.",
+       "en": "When I got home yesterday, it was dark.",
+       "symbole": [
+        "Als=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "**Jedes Mal, wenn** ich nach Hause kam, war es dunkel.",
+       "fa": "هر بار که به خانه می‌رسیدم هوا تاریک بود.",
+       "en": "Every time I got home, it was dark.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nebensatz zuerst: Danach kommt sofort das Verb",
+     "headingFA": "اگر جمله‌ی فرعی اول بیاید، بعدش فوراً فعل است",
+     "headingEN": "Subordinate clause first: the verb follows at once",
+     "bodyDE": "Steht der Nebensatz mit wenn oder als vorne, ist er Position 1. Nach dem Komma kommt sofort das Verb des Hauptsatzes. So treffen sich zwei Verben am Komma.",
+     "teile": [
+      {
+       "fa": "جمله‌ی فرعی جای اول را می‌گیرد. پس بعد از ویرگول فعل جمله‌ی اصلی می‌آید و دو فعل کنار هم می‌افتند:",
+       "en": "The subordinate clause takes first position. So after the comma comes the verb of the main clause, and two verbs meet at the comma:"
+      },
+      {
+       "de": "Wenn du Zeit **hast**, **können** wir reden.",
+       "fa": "اگر وقت داشته باشی، می‌توانیم حرف بزنیم.",
+       "en": "If you have time, we can talk.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "Wenn du Zeit hast, wir können reden.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Wir können reden, **wenn** du Zeit **hast**.",
+       "fa": "اگر وقت داشته باشی، می‌توانیم حرف بزنیم.",
+       "en": "We can talk if you have time.",
+       "symbole": [
+        "wenn=konnektor_unterordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -252,8 +340,8 @@
       {
        "rowLabel": "wenn",
        "cells": [
-        "immer wieder, jede Zeit",
-        "Immer wenn es regnete, …"
+        "immer wieder",
+        "Immer wenn ich …"
        ]
       },
       {
@@ -286,7 +374,39 @@
     "ex-wennals-5",
     "ex-wennals-6",
     "ex-wennals-7",
-    "ex-wennals-8"
+    "ex-wennals-8",
+    "ex-wenn-als-k1",
+    "ex-wenn-als-k2",
+    "ex-wenn-als-k3",
+    "ex-wenn-als-k4",
+    "ex-wenn-als-k5",
+    "ex-wenn-als-k6",
+    "ex-wenn-als-k7",
+    "ex-wenn-als-k8",
+    "ex-wenn-als-k9",
+    "ex-wenn-als-k10",
+    "ex-wenn-als-k11",
+    "ex-wenn-als-k12",
+    "ex-wenn-als-k13",
+    "ex-wenn-als-k14",
+    "ex-wenn-als-k15",
+    "ex-wenn-als-k16",
+    "ex-wenn-als-k17",
+    "ex-wenn-als-k18",
+    "ex-wenn-als-k19",
+    "ex-wenn-als-k20",
+    "ex-wenn-als-k21",
+    "ex-wenn-als-k22",
+    "ex-wenn-als-k23",
+    "ex-wenn-als-k24",
+    "ex-wenn-als-k25",
+    "ex-wenn-als-k26",
+    "ex-wenn-als-k27",
+    "ex-wenn-als-k28",
+    "ex-wenn-als-k29",
+    "ex-wenn-als-k30",
+    "ex-wenn-als-k31",
+    "ex-wenn-als-k32"
    ]
   },
   {
@@ -2579,6 +2699,1026 @@
    ],
    "symbole": [
     "bis=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k1",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du kommst am Samstag. Wir können grillen.",
+    "instructionDE": "Verbinde die Sätze mit wenn. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با wenn وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with wenn. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Wenn du am Samstag kommst, können wir grillen."
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn du am Samstag kommst, können wir grillen.",
+     "fa": "اگر شنبه بیایی، می‌توانیم کباب درست کنیم.",
+     "en": "If you come on Saturday, we can have a barbecue."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k2",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe Urlaub. Ich fahre ans Meer.",
+    "instructionDE": "Verbinde die Sätze mit wenn. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با wenn وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with wenn. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Wenn ich Urlaub habe, fahre ich ans Meer."
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn ich Urlaub habe, fahre ich ans Meer.",
+     "fa": "وقتی مرخصی دارم، می‌روم کنار دریا.",
+     "en": "When I have time off, I go to the seaside."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k3",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Essen ist fertig. Ich rufe euch.",
+    "instructionDE": "Verbinde die Sätze mit wenn. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با wenn وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with wenn. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Wenn das Essen fertig ist, rufe ich euch."
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn das Essen fertig ist, rufe ich euch.",
+     "fa": "وقتی غذا آماده شد، صدایتان می‌کنم.",
+     "en": "When the food is ready, I'll call you."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k4",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Drucker ist kaputt. Du musst den Techniker anrufen.",
+    "instructionDE": "Verbinde die Sätze mit wenn. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با wenn وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with wenn. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Wenn der Drucker kaputt ist, musst du den Techniker anrufen."
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn der Drucker kaputt ist, musst du den Techniker anrufen.",
+     "fa": "اگر چاپگر خراب است، باید به تعمیرکار زنگ بزنی.",
+     "en": "If the printer is broken, you have to call the technician."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k5",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist eingestiegen. Der Zug ist sofort abgefahren.",
+    "instructionDE": "Verbinde die Sätze mit als. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با als وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with als. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Als sie eingestiegen ist, ist der Zug sofort abgefahren."
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als sie eingestiegen ist, ist der Zug sofort abgefahren.",
+     "fa": "وقتی سوار شد، قطار فوراً راه افتاد.",
+     "en": "When she got on, the train left at once."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k6",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat die Prüfung bestanden. Seine Familie hat gefeiert.",
+    "instructionDE": "Verbinde die Sätze mit als. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با als وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with als. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Als er die Prüfung bestanden hat, hat seine Familie gefeiert."
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als er die Prüfung bestanden hat, hat seine Familie gefeiert.",
+     "fa": "وقتی در امتحان قبول شد، خانواده‌اش جشن گرفت.",
+     "en": "When he passed the exam, his family celebrated."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k7",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hatte Fieber. Meine Mutter ist bei mir geblieben.",
+    "instructionDE": "Verbinde die Sätze mit als. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با als وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with als. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Als ich Fieber hatte, ist meine Mutter bei mir geblieben."
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich Fieber hatte, ist meine Mutter bei mir geblieben.",
+     "fa": "وقتی تب داشتم، مادرم پیشم ماند.",
+     "en": "When I had a temperature, my mother stayed with me."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k8",
+   "lessonSlug": "wenn-als",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind angekommen. Das Hotel war geschlossen.",
+    "instructionDE": "Verbinde die Sätze mit als. Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با als وصل کن. با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with als. Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Als wir angekommen sind, war das Hotel geschlossen."
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als wir angekommen sind, war das Hotel geschlossen.",
+     "fa": "وقتی رسیدیم، هتل بسته بود.",
+     "en": "When we arrived, the hotel was closed."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k9",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ er morgen frei hat, gehen wir wandern.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Als",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn er morgen frei hat, gehen wir wandern.",
+     "fa": "اگر فردا آزاد باشد، می‌رویم کوه‌پیمایی.",
+     "en": "If he is off tomorrow, we'll go hiking."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k10",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ er gestern frei hatte, sind wir gewandert.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als er gestern frei hatte, sind wir gewandert.",
+     "fa": "دیروز که آزاد بود، رفتیم کوه‌پیمایی.",
+     "en": "When he was off yesterday, we went hiking."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k11",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich nächsten Monat nach Wien fahre, besuche ich Oma.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Als",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn ich nächsten Monat nach Wien fahre, besuche ich Oma.",
+     "fa": "ماه بعد که به وین بروم، به دیدن مادربزرگ می‌روم.",
+     "en": "When I go to Vienna next month, I'll visit grandma."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k12",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich letzten Monat in Wien war, hat es geschneit.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich letzten Monat in Wien war, hat es geschneit.",
+     "fa": "ماه پیش که در وین بودم، برف آمد.",
+     "en": "When I was in Vienna last month, it snowed."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k13",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ sie 2015 nach Österreich kam, sprach sie kein Deutsch.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als sie 2015 nach Österreich kam, sprach sie kein Deutsch.",
+     "fa": "سال ۲۰۱۵ که به اتریش آمد، آلمانی بلد نبود.",
+     "en": "When she came to Austria in 2015, she spoke no German."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k14",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ sie heute einkaufen geht, versteht sie jedes Wort.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Als",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn sie heute einkaufen geht, versteht sie jedes Wort.",
+     "fa": "امروز که خرید می‌رود، هر کلمه‌ای را می‌فهمد.",
+     "en": "When she goes shopping today, she understands every word."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k15",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich vor zehn Minuten angerufen habe, war besetzt.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich vor zehn Minuten angerufen habe, war besetzt.",
+     "fa": "ده دقیقه پیش که زنگ زدم، اشغال بود.",
+     "en": "When I called ten minutes ago, the line was busy."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k16",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du später anrufst, bin ich schon im Bett.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Als",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn du später anrufst, bin ich schon im Bett.",
+     "fa": "اگر دیرتر زنگ بزنی، دیگر در تختم.",
+     "en": "If you call later, I'll already be in bed."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k17",
+   "lessonSlug": "wenn-als",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich habe tief geschlafen,",
+      "right": "als du gestern angerufen hast."
+     },
+     {
+      "left": "Sag mir Bescheid,",
+      "right": "wenn du etwas brauchst."
+     },
+     {
+      "left": "Er hat geheiratet,",
+      "right": "als er dreißig war."
+     },
+     {
+      "left": "Melden Sie sich bitte,",
+      "right": "wenn Sie Fragen haben."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Zeit im Satz zeigt, was passt: Vergangenheit oder Gegenwart und Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "زمان جمله نشان می‌دهد کدام می‌خورد: گذشته یا حال و آینده.",
+     "en": "The tense shows what fits: past, or present and future."
+    }
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k18",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jedes Mal, ___ das Telefon klingelte, lief ich hin.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: in der Vergangenheit nur, wenn etwas immer wieder passierte",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn در گذشته فقط برای کاری است که بارها تکرار شده.",
+     "en": "wenn in the past only for something that happened again and again."
+    },
+    {
+     "de": "Jedes Mal, wenn das Telefon klingelte, lief ich hin.",
+     "fa": "هر بار که تلفن زنگ می‌زد، می‌دویدم سمتش.",
+     "en": "Every time the phone rang, I ran to it."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k19",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und ___ es gestern endlich mein Bruder war, weinte ich vor Freude.",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wenn",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Und als es gestern endlich mein Bruder war, weinte ich vor Freude.",
+     "fa": "و دیروز که بالاخره برادرم بود، از خوشحالی گریه کردم.",
+     "en": "And when it finally was my brother yesterday, I cried with joy."
+    }
+   ],
+   "symbole": [
+    "als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k20",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich zum ersten Mal geflogen bin, hatte ich große Angst.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich zum ersten Mal geflogen bin, hatte ich große Angst.",
+     "fa": "اولین بار که سوار هواپیما شدم، خیلی می‌ترسیدم.",
+     "en": "When I flew for the first time, I was very scared."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k21",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Später war ich nie mehr nervös, ___ ich geflogen bin.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: in der Vergangenheit nur, wenn etwas immer wieder passierte",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn در گذشته فقط برای کاری است که بارها تکرار شده.",
+     "en": "wenn in the past only for something that happened again and again."
+    },
+    {
+     "de": "Später war ich nie mehr nervös, wenn ich geflogen bin.",
+     "fa": "بعدها دیگر هیچ‌وقت موقع پرواز مضطرب نبودم.",
+     "en": "Later I was never nervous again when I flew."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k22",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Früher gab es immer Kuchen, ___ wir Oma besucht haben.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: in der Vergangenheit nur, wenn etwas immer wieder passierte",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn در گذشته فقط برای کاری است که بارها تکرار شده.",
+     "en": "wenn in the past only for something that happened again and again."
+    },
+    {
+     "de": "Früher gab es immer Kuchen, wenn wir Oma besucht haben.",
+     "fa": "قدیم‌ها هر وقت به دیدن مادربزرگ می‌رفتیم کیک بود.",
+     "en": "In the past there was always cake when we visited grandma."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k23",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nur einmal, ___ sie krank war, gab es keinen.",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wenn",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Nur einmal, als sie krank war, gab es keinen.",
+     "fa": "فقط یک بار که مریض بود، کیک نبود.",
+     "en": "Only once, when she was ill, there wasn't any."
+    }
+   ],
+   "symbole": [
+    "als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k24",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Immer ___ ich Nachtdienst hatte, habe ich am Tag geschlafen.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: in der Vergangenheit nur, wenn etwas immer wieder passierte",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn در گذشته فقط برای کاری است که بارها تکرار شده.",
+     "en": "wenn in the past only for something that happened again and again."
+    },
+    {
+     "de": "Immer wenn ich Nachtdienst hatte, habe ich am Tag geschlafen.",
+     "fa": "هر وقت شیفت شب داشتم، روز می‌خوابیدم.",
+     "en": "Whenever I was on nights, I slept during the day."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k25",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "wenn oder als? Ergänze.",
+   "promptFA": "کدام درست است: wenn یا als؟ کامل کن.",
+   "promptEN": "wenn or als? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich meinen ersten Nachtdienst hatte, war ich sehr müde.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich meinen ersten Nachtdienst hatte, war ich sehr müde.",
+     "fa": "وقتی اولین شیفت شبم را داشتم، خیلی خسته بودم.",
+     "en": "When I had my first night shift, I was very tired."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k26",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Stell dir vor, ___ ich gestern in den Bus steigen wollte, war meine Geldtasche weg!",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wenn",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Stell dir vor, als ich gestern in den Bus steigen wollte, war meine Geldtasche weg!",
+     "fa": "فکرش را بکن، دیروز که خواستم سوار اتوبوس شوم، کیف پولم نبود!",
+     "en": "Just imagine, when I was about to get on the bus yesterday, my wallet was gone!"
+    }
+   ],
+   "symbole": [
+    "als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k27",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich es gemerkt habe, bin ich sofort zurückgelaufen.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich es gemerkt habe, bin ich sofort zurückgelaufen.",
+     "fa": "وقتی متوجه شدم، فوراً برگشتم.",
+     "en": "When I noticed, I ran straight back."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k28",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du weißt ja, immer ___ ich Stress habe, vergesse ich etwas.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Du weißt ja, immer wenn ich Stress habe, vergesse ich etwas.",
+     "fa": "می‌دانی که، هر وقت استرس دارم چیزی یادم می‌رود.",
+     "en": "You know, whenever I'm stressed I forget something."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k29",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich im Geschäft ankam, war es schon geschlossen.",
+    "correctAnswer": "Als",
+    "alternatives": [
+     "Wenn",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Als ich im Geschäft ankam, war es schon geschlossen.",
+     "fa": "وقتی به مغازه رسیدم، دیگر بسته بود.",
+     "en": "When I got to the shop, it was already closed."
+    }
+   ],
+   "symbole": [
+    "Als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k30",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin immer ganz nervös, ___ ich etwas verliere.",
+    "correctAnswer": "wenn",
+    "alternatives": [
+     "als",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Ich bin immer ganz nervös, wenn ich etwas verliere.",
+     "fa": "وقتی چیزی گم می‌کنم همیشه خیلی مضطرب می‌شوم.",
+     "en": "I'm always very nervous when I lose something."
+    }
+   ],
+   "symbole": [
+    "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k31",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute früh, ___ ich gerade beim Frühstück saß, klingelte ein Mann mit der Geldtasche.",
+    "correctAnswer": "als",
+    "alternatives": [
+     "wenn",
+     "ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "als: einmal in der Vergangenheit",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی als: یک بار در گذشته.",
+     "en": "als: once in the past."
+    },
+    {
+     "de": "Heute früh, als ich gerade beim Frühstück saß, klingelte ein Mann mit der Geldtasche.",
+     "fa": "امروز صبح که سر صبحانه بودم، مردی با کیف پول زنگ زد.",
+     "en": "This morning, when I was having breakfast, a man rang the bell with the wallet."
+    }
+   ],
+   "symbole": [
+    "als=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-wenn-als-k32",
+   "lessonSlug": "wenn-als",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: wenn oder als?",
+   "promptFA": "از یک ایمیل: wenn یا als؟",
+   "promptEN": "From an e-mail: wenn or als?",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ du das nächste Mal kommst, stelle ich ihn dir vor.",
+    "correctAnswer": "Wenn",
+    "alternatives": [
+     "Als",
+     "Ob"
+    ]
+   },
+   "explanationAfterAnswerDE": "wenn: Gegenwart und Zukunft",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی wenn: زمان حال و آینده.",
+     "en": "wenn: present and future."
+    },
+    {
+     "de": "Wenn du das nächste Mal kommst, stelle ich ihn dir vor.",
+     "fa": "دفعه‌ی بعد که بیایی، او را به تو معرفی می‌کنم.",
+     "en": "Next time you come, I'll introduce him to you."
+    }
+   ],
+   "symbole": [
+    "Wenn=konnektor_unterordnend"
    ]
   }
  ]

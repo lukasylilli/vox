@@ -110,7 +110,7 @@ void main() {
       };
 
   group('Daten', () {
-    test('alle 6699 Übungen werden gelesen, keine fällt weg', () {
+    test('alle 6850 Übungen werden gelesen, keine fällt weg', () {
       // 336 (alte Quelle) + 6 (Buch-Lektion 1 → personalpronomen) + 3 (Buch-Lektion 2 → konjugation-praesens), L.6.
       // + 4 (adjektive-als-nomen, Vier Fälle Fall 4, 2026-11-15).
       // + 33 (modalverben, Übungen aus Lukas' PDF «Modalverben», 2026-12-15).
@@ -123,13 +123,13 @@ void main() {
       // + 159 (Deck Verben mit Präpositionen, 17 Lektionen, 2026-12-26).
       // + 122 (Deck Nomen · Verb · Adjektiv + Präposition, 12 neue Lektionen,
       //   2026-12-26).
-      expect(roh.length, 6699);
+      expect(roh.length, 6850);
       final fehlend = [
         for (var i = 0; i < roh.length; i++)
           if (uebungen[i] == null) roh[i]['id'],
       ];
       expect(fehlend, isEmpty, reason: 'nicht lesbar: $fehlend');
-      expect(gueltig.map((u) => u.schluessel).toSet().length, 6699,
+      expect(gueltig.map((u) => u.schluessel).toSet().length, 6850,
           reason: 'Lektion + id doppelt');
     });
 
@@ -158,11 +158,11 @@ void main() {
       // 1 transform; Dativ/Akkusativ (2026-12-25) 27 · 20 · 10 · 19 · 10;
       // Reflexivverben 27 · 18 · 11 · 19 · 8.
       int zahl(UebungsArt a) => gueltig.where((u) => u.art == a).length;
-      expect(zahl(UebungsArt.multipleChoice), 1055);
-      expect(zahl(UebungsArt.fillBlank), 3124);
-      expect(zahl(UebungsArt.wordOrder), 739);
-      expect(zahl(UebungsArt.transform), 1160);
-      expect(zahl(UebungsArt.matching), 621);
+      expect(zahl(UebungsArt.multipleChoice), 1062);
+      expect(zahl(UebungsArt.fillBlank), 3208);
+      expect(zahl(UebungsArt.wordOrder), 743);
+      expect(zahl(UebungsArt.transform), 1214);
+      expect(zahl(UebungsArt.matching), 623);
     });
 
     // Die Karte zeigt multipleChoice in der Reihenfolge der Quelle: steht die
@@ -187,7 +187,7 @@ void main() {
     });
 
     test('jede Lektion hat genau ihre exerciseSlugs', () {
-      expect(lektionenRoh.length, 463);
+      expect(lektionenRoh.length, 464);
       for (final l in lektionenRoh) {
         final slug = l['slug'] as String;
         final erwartet = (l['exerciseSlugs'] as List).cast<String>();
