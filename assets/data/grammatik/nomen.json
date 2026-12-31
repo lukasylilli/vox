@@ -5000,14 +5000,38 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": "اسم‌هایی که صفت‌اند",
-     "headingEN": "Nouns that are adjectives",
-     "bodyDE": "Manche Nomen sind eigentlich Adjektive oder Partizipien: der/die Angestellte, der/die Bekannte, der/die Deutsche, der/die Erwachsene, der/die Verwandte, der/die Abgeordnete. Man schreibt sie groß wie ein Nomen, aber man beugt sie wie ein Adjektiv.",
+     "headingDE": "Der kranke Mann, der Kranke",
+     "headingFA": "از صفت به اسم",
+     "headingEN": "From adjective to noun",
+     "bodyDE": "Aus vielen Adjektiven kann man ein Nomen für eine Person machen. Das Nomen (Mann, Frau) fällt weg, das Adjektiv wird groß geschrieben. Die Endung bleibt genau dieselbe: ein kranker Mann, ein Kranker.",
      "teile": [
       {
-       "fa": "بعضی اسم‌ها در اصل صفت یا وجه وصفی‌اند:",
-       "en": "Some nouns are really adjectives or participles:"
+       "fa": "اسم (مرد، زن) حذف می‌شود و صفت با حرف بزرگ می‌آید. پایانه دقیقاً همان می‌ماند:",
+       "en": "The noun (man, woman) disappears and the adjective gets a capital letter. The ending stays exactly the same:"
+      },
+      {
+       "de": "**Ein kranker Mann** wartet draußen.",
+       "fa": "یک مرد مریض بیرون منتظر است.",
+       "en": "A sick man is waiting outside."
+      },
+      {
+       "de": "**Ein Kranker** wartet draußen.",
+       "fa": "یک مریض بیرون منتظر است.",
+       "en": "A sick person is waiting outside.",
+       "analyse": [
+        {
+         "de": "Kranker",
+         "fa": "همان پایانه: er-",
+         "en": "the same ending: -er"
+        }
+       ],
+       "symbole": [
+        "Ein Kranker=mNs"
+       ]
+      },
+      {
+       "fa": "این‌ها را هر روز لازم داری:",
+       "en": "You need these every day:"
       },
       {
        "analyse": [
@@ -5027,6 +5051,11 @@
          "en": "German"
         },
         {
+         "de": "der/die Jugendliche",
+         "fa": "نوجوان",
+         "en": "young person"
+        },
+        {
          "de": "der/die Erwachsene",
          "fa": "بزرگسال",
          "en": "adult"
@@ -5042,10 +5071,6 @@
          "en": "member of parliament"
         }
        ]
-      },
-      {
-       "fa": "مثل اسم با حرف بزرگ نوشته می‌شوند، اما مثل صفت صرف می‌شوند.",
-       "en": "They are capitalised like nouns but declined like adjectives."
       }
      ]
     },
@@ -5154,63 +5179,162 @@
     },
     {
      "id": "block-4",
-     "headingDE": "Dinge und Ideen: das Gute",
-     "headingFA": "چیزها و مفهوم‌ها: das Gute",
-     "headingEN": "Things and ideas: das Gute",
-     "bodyDE": "Auch für Dinge und Ideen gibt es solche Nomen, dann immer mit das: das Gute, das Neue, das Wichtigste. Nach etwas, nichts, viel, wenig: etwas Neues, nichts Gutes, viel Interessantes.",
+     "headingDE": "Aus Partizipien werden Personen",
+     "headingFA": "از Partizip شخص ساخته می‌شود",
+     "headingEN": "Participles become people",
+     "bodyDE": "Auch Partizip I und II können Personen nennen: reisend – der Reisende, verletzt – der Verletzte. Sie bekommen dieselben Endungen wie ein Adjektiv.",
      "teile": [
       {
-       "fa": "برای چیزها و مفهوم‌ها هم چنین اسم‌هایی هست که همیشه با das می‌آیند:",
-       "en": "Such nouns also exist for things and ideas, then always with das:"
+       "fa": "مثل صفت صرف می‌شوند:",
+       "en": "They are declined like adjectives:"
       },
       {
        "analyse": [
         {
-         "de": "das Gute",
-         "fa": "خوبی",
-         "en": "the good"
+         "de": "der/die Reisende",
+         "fa": "مسافر",
+         "en": "traveller"
         },
         {
-         "de": "das Neue",
-         "fa": "چیز تازه",
-         "en": "the new"
+         "de": "der/die Studierende",
+         "fa": "دانشجو",
+         "en": "student"
         },
         {
-         "de": "das Wichtigste",
-         "fa": "مهم‌ترین چیز",
-         "en": "the most important thing"
+         "de": "der/die Verletzte",
+         "fa": "مجروح",
+         "en": "injured person"
         }
        ]
       },
       {
-       "fa": "بعد از etwas، nichts، viel و wenig پایانه -es است:",
-       "en": "After etwas, nichts, viel and wenig the ending is -es:"
-      },
-      {
-       "analyse": [
-        {
-         "de": "etwas Neues",
-         "fa": "چیز تازه‌ای",
-         "en": "something new"
-        },
-        {
-         "de": "nichts Gutes",
-         "fa": "هیچ چیز خوبی",
-         "en": "nothing good"
-        },
-        {
-         "de": "viel Interessantes",
-         "fa": "چیزهای جالب زیادی",
-         "en": "a lot of interesting things"
-        }
-       ]
-      },
-      {
-       "de": "Gibt es **etwas Neues**?",
-       "fa": "خبر تازه‌ای هست؟",
-       "en": "Is there anything new?",
+       "de": "**Die Verletzten** kamen ins Krankenhaus.",
+       "fa": "مجروحان را به بیمارستان بردند.",
+       "en": "The injured were taken to hospital.",
        "symbole": [
-        "etwas Neues=nAs"
+        "Die Verletzten=pNj"
+       ]
+      },
+      {
+       "de": "**Ein Reisender** hat seinen Koffer vergessen.",
+       "fa": "مسافری چمدانش را جا گذاشته است.",
+       "en": "A traveller has left his suitcase behind.",
+       "symbole": [
+        "Ein Reisender=mNi",
+        "seinen Koffer=mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Alle vier Fälle in einer Geschichte",
+     "headingFA": "چهار حالت در یک داستان",
+     "headingEN": "All four cases in one story",
+     "bodyDE": "Nach der, die, das, dem, den, des steht außer im Nominativ Singular immer -en. Nur im Nominativ zeigt ein Kranker die Endung -er.",
+     "teile": [
+      {
+       "fa": "جز در Nominativ مفرد و شکل مؤنث، تقریباً همیشه en- می‌آید:",
+       "en": "Except in the Nominativ singular and the feminine form, the ending is almost always -en:"
+      },
+      {
+       "de": "**Ein Fremder** steht vor der Tür.",
+       "fa": "یک غریبه جلوی در ایستاده است.",
+       "en": "A stranger is standing at the door.",
+       "analyse": [
+        {
+         "de": "Nominativ",
+         "fa": "er-",
+         "en": "-er"
+        }
+       ],
+       "symbole": [
+        "Ein Fremder=mNs"
+       ]
+      },
+      {
+       "de": "Kennst du **den Fremden**?",
+       "fa": "آن غریبه را می‌شناسی؟",
+       "en": "Do you know the stranger?",
+       "analyse": [
+        {
+         "de": "Akkusativ",
+         "fa": "en-",
+         "en": "-en"
+        }
+       ],
+       "symbole": [
+        "den Fremden=mAs"
+       ]
+      },
+      {
+       "de": "Ich gebe **dem Fremden** ein Glas Wasser.",
+       "fa": "به غریبه یک لیوان آب می‌دهم.",
+       "en": "I give the stranger a glass of water.",
+       "analyse": [
+        {
+         "de": "Dativ",
+         "fa": "en-",
+         "en": "-en"
+        }
+       ],
+       "symbole": [
+        "dem Fremden=mDs"
+       ]
+      },
+      {
+       "de": "Der Koffer **des Fremden** ist schwer.",
+       "fa": "چمدان غریبه سنگین است.",
+       "en": "The stranger's suitcase is heavy.",
+       "analyse": [
+        {
+         "de": "Genitiv",
+         "fa": "en-، بدون s",
+         "en": "-en, no s"
+        }
+       ],
+       "symbole": [
+        "des Fremden=mGs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Vorsicht: Freund ist ein normales Nomen",
+     "headingFA": "مواظب باش: Freund اسم معمولی است",
+     "headingEN": "Careful: Freund is a normal noun",
+     "bodyDE": "Nur Wörter, die aus einem Adjektiv oder Partizip kommen, haben diese Endungen. Freund, Lehrer oder Arzt sind normale Nomen: mit einem Freund, aber mit einem Bekannten.",
+     "teile": [
+      {
+       "fa": "فقط کلمه‌هایی که از صفت یا Partizip آمده‌اند این پایانه‌ها را دارند:",
+       "en": "Only words that come from an adjective or participle have these endings:"
+      },
+      {
+       "de": "Ich wohne bei **einem Freund**.",
+       "fa": "پیش یک دوست زندگی می‌کنم.",
+       "en": "I live with a friend.",
+       "analyse": [
+        {
+         "de": "Freund",
+         "fa": "اسم معمولی",
+         "en": "normal noun"
+        }
+       ]
+      },
+      {
+       "de": "Ich wohne bei **einem Bekannten**.",
+       "fa": "پیش یک آشنا زندگی می‌کنم.",
+       "en": "I live with an acquaintance.",
+       "analyse": [
+        {
+         "de": "Bekannten",
+         "fa": "از صفت bekannt",
+         "en": "from the adjective bekannt"
+        }
+       ],
+       "symbole": [
+        "einem Bekannten=mDs"
        ]
       }
      ]
@@ -5306,23 +5430,32 @@
     },
     {
      "id": "ex-6",
-     "german": "Gibt es etwas Neues?",
-     "meaningFA": "خبر تازه‌ای هست؟",
-     "meaningEN": "Is there anything new?",
-     "noteDE": "Nach etwas: das Neue ⇒ etwas Neues.",
-     "note": [
-      {
-       "analyse": [
-        {
-         "de": "etwas Neues",
-         "fa": "بعد از etwas: das Neue",
-         "en": "After etwas: das Neue"
-        }
-       ]
-      }
-     ],
+     "german": "Die Reisenden warten seit Stunden auf den Zug.",
+     "meaningFA": "مسافران ساعت‌هاست منتظر قطارند.",
+     "meaningEN": "The travellers have been waiting for the train for hours.",
      "symbole": [
-      "etwas Neues=nAs"
+      "Die Reisenden=pNi",
+      "den Zug=mAan"
+     ]
+    },
+    {
+     "id": "ex-7",
+     "german": "Bei dem Unfall gab es zwei Verletzte.",
+     "meaningFA": "در این تصادف دو نفر مجروح شدند.",
+     "meaningEN": "Two people were injured in the accident.",
+     "symbole": [
+      "dem Unfall=mDan",
+      "Verletzte=pAj"
+     ]
+    },
+    {
+     "id": "ex-8",
+     "german": "Ein Jugendlicher hat der alten Frau geholfen.",
+     "meaningFA": "نوجوانی به آن خانم پیر کمک کرد.",
+     "meaningEN": "A young person helped the old woman.",
+     "symbole": [
+      "Ein Jugendlicher=mNs",
+      "der alten Frau=fDaen"
      ]
     }
    ],
@@ -5384,11 +5517,59 @@
     "ex-adjnom-1",
     "ex-adjnom-2",
     "ex-adjnom-3",
-    "ex-adjnom-4",
     "ex-adjektive-als-nomen-5",
     "ex-adjektive-als-nomen-6",
     "ex-adjektive-als-nomen-7",
-    "ex-adjektive-als-nomen-8"
+    "ex-adjektive-als-nomen-8",
+    "ex-adjektive-als-nomen-genauer-2",
+    "ex-adjektive-als-nomen-genauer-4",
+    "ex-adjektive-als-nomen-genauer-5",
+    "ex-adjektive-als-nomen-genauer-8",
+    "ex-adjektive-als-nomen-k1",
+    "ex-adjektive-als-nomen-k2",
+    "ex-adjektive-als-nomen-k3",
+    "ex-adjektive-als-nomen-k4",
+    "ex-adjektive-als-nomen-k5",
+    "ex-adjektive-als-nomen-k6",
+    "ex-adjektive-als-nomen-k7",
+    "ex-adjektive-als-nomen-k8",
+    "ex-adjektive-als-nomen-k9",
+    "ex-adjektive-als-nomen-k10",
+    "ex-adjektive-als-nomen-k11",
+    "ex-adjektive-als-nomen-k12",
+    "ex-adjektive-als-nomen-k13",
+    "ex-adjektive-als-nomen-k14",
+    "ex-adjektive-als-nomen-k15",
+    "ex-adjektive-als-nomen-k16",
+    "ex-adjektive-als-nomen-k17",
+    "ex-adjektive-als-nomen-k18",
+    "ex-adjektive-als-nomen-k19",
+    "ex-adjektive-als-nomen-k20",
+    "ex-adjektive-als-nomen-k21",
+    "ex-adjektive-als-nomen-k22",
+    "ex-adjektive-als-nomen-k23",
+    "ex-adjektive-als-nomen-k24",
+    "ex-adjektive-als-nomen-k25",
+    "ex-adjektive-als-nomen-k26",
+    "ex-adjektive-als-nomen-k27",
+    "ex-adjektive-als-nomen-k28",
+    "ex-adjektive-als-nomen-k29",
+    "ex-adjektive-als-nomen-k30",
+    "ex-adjektive-als-nomen-k31",
+    "ex-adjektive-als-nomen-k32",
+    "ex-adjektive-als-nomen-k33",
+    "ex-adjektive-als-nomen-k34",
+    "ex-adjektive-als-nomen-k35",
+    "ex-adjektive-als-nomen-k36",
+    "ex-adjektive-als-nomen-k37",
+    "ex-adjektive-als-nomen-k38",
+    "ex-adjektive-als-nomen-k39",
+    "ex-adjektive-als-nomen-k40",
+    "ex-adjektive-als-nomen-k41",
+    "ex-adjektive-als-nomen-k42",
+    "ex-adjektive-als-nomen-k43",
+    "ex-adjektive-als-nomen-k44",
+    "ex-adjektive-als-nomen-k45"
    ]
   },
   {
@@ -5897,9 +6078,9 @@
   {
    "id": "adjektive-als-nomen-genauer",
    "slug": "adjektive-als-nomen-genauer",
-   "titleDE": "die Reisenden, alles Gute, im Allgemeinen: Adjektive als Nomen genauer",
-   "titleFA": "صفت به‌جای اسم، دقیق‌تر: die Reisenden، alles Gute",
-   "titleEN": "Adjectives as nouns in detail: die Reisenden, alles Gute",
+   "titleDE": "alles Gute, etwas Neues, im Allgemeinen: Adjektive als Nomen für Dinge",
+   "titleFA": "صفت به‌جای اسم برای چیزها: alles Gute، etwas Neues",
+   "titleEN": "Adjectives as nouns for things: alles Gute, etwas Neues",
    "levels": [
     "B1"
    ],
@@ -5908,54 +6089,63 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": "Aus Partizipien werden Personen",
-     "headingFA": "از Partizip شخص ساخته می‌شود",
-     "headingEN": "Participles become people",
-     "bodyDE": "Auch Partizip I und II können Personen nennen: reisend – der Reisende, verletzt – der Verletzte. Sie bekommen dieselben Endungen wie ein Adjektiv.",
+     "headingDE": "Dinge und Ideen: das Gute",
+     "headingFA": "چیزها و مفهوم‌ها: das Gute",
+     "headingEN": "Things and ideas: das Gute",
+     "bodyDE": "Auch für Dinge und Ideen gibt es solche Nomen, dann immer mit das: das Gute, das Neue, das Wichtigste. Nach etwas, nichts, viel, wenig: etwas Neues, nichts Gutes, viel Interessantes.",
      "teile": [
       {
-       "fa": "مثل صفت صرف می‌شوند:",
-       "en": "They are declined like adjectives:"
+       "fa": "برای چیزها و مفهوم‌ها هم چنین اسم‌هایی هست که همیشه با das می‌آیند:",
+       "en": "Such nouns also exist for things and ideas, then always with das:"
       },
       {
        "analyse": [
         {
-         "de": "der/die Reisende",
-         "fa": "مسافر",
-         "en": "traveller"
+         "de": "das Gute",
+         "fa": "خوبی",
+         "en": "the good"
         },
         {
-         "de": "der/die Studierende",
-         "fa": "دانشجو",
-         "en": "student"
+         "de": "das Neue",
+         "fa": "چیز تازه",
+         "en": "the new"
         },
         {
-         "de": "der/die Verletzte",
-         "fa": "مجروح",
-         "en": "injured person"
-        },
-        {
-         "de": "der/die Jugendliche",
-         "fa": "نوجوان",
-         "en": "young person"
+         "de": "das Wichtigste",
+         "fa": "مهم‌ترین چیز",
+         "en": "the most important thing"
         }
        ]
       },
       {
-       "de": "**Die Verletzten** kamen ins Krankenhaus.",
-       "fa": "مجروحان را به بیمارستان بردند.",
-       "en": "The injured were taken to hospital.",
-       "symbole": [
-        "Die Verletzten=pNj"
+       "fa": "بعد از etwas، nichts، viel و wenig پایانه -es است:",
+       "en": "After etwas, nichts, viel and wenig the ending is -es:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "etwas Neues",
+         "fa": "چیز تازه‌ای",
+         "en": "something new"
+        },
+        {
+         "de": "nichts Gutes",
+         "fa": "هیچ چیز خوبی",
+         "en": "nothing good"
+        },
+        {
+         "de": "viel Interessantes",
+         "fa": "چیزهای جالب زیادی",
+         "en": "a lot of interesting things"
+        }
        ]
       },
       {
-       "de": "**Ein Reisender** hat seinen Koffer vergessen.",
-       "fa": "مسافری چمدانش را جا گذاشته است.",
-       "en": "A traveller has left his suitcase behind.",
+       "de": "Gibt es **etwas Neues**?",
+       "fa": "خبر تازه‌ای هست؟",
+       "en": "Is there anything new?",
        "symbole": [
-        "Ein Reisender=mNi",
-        "seinen Koffer=mAun"
+        "etwas Neues=nAs"
        ]
       }
      ]
@@ -5997,6 +6187,36 @@
     },
     {
      "id": "block-3",
+     "headingDE": "das Beste, was ich kenne",
+     "headingFA": "ترکیب das Beste با was",
+     "headingEN": "das Beste, was …",
+     "bodyDE": "Auch der Superlativ wird zum Nomen: das Beste, das Schönste, das Wichtigste. Ein Nebensatz danach beginnt mit was. Nach ein bisschen steht wie nach etwas die Endung -es.",
+     "teile": [
+      {
+       "fa": "صفت عالی هم اسم می‌شود. جمله‌ی بعدش با was شروع می‌شود:",
+       "en": "A superlative can become a noun too. The clause after it begins with was:"
+      },
+      {
+       "de": "Das ist **das Beste, was** ich je gegessen habe.",
+       "fa": "این بهترین چیزی است که تا حالا خورده‌ام.",
+       "en": "This is the best thing I have ever eaten.",
+       "symbole": [
+        "das Beste=nNs"
+       ]
+      },
+      {
+       "fa": "بعد از ein bisschen هم مثل etwas پایانه es- است:",
+       "en": "After ein bisschen the ending is -es, as after etwas:"
+      },
+      {
+       "de": "Hast du noch **ein bisschen Süßes**?",
+       "fa": "هنوز یک کم شیرینی داری؟",
+       "en": "Do you still have a little something sweet?"
+      }
+     ]
+    },
+    {
+     "id": "block-4",
      "headingDE": "Groß oder klein?",
      "headingFA": "حرف بزرگ یا کوچک؟",
      "headingEN": "Capital or small letter?",
@@ -6036,26 +6256,6 @@
    "examples": [
     {
      "id": "ex-1",
-     "german": "Die Reisenden warten seit Stunden auf den Zug.",
-     "meaningFA": "مسافران ساعت‌هاست منتظر قطارند.",
-     "meaningEN": "The travellers have been waiting for the train for hours.",
-     "symbole": [
-      "Die Reisenden=pNi",
-      "den Zug=mAan"
-     ]
-    },
-    {
-     "id": "ex-2",
-     "german": "Bei dem Unfall gab es zwei Verletzte.",
-     "meaningFA": "در این تصادف دو نفر مجروح شدند.",
-     "meaningEN": "Two people were injured in the accident.",
-     "symbole": [
-      "dem Unfall=mDan",
-      "Verletzte=pAj"
-     ]
-    },
-    {
-     "id": "ex-3",
      "german": "Mir ist etwas Dummes passiert.",
      "meaningFA": "اتفاق احمقانه‌ای برایم افتاده است.",
      "meaningEN": "Something stupid has happened to me.",
@@ -6064,7 +6264,7 @@
      ]
     },
     {
-     "id": "ex-4",
+     "id": "ex-2",
      "german": "Ich habe leider nichts Neues gehört.",
      "meaningFA": "متأسفانه خبر تازه‌ای نشنیده‌ام.",
      "meaningEN": "Unfortunately I haven’t heard anything new.",
@@ -6073,19 +6273,48 @@
      ]
     },
     {
-     "id": "ex-5",
+     "id": "ex-3",
      "german": "Im Großen und Ganzen bin ich zufrieden.",
      "meaningFA": "در مجموع راضی‌ام.",
      "meaningEN": "On the whole I am satisfied."
     },
     {
-     "id": "ex-6",
-     "german": "Ein Jugendlicher hat der alten Frau geholfen.",
-     "meaningFA": "نوجوانی به آن خانم پیر کمک کرد.",
-     "meaningEN": "A young person helped the old woman.",
+     "id": "ex-4",
+     "german": "Gibt es etwas Neues?",
+     "meaningFA": "خبر تازه‌ای هست؟",
+     "meaningEN": "Is there anything new?",
+     "noteDE": "Nach etwas: das Neue ⇒ etwas Neues.",
+     "note": [
+      {
+       "analyse": [
+        {
+         "de": "etwas Neues",
+         "fa": "بعد از etwas: das Neue",
+         "en": "After etwas: das Neue"
+        }
+       ]
+      }
+     ],
      "symbole": [
-      "Ein Jugendlicher=mNs",
-      "der alten Frau=fDaen"
+      "etwas Neues=nAs"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe dir etwas Kleines mitgebracht.",
+     "meaningFA": "یک چیز کوچک برایت آورده‌ام.",
+     "meaningEN": "I have brought you a little something.",
+     "symbole": [
+      "etwas Kleines=nAs"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Das Schönste am Urlaub war das Meer.",
+     "meaningFA": "قشنگ‌ترین چیز سفر دریا بود.",
+     "meaningEN": "The best thing about the holiday was the sea.",
+     "symbole": [
+      "Das Schönste=nNs"
      ]
     }
    ],
@@ -6145,13 +6374,50 @@
    ],
    "exerciseSlugs": [
     "ex-adjektive-als-nomen-genauer-1",
-    "ex-adjektive-als-nomen-genauer-2",
     "ex-adjektive-als-nomen-genauer-3",
-    "ex-adjektive-als-nomen-genauer-4",
-    "ex-adjektive-als-nomen-genauer-5",
     "ex-adjektive-als-nomen-genauer-6",
     "ex-adjektive-als-nomen-genauer-7",
-    "ex-adjektive-als-nomen-genauer-8"
+    "ex-adjnom-4",
+    "ex-adjektive-als-nomen-genauer-k1",
+    "ex-adjektive-als-nomen-genauer-k2",
+    "ex-adjektive-als-nomen-genauer-k3",
+    "ex-adjektive-als-nomen-genauer-k4",
+    "ex-adjektive-als-nomen-genauer-k5",
+    "ex-adjektive-als-nomen-genauer-k6",
+    "ex-adjektive-als-nomen-genauer-k7",
+    "ex-adjektive-als-nomen-genauer-k8",
+    "ex-adjektive-als-nomen-genauer-k9",
+    "ex-adjektive-als-nomen-genauer-k10",
+    "ex-adjektive-als-nomen-genauer-k11",
+    "ex-adjektive-als-nomen-genauer-k12",
+    "ex-adjektive-als-nomen-genauer-k13",
+    "ex-adjektive-als-nomen-genauer-k14",
+    "ex-adjektive-als-nomen-genauer-k15",
+    "ex-adjektive-als-nomen-genauer-k16",
+    "ex-adjektive-als-nomen-genauer-k17",
+    "ex-adjektive-als-nomen-genauer-k18",
+    "ex-adjektive-als-nomen-genauer-k19",
+    "ex-adjektive-als-nomen-genauer-k20",
+    "ex-adjektive-als-nomen-genauer-k21",
+    "ex-adjektive-als-nomen-genauer-k22",
+    "ex-adjektive-als-nomen-genauer-k23",
+    "ex-adjektive-als-nomen-genauer-k24",
+    "ex-adjektive-als-nomen-genauer-k25",
+    "ex-adjektive-als-nomen-genauer-k26",
+    "ex-adjektive-als-nomen-genauer-k27",
+    "ex-adjektive-als-nomen-genauer-k28",
+    "ex-adjektive-als-nomen-genauer-k29",
+    "ex-adjektive-als-nomen-genauer-k30",
+    "ex-adjektive-als-nomen-genauer-k31",
+    "ex-adjektive-als-nomen-genauer-k32",
+    "ex-adjektive-als-nomen-genauer-k33",
+    "ex-adjektive-als-nomen-genauer-k34",
+    "ex-adjektive-als-nomen-genauer-k35",
+    "ex-adjektive-als-nomen-genauer-k36",
+    "ex-adjektive-als-nomen-genauer-k37",
+    "ex-adjektive-als-nomen-genauer-k38",
+    "ex-adjektive-als-nomen-genauer-k39",
+    "ex-adjektive-als-nomen-genauer-k40"
    ]
   },
   {
@@ -10313,34 +10579,6 @@
    ]
   },
   {
-   "id": "ex-adjnom-4",
-   "lessonSlug": "adjektive-als-nomen",
-   "type": "multipleChoice",
-   "promptDE": "Hast du heute etwas ___ gelernt?",
-   "promptFA": "کدام گزینه درست است؟",
-   "promptEN": "Choose the correct option.",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Neue",
-     "Neues",
-     "Neuen",
-     "neues"
-    ],
-    "correctIndex": 1
-   },
-   "explanationAfterAnswerDE": "Nach etwas: großes Nomen mit -es (etwas Neues).",
-   "erklaerung": [
-    {
-     "fa": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
-     "en": "After etwas: capitalised noun with -es (etwas Neues)."
-    }
-   ],
-   "symbole": [
-    "etwas Neues=nAs"
-   ]
-  },
-  {
    "id": "ex-adjektive-als-nomen-5",
    "lessonSlug": "adjektive-als-nomen",
    "type": "fillBlank",
@@ -10966,36 +11204,6 @@
    ]
   },
   {
-   "id": "ex-adjektive-als-nomen-genauer-2",
-   "lessonSlug": "adjektive-als-nomen-genauer",
-   "type": "multipleChoice",
-   "promptDE": "Ein ___ fragte nach dem Weg.",
-   "promptFA": "کدام گزینه درست است؟ (معنی: مسافری راه را پرسید)",
-   "promptEN": "Which option is correct? (Meaning: A traveller asked the way)",
-   "payload": {
-    "type": "multipleChoice",
-    "options": [
-     "Reisende",
-     "Reisenden",
-     "Reisender",
-     "Reisendes"
-    ],
-    "correctIndex": 2
-   },
-   "explanationAfterAnswerDE": "Ein Reisender fragte nach dem Weg.",
-   "erklaerung": [
-    {
-     "de": "Ein Reisender fragte nach dem Weg.",
-     "fa": "مسافری راه را پرسید.",
-     "en": "A traveller asked the way."
-    }
-   ],
-   "symbole": [
-    "Ein Reisender=mNi",
-    "dem Weg=mDan"
-   ]
-  },
-  {
    "id": "ex-adjektive-als-nomen-genauer-3",
    "lessonSlug": "adjektive-als-nomen-genauer",
    "type": "fillBlank",
@@ -11018,62 +11226,6 @@
      "fa": "خواب چیز خیلی قشنگی دیدم.",
      "en": "I dreamt of something really beautiful."
     }
-   ]
-  },
-  {
-   "id": "ex-adjektive-als-nomen-genauer-4",
-   "lessonSlug": "adjektive-als-nomen-genauer",
-   "type": "fillBlank",
-   "promptDE": "Ergänze die richtige Form.",
-   "promptFA": "شکل درست را کامل کن. (معنی: پزشک به خانم مجروح کمک می‌کند)",
-   "promptEN": "Complete with the correct form. (Meaning: The doctor is helping the injured woman)",
-   "payload": {
-    "type": "fillBlank",
-    "sentenceWithBlank": "Der Arzt hilft der ___. (eine verletzte Frau)",
-    "correctAnswer": "Verletzten",
-    "alternatives": [
-     "Verletzte",
-     "Verletzter"
-    ]
-   },
-   "explanationAfterAnswerDE": "Der Arzt hilft der Verletzten.",
-   "erklaerung": [
-    {
-     "de": "Der Arzt hilft der Verletzten.",
-     "fa": "پزشک به خانم مجروح کمک می‌کند.",
-     "en": "The doctor is helping the injured woman."
-    }
-   ],
-   "symbole": [
-    "Der Arzt=mNan",
-    "der Verletzten=fDj"
-   ]
-  },
-  {
-   "id": "ex-adjektive-als-nomen-genauer-5",
-   "lessonSlug": "adjektive-als-nomen-genauer",
-   "type": "transform",
-   "promptDE": "Forme den Satz um.",
-   "promptFA": "جمله را تغییر بده.",
-   "promptEN": "Rewrite the sentence.",
-   "payload": {
-    "type": "transform",
-    "sourceSentence": "Die arbeitslosen Menschen bekommen Hilfe.",
-    "instructionDE": "Mach aus 'arbeitslosen Menschen' ein einziges Nomen. Schreib den ganzen Satz.",
-    "instructionFA": "از «arbeitslosen Menschen» یک اسم تنها بساز. کل جمله را بنویس.",
-    "instructionEN": "Turn 'arbeitslosen Menschen' into one single noun. Write the whole sentence.",
-    "correctAnswer": "Die Arbeitslosen bekommen Hilfe."
-   },
-   "explanationAfterAnswerDE": "Die Arbeitslosen bekommen Hilfe.",
-   "erklaerung": [
-    {
-     "de": "Die Arbeitslosen bekommen Hilfe.",
-     "fa": "بیکارها کمک می‌گیرند.",
-     "en": "The unemployed receive help."
-    }
-   ],
-   "symbole": [
-    "Die Arbeitslosen=pNs"
    ]
   },
   {
@@ -11137,37 +11289,6 @@
      "fa": "به کلمه‌ی قبل از صفت نگاه کن.",
      "en": "Look at the word before the adjective."
     }
-   ]
-  },
-  {
-   "id": "ex-adjektive-als-nomen-genauer-8",
-   "lessonSlug": "adjektive-als-nomen-genauer",
-   "type": "wordOrder",
-   "promptDE": "Bilde einen richtigen Satz.",
-   "promptFA": "جمله را به‌درستی بچین. (معنی: مجروح هنوز در بیمارستان است)",
-   "promptEN": "Form a correct sentence. (Meaning: The injured man is still in hospital)",
-   "payload": {
-    "type": "wordOrder",
-    "shuffledWords": [
-     "Krankenhaus",
-     "Verletzte",
-     "liegt",
-     "noch",
-     "Der",
-     "im"
-    ],
-    "correctSentence": "Der Verletzte liegt noch im Krankenhaus."
-   },
-   "explanationAfterAnswerDE": "Der Verletzte liegt noch im Krankenhaus.",
-   "erklaerung": [
-    {
-     "de": "Der Verletzte liegt noch im Krankenhaus.",
-     "fa": "مجروح هنوز در بیمارستان است.",
-     "en": "The injured man is still in hospital."
-    }
-   ],
-   "symbole": [
-    "Der Verletzte=mNj"
    ]
   },
   {
@@ -18870,6 +18991,2852 @@
    ],
    "symbole": [
     "des Studenten=mGan"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-2",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "multipleChoice",
+   "promptDE": "Ein ___ fragte nach dem Weg.",
+   "promptFA": "کدام گزینه درست است؟ (معنی: مسافری راه را پرسید)",
+   "promptEN": "Which option is correct? (Meaning: A traveller asked the way)",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Reisende",
+     "Reisenden",
+     "Reisender",
+     "Reisendes"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein Reisender fragte nach dem Weg.",
+   "erklaerung": [
+    {
+     "de": "Ein Reisender fragte nach dem Weg.",
+     "fa": "مسافری راه را پرسید.",
+     "en": "A traveller asked the way."
+    }
+   ],
+   "symbole": [
+    "Ein Reisender=mNi",
+    "dem Weg=mDan"
+   ],
+   "key": "adjektive-als-nomen-genauer/ex-adjektive-als-nomen-genauer-2"
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-4",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن. (معنی: پزشک به خانم مجروح کمک می‌کند)",
+   "promptEN": "Complete with the correct form. (Meaning: The doctor is helping the injured woman)",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Arzt hilft der ___. (eine verletzte Frau)",
+    "correctAnswer": "Verletzten",
+    "alternatives": [
+     "Verletzte",
+     "Verletzter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Der Arzt hilft der Verletzten.",
+   "erklaerung": [
+    {
+     "de": "Der Arzt hilft der Verletzten.",
+     "fa": "پزشک به خانم مجروح کمک می‌کند.",
+     "en": "The doctor is helping the injured woman."
+    }
+   ],
+   "symbole": [
+    "Der Arzt=mNan",
+    "der Verletzten=fDj"
+   ],
+   "key": "adjektive-als-nomen-genauer/ex-adjektive-als-nomen-genauer-4"
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-5",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die arbeitslosen Menschen bekommen Hilfe.",
+    "instructionDE": "Mach aus 'arbeitslosen Menschen' ein einziges Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "از «arbeitslosen Menschen» یک اسم تنها بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn 'arbeitslosen Menschen' into one single noun. Write the whole sentence.",
+    "correctAnswer": "Die Arbeitslosen bekommen Hilfe."
+   },
+   "explanationAfterAnswerDE": "Die Arbeitslosen bekommen Hilfe.",
+   "erklaerung": [
+    {
+     "de": "Die Arbeitslosen bekommen Hilfe.",
+     "fa": "بیکارها کمک می‌گیرند.",
+     "en": "The unemployed receive help."
+    }
+   ],
+   "symbole": [
+    "Die Arbeitslosen=pNs"
+   ],
+   "key": "adjektive-als-nomen-genauer/ex-adjektive-als-nomen-genauer-5"
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-8",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen richtigen Satz.",
+   "promptFA": "جمله را به‌درستی بچین. (معنی: مجروح هنوز در بیمارستان است)",
+   "promptEN": "Form a correct sentence. (Meaning: The injured man is still in hospital)",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Krankenhaus",
+     "Verletzte",
+     "liegt",
+     "noch",
+     "Der",
+     "im"
+    ],
+    "correctSentence": "Der Verletzte liegt noch im Krankenhaus."
+   },
+   "explanationAfterAnswerDE": "Der Verletzte liegt noch im Krankenhaus.",
+   "erklaerung": [
+    {
+     "de": "Der Verletzte liegt noch im Krankenhaus.",
+     "fa": "مجروح هنوز در بیمارستان است.",
+     "en": "The injured man is still in hospital."
+    }
+   ],
+   "symbole": [
+    "Der Verletzte=mNj"
+   ],
+   "key": "adjektive-als-nomen-genauer/ex-adjektive-als-nomen-genauer-8"
+  },
+  {
+   "id": "ex-adjnom-4",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Hast du heute etwas ___ gelernt?",
+   "promptFA": "کدام گزینه درست است؟",
+   "promptEN": "Choose the correct option.",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Neue",
+     "Neues",
+     "Neuen",
+     "neues"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nach etwas: großes Nomen mit -es (etwas Neues).",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas: اسم با حرف بزرگ و -es (etwas Neues).",
+     "en": "After etwas: capitalised noun with -es (etwas Neues)."
+    }
+   ],
+   "symbole": [
+    "etwas Neues=nAs"
+   ],
+   "key": "adjektive-als-nomen/ex-adjnom-4"
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k1",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "matching",
+   "promptDE": "Wer ist gemeint? Ordne zu.",
+   "promptFA": "منظور چه کسی است؟ وصل کن.",
+   "promptEN": "Who is meant? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein Verwandter",
+      "right": "ein Mann"
+     },
+     {
+      "left": "eine Verwandte",
+      "right": "eine Frau"
+     },
+     {
+      "left": "zwei Verwandte",
+      "right": "mehrere Personen"
+     },
+     {
+      "left": "der Kranke",
+      "right": "ein Mann"
+     },
+     {
+      "left": "die Kranken",
+      "right": "mehrere Personen"
+     },
+     {
+      "left": "die Kranke",
+      "right": "eine Frau"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Artikel und Endung zeigen: ein Mann, eine Frau oder mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل و پایانه نشان می‌دهد: یک مرد، یک زن یا چند نفر.",
+     "en": "The article and ending show whether it is a man, a woman or several people."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k2",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "matching",
+   "promptDE": "Wer ist gemeint? Ordne zu.",
+   "promptFA": "منظور چه کسی است؟ وصل کن.",
+   "promptEN": "Who is meant? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "meine Verlobte",
+      "right": "eine Frau"
+     },
+     {
+      "left": "mein Verlobter",
+      "right": "ein Mann"
+     },
+     {
+      "left": "viele Deutsche",
+      "right": "mehrere Personen"
+     },
+     {
+      "left": "ein Erwachsener",
+      "right": "ein Mann"
+     },
+     {
+      "left": "die Erwachsenen",
+      "right": "mehrere Personen"
+     },
+     {
+      "left": "eine Selbstständige",
+      "right": "eine Frau"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Artikel und Endung zeigen: ein Mann, eine Frau oder mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل و پایانه نشان می‌دهد: یک مرد، یک زن یا چند نفر.",
+     "en": "The article and ending show whether it is a man, a woman or several people."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k3",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Mann hat keine Arbeit. Er ist ein ___. (arbeitslos)",
+    "correctAnswer": "Arbeitsloser",
+    "alternatives": [
+     "Arbeitslose",
+     "Arbeitslosen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Der Mann hat keine Arbeit. Er ist ein Arbeitsloser.",
+     "fa": "آن مرد کار ندارد. بیکار است.",
+     "en": "The man has no work. He is unemployed."
+    }
+   ],
+   "symbole": [
+    "ein Arbeitsloser=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k4",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bald heiraten wir. Sie ist meine ___. (verlobt)",
+    "correctAnswer": "Verlobte",
+    "alternatives": [
+     "Verlobter",
+     "Verlobten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Bald heiraten wir. Sie ist meine Verlobte.",
+     "fa": "به‌زودی ازدواج می‌کنیم. او نامزدم است.",
+     "en": "We are getting married soon. She is my fiancée."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k5",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Max kommt aus Bonn. Er ist ___. (deutsch)",
+    "correctAnswer": "Deutscher",
+    "alternatives": [
+     "Deutsche",
+     "Deutschen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Max kommt aus Bonn. Er ist Deutscher.",
+     "fa": "ماکس اهل بن است. آلمانی است.",
+     "en": "Max comes from Bonn. He is German."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k6",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eva kommt aus Bonn. Sie ist ___. (deutsch)",
+    "correctAnswer": "Deutsche",
+    "alternatives": [
+     "Deutscher",
+     "Deutschen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Eva kommt aus Bonn. Sie ist Deutsche.",
+     "fa": "اِوا اهل بن است. آلمانی است.",
+     "en": "Eva comes from Bonn. She is German."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k7",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ist schon 45. Er ist ein ___. (erwachsen)",
+    "correctAnswer": "Erwachsener",
+    "alternatives": [
+     "Erwachsene",
+     "Erwachsenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Er ist schon 45. Er ist ein Erwachsener.",
+     "fa": "دیگر ۴۵ ساله است. بزرگسال است.",
+     "en": "He is already 45. He is an adult."
+    }
+   ],
+   "symbole": [
+    "ein Erwachsener=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k8",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist erst 16. Sie ist eine ___. (jugendlich)",
+    "correctAnswer": "Jugendliche",
+    "alternatives": [
+     "Jugendlicher",
+     "Jugendlichen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Sie ist erst 16. Sie ist eine Jugendliche.",
+     "fa": "فقط ۱۶ سال دارد. نوجوان است.",
+     "en": "She is only 16. She is a teenager."
+    }
+   ],
+   "symbole": [
+    "eine Jugendliche=fNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k9",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat eine eigene Firma. Er ist ___. (selbstständig)",
+    "correctAnswer": "Selbstständiger",
+    "alternatives": [
+     "Selbstständige",
+     "Selbstständigen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Er hat eine eigene Firma. Er ist Selbstständiger.",
+     "fa": "شرکت خودش را دارد. کارش آزاد است.",
+     "en": "He has his own company. He is self-employed."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k10",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich kenne ihn nur ein bisschen. Er ist ein ___. (bekannt)",
+    "correctAnswer": "Bekannter",
+    "alternatives": [
+     "Bekannte",
+     "Bekannten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Ich kenne ihn nur ein bisschen. Er ist ein Bekannter.",
+     "fa": "فقط کمی می‌شناسمش. یک آشناست.",
+     "en": "I only know him a little. He is an acquaintance."
+    }
+   ],
+   "symbole": [
+    "ein Bekannter=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k11",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie leitet unser Team. Sie ist meine ___. (vorgesetzt)",
+    "correctAnswer": "Vorgesetzte",
+    "alternatives": [
+     "Vorgesetzter",
+     "Vorgesetzten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Sie leitet unser Team. Sie ist meine Vorgesetzte.",
+     "fa": "تیممان را اداره می‌کند. مافوق من است.",
+     "en": "She leads our team. She is my superior."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k12",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Mann kann nicht sehen. Er ist ein ___. (blind)",
+    "correctAnswer": "Blinder",
+    "alternatives": [
+     "Blinde",
+     "Blinden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Der Mann kann nicht sehen. Er ist ein Blinder.",
+     "fa": "آن مرد نمی‌بیند. نابیناست.",
+     "en": "The man cannot see. He is a blind person."
+    }
+   ],
+   "symbole": [
+    "ein Blinder=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k13",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da steht ein ___ vor dem Haus. (fremd)",
+    "correctAnswer": "Fremder",
+    "alternatives": [
+     "Fremde",
+     "Fremden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Da steht ein Fremder vor dem Haus.",
+     "fa": "یک غریبه جلوی خانه ایستاده است.",
+     "en": "A stranger is standing in front of the house."
+    }
+   ],
+   "symbole": [
+    "ein Fremder=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k14",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kennst du den ___? (fremd)",
+    "correctAnswer": "Fremden",
+    "alternatives": [
+     "Fremde",
+     "Fremder"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Kennst du den Fremden?",
+     "fa": "آن غریبه را می‌شناسی؟",
+     "en": "Do you know the stranger?"
+    }
+   ],
+   "symbole": [
+    "den Fremden=mAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k15",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sprich nicht mit dem ___! (fremd)",
+    "correctAnswer": "Fremden",
+    "alternatives": [
+     "Fremde",
+     "Fremdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Sprich nicht mit dem Fremden!",
+     "fa": "با آن غریبه حرف نزن!",
+     "en": "Don't talk to the stranger!"
+    }
+   ],
+   "symbole": [
+    "dem Fremden=mDs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k16",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist der Hut des ___. (fremd)",
+    "correctAnswer": "Fremden",
+    "alternatives": [
+     "Fremdes",
+     "Fremder"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Das ist der Hut des Fremden.",
+     "fa": "این کلاه آن غریبه است.",
+     "en": "This is the stranger's hat."
+    }
+   ],
+   "symbole": [
+    "des Fremden=mGs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k17",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In Zimmer 5 liegt eine ___. (krank)",
+    "correctAnswer": "Kranke",
+    "alternatives": [
+     "Kranker",
+     "Kranken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Feminin: im Nominativ und Akkusativ -e, im Dativ und Genitiv -en",
+   "erklaerung": [
+    {
+     "fa": "مؤنث: در Nominativ و Akkusativ e- و در Dativ و Genitiv en-.",
+     "en": "Feminine: -e in the Nominativ and Akkusativ, -en in the Dativ and Genitiv."
+    },
+    {
+     "de": "In Zimmer 5 liegt eine Kranke.",
+     "fa": "در اتاق ۵ یک خانم مریض بستری است.",
+     "en": "There is a sick woman in room 5."
+    }
+   ],
+   "symbole": [
+    "eine Kranke=fNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k18",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Freundin liegt im Spital. Heute besuchen wir die ___. (krank)",
+    "correctAnswer": "Kranke",
+    "alternatives": [
+     "Kranken",
+     "Kranker"
+    ]
+   },
+   "explanationAfterAnswerDE": "Feminin: im Nominativ und Akkusativ -e, im Dativ und Genitiv -en",
+   "erklaerung": [
+    {
+     "fa": "مؤنث: در Nominativ و Akkusativ e- و در Dativ و Genitiv en-.",
+     "en": "Feminine: -e in the Nominativ and Akkusativ, -en in the Dativ and Genitiv."
+    },
+    {
+     "de": "Eine Freundin liegt im Spital. Heute besuchen wir die Kranke.",
+     "fa": "یکی از دوستانمان در بیمارستان است. امروز به عیادت مریض می‌رویم.",
+     "en": "A friend is in hospital. Today we are visiting the patient."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k19",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Ärztin redet mit der ___. (krank)",
+    "correctAnswer": "Kranken",
+    "alternatives": [
+     "Kranke",
+     "Kranker"
+    ]
+   },
+   "explanationAfterAnswerDE": "Feminin: im Nominativ und Akkusativ -e, im Dativ und Genitiv -en",
+   "erklaerung": [
+    {
+     "fa": "مؤنث: در Nominativ و Akkusativ e- و در Dativ و Genitiv en-.",
+     "en": "Feminine: -e in the Nominativ and Akkusativ, -en in the Dativ and Genitiv."
+    },
+    {
+     "de": "Die Ärztin redet mit der Kranken.",
+     "fa": "دکتر با خانم مریض حرف می‌زند.",
+     "en": "The doctor is talking to the sick woman."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k20",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf der Straße lag ein ___. (verletzt)",
+    "correctAnswer": "Verletzter",
+    "alternatives": [
+     "Verletzte",
+     "Verletzten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Auf der Straße lag ein Verletzter.",
+     "fa": "یک مجروح در خیابان افتاده بود.",
+     "en": "An injured man was lying in the street."
+    }
+   ],
+   "symbole": [
+    "ein Verletzter=mNj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k21",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Sanitäter versorgt den ___. (verletzt)",
+    "correctAnswer": "Verletzten",
+    "alternatives": [
+     "Verletzte",
+     "Verletzter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Ein Sanitäter versorgt den Verletzten.",
+     "fa": "یک امدادگر به مجروح رسیدگی می‌کند.",
+     "en": "A paramedic is treating the injured man."
+    }
+   ],
+   "symbole": [
+    "den Verletzten=mAj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k22",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Polizistin hilft dem ___. (verletzt)",
+    "correctAnswer": "Verletzten",
+    "alternatives": [
+     "Verletztem",
+     "Verletzte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Eine Polizistin hilft dem Verletzten.",
+     "fa": "یک خانم پلیس به مجروح کمک می‌کند.",
+     "en": "A policewoman is helping the injured man."
+    }
+   ],
+   "symbole": [
+    "dem Verletzten=mDj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k23",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Niemand weiß den Namen des ___. (verletzt)",
+    "correctAnswer": "Verletzten",
+    "alternatives": [
+     "Verletztes",
+     "Verletzter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Niemand weiß den Namen des Verletzten.",
+     "fa": "هیچ‌کس نام مجروح را نمی‌داند.",
+     "en": "Nobody knows the injured man's name."
+    }
+   ],
+   "symbole": [
+    "des Verletzten=mGj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k24",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Park sitzen viele ___. (jugendlich)",
+    "correctAnswer": "Jugendliche",
+    "alternatives": [
+     "Jugendlichen",
+     "Jugendlicher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Im Park sitzen viele Jugendliche.",
+     "fa": "نوجوان‌های زیادی در پارک نشسته‌اند.",
+     "en": "A lot of young people are sitting in the park."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k25",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ hören laute Musik. (jugendlich)",
+    "correctAnswer": "Jugendlichen",
+    "alternatives": [
+     "Jugendliche",
+     "Jugendlicher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Die Jugendlichen hören laute Musik.",
+     "fa": "نوجوان‌ها موسیقی بلند گوش می‌دهند.",
+     "en": "The young people are listening to loud music."
+    }
+   ],
+   "symbole": [
+    "Die Jugendlichen=pNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k26",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Trainer redet mit den ___. (jugendlich)",
+    "correctAnswer": "Jugendlichen",
+    "alternatives": [
+     "Jugendliche",
+     "Jugendlicher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Der Trainer redet mit den Jugendlichen.",
+     "fa": "مربی با نوجوان‌ها حرف می‌زند.",
+     "en": "The coach is talking to the young people."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k27",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gute Nachricht: ___ bekommen ab Mai mehr Urlaub. (angestellt)",
+    "correctAnswer": "Angestellte",
+    "alternatives": [
+     "Angestellten",
+     "Angestellter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Gute Nachricht: Angestellte bekommen ab Mai mehr Urlaub.",
+     "fa": "خبر خوب: کارمندها از ماه مه مرخصی بیشتری می‌گیرند.",
+     "en": "Good news: employees will get more holiday from May."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k28",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein ___ bekommt jeden Monat dasselbe Gehalt. (angestellt)",
+    "correctAnswer": "Angestellter",
+    "alternatives": [
+     "Angestellte",
+     "Angestellten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Ein Angestellter bekommt jeden Monat dasselbe Gehalt.",
+     "fa": "یک کارمند هر ماه همان حقوق را می‌گیرد.",
+     "en": "An employee gets the same salary every month."
+    }
+   ],
+   "symbole": [
+    "Ein Angestellter=mNj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k29",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Urlaub eines ___ ist bezahlt. (angestellt)",
+    "correctAnswer": "Angestellten",
+    "alternatives": [
+     "Angestelltes",
+     "Angestellter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Der Urlaub eines Angestellten ist bezahlt.",
+     "fa": "مرخصی یک کارمند با حقوق است.",
+     "en": "An employee's holiday is paid."
+    }
+   ],
+   "symbole": [
+    "eines Angestellten=mGj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k30",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein ___ heißt Herr Moser. (vorgesetzt)",
+    "correctAnswer": "Vorgesetzter",
+    "alternatives": [
+     "Vorgesetzte",
+     "Vorgesetzten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Mein Vorgesetzter heißt Herr Moser.",
+     "fa": "مافوق من آقای موزر نام دارد.",
+     "en": "My superior is called Mr Moser."
+    }
+   ],
+   "symbole": [
+    "Mein Vorgesetzter=mNj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k31",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich muss erst meinen ___ fragen. (vorgesetzt)",
+    "correctAnswer": "Vorgesetzten",
+    "alternatives": [
+     "Vorgesetzter",
+     "Vorgesetzte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Ich muss erst meinen Vorgesetzten fragen.",
+     "fa": "اول باید از مافوقم بپرسم.",
+     "en": "I have to ask my superior first."
+    }
+   ],
+   "symbole": [
+    "meinen Vorgesetzten=mAj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k32",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Für ___ gibt es hier kostenlose Kurse. (arbeitslos)",
+    "correctAnswer": "Arbeitslose",
+    "alternatives": [
+     "Arbeitslosen",
+     "Arbeitsloser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Für Arbeitslose gibt es hier kostenlose Kurse.",
+     "fa": "اینجا برای بیکارها دوره‌ی رایگان هست.",
+     "en": "There are free courses here for unemployed people."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k33",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich telefoniere gerade mit einem ___.",
+    "correctAnswer": "Freund",
+    "alternatives": [
+     "Freunden",
+     "Freundem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Normale Nomen bekommen hier keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم معمولی اینجا پایانه نمی‌گیرد.",
+     "en": "Normal nouns take no ending here."
+    },
+    {
+     "de": "Ich telefoniere gerade mit einem Freund.",
+     "fa": "دارم با یک دوست تلفنی حرف می‌زنم.",
+     "en": "I'm on the phone with a friend."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k34",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er fährt mit einem ___ nach Salzburg.",
+    "correctAnswer": "Bekannten",
+    "alternatives": [
+     "Bekannter",
+     "Bekanntem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Er fährt mit einem Bekannten nach Salzburg.",
+     "fa": "با یک آشنا به زالتسبورگ می‌رود.",
+     "en": "He is going to Salzburg with an acquaintance."
+    }
+   ],
+   "symbole": [
+    "einem Bekannten=mDs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k35",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie redet mit einem ___ über die Prüfung.",
+    "correctAnswer": "Lehrer",
+    "alternatives": [
+     "Lehrern",
+     "Lehrerem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Normale Nomen bekommen hier keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "اسم معمولی اینجا پایانه نمی‌گیرد.",
+     "en": "Normal nouns take no ending here."
+    },
+    {
+     "de": "Sie redet mit einem Lehrer über die Prüfung.",
+     "fa": "با یک معلم درباره‌ی امتحان حرف می‌زند.",
+     "en": "She is talking to a teacher about the exam."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k36",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wohnt mit einem ___ zusammen.",
+    "correctAnswer": "Deutschen",
+    "alternatives": [
+     "Deutscher",
+     "Deutschem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Sie wohnt mit einem Deutschen zusammen.",
+     "fa": "با یک مرد آلمانی هم‌خانه است.",
+     "en": "She shares a flat with a German."
+    }
+   ],
+   "symbole": [
+    "einem Deutschen=mDs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k37",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "matching",
+   "promptDE": "Normales Nomen oder Endung wie ein Adjektiv? Ordne zu.",
+   "promptFA": "اسم معمولی یا پایانه مثل صفت؟ وصل کن.",
+   "promptEN": "Normal noun or adjective ending? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der Arbeiter",
+      "right": "normales Nomen"
+     },
+     {
+      "left": "der Angestellte",
+      "right": "wie ein Adjektiv"
+     },
+     {
+      "left": "der Bruder",
+      "right": "normales Nomen"
+     },
+     {
+      "left": "der Verwandte",
+      "right": "wie ein Adjektiv"
+     },
+     {
+      "left": "der Arzt",
+      "right": "normales Nomen"
+     },
+     {
+      "left": "der Kranke",
+      "right": "wie ein Adjektiv"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Artikel und Endung zeigen: ein Mann, eine Frau oder mehrere Personen.",
+   "erklaerung": [
+    {
+     "fa": "آرتیکل و پایانه نشان می‌دهد: یک مرد، یک زن یا چند نفر.",
+     "en": "The article and ending show whether it is a man, a woman or several people."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k38",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Samstag war ich auf dem Fest einer ___. (bekannt)",
+    "correctAnswer": "Bekannten",
+    "alternatives": [
+     "Bekannte",
+     "Bekannter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Feminin: im Nominativ und Akkusativ -e, im Dativ und Genitiv -en",
+   "erklaerung": [
+    {
+     "fa": "مؤنث: در Nominativ و Akkusativ e- و در Dativ و Genitiv en-.",
+     "en": "Feminine: -e in the Nominativ and Akkusativ, -en in the Dativ and Genitiv."
+    },
+    {
+     "de": "Am Samstag war ich auf dem Fest einer Bekannten.",
+     "fa": "شنبه در جشن یکی از آشناهایم بودم.",
+     "en": "On Saturday I was at an acquaintance's party."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k39",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort habe ich einen ___ aus Hamburg getroffen. (deutsch)",
+    "correctAnswer": "Deutschen",
+    "alternatives": [
+     "Deutscher",
+     "Deutsche"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Akkusativ maskulin, im Dativ und im Genitiv steht -en.",
+   "erklaerung": [
+    {
+     "fa": "در Akkusativ مذکر، در Dativ و در Genitiv پایانه en- است.",
+     "en": "In the masculine Akkusativ, the Dativ and the Genitiv the ending is -en."
+    },
+    {
+     "de": "Dort habe ich einen Deutschen aus Hamburg getroffen.",
+     "fa": "آنجا یک آلمانی اهل هامبورگ را دیدم.",
+     "en": "There I met a German from Hamburg."
+    }
+   ],
+   "symbole": [
+    "einen Deutschen=mAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k40",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ist der ___ meiner Cousine. (verlobt)",
+    "correctAnswer": "Verlobte",
+    "alternatives": [
+     "Verlobter",
+     "Verlobten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach der und die steht im Nominativ Singular -e.",
+   "erklaerung": [
+    {
+     "fa": "بعد از der و die در Nominativ مفرد پایانه e- است.",
+     "en": "After der and die the ending in the Nominativ singular is -e."
+    },
+    {
+     "de": "Er ist der Verlobte meiner Cousine.",
+     "fa": "او نامزد دخترعمویم است.",
+     "en": "He is my cousin's fiancé."
+    }
+   ],
+   "symbole": [
+    "der Verlobte=mNj"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k41",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es gab auch Spiele für ___. (erwachsen)",
+    "correctAnswer": "Erwachsene",
+    "alternatives": [
+     "Erwachsenen",
+     "Erwachsener"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Es gab auch Spiele für Erwachsene.",
+     "fa": "برای بزرگسالان هم بازی بود.",
+     "en": "There were games for adults too."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k42",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine ___ aus Linz waren auch da. (verwandt)",
+    "correctAnswer": "Verwandten",
+    "alternatives": [
+     "Verwandte",
+     "Verwandter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Meine Verwandten aus Linz waren auch da.",
+     "fa": "فامیل‌هایم از لینتس هم آنجا بودند.",
+     "en": "My relatives from Linz were there too."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k43",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein ___ hat Gitarre gespielt. (jugendlich)",
+    "correctAnswer": "Jugendlicher",
+    "alternatives": [
+     "Jugendliche",
+     "Jugendlichen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach ein, mein, kein oder ohne Artikel zeigt -er einen Mann, -e eine Frau.",
+   "erklaerung": [
+    {
+     "fa": "بعد از ein، mein، kein یا بدون آرتیکل er- یعنی مرد و e- یعنی زن.",
+     "en": "After ein, mein, kein or without an article, -er shows a man and -e a woman."
+    },
+    {
+     "de": "Ein Jugendlicher hat Gitarre gespielt.",
+     "fa": "یک نوجوان گیتار زد.",
+     "en": "A teenager played the guitar."
+    }
+   ],
+   "symbole": [
+    "Ein Jugendlicher=mNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k44",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei ___ haben nach dem Weg gefragt. (fremd)",
+    "correctAnswer": "Fremde",
+    "alternatives": [
+     "Fremden",
+     "Fremder"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: mit die, meine oder alle -en, ohne Artikel oder nach einer Zahl -e",
+   "erklaerung": [
+    {
+     "fa": "جمع: با die، meine یا alle پایانه en- و بدون آرتیکل یا بعد از عدد e-.",
+     "en": "Plural: -en with die, meine or alle; -e without an article or after a number."
+    },
+    {
+     "de": "Zwei Fremde haben nach dem Weg gefragt.",
+     "fa": "دو غریبه راه را پرسیدند.",
+     "en": "Two strangers asked the way."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-k45",
+   "lessonSlug": "adjektive-als-nomen",
+   "type": "fillBlank",
+   "promptDE": "Aus einer E-Mail: Ergänze die richtige Form.",
+   "promptFA": "از یک ایمیل: شکل درست را کامل کن.",
+   "promptEN": "From an e-mail: fill in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe getanzt wie eine ___! (verrückt)",
+    "correctAnswer": "Verrückte",
+    "alternatives": [
+     "Verrückter",
+     "Verrückten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Feminin: im Nominativ und Akkusativ -e, im Dativ und Genitiv -en",
+   "erklaerung": [
+    {
+     "fa": "مؤنث: در Nominativ و Akkusativ e- و در Dativ و Genitiv en-.",
+     "en": "Feminine: -e in the Nominativ and Akkusativ, -en in the Dativ and Genitiv."
+    },
+    {
+     "de": "Ich habe getanzt wie eine Verrückte!",
+     "fa": "مثل دیوانه‌ها رقصیدم!",
+     "en": "I danced like a madwoman!"
+    }
+   ],
+   "symbole": [
+    "eine Verrückte=fNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k1",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich möchte etwas ___ trinken. (kalt)",
+    "correctAnswer": "Kaltes",
+    "alternatives": [
+     "Kalte",
+     "kaltes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich möchte etwas Kaltes trinken.",
+     "fa": "می‌خواهم یک چیز خنک بخورم.",
+     "en": "I'd like to drink something cold."
+    }
+   ],
+   "symbole": [
+    "etwas Kaltes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k2",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat alles ___ vergessen. (wichtig)",
+    "correctAnswer": "Wichtige",
+    "alternatives": [
+     "Wichtiges",
+     "wichtige"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Er hat alles Wichtige vergessen.",
+     "fa": "همه‌ی چیزهای مهم یادش رفته است.",
+     "en": "He has forgotten everything important."
+    }
+   ],
+   "symbole": [
+    "alles Wichtige=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k3",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Kühlschrank ist nichts ___ mehr. (frisch)",
+    "correctAnswer": "Frisches",
+    "alternatives": [
+     "Frische",
+     "frisches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Im Kühlschrank ist nichts Frisches mehr.",
+     "fa": "دیگر چیز تازه‌ای در یخچال نیست.",
+     "en": "There is nothing fresh left in the fridge."
+    }
+   ],
+   "symbole": [
+    "nichts Frisches=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k4",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er erzählt wenig ___. (privat)",
+    "correctAnswer": "Privates",
+    "alternatives": [
+     "Private",
+     "privates"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Er erzählt wenig Privates.",
+     "fa": "کم از زندگی خصوصی‌اش می‌گوید.",
+     "en": "He says little about his private life."
+    }
+   ],
+   "symbole": [
+    "wenig Privates=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k5",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf dem Markt gibt es viel ___. (lecker)",
+    "correctAnswer": "Leckeres",
+    "alternatives": [
+     "Leckere",
+     "leckeres"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Auf dem Markt gibt es viel Leckeres.",
+     "fa": "در بازار چیزهای خوشمزه‌ی زیادی هست.",
+     "en": "There are lots of tasty things at the market."
+    }
+   ],
+   "symbole": [
+    "viel Leckeres=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k6",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ ist: Es kostet nichts! (gut)",
+    "correctAnswer": "Gute",
+    "alternatives": [
+     "Gutes",
+     "gute"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Das Gute ist: Es kostet nichts!",
+     "fa": "خوبی‌اش این است که مجانی است!",
+     "en": "The good thing is: it doesn't cost anything!"
+    }
+   ],
+   "symbole": [
+    "Das Gute=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k7",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du ein bisschen ___ für mich? (süß)",
+    "correctAnswer": "Süßes",
+    "alternatives": [
+     "Süße",
+     "süßes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Hast du ein bisschen Süßes für mich?",
+     "fa": "یک کم شیرینی برایم داری؟",
+     "en": "Do you have a little something sweet for me?"
+    }
+   ],
+   "symbole": [
+    "bisschen Süßes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k8",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ an der Reise war der Strand. (schön, Superlativ)",
+    "correctAnswer": "Schönste",
+    "alternatives": [
+     "Schönstes",
+     "schönste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Das Schönste an der Reise war der Strand.",
+     "fa": "قشنگ‌ترین چیز سفر ساحل بود.",
+     "en": "The nicest thing about the trip was the beach."
+    }
+   ],
+   "symbole": [
+    "Das Schönste=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k9",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Mach aus dem Adjektiv ein Nomen und ergänze.",
+   "promptFA": "از صفت اسم بساز و کامل کن.",
+   "promptEN": "Turn the adjective into a noun and fill it in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben etwas ___ gesehen. (unglaublich)",
+    "correctAnswer": "Unglaubliches",
+    "alternatives": [
+     "Unglaubliche",
+     "unglaubliches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Wir haben etwas Unglaubliches gesehen.",
+     "fa": "یک چیز باورنکردنی دیدیم.",
+     "en": "We saw something unbelievable."
+    }
+   ],
+   "symbole": [
+    "etwas Unglaubliches=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k10",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Zum Geburtstag alles",
+      "right": "Gute!"
+     },
+     {
+      "left": "Der Arzt sagt: Iss wenig",
+      "right": "Fettes!"
+     },
+     {
+      "left": "Gesundheit ist das",
+      "right": "Wichtigste."
+     },
+     {
+      "left": "Heute ist nichts",
+      "right": "Besonderes passiert."
+     },
+     {
+      "left": "Wir haben viel",
+      "right": "Schönes erlebt."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k11",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was ist denn das ___ dort hinten? (blau)",
+    "correctAnswer": "Blaue",
+    "alternatives": [
+     "Blaues",
+     "blaue"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Was ist denn das Blaue dort hinten?",
+     "fa": "آن چیز آبی آن پشت چیست؟",
+     "en": "What is that blue thing back there?"
+    }
+   ],
+   "symbole": [
+    "das Blaue=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k12",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist etwas sehr ___, von 1920. (alt)",
+    "correctAnswer": "Altes",
+    "alternatives": [
+     "Alte",
+     "altes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Das ist etwas sehr Altes, von 1920.",
+     "fa": "یک چیز خیلی قدیمی است، مال ۱۹۲۰.",
+     "en": "That is something very old, from 1920."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k13",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Haben Sie auch etwas ___? (modern)",
+    "correctAnswer": "Modernes",
+    "alternatives": [
+     "Moderne",
+     "modernes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Haben Sie auch etwas Modernes?",
+     "fa": "چیز امروزی هم دارید؟",
+     "en": "Do you have anything modern as well?"
+    }
+   ],
+   "symbole": [
+    "etwas Modernes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k14",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nein, hier finden Sie nichts ___. (neu)",
+    "correctAnswer": "Neues",
+    "alternatives": [
+     "Neue",
+     "neues"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Nein, hier finden Sie nichts Neues.",
+     "fa": "نه، اینجا چیز نویی پیدا نمی‌کنید.",
+     "en": "No, you won't find anything new here."
+    }
+   ],
+   "symbole": [
+    "nichts Neues=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k15",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche etwas ___ für die Küche. (praktisch)",
+    "correctAnswer": "Praktisches",
+    "alternatives": [
+     "Praktische",
+     "praktisches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich suche etwas Praktisches für die Küche.",
+     "fa": "دنبال یک چیز کاربردی برای آشپزخانه‌ام.",
+     "en": "I'm looking for something practical for the kitchen."
+    }
+   ],
+   "symbole": [
+    "etwas Praktisches=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k16",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In dieser Kiste ist viel ___. (nützlich)",
+    "correctAnswer": "Nützliches",
+    "alternatives": [
+     "Nützliche",
+     "nützliches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "In dieser Kiste ist viel Nützliches.",
+     "fa": "در این جعبه چیزهای به‌دردبخور زیادی هست.",
+     "en": "There are lots of useful things in this box."
+    }
+   ],
+   "symbole": [
+    "viel Nützliches=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k17",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ hier ist eine Kaffeemühle. (klein)",
+    "correctAnswer": "Kleine",
+    "alternatives": [
+     "Kleines",
+     "kleine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Das Kleine hier ist eine Kaffeemühle.",
+     "fa": "این چیز کوچک آسیاب قهوه است.",
+     "en": "This little thing is a coffee grinder."
+    }
+   ],
+   "symbole": [
+    "Das Kleine=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k18",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber mit etwas ___ kann ich nicht kochen! (kaputt)",
+    "correctAnswer": "Kaputtem",
+    "alternatives": [
+     "Kaputtes",
+     "kaputtem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Dativ nach etwas und nichts: -em",
+   "erklaerung": [
+    {
+     "fa": "در Dativ بعد از etwas و nichts پایانه em- است.",
+     "en": "In the Dativ after etwas and nichts: -em."
+    },
+    {
+     "de": "Aber mit etwas Kaputtem kann ich nicht kochen!",
+     "fa": "ولی با چیز خراب که نمی‌شود آشپزی کرد!",
+     "en": "But I can't cook with something broken!"
+    }
+   ],
+   "symbole": [
+    "etwas Kaputtem=nDs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k19",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist das ___, was ich habe. (gut, Superlativ)",
+    "correctAnswer": "Beste",
+    "alternatives": [
+     "Bestes",
+     "beste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Das ist das Beste, was ich habe.",
+     "fa": "این بهترین چیزی است که دارم.",
+     "en": "That's the best thing I have."
+    }
+   ],
+   "symbole": [
+    "das Beste=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k20",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Auf dem Flohmarkt: Ergänze das Nomen.",
+   "promptFA": "در بازار دست‌دوم: اسم را کامل کن.",
+   "promptEN": "At the flea market: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann nehme ich lieber etwas ___. (billig)",
+    "correctAnswer": "Billiges",
+    "alternatives": [
+     "Billige",
+     "billiges"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Dann nehme ich lieber etwas Billiges.",
+     "fa": "پس یک چیز ارزان برمی‌دارم.",
+     "en": "Then I'd rather take something cheap."
+    }
+   ],
+   "symbole": [
+    "etwas Billiges=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k21",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich suche ein Geschenk, aber nichts ___. (teuer)",
+    "correctAnswer": "Teures",
+    "alternatives": [
+     "Teure",
+     "teures"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich suche ein Geschenk, aber nichts Teures.",
+     "fa": "دنبال یک هدیه‌ام، ولی چیز گرانی نباشد.",
+     "en": "I'm looking for a present, but nothing expensive."
+    }
+   ],
+   "symbole": [
+    "nichts Teures=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k22",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vielleicht etwas ___ für den Winter? (warm)",
+    "correctAnswer": "Warmes",
+    "alternatives": [
+     "Warme",
+     "warmes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Vielleicht etwas Warmes für den Winter?",
+     "fa": "شاید یک چیز گرم برای زمستان؟",
+     "en": "Perhaps something warm for the winter?"
+    }
+   ],
+   "symbole": [
+    "etwas Warmes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k23",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er liest gern etwas ___. (spannend)",
+    "correctAnswer": "Spannendes",
+    "alternatives": [
+     "Spannende",
+     "spannendes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Er liest gern etwas Spannendes.",
+     "fa": "دوست دارد چیزهای هیجان‌انگیز بخواند.",
+     "en": "He likes reading something exciting."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k24",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Abends isst er immer etwas ___. (salzig)",
+    "correctAnswer": "Salziges",
+    "alternatives": [
+     "Salzige",
+     "salziges"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Abends isst er immer etwas Salziges.",
+     "fa": "شب‌ها همیشه یک چیز شور می‌خورد.",
+     "en": "In the evening he always eats something salty."
+    }
+   ],
+   "symbole": [
+    "etwas Salziges=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k25",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er verträgt nichts ___. (scharf)",
+    "correctAnswer": "Scharfes",
+    "alternatives": [
+     "Scharfe",
+     "scharfes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Er verträgt nichts Scharfes.",
+     "fa": "غذای تند به او نمی‌سازد.",
+     "en": "He can't take anything spicy."
+    }
+   ],
+   "symbole": [
+    "nichts Scharfes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k26",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alles ___ macht ihn nervös. (technisch)",
+    "correctAnswer": "Technische",
+    "alternatives": [
+     "Technisches",
+     "technische"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Alles Technische macht ihn nervös.",
+     "fa": "هر چیز فنی عصبی‌اش می‌کند.",
+     "en": "Everything technical makes him nervous."
+    }
+   ],
+   "symbole": [
+    "Alles Technische=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k27",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er trägt viel ___. (grau)",
+    "correctAnswer": "Graues",
+    "alternatives": [
+     "Graue",
+     "graues"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Er trägt viel Graues.",
+     "fa": "زیاد لباس خاکستری می‌پوشد.",
+     "en": "He wears a lot of grey."
+    }
+   ],
+   "symbole": [
+    "viel Graues=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k28",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ein Geschenk für Opa: Ergänze das Nomen.",
+   "promptFA": "هدیه برای پدربزرگ: اسم را کامل کن.",
+   "promptEN": "A present for grandad: fill in the noun.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann empfehle ich Ihnen etwas ___: ein Fotobuch. (persönlich)",
+    "correctAnswer": "Persönliches",
+    "alternatives": [
+     "Persönliche",
+     "persönliches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Dann empfehle ich Ihnen etwas Persönliches: ein Fotobuch.",
+     "fa": "پس یک چیز شخصی پیشنهاد می‌کنم: آلبوم عکس.",
+     "en": "Then I recommend something personal: a photo book."
+    }
+   ],
+   "symbole": [
+    "etwas Persönliches=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k29",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Traum ist ein ___ Haus am Meer. (klein)",
+    "correctAnswer": "kleines",
+    "alternatives": [
+     "Kleines",
+     "kleine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Danach steht ein Nomen: Das Adjektiv bleibt klein.",
+   "erklaerung": [
+    {
+     "fa": "بعدش یک اسم می‌آید، پس صفت با حرف کوچک می‌ماند.",
+     "en": "A noun follows, so the adjective keeps a small letter."
+    },
+    {
+     "de": "Mein Traum ist ein kleines Haus am Meer.",
+     "fa": "رؤیای من یک خانه‌ی کوچک کنار دریاست.",
+     "en": "My dream is a small house by the sea."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k30",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wünsche mir nichts ___. (groß)",
+    "correctAnswer": "Großes",
+    "alternatives": [
+     "großes",
+     "Große"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich wünsche mir nichts Großes.",
+     "fa": "آرزوی بزرگی ندارم.",
+     "en": "I'm not wishing for anything big."
+    }
+   ],
+   "symbole": [
+    "nichts Großes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k31",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich hätte gern einen ___ Garten. (ruhig)",
+    "correctAnswer": "ruhigen",
+    "alternatives": [
+     "Ruhigen",
+     "ruhiger"
+    ]
+   },
+   "explanationAfterAnswerDE": "Danach steht ein Nomen: Das Adjektiv bleibt klein.",
+   "erklaerung": [
+    {
+     "fa": "بعدش یک اسم می‌آید، پس صفت با حرف کوچک می‌ماند.",
+     "en": "A noun follows, so the adjective keeps a small letter."
+    },
+    {
+     "de": "Ich hätte gern einen ruhigen Garten.",
+     "fa": "دلم یک باغ آرام می‌خواهد.",
+     "en": "I'd like a quiet garden."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k32",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ ist die Familie. (wichtig, Superlativ)",
+    "correctAnswer": "Wichtigste",
+    "alternatives": [
+     "wichtigste",
+     "Wichtigstes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach das und alles: großer Buchstabe und -e",
+   "erklaerung": [
+    {
+     "fa": "بعد از das و alles حرف بزرگ و پایانه‌ی e-.",
+     "en": "After das and alles: a capital letter and -e."
+    },
+    {
+     "de": "Das Wichtigste ist die Familie.",
+     "fa": "مهم‌ترین چیز خانواده است.",
+     "en": "The most important thing is the family."
+    }
+   ],
+   "symbole": [
+    "Das Wichtigste=nNs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k33",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort könnte ich jeden Tag etwas ___ kochen. (gesund)",
+    "correctAnswer": "Gesundes",
+    "alternatives": [
+     "gesundes",
+     "Gesunde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Dort könnte ich jeden Tag etwas Gesundes kochen.",
+     "fa": "آنجا می‌توانستم هر روز چیز سالمی بپزم.",
+     "en": "There I could cook something healthy every day."
+    }
+   ],
+   "symbole": [
+    "etwas Gesundes=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k34",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Abends gibt es dann ___ Suppe. (heiß)",
+    "correctAnswer": "heiße",
+    "alternatives": [
+     "Heiße",
+     "heißes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Danach steht ein Nomen: Das Adjektiv bleibt klein.",
+   "erklaerung": [
+    {
+     "fa": "بعدش یک اسم می‌آید، پس صفت با حرف کوچک می‌ماند.",
+     "en": "A noun follows, so the adjective keeps a small letter."
+    },
+    {
+     "de": "Abends gibt es dann heiße Suppe.",
+     "fa": "شب‌ها هم سوپ داغ می‌خوریم.",
+     "en": "And in the evening there is hot soup."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k35",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vielleicht schreibe ich etwas ___. (lustig)",
+    "correctAnswer": "Lustiges",
+    "alternatives": [
+     "lustiges",
+     "Lustige"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Vielleicht schreibe ich etwas Lustiges.",
+     "fa": "شاید یک چیز بامزه بنویسم.",
+     "en": "Maybe I'll write something funny."
+    }
+   ],
+   "symbole": [
+    "etwas Lustiges=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k36",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe zwei Jacken. Die ___ ist neu. (rot)",
+    "correctAnswer": "rote",
+    "alternatives": [
+     "Rote",
+     "rotes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen wurde schon genannt: Das Adjektiv bleibt klein.",
+   "erklaerung": [
+    {
+     "fa": "اسم قبلاً گفته شده، پس صفت با حرف کوچک می‌ماند.",
+     "en": "The noun has already been mentioned, so the adjective keeps a small letter."
+    },
+    {
+     "de": "Ich habe zwei Jacken. Die rote ist neu.",
+     "fa": "دو کاپشن دارم. قرمزه نو است.",
+     "en": "I have two jackets. The red one is new."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k37",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "fillBlank",
+   "promptDE": "Adjektiv oder Nomen, klein oder groß? Ergänze.",
+   "promptFA": "صفت یا اسم، کوچک یا بزرگ؟ کامل کن.",
+   "promptEN": "Adjective or noun, small or capital letter? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich freue mich auf viel ___. (neu)",
+    "correctAnswer": "Neues",
+    "alternatives": [
+     "neues",
+     "Neue"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich freue mich auf viel Neues.",
+     "fa": "منتظر چیزهای تازه‌ی زیادی هستم.",
+     "en": "I'm looking forward to lots of new things."
+    }
+   ],
+   "symbole": [
+    "viel Neues=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k38",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe eine wichtige Sache vergessen.",
+    "instructionDE": "Ersetze die Sache durch etwas und ein Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Sache از etwas و یک اسم استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace the word Sache with etwas and a noun. Write the whole sentence.",
+    "correctAnswer": "Ich habe etwas Wichtiges vergessen."
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Ich habe etwas Wichtiges vergessen.",
+     "fa": "یک چیز مهم یادم رفت.",
+     "en": "I have forgotten something important."
+    }
+   ],
+   "symbole": [
+    "etwas Wichtiges=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k39",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben eine lustige Sache erlebt.",
+    "instructionDE": "Ersetze die Sache durch etwas und ein Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای Sache از etwas و یک اسم استفاده کن. کل جمله را بنویس.",
+    "instructionEN": "Replace the word Sache with etwas and a noun. Write the whole sentence.",
+    "correctAnswer": "Wir haben etwas Lustiges erlebt."
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Wir haben etwas Lustiges erlebt.",
+     "fa": "یک اتفاق بامزه برایمان افتاد.",
+     "en": "Something funny happened to us."
+    }
+   ],
+   "symbole": [
+    "etwas Lustiges=nAs"
+   ]
+  },
+  {
+   "id": "ex-adjektive-als-nomen-genauer-k40",
+   "lessonSlug": "adjektive-als-nomen-genauer",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Leider",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Leider",
+   "promptEN": "Put the words in order. Start with: Leider",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Leider",
+     "habe",
+     "ich",
+     "Passendes",
+     "gefunden",
+     "nichts"
+    ],
+    "correctSentence": "Leider habe ich nichts Passendes gefunden."
+   },
+   "explanationAfterAnswerDE": "Nach etwas, nichts, viel, wenig, ein bisschen: großer Buchstabe und -es",
+   "erklaerung": [
+    {
+     "fa": "بعد از etwas، nichts، viel، wenig و ein bisschen حرف بزرگ و پایانه‌ی es-.",
+     "en": "After etwas, nichts, viel, wenig and ein bisschen: a capital letter and -es."
+    },
+    {
+     "de": "Leider habe ich nichts Passendes gefunden.",
+     "fa": "متأسفانه چیز مناسبی پیدا نکردم.",
+     "en": "Unfortunately I didn't find anything suitable."
+    }
+   ],
+   "symbole": [
+    "nichts Passendes=nAs"
    ]
   }
  ]
