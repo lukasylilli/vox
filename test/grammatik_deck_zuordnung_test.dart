@@ -86,6 +86,8 @@ const _ohneDeck = {
   'zahlwoerter',
   'zustandspassiv',
   'zustandspassiv-genauer',
+  'saetze-mit-verb-am-anfang',
+  'verbposition-satzbruecke',
 };
 
 /// Ordner, deren Lektionen immer in dieses Deck gehören.

@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۰ ✅ (2027-01-01)، شروع کتاب B:** فصل‌های B1 تا B4 (جای فعل در جمله‌ی ساده و پیوسته، ترتیب Dativ و Akkusativ، ترتیب قیدها) کامل شد؛ فصل B1 خالی بود و دو درس گرفت: `verbposition-satzbruecke` (B2) و `saetze-mit-verb-am-anfang` (C1). در `angaben-genauer` قاعده‌ی «دو مکان» درست شد (اول کوچک‌تر، مثل کتاب). ۷ بخش توضیح تازه در درس‌های موجود، ۱۷۸ تمرین، بدون تصویر.
+
 **🏁 کتاب A تمام شد. مرحله‌ی ۴، دور ۱۹ ✅ (2027-01-01):** فصل‌های A77 تا A80 (حرف اضافه با Genitiv، زمان ۲، صرف صفت با و بدون آرتیکل، Partizip I) کامل شد؛ ۱۱ بخش توضیح تازه، ۲۰۲ تمرین، بدون تصویر. بعد **کنترل نهایی کل کتاب A:** نوع هر ۲۵۵ صفحه‌ی سه فایل مرور شد (هیچ نوع صفحه‌ای جا نمانده)، صفحه‌ی توضیح هر ۸۰ فصل دوباره کنار درس‌ها گذاشته شد و نکته‌های کوچک جامانده در ۹ فصل A7، A13، A14، A15، A25، A39، A48، A49 و A64 اضافه شد؛ صفحه‌های تمرین در دور همان فصل خوانده و شمرده شده بود و تعداد سؤال هیچ فصلی از کتاب کمتر نیست (جدول بند ۱۱).
 
 **مرحله‌ی ۴، دور ۱۸ ✅ (2027-01-01):** فصل‌های A73 تا A76 (während/bevor/nachdem/seit، Finalsätze، zweiteilige Konnektoren، je … desto) کامل شد؛ درس تازه لازم نبود، ۱۱ بخش توضیح تازه. بدون تصویر.
@@ -305,10 +307,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B1 | Verbposition im einfachen Satz | B2·C1 | 10 | ✅ | خالی | [ ] |
-| B2 | Verbposition in Satzverbindungen | B2 | 14 | ✅ | ✅ | [ ] |
-| B3 | Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 | ✅ | ✅ | [ ] |
-| B4 | Angaben: Reihenfolge | B2 | 18 | ✅ | ✅ | [ ] |
+| B1 | Verbposition im einfachen Satz | B2·C1 | 10 | ✅ | ✅ | ✅ |
+| B2 | Verbposition in Satzverbindungen | B2 | 14 | ✅ | ✅ | ✅ |
+| B3 | Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 | ✅ | ✅ | ✅ |
+| B4 | Angaben: Reihenfolge | B2 | 18 | ✅ | ✅ | ✅ |
 | B5 | Ergänzungen dicht beim Verb | B2 | 20 | ✅ | ✅ | [ ] |
 | B6 | Position von nicht | B2 | 22 | ✅ | خالی | [ ] |
 | B7 | Position von auch und Fokuspartikeln | C1 | 24 | ✅ | خالی | [ ] |
@@ -581,6 +583,8 @@
 
 | فصل | سطح | صفحه‌های دیده‌شده | درس‌ها |
 |---|---|---|---|
+| B1 Verbposition im einfachen Satz | B2 | 10 تا 13 | `verbposition-satzbruecke` (تازه، دور ۲۰) |
+| B1 Verbposition im einfachen Satz | C1 | 11، 13 | `saetze-mit-verb-am-anfang` (تازه، دور ۲۰) |
 | B2 Verbposition in Satzverbindungen | B2 | 14 تا 15 | `drei-positionen` (A2 ⇐ حالا B2) · `satzverbindende-adverbien` (B1 ⇐ حالا B2) |
 | B3 Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 تا 17 | `stellung-dativ-akkusativ` (B1 ⇐ حالا B2) · `reflexiv-stellung` (B1 ⇐ حالا B2) |
 | B4 Angaben: Reihenfolge | B2 | 18 تا 19 | `angaben` (B1 ⇐ حالا B2) · `angaben-genauer` |
@@ -779,6 +783,17 @@
 | **B86** | 4 | 33 | 0 | 0 |
 | **B87** | 6 | 20 | 0 | 0 |
 | **B88** | 5 | 17 | 0 | 0 |
+
+### کتاب B: شمارش از روی صفحه (از دور ۲۰)
+
+مثل جدول کتاب A پایین: «سؤال کتاب» از روی خود صفحه، با همه‌ی جاهای خالی.
+
+| فصل | سؤال کتاب | سؤال اپ قبل | سؤال اپ حالا |
+|---|---|---|---|
+| **B1** | 71 | 0 | 86 |
+| **B2** | 30 | 19 | 49 |
+| **B3** | 56 | 16 | 62 |
+| **B4** | 49 | 22 | 65 |
 
 ### کتاب A: شمارش از روی صفحه
 

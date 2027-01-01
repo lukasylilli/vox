@@ -1171,6 +1171,53 @@
      ]
     },
     {
+     "id": "block-5",
+     "headingDE": "In der Mitte: nach den Pronomen",
+     "headingFA": "در وسط جمله: بعد از ضمیرها",
+     "headingEN": "In the middle: after the pronouns",
+     "bodyDE": "Ein Adverb wie deshalb oder trotzdem kann auch nach dem Verb stehen, direkt dahinter oder später. Kurze Pronomen wie mir, es, ihn, sich stehen aber immer davor.",
+     "teile": [
+      {
+       "fa": "این قیدها لازم نیست اول بیایند. جایشان می‌تواند بعد از فعل یا عقب‌تر باشد:",
+       "en": "These adverbs do not have to come first. They can stand after the verb or further back:"
+      },
+      {
+       "de": "Es regnet, wir gehen **trotzdem** spazieren.",
+       "fa": "باران می‌آید، با این حال می‌رویم قدم بزنیم.",
+       "en": "It is raining; we are going for a walk anyway.",
+       "symbole": [
+        "trotzdem=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Es regnet, wir gehen nach dem Essen **trotzdem** spazieren.",
+       "fa": "باران می‌آید، با این حال بعد از غذا می‌رویم قدم بزنیم.",
+       "en": "It is raining; we are still going for a walk after the meal.",
+       "symbole": [
+        "trotzdem=konnektor_adverb"
+       ]
+      },
+      {
+       "fa": "ولی ضمیرهای کوتاه همیشه جلوترند:",
+       "en": "But short pronouns always come first:"
+      },
+      {
+       "de": "Ich habe **es ihm deshalb** erklärt.",
+       "fa": "برای همین آن را به او توضیح دادم.",
+       "en": "That is why I explained it to him.",
+       "symbole": [
+        "deshalb=konnektor_adverb"
+       ]
+      },
+      {
+       "de": "Ich habe deshalb es ihm erklärt.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
      "id": "block-2",
      "headingDE": "Noch etwas dazu: außerdem",
      "headingFA": "یک نکته‌ی اضافه: außerdem",
@@ -1437,7 +1484,11 @@
     "ex-satzverb-5",
     "ex-satzverb-6",
     "ex-satzverb-7",
-    "ex-satzverb-8"
+    "ex-satzverb-8",
+    "ex-satzverbindende-adverbien-k1",
+    "ex-satzverbindende-adverbien-k2",
+    "ex-satzverbindende-adverbien-k3",
+    "ex-satzverbindende-adverbien-k4"
    ]
   },
   {
@@ -1537,6 +1588,66 @@
        "fa": "",
        "en": "",
        "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Mehrere Zeiten, mehrere Orte",
+     "headingFA": "چند زمان، چند مکان",
+     "headingEN": "Several times, several places",
+     "bodyDE": "Mehrere Zeitangaben gehen vom Großen zum Kleinen: Jahr, Monat, Tag, Uhrzeit. Mehrere Ortsangaben gehen meistens vom Kleinen zum Großen: Haus, Stadt, Land.",
+     "teile": [
+      {
+       "fa": "زمان از بزرگ به کوچک می‌رود:",
+       "en": "Times go from large to small:"
+      },
+      {
+       "de": "Die Prüfung ist **nächste Woche am Montag um neun Uhr**.",
+       "fa": "امتحان هفته‌ی آینده دوشنبه ساعت نه است.",
+       "en": "The exam is next week on Monday at nine o’clock."
+      },
+      {
+       "fa": "مکان برعکس است، از کوچک به بزرگ:",
+       "en": "Places go the other way, from small to large:"
+      },
+      {
+       "de": "Wir wohnen **in einer Wohnung in der Altstadt von Graz**.",
+       "fa": "در آپارتمانی در بافت قدیمی گراتس زندگی می‌کنیم.",
+       "en": "We live in a flat in the old town of Graz."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nie der Ort vor der Zeit",
+     "headingFA": "هیچ‌وقت مکان قبل از زمان",
+     "headingEN": "Never the place before the time",
+     "bodyDE": "Je nach Betonung kann man die Reihenfolge ändern. Aber in der Satzmitte steht eine Ortsangabe nicht vor der Frage wann. Am Satzanfang ist der Ort möglich.",
+     "teile": [
+      {
+       "fa": "ترتیب را می‌شود برای تأکید کمی عوض کرد، ولی در وسط جمله مکان قبل از «چه وقت» نمی‌آید:",
+       "en": "You can change the order a little for emphasis, but in the middle of the sentence the place does not come before the time:"
+      },
+      {
+       "de": "Ich treffe Lena **morgen im Café**.",
+       "fa": "فردا لنا را در کافه می‌بینم.",
+       "en": "I am meeting Lena at the café tomorrow."
+      },
+      {
+       "de": "Ich treffe Lena im Café morgen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در اول جمله مکان اشکالی ندارد:",
+       "en": "At the beginning of the sentence the place is fine:"
+      },
+      {
+       "de": "**Im Café** treffe ich morgen Lena.",
+       "fa": "در کافه فردا لنا را می‌بینم.",
+       "en": "At the café I am meeting Lena tomorrow."
       }
      ]
     },
@@ -1711,7 +1822,35 @@
     "ex-angaben-5",
     "ex-angaben-6",
     "ex-angaben-7",
-    "ex-angaben-8"
+    "ex-angaben-8",
+    "ex-angaben-k1",
+    "ex-angaben-k2",
+    "ex-angaben-k3",
+    "ex-angaben-k4",
+    "ex-angaben-k5",
+    "ex-angaben-k6",
+    "ex-angaben-k7",
+    "ex-angaben-k8",
+    "ex-angaben-k9",
+    "ex-angaben-k10",
+    "ex-angaben-k11",
+    "ex-angaben-k12",
+    "ex-angaben-k13",
+    "ex-angaben-k14",
+    "ex-angaben-k15",
+    "ex-angaben-k16",
+    "ex-angaben-k17",
+    "ex-angaben-k18",
+    "ex-angaben-k19",
+    "ex-angaben-k20",
+    "ex-angaben-k21",
+    "ex-angaben-k22",
+    "ex-angaben-k23",
+    "ex-angaben-k24",
+    "ex-angaben-k25",
+    "ex-angaben-k26",
+    "ex-angaben-k27",
+    "ex-angaben-k28"
    ]
   },
   {
@@ -3228,6 +3367,80 @@
        "bild": "satz_position_1"
       }
      ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Was doppelt ist, kann weg",
+     "headingFA": "چیز تکراری حذف می‌شود",
+     "headingEN": "What is repeated can go",
+     "bodyDE": "Nach und, oder, aber und sondern muss man gleiche Satzteile nicht wiederholen. Nach denn, weil und deshalb geht das nicht.",
+     "teile": [
+      {
+       "fa": "بعد از und، oder، aber و sondern فاعل، فعل یا هر بخش مشترک را فقط یک بار می‌گویی:",
+       "en": "After und, oder, aber and sondern you say the subject, the verb or any shared part only once:"
+      },
+      {
+       "de": "Ich koche **und** (ich) höre Musik.",
+       "fa": "آشپزی می‌کنم و موسیقی گوش می‌دهم.",
+       "en": "I am cooking and listening to music.",
+       "symbole": [
+        "und=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Wir bleiben nicht hier, **sondern** fahren nach Hause.",
+       "fa": "اینجا نمی‌مانیم، بلکه به خانه می‌رویم.",
+       "en": "We are not staying here but going home.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "fa": "بعد از denn، weil و deshalb فاعل باید دوباره بیاید:",
+       "en": "After denn, weil and deshalb the subject has to be repeated:"
+      },
+      {
+       "de": "Ich bleibe hier, **weil ich** müde bin.",
+       "fa": "اینجا می‌مانم، چون خسته‌ام.",
+       "en": "I am staying here because I am tired.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Zwei Infinitive am Ende",
+     "headingFA": "دو مصدر در آخر جمله",
+     "headingEN": "Two infinitives at the end",
+     "bodyDE": "Im Nebensatz steht das konjugierte Verb normalerweise ganz am Ende, der zweite Verbteil direkt davor. Ausnahme: Stehen am Ende zwei Infinitive, kommt das konjugierte Verb davor.",
+     "teile": [
+      {
+       "fa": "معمولاً فعل صرف‌شده آخرین کلمه‌ی جمله‌ی فرعی است:",
+       "en": "Normally the conjugated verb is the last word of the subordinate clause:"
+      },
+      {
+       "de": "Ich weiß, dass er den ganzen Tag **gearbeitet hat**.",
+       "fa": "می‌دانم که تمام روز کار کرده است.",
+       "en": "I know that he has worked all day.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "ولی با دو مصدر، فعل صرف‌شده قبل از آن‌ها می‌آید:",
+       "en": "But with two infinitives the conjugated verb comes before them:"
+      },
+      {
+       "de": "Ich weiß, dass er den ganzen Tag **hat arbeiten müssen**.",
+       "fa": "می‌دانم که مجبور بوده تمام روز کار کند.",
+       "en": "I know that he has had to work all day.",
+       "symbole": [
+        "dass=konnektor_unterordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -3339,7 +3552,33 @@
     "ex-dreipos-5",
     "ex-dreipos-6",
     "ex-dreipos-7",
-    "ex-dreipos-8"
+    "ex-dreipos-8",
+    "ex-drei-positionen-k1",
+    "ex-drei-positionen-k2",
+    "ex-drei-positionen-k3",
+    "ex-drei-positionen-k4",
+    "ex-drei-positionen-k5",
+    "ex-drei-positionen-k6",
+    "ex-drei-positionen-k7",
+    "ex-drei-positionen-k8",
+    "ex-drei-positionen-k9",
+    "ex-drei-positionen-k10",
+    "ex-drei-positionen-k11",
+    "ex-drei-positionen-k12",
+    "ex-drei-positionen-k13",
+    "ex-drei-positionen-k14",
+    "ex-drei-positionen-k15",
+    "ex-drei-positionen-k16",
+    "ex-drei-positionen-k17",
+    "ex-drei-positionen-k18",
+    "ex-drei-positionen-k19",
+    "ex-drei-positionen-k20",
+    "ex-drei-positionen-k21",
+    "ex-drei-positionen-k22",
+    "ex-drei-positionen-k23",
+    "ex-drei-positionen-k24",
+    "ex-drei-positionen-k25",
+    "ex-drei-positionen-k26"
    ]
   },
   {
@@ -4931,7 +5170,7 @@
      "headingDE": "Meinung und mehrere Zeiten",
      "headingFA": "نظر گوینده و چند قید زمان",
      "headingEN": "Opinion words and several times",
-     "bodyDE": "Wörter wie leider, wahrscheinlich, vielleicht stehen meist nach der Zeit und vor Art und Ort. Gibt es zwei Zeiten oder zwei Orte, steht das Größere zuerst.",
+     "bodyDE": "Wörter wie leider, wahrscheinlich, vielleicht stehen meist nach der Zeit und vor Art und Ort. Gibt es zwei Zeiten, steht die größere zuerst. Bei zwei Orten steht meistens der kleinere zuerst: im Hotel in Wien.",
      "teile": [
       {
        "fa": "کلمه‌ای مثل leider بعد از زمان می‌آید:",
@@ -4943,13 +5182,22 @@
        "en": "Unfortunately I can’t come today."
       },
       {
-       "fa": "اول بزرگ‌تر، بعد کوچک‌تر:",
-       "en": "First the larger unit, then the smaller:"
+       "fa": "دو زمان: اول بزرگ‌تر، بعد کوچک‌تر:",
+       "en": "Two times: first the larger unit, then the smaller:"
       },
       {
        "de": "Der Kurs beginnt **am Montag um acht Uhr**.",
        "fa": "کلاس دوشنبه ساعت هشت شروع می‌شود.",
        "en": "The course starts on Monday at eight."
+      },
+      {
+       "fa": "دو مکان معمولاً برعکس: اول کوچک‌تر، بعد بزرگ‌تر:",
+       "en": "Two places usually the other way round: first the smaller, then the larger:"
+      },
+      {
+       "de": "Wir schlafen **im Hotel in Wien**.",
+       "fa": "در هتلی در وین می‌خوابیم.",
+       "en": "We are sleeping at the hotel in Vienna."
       }
      ]
     },
@@ -5033,7 +5281,7 @@
     },
     {
      "id": "ex-6",
-     "german": "Das Geschäft liegt in Bregenz am Hafen.",
+     "german": "Das Geschäft liegt am Hafen in Bregenz.",
      "meaningFA": "این مغازه در برگنتس کنار بندر است.",
      "meaningEN": "The shop is in Bregenz by the harbour."
     }
@@ -5109,6 +5357,692 @@
     "ex-angaben-genauer-6",
     "ex-angaben-genauer-7",
     "ex-angaben-genauer-8"
+   ]
+  },
+  {
+   "id": "verbposition-satzbruecke",
+   "slug": "verbposition-satzbruecke",
+   "titleDE": "Heute hat sich meine Tante gemeldet: Position 1, Satzbrücke, Vergleich",
+   "titleFA": "جای فعل در جمله‌ی ساده: جای اول، پل جمله و مقایسه",
+   "titleEN": "Verb position in simple sentences: first position, sentence bridge, comparisons",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die Brücke: Position 2 und Ende",
+     "headingFA": "پل جمله: جای دوم و آخر",
+     "headingEN": "The bridge: second position and end",
+     "bodyDE": "In Aussage und W-Frage steht das konjugierte Verb auf Position 2, der zweite Verbteil am Ende. Das gilt in allen Zeiten, im Passiv, im Konjunktiv, mit Modalverb und bei festen Paaren wie Rad fahren oder müde sein.",
+     "teile": [
+      {
+       "fa": "فعل دو پایه‌ی یک پل است: پایه‌ی اول جای دوم، پایه‌ی دوم آخر جمله. همه‌ی زمان‌ها همین‌طورند:",
+       "en": "The verb is like the two ends of a bridge: one in second position, one at the end. This is true in all tenses:"
+      },
+      {
+       "de": "Der Aufzug **wird** seit gestern **repariert**.",
+       "fa": "آسانسور از دیروز در حال تعمیر است.",
+       "en": "The lift has been under repair since yesterday.",
+       "analyse": [
+        {
+         "de": "wird … repariert",
+         "fa": "Passiv",
+         "en": "passive"
+        }
+       ]
+      },
+      {
+       "de": "Es **hatte** die ganze Nacht **geschneit**.",
+       "fa": "تمام شب برف آمده بود.",
+       "en": "It had snowed all night.",
+       "analyse": [
+        {
+         "de": "hatte … geschneit",
+         "fa": "Plusquamperfekt",
+         "en": "past perfect"
+        }
+       ]
+      },
+      {
+       "de": "Ich **würde** am liebsten sofort **losfahren**.",
+       "fa": "بیشتر از همه دلم می‌خواهد همین الان راه بیفتم.",
+       "en": "What I would like best is to leave right now.",
+       "analyse": [
+        {
+         "de": "würde … losfahren",
+         "fa": "Konjunktiv II",
+         "en": "Konjunktiv II"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Position 1: genau ein Satzteil",
+     "headingFA": "جای اول: فقط یک بخش",
+     "headingEN": "First position: exactly one part",
+     "bodyDE": "Auf Position 1 kann fast jeder Satzteil stehen, auch ein langer, aber immer nur einer. Danach kommt sofort das Verb. Das Subjekt steht links oder rechts direkt neben dem Verb. Nach Position 1 steht kein Komma.",
+     "teile": [
+      {
+       "fa": "جای اول می‌تواند زمان، مکان، مفعول یا یک عبارت بلند باشد، ولی فقط یکی. بعدش بدون ویرگول فعل می‌آید و فاعل کنار فعل است:",
+       "en": "First position can be a time, a place, an object or a long phrase, but only one of them. Then comes the verb without a comma, and the subject stays next to the verb:"
+      },
+      {
+       "de": "**Wie jedes Jahr im August** fahren wir ans Meer.",
+       "fa": "مثل هر سال در ماه اوت به دریا می‌رویم.",
+       "en": "As every year in August, we are going to the seaside."
+      },
+      {
+       "de": "**Diesen Film** habe ich schon gesehen.",
+       "fa": "این فیلم را قبلاً دیده‌ام.",
+       "en": "I have already seen this film."
+      },
+      {
+       "de": "In meinem Vortrag es geht um Energie.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Wie jedes Jahr im August, fahren wir ans Meer.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nebensatz vorn, ja und nein",
+     "headingFA": "جمله‌ی فرعی در اول، و ja و nein",
+     "headingEN": "Subordinate clause first, and ja and nein",
+     "bodyDE": "Ein Nebensatz kann als Ganzes auf Position 1 stehen. Nach dem Komma beginnt der Hauptsatz mit dem Verb. ja, nein und doch stehen dagegen vor dem Satz: Danach beginnt er ganz normal.",
+     "teile": [
+      {
+       "fa": "اگر جمله‌ی فرعی اول بیاید، خودش جای اول را پر کرده است. پس بعد از ویرگول فوراً فعل:",
+       "en": "If a subordinate clause comes first, it fills first position. So the verb follows right after the comma:"
+      },
+      {
+       "de": "Obwohl ich müde bin, **gehe** ich noch zum Sport.",
+       "fa": "با اینکه خسته‌ام، باز هم می‌روم ورزش.",
+       "en": "Although I am tired, I am still going to do sport.",
+       "symbole": [
+        "Obwohl=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "ولی ja و nein جزو جمله نیستند. بعد از آن‌ها جمله از جای اول شروع می‌شود:",
+       "en": "But ja and nein are not part of the sentence. After them it starts with first position:"
+      },
+      {
+       "de": "Nein, **ich gehe** heute nicht zum Sport.",
+       "fa": "نه، امروز ورزش نمی‌روم.",
+       "en": "No, I am not going to do sport today."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "sich vor dem Subjekt",
+     "headingFA": "sich قبل از فاعل",
+     "headingEN": "sich before the subject",
+     "bodyDE": "Steht das Subjekt nach dem Verb und ist es ein Nomen, steht sich meistens davor. Ist das Subjekt ein Pronomen, steht es immer vor sich.",
+     "teile": [
+      {
+       "fa": "وقتی فاعل بعد از فعل می‌آید و اسم است، sich معمولاً جلوتر از آن است:",
+       "en": "When the subject follows the verb and is a noun, sich usually comes before it:"
+      },
+      {
+       "de": "Gestern hat **sich** unser Nachbar beschwert.",
+       "fa": "دیروز همسایه‌مان شکایت کرد.",
+       "en": "Our neighbour complained yesterday."
+      },
+      {
+       "fa": "با ضمیر برعکس است:",
+       "en": "With a pronoun it is the other way round:"
+      },
+      {
+       "de": "Gestern hat **er sich** beschwert.",
+       "fa": "دیروز او شکایت کرد.",
+       "en": "He complained yesterday."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Der Vergleich hinter dem Verb",
+     "headingFA": "مقایسه بعد از فعل",
+     "headingEN": "The comparison after the verb",
+     "bodyDE": "Ein Satzteil mit als oder wie kann hinter dem letzten Verb stehen. Das ist bei langen Vergleichen üblich und klingt besser. Beim Sprechen rücken auch andere Satzteile hinter das Verb.",
+     "teile": [
+      {
+       "fa": "بخش مقایسه با als یا wie می‌تواند از پل بیرون برود. هر دو جمله درست‌اند، ولی وقتی مقایسه بلند است دومی بهتر است:",
+       "en": "The comparison with als or wie can leave the bridge. Both are correct, but with long comparisons the second one is better:"
+      },
+      {
+       "de": "Die Reise hat mehr **als letztes Jahr** gekostet.",
+       "fa": "سفر بیشتر از پارسال خرج برداشت.",
+       "en": "The trip cost more than last year."
+      },
+      {
+       "de": "Die Reise hat mehr gekostet **als unser ganzer Urlaub letztes Jahr**.",
+       "fa": "این سفر بیشتر از کل تعطیلات پارسالمان خرج برداشت.",
+       "en": "The trip cost more than our whole holiday last year."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Nach dem Essen würde ich gern spazieren gehen.",
+     "meaningFA": "بعد از غذا دوست دارم قدم بزنم.",
+     "meaningEN": "After the meal I would like to go for a walk."
+    },
+    {
+     "id": "ex-2",
+     "german": "Den Schlüssel hatte sie schon wieder vergessen.",
+     "meaningFA": "کلید را باز هم فراموش کرده بود.",
+     "meaningEN": "She had forgotten the key yet again."
+    },
+    {
+     "id": "ex-3",
+     "german": "Weil der Strom ausgefallen war, wurde das Konzert verschoben.",
+     "meaningFA": "چون برق رفته بود، کنسرت عقب افتاد.",
+     "meaningEN": "Because the power had failed, the concert was postponed."
+    },
+    {
+     "id": "ex-4",
+     "german": "Zum Glück hat sich das Problem schnell gelöst.",
+     "meaningFA": "خوشبختانه مشکل زود حل شد.",
+     "meaningEN": "Luckily the problem was solved quickly."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Film war länger, als ich gedacht hatte.",
+     "meaningFA": "فیلم طولانی‌تر از چیزی بود که فکر می‌کردم.",
+     "meaningEN": "The film was longer than I had thought."
+    },
+    {
+     "id": "ex-6",
+     "german": "Warum wird hier schon wieder gebaut?",
+     "meaningFA": "چرا اینجا باز دارند ساخت‌وساز می‌کنند؟",
+     "meaningEN": "Why are they building here again?"
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Satzbrücke",
+     "titleFA": "پل جمله",
+     "titleEN": "The sentence bridge",
+     "style": "simple",
+     "columns": [
+      "Position 2",
+      "Ende"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Modalverb",
+       "cells": [
+        "muss",
+        "arbeiten"
+       ]
+      },
+      {
+       "rowLabel": "trennbar",
+       "cells": [
+        "ruft",
+        "an"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "hat",
+        "geschlafen"
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "war",
+        "gegangen"
+       ]
+      },
+      {
+       "rowLabel": "Futur",
+       "cells": [
+        "wird",
+        "regnen"
+       ]
+      },
+      {
+       "rowLabel": "Passiv",
+       "cells": [
+        "wird",
+        "gebaut"
+       ]
+      },
+      {
+       "rowLabel": "Konjunktiv II",
+       "cells": [
+        "würde",
+        "bleiben"
+       ]
+      },
+      {
+       "rowLabel": "Nomen + Verb",
+       "cells": [
+        "fährt",
+        "Rad"
+       ]
+      },
+      {
+       "rowLabel": "Adjektiv + sein",
+       "cells": [
+        "ist",
+        "müde"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "satzklammer",
+    "satzarten",
+    "saetze-mit-verb-am-anfang",
+    "drei-positionen"
+   ],
+   "exerciseSlugs": [
+    "ex-verbposition-satzbruecke-k1",
+    "ex-verbposition-satzbruecke-k2",
+    "ex-verbposition-satzbruecke-k3",
+    "ex-verbposition-satzbruecke-k4",
+    "ex-verbposition-satzbruecke-k5",
+    "ex-verbposition-satzbruecke-k6",
+    "ex-verbposition-satzbruecke-k7",
+    "ex-verbposition-satzbruecke-k8",
+    "ex-verbposition-satzbruecke-k9",
+    "ex-verbposition-satzbruecke-k10",
+    "ex-verbposition-satzbruecke-k11",
+    "ex-verbposition-satzbruecke-k12",
+    "ex-verbposition-satzbruecke-k13",
+    "ex-verbposition-satzbruecke-k14",
+    "ex-verbposition-satzbruecke-k15",
+    "ex-verbposition-satzbruecke-k16",
+    "ex-verbposition-satzbruecke-k17",
+    "ex-verbposition-satzbruecke-k18",
+    "ex-verbposition-satzbruecke-k19",
+    "ex-verbposition-satzbruecke-k20",
+    "ex-verbposition-satzbruecke-k21",
+    "ex-verbposition-satzbruecke-k22",
+    "ex-verbposition-satzbruecke-k23",
+    "ex-verbposition-satzbruecke-k24",
+    "ex-verbposition-satzbruecke-k25",
+    "ex-verbposition-satzbruecke-k26",
+    "ex-verbposition-satzbruecke-k27",
+    "ex-verbposition-satzbruecke-k28",
+    "ex-verbposition-satzbruecke-k29",
+    "ex-verbposition-satzbruecke-k30",
+    "ex-verbposition-satzbruecke-k31",
+    "ex-verbposition-satzbruecke-k32",
+    "ex-verbposition-satzbruecke-k33",
+    "ex-verbposition-satzbruecke-k34",
+    "ex-verbposition-satzbruecke-k35",
+    "ex-verbposition-satzbruecke-k36",
+    "ex-verbposition-satzbruecke-k37",
+    "ex-verbposition-satzbruecke-k38",
+    "ex-verbposition-satzbruecke-k39",
+    "ex-verbposition-satzbruecke-k40",
+    "ex-verbposition-satzbruecke-k41",
+    "ex-verbposition-satzbruecke-k42",
+    "ex-verbposition-satzbruecke-k43",
+    "ex-verbposition-satzbruecke-k44",
+    "ex-verbposition-satzbruecke-k45",
+    "ex-verbposition-satzbruecke-k46",
+    "ex-verbposition-satzbruecke-k47",
+    "ex-verbposition-satzbruecke-k48",
+    "ex-verbposition-satzbruecke-k49",
+    "ex-verbposition-satzbruecke-k50"
+   ]
+  },
+  {
+   "id": "saetze-mit-verb-am-anfang",
+   "slug": "saetze-mit-verb-am-anfang",
+   "titleDE": "Hätte ich doch Zeit! Sätze, die mit dem Verb beginnen",
+   "titleFA": "جمله‌هایی که با فعل شروع می‌شوند",
+   "titleEN": "Sentences that begin with the verb",
+   "levels": [
+    "C1"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vier Sätze mit dem Verb am Anfang",
+     "headingFA": "چهار نوع جمله با فعل در اول",
+     "headingEN": "Four kinds of sentence with the verb first",
+     "bodyDE": "Ja/Nein-Frage, Aufforderung, irrealer Wunsch und Bedingung ohne wenn beginnen mit dem Verb. Satzzeichen und Verbform zeigen, was gemeint ist.",
+     "teile": [
+      {
+       "fa": "هر چهار جمله با فعل شروع می‌شوند. علامت آخر جمله و شکل فعل می‌گوید کدام است:",
+       "en": "All four begin with the verb. Punctuation and verb form show which one it is:"
+      },
+      {
+       "de": "**Bleibst** du noch?",
+       "fa": "هنوز می‌مانی؟",
+       "en": "Are you staying a bit longer?",
+       "analyse": [
+        {
+         "de": "?",
+         "fa": "سؤال",
+         "en": "question"
+        }
+       ]
+      },
+      {
+       "de": "**Bleib** doch noch!",
+       "fa": "حالا بمان!",
+       "en": "Do stay a bit longer!",
+       "analyse": [
+        {
+         "de": "bleib",
+         "fa": "دستور یا خواهش",
+         "en": "request"
+        }
+       ]
+      },
+      {
+       "de": "**Bliebest** du doch noch!",
+       "fa": "کاش هنوز می‌ماندی!",
+       "en": "If only you would stay a bit longer!",
+       "analyse": [
+        {
+         "de": "bliebest … doch",
+         "fa": "آرزو، Konjunktiv II",
+         "en": "wish, Konjunktiv II"
+        }
+       ]
+      },
+      {
+       "de": "**Bleibst** du noch, koche ich uns einen Tee.",
+       "fa": "اگر بمانی، برایمان چای درست می‌کنم.",
+       "en": "If you stay, I will make us some tea.",
+       "analyse": [
+        {
+         "de": "bleibst …, koche",
+         "fa": "شرط بدون wenn",
+         "en": "condition without wenn"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Wünsche: Wäre es doch nicht so spät!",
+     "headingFA": "آرزوهای غیرواقعی",
+     "headingEN": "Unreal wishes",
+     "bodyDE": "Ein irrealer Wunsch steht im Konjunktiv II, das Verb am Anfang. doch, bloß oder nur gehören dazu, am Ende steht ein Ausrufezeichen. Man sagt das Gegenteil von dem, was wirklich ist. Für früher: hätte oder wäre + Partizip II.",
+     "teile": [
+      {
+       "fa": "واقعیت را برعکس می‌گویی. فعل در Konjunktiv II اول می‌آید و یکی از doch، bloß یا nur لازم است:",
+       "en": "You say the opposite of reality. The verb in the Konjunktiv II comes first, and you need doch, bloß or nur:"
+      },
+      {
+       "de": "**Hätte** ich **bloß** mehr Geduld!",
+       "fa": "کاش صبر بیشتری داشتم!",
+       "en": "If only I had more patience!"
+      },
+      {
+       "fa": "برای گذشته hätte یا wäre با Partizip II:",
+       "en": "For the past use hätte or wäre with the Partizip II:"
+      },
+      {
+       "de": "**Wäre** ich **doch** zu Hause **geblieben**!",
+       "fa": "کاش در خانه مانده بودم!",
+       "en": "If only I had stayed at home!"
+      },
+      {
+       "fa": "با wenn هم می‌شود؛ آن وقت فعل آخر می‌آید:",
+       "en": "It also works with wenn; then the verb goes to the end:"
+      },
+      {
+       "de": "**Wenn** ich doch zu Hause geblieben **wäre**!",
+       "fa": "کاش در خانه مانده بودم!",
+       "en": "If only I had stayed at home!",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Bedingung ohne wenn",
+     "headingFA": "شرط بدون wenn",
+     "headingEN": "Condition without wenn",
+     "bodyDE": "Man kann wenn weglassen: Dann rückt das Verb an den Anfang. Der Hauptsatz beginnt nach dem Komma mit dem Verb, oft auch mit dann oder so. Mit sollte klingt die Bedingung unwahrscheinlicher und höflicher, oft in Briefen und Anleitungen.",
+     "teile": [
+      {
+       "fa": "اگر wenn را حذف کنی، فعل به جای آن می‌آید. جمله‌ی اصلی بعد از ویرگول با فعل شروع می‌شود، گاهی با dann:",
+       "en": "If you leave out wenn, the verb takes its place. The main clause begins with the verb after the comma, sometimes with dann:"
+      },
+      {
+       "de": "**Regnet** es morgen, **fällt** das Spiel aus.",
+       "fa": "اگر فردا باران بیاید، بازی لغو می‌شود.",
+       "en": "If it rains tomorrow, the match is off."
+      },
+      {
+       "de": "**Hast** du keine Karte, **dann** kauf dir eine am Automaten!",
+       "fa": "اگر بلیت نداری، از دستگاه بخر!",
+       "en": "If you have no ticket, buy one from the machine!"
+      },
+      {
+       "fa": "در نامه و راهنما با sollte، مؤدبانه‌تر:",
+       "en": "In letters and instructions with sollte, more polite:"
+      },
+      {
+       "de": "**Sollten** Sie Fragen haben, rufen Sie uns bitte an.",
+       "fa": "اگر سؤالی داشتید، لطفاً به ما زنگ بزنید.",
+       "en": "Should you have any questions, please call us."
+      },
+      {
+       "de": "Regnet es morgen, das Spiel fällt aus.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Kurz und fest: Sprichwörter",
+     "headingFA": "کوتاه و ثابت: ضرب‌المثل‌ها",
+     "headingEN": "Short and fixed: sayings",
+     "bodyDE": "Viele Sprichwörter sind Bedingungen ohne wenn. So sind sie kurz und haben Rhythmus.",
+     "teile": [
+      {
+       "fa": "خیلی از ضرب‌المثل‌ها شرطِ بدون wenn هستند، چون کوتاه و آهنگین می‌شوند:",
+       "en": "Many sayings are conditions without wenn because that keeps them short and rhythmic:"
+      },
+      {
+       "de": "Kommt Zeit, kommt Rat.",
+       "fa": "زمان که بگذرد، راه‌حل هم پیدا می‌شود.",
+       "en": "Time will bring an answer."
+      },
+      {
+       "de": "Ist die Katze aus dem Haus, tanzen die Mäuse auf dem Tisch.",
+       "fa": "گربه که نباشد، موش‌ها روی میز می‌رقصند.",
+       "en": "When the cat is away, the mice will play."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Komma und Verb: drei häufige Fehler",
+     "headingFA": "ویرگول و فعل: سه اشتباه رایج",
+     "headingEN": "Comma and verb: three common mistakes",
+     "bodyDE": "Nach einem langen Ausdruck auf Position 1 steht kein Komma. In der indirekten Frage steht das Verb am Ende. Und eine Bedingung ohne wenn beginnt wirklich mit dem Verb.",
+     "teile": [
+      {
+       "fa": "بعد از عبارت بلند با laut ویرگول نیست:",
+       "en": "No comma after a long phrase with laut:"
+      },
+      {
+       "de": "**Laut einer Umfrage** sind die meisten zufrieden.",
+       "fa": "بر اساس یک نظرسنجی بیشترِ مردم راضی‌اند.",
+       "en": "According to a survey most people are content."
+      },
+      {
+       "fa": "در سؤال غیرمستقیم فعل آخر می‌آید:",
+       "en": "In an indirect question the verb goes to the end:"
+      },
+      {
+       "de": "Die Frage ist, wie viel Geld man **braucht**.",
+       "fa": "سؤال این است که آدم چقدر پول لازم دارد.",
+       "en": "The question is how much money you need."
+      },
+      {
+       "de": "Die Frage ist, wie viel Geld braucht man.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Könnte ich nur besser schlafen!",
+     "meaningFA": "کاش بهتر می‌خوابیدم!",
+     "meaningEN": "If only I could sleep better!"
+    },
+    {
+     "id": "ex-2",
+     "german": "Hätten wir doch früher gebucht!",
+     "meaningFA": "کاش زودتر رزرو کرده بودیم!",
+     "meaningEN": "If only we had booked earlier!"
+    },
+    {
+     "id": "ex-3",
+     "german": "Fehlt ein Dokument, wird der Antrag nicht bearbeitet.",
+     "meaningFA": "اگر مدرکی کم باشد، به درخواست رسیدگی نمی‌شود.",
+     "meaningEN": "If a document is missing, the application will not be processed."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sollte der Zug ausfallen, nehmen wir ein Taxi.",
+     "meaningFA": "اگر قطار لغو شد، تاکسی می‌گیریم.",
+     "meaningEN": "Should the train be cancelled, we will take a taxi."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wäre das Wetter besser gewesen, hätten wir gegrillt.",
+     "meaningFA": "اگر هوا بهتر بود، کباب درست می‌کردیم.",
+     "meaningEN": "Had the weather been better, we would have had a barbecue."
+    },
+    {
+     "id": "ex-6",
+     "german": "Nach langer Diskussion wurde der Plan angenommen.",
+     "meaningFA": "بعد از بحثی طولانی طرح پذیرفته شد.",
+     "meaningEN": "After a long discussion the plan was accepted."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Verb am Anfang",
+     "titleFA": "فعل در اول جمله",
+     "titleEN": "Verb first",
+     "style": "simple",
+     "columns": [
+      "Verbform",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Ja/Nein-Frage",
+       "cells": [
+        "Indikativ",
+        "Hast du Zeit?"
+       ]
+      },
+      {
+       "rowLabel": "Aufforderung",
+       "cells": [
+        "Imperativ",
+        "Nimm dir Zeit!"
+       ]
+      },
+      {
+       "rowLabel": "Wunsch",
+       "cells": [
+        "Konjunktiv II + doch",
+        "Hätte ich doch Zeit!"
+       ]
+      },
+      {
+       "rowLabel": "Bedingung, möglich",
+       "cells": [
+        "Indikativ",
+        "Hast du Zeit, …"
+       ]
+      },
+      {
+       "rowLabel": "Bedingung, höflich",
+       "cells": [
+        "sollte",
+        "Sollten Sie Zeit haben, …"
+       ]
+      },
+      {
+       "rowLabel": "Bedingung, irreal",
+       "cells": [
+        "Konjunktiv II",
+        "Hätte ich Zeit, …"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verbposition-satzbruecke",
+    "irreale-bedingungssaetze",
+    "konditionalsaetze"
+   ],
+   "exerciseSlugs": [
+    "ex-saetze-mit-verb-am-anfang-k1",
+    "ex-saetze-mit-verb-am-anfang-k2",
+    "ex-saetze-mit-verb-am-anfang-k3",
+    "ex-saetze-mit-verb-am-anfang-k4",
+    "ex-saetze-mit-verb-am-anfang-k5",
+    "ex-saetze-mit-verb-am-anfang-k6",
+    "ex-saetze-mit-verb-am-anfang-k7",
+    "ex-saetze-mit-verb-am-anfang-k8",
+    "ex-saetze-mit-verb-am-anfang-k9",
+    "ex-saetze-mit-verb-am-anfang-k10",
+    "ex-saetze-mit-verb-am-anfang-k11",
+    "ex-saetze-mit-verb-am-anfang-k12",
+    "ex-saetze-mit-verb-am-anfang-k13",
+    "ex-saetze-mit-verb-am-anfang-k14",
+    "ex-saetze-mit-verb-am-anfang-k15",
+    "ex-saetze-mit-verb-am-anfang-k16",
+    "ex-saetze-mit-verb-am-anfang-k17",
+    "ex-saetze-mit-verb-am-anfang-k18",
+    "ex-saetze-mit-verb-am-anfang-k19",
+    "ex-saetze-mit-verb-am-anfang-k20",
+    "ex-saetze-mit-verb-am-anfang-k21",
+    "ex-saetze-mit-verb-am-anfang-k22",
+    "ex-saetze-mit-verb-am-anfang-k23",
+    "ex-saetze-mit-verb-am-anfang-k24"
    ]
   }
  ],
@@ -14635,6 +15569,3963 @@
    ],
    "symbole": [
     "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k1",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "matching",
+   "promptDE": "Welche Form ist das? Ordne zu.",
+   "promptFA": "این کدام شکل فعل است؟ وصل کن.",
+   "promptEN": "Which form is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wird … renoviert",
+      "right": "Passiv"
+     },
+     {
+      "left": "hatte … geschlafen",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "würde … bleiben",
+      "right": "Konjunktiv II"
+     },
+     {
+      "left": "fängt … an",
+      "right": "trennbares Verb"
+     },
+     {
+      "left": "wird … regnen",
+      "right": "Futur"
+     },
+     {
+      "left": "muss … gehen",
+      "right": "Modalverb"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k2",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Letztes",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Letztes",
+   "promptEN": "Put the words in order. Start with: Letztes",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Jonas",
+     "Studium",
+     "das",
+     "Letztes",
+     "abgebrochen",
+     "hat",
+     "Jahr"
+    ],
+    "correctSentence": "Letztes Jahr hat Jonas das Studium abgebrochen."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Letztes Jahr hat Jonas das Studium abgebrochen.",
+     "fa": "پارسال یوناس دانشگاه را رها کرد.",
+     "en": "Jonas dropped out of university last year."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k3",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Zuerst",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Zuerst",
+   "promptEN": "Put the words in order. Start with: Zuerst",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Zuerst",
+     "seine",
+     "die",
+     "konnten",
+     "Entscheidung",
+     "Eltern",
+     "verstehen",
+     "nicht"
+    ],
+    "correctSentence": "Zuerst konnten seine Eltern die Entscheidung nicht verstehen."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Zuerst konnten seine Eltern die Entscheidung nicht verstehen.",
+     "fa": "اول پدر و مادرش نمی‌توانستند این تصمیم را درک کنند.",
+     "en": "At first his parents couldn't understand the decision."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k4",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Denn",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Denn",
+   "promptEN": "Put the words in order. Start with: Denn",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Denn",
+     "Studium",
+     "hatte",
+     "viel",
+     "das",
+     "Geld",
+     "gekostet"
+    ],
+    "correctSentence": "Denn das Studium hatte viel Geld gekostet."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Denn das Studium hatte viel Geld gekostet.",
+     "fa": "چون دانشگاه پول زیادی خرج برداشته بود.",
+     "en": "Because the studies had cost a lot of money."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k5",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Im",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Im",
+   "promptEN": "Put the words in order. Start with: Im",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "beginnen",
+     "er",
+     "Herbst",
+     "eine",
+     "Ausbildung",
+     "wird",
+     "Im"
+    ],
+    "correctSentence": "Im Herbst wird er eine Ausbildung beginnen."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Im Herbst wird er eine Ausbildung beginnen.",
+     "fa": "پاییز دوره‌ی آموزش شغلی را شروع می‌کند.",
+     "en": "In autumn he will start vocational training."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k6",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Am",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Am",
+   "promptEN": "Put the words in order. Start with: Am",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Am",
+     "arbeiten",
+     "liebsten",
+     "er",
+     "würde",
+     "in",
+     "Tischlerei",
+     "einer"
+    ],
+    "correctSentence": "Am liebsten würde er in einer Tischlerei arbeiten."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Am liebsten würde er in einer Tischlerei arbeiten.",
+     "fa": "بیشتر از همه دوست دارد در یک نجاری کار کند.",
+     "en": "What he would like best is to work in a carpenter's workshop."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k7",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Morgen",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Morgen",
+   "promptEN": "Put the words in order. Start with: Morgen",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "eröffnet",
+     "Morgen",
+     "die",
+     "Werkstatt",
+     "wird",
+     "neue"
+    ],
+    "correctSentence": "Morgen wird die neue Werkstatt eröffnet."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Morgen wird die neue Werkstatt eröffnet.",
+     "fa": "فردا کارگاه تازه افتتاح می‌شود.",
+     "en": "The new workshop is being opened tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k8",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Vor",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Vor",
+   "promptEN": "Put the words in order. Start with: Vor",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "dem",
+     "nervös",
+     "Vor",
+     "Gespräch",
+     "er",
+     "war",
+     "sehr"
+    ],
+    "correctSentence": "Vor dem Gespräch war er sehr nervös."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Vor dem Gespräch war er sehr nervös.",
+     "fa": "قبل از مصاحبه خیلی مضطرب بود.",
+     "en": "He was very nervous before the interview."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k9",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Nach",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Nach",
+   "promptEN": "Put the words in order. Start with: Nach",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "gern",
+     "der",
+     "Nach",
+     "geht",
+     "Arbeit",
+     "schwimmen",
+     "er"
+    ],
+    "correctSentence": "Nach der Arbeit geht er gern schwimmen."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Nach der Arbeit geht er gern schwimmen.",
+     "fa": "بعد از کار دوست دارد برود شنا.",
+     "en": "After work he likes to go swimming."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k10",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Abends",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Abends",
+   "promptEN": "Put the words in order. Start with: Abends",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Gitarre",
+     "spielt",
+     "Abends",
+     "er",
+     "gern"
+    ],
+    "correctSentence": "Abends spielt er gern Gitarre."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Abends spielt er gern Gitarre.",
+     "fa": "شب‌ها دوست دارد گیتار بزند.",
+     "en": "In the evenings he likes playing the guitar."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k11",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wie",
+   "promptEN": "Put the words in order. Start with: Wie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sie",
+     "könnte",
+     "Wie",
+     "er",
+     "überzeugen"
+    ],
+    "correctSentence": "Wie könnte er sie überzeugen?"
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Wie könnte er sie überzeugen?",
+     "fa": "چطور می‌تواند آن‌ها را قانع کند؟",
+     "en": "How could he convince them?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k12",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: In",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: In",
+   "promptEN": "Put the words in order. Start with: In",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "sind",
+     "Internet",
+     "Städten",
+     "alle",
+     "In",
+     "den",
+     "fast",
+     "Haushalte",
+     "schnellem",
+     "versorgt",
+     "mit"
+    ],
+    "correctSentence": "In den Städten sind fast alle Haushalte mit schnellem Internet versorgt."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "In den Städten sind fast alle Haushalte mit schnellem Internet versorgt.",
+     "fa": "در شهرها تقریباً همه‌ی خانه‌ها اینترنت پرسرعت دارند.",
+     "en": "In the cities almost all households are supplied with fast internet."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k13",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nur wenige Leute arbeiteten früher von zu Hause aus. (früher)",
+    "instructionDE": "Stell den Satzteil in Klammern auf Position 1. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را به جای اول جمله ببر. کل جمله را بنویس.",
+    "instructionEN": "Move the part in brackets to the first position. Write the whole sentence.",
+    "correctAnswer": "Früher arbeiteten nur wenige Leute von zu Hause aus."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Früher arbeiteten nur wenige Leute von zu Hause aus.",
+     "fa": "قدیم‌ها فقط آدم‌های کمی از خانه کار می‌کردند.",
+     "en": "In the past only a few people worked from home."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k14",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Technik war für viele Firmen zu teuer. (für viele Firmen)",
+    "instructionDE": "Stell den Satzteil in Klammern auf Position 1. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را به جای اول جمله ببر. کل جمله را بنویس.",
+    "instructionEN": "Move the part in brackets to the first position. Write the whole sentence.",
+    "correctAnswer": "Für viele Firmen war die Technik zu teuer."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Für viele Firmen war die Technik zu teuer.",
+     "fa": "برای خیلی از شرکت‌ها این فناوری زیادی گران بود.",
+     "en": "The technology was too expensive for many companies."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k15",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man musste außerdem jedes Dokument ausdrucken. (außerdem)",
+    "instructionDE": "Stell den Satzteil in Klammern auf Position 1. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را به جای اول جمله ببر. کل جمله را بنویس.",
+    "instructionEN": "Move the part in brackets to the first position. Write the whole sentence.",
+    "correctAnswer": "Außerdem musste man jedes Dokument ausdrucken."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Außerdem musste man jedes Dokument ausdrucken.",
+     "fa": "به‌علاوه باید هر سندی را چاپ می‌کردند.",
+     "en": "Besides, you had to print out every document."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k16",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Arbeiten ist durch schnelles Internet viel flexibler geworden. (durch schnelles Internet)",
+    "instructionDE": "Stell den Satzteil in Klammern auf Position 1. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را به جای اول جمله ببر. کل جمله را بنویس.",
+    "instructionEN": "Move the part in brackets to the first position. Write the whole sentence.",
+    "correctAnswer": "Durch schnelles Internet ist das Arbeiten viel flexibler geworden."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Durch schnelles Internet ist das Arbeiten viel flexibler geworden.",
+     "fa": "با اینترنت پرسرعت کار کردن خیلی انعطاف‌پذیرتر شده است.",
+     "en": "Fast internet has made work much more flexible."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k17",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe den Termin leider vergessen. (den Termin)",
+    "instructionDE": "Stell den Satzteil in Klammern auf Position 1. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را به جای اول جمله ببر. کل جمله را بنویس.",
+    "instructionEN": "Move the part in brackets to the first position. Write the whole sentence.",
+    "correctAnswer": "Den Termin habe ich leider vergessen."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Den Termin habe ich leider vergessen.",
+     "fa": "آن قرار را متأسفانه فراموش کردم.",
+     "en": "Unfortunately I forgot the appointment."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k18",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man kann viel Zeit sparen, wenn man gut organisiert ist.",
+    "instructionDE": "Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Wenn man gut organisiert ist, kann man viel Zeit sparen."
+   },
+   "explanationAfterAnswerDE": "Der Nebensatz ist Position 1. Nach dem Komma beginnt der Hauptsatz mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی فرعی خودش جای اول است. بعد از ویرگول جمله‌ی اصلی با فعل شروع می‌شود.",
+     "en": "The subordinate clause counts as first position. After the comma the main clause begins with the verb."
+    },
+    {
+     "de": "Wenn man gut organisiert ist, kann man viel Zeit sparen.",
+     "fa": "اگر آدم منظم باشد، می‌تواند وقت زیادی صرفه‌جویی کند.",
+     "en": "If you are well organised, you can save a lot of time."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k19",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Viele gehen trotzdem gern ins Büro, weil sie dort Kollegen treffen.",
+    "instructionDE": "Beginne mit dem Nebensatz. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی فرعی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Begin with the subordinate clause. Write the whole sentence.",
+    "correctAnswer": "Weil sie dort Kollegen treffen, gehen viele trotzdem gern ins Büro."
+   },
+   "explanationAfterAnswerDE": "Der Nebensatz ist Position 1. Nach dem Komma beginnt der Hauptsatz mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی فرعی خودش جای اول است. بعد از ویرگول جمله‌ی اصلی با فعل شروع می‌شود.",
+     "en": "The subordinate clause counts as first position. After the comma the main clause begins with the verb."
+    },
+    {
+     "de": "Weil sie dort Kollegen treffen, gehen viele trotzdem gern ins Büro.",
+     "fa": "چون آنجا همکارها را می‌بینند، خیلی‌ها باز هم با علاقه به دفتر می‌روند.",
+     "en": "Because they meet colleagues there, many people still like going to the office."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k20",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "In diesem Vortrag geht es um gesunden Schlaf.",
+     "In diesem Vortrag es geht um gesunden Schlaf.",
+     "In diesem Vortrag, geht es um gesunden Schlaf."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "In diesem Vortrag geht es um gesunden Schlaf.",
+     "fa": "موضوع این سخنرانی خواب سالم است.",
+     "en": "This talk is about healthy sleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k21",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Schlaf spielt heute in vielen Studien eine wichtige Rolle.",
+     "Schlaf heute in vielen Studien spielt eine wichtige Rolle.",
+     "Schlaf heute spielt in vielen Studien eine wichtige Rolle."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Schlaf spielt heute in vielen Studien eine wichtige Rolle.",
+     "fa": "خواب امروز در خیلی از پژوهش‌ها نقش مهمی دارد.",
+     "en": "Sleep plays an important role in many studies today."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k22",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kinder ebenso wie Erwachsene, brauchen feste Zeiten.",
+     "Kinder ebenso wie Erwachsene brauchen feste Zeiten.",
+     "Kinder ebenso wie Erwachsene feste Zeiten brauchen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Kinder ebenso wie Erwachsene brauchen feste Zeiten.",
+     "fa": "بچه‌ها هم مثل بزرگ‌ترها به ساعت‌های ثابت نیاز دارند.",
+     "en": "Children, just like adults, need fixed times."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k23",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vor dem Einschlafen sollte man das Handy weglegen.",
+     "Vor dem Einschlafen sollte weglegen man das Handy.",
+     "Vor dem Einschlafen man sollte das Handy weglegen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Vor dem Einschlafen sollte man das Handy weglegen.",
+     "fa": "قبل از خواب باید موبایل را کنار گذاشت.",
+     "en": "You should put your phone away before going to sleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k24",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wie kann man schneller einschlafen?",
+     "Wie man kann schneller einschlafen?",
+     "Wie kann einschlafen man schneller?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Wie kann man schneller einschlafen?",
+     "fa": "چطور می‌شود زودتر به خواب رفت؟",
+     "en": "How can you fall asleep faster?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k25",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Seit vielen Jahren beschäftige ich mich mit diesem Thema.",
+     "Seit vielen Jahren ich beschäftige mich mit diesem Thema.",
+     "Seit vielen Jahren beschäftige mich ich mit diesem Thema."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Seit vielen Jahren beschäftige ich mich mit diesem Thema.",
+     "fa": "سال‌هاست که روی این موضوع کار می‌کنم.",
+     "en": "I have been working on this topic for many years."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k26",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Schlafprobleme werden erkannt oft lange nicht.",
+     "Schlafprobleme werden oft lange nicht erkannt.",
+     "Schlafprobleme oft werden lange nicht erkannt."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Schlafprobleme werden oft lange nicht erkannt.",
+     "fa": "مشکل خواب خیلی وقت‌ها تا مدت‌ها تشخیص داده نمی‌شود.",
+     "en": "Sleep problems often go unnoticed for a long time."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k27",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn wir Stress haben, schlafen wir schlechter.",
+     "Wenn wir Stress haben, wir schlafen schlechter.",
+     "Wenn wir haben Stress, schlafen wir schlechter."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Nebensatz ist Position 1. Nach dem Komma beginnt der Hauptsatz mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی فرعی خودش جای اول است. بعد از ویرگول جمله‌ی اصلی با فعل شروع می‌شود.",
+     "en": "The subordinate clause counts as first position. After the comma the main clause begins with the verb."
+    },
+    {
+     "de": "Wenn wir Stress haben, schlafen wir schlechter.",
+     "fa": "وقتی استرس داریم، بدتر می‌خوابیم.",
+     "en": "When we are stressed, we sleep worse."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k28",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die besten Ideen mir kommen im Bett.",
+     "Die besten Ideen im Bett mir kommen.",
+     "Die besten Ideen kommen mir im Bett."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Die besten Ideen kommen mir im Bett.",
+     "fa": "بهترین فکرها در رختخواب به ذهنم می‌رسد.",
+     "en": "My best ideas come to me in bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k29",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Deshalb möchte ich Sie zu einem Test einladen.",
+     "Deshalb ich möchte Sie zu einem Test einladen.",
+     "Deshalb möchte ich einladen Sie zu einem Test."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Deshalb möchte ich Sie zu einem Test einladen.",
+     "fa": "برای همین می‌خواهم شما را به یک تست دعوت کنم.",
+     "en": "That is why I would like to invite you to take a test."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k30",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich wäre Ihnen dankbar für eine schnelle Antwort.",
+     "Ich wäre dankbar Ihnen für eine schnelle Antwort.",
+     "Ich Ihnen wäre dankbar für eine schnelle Antwort."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Ich wäre Ihnen dankbar für eine schnelle Antwort.",
+     "fa": "ممنون می‌شوم اگر زود جواب بدهید.",
+     "en": "I would be grateful for a quick reply."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k31",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gestern wir haben Ihre Anfrage bekommen.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Gestern haben wir Ihre Anfrage bekommen."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Gestern haben wir Ihre Anfrage bekommen.",
+     "fa": "دیروز درخواست شما به دستمان رسید.",
+     "en": "We received your enquiry yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k32",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie Hilfe noch brauchen?",
+    "instructionDE": "Die Wortstellung ist falsch. Mach eine richtige Ja/Nein-Frage. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها غلط است. یک سؤال بله/خیر درست بساز. کل جمله را بنویس.",
+    "instructionEN": "The word order is wrong. Make a correct yes/no question. Write the whole sentence.",
+    "correctAnswer": "Brauchen Sie noch Hilfe?"
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Brauchen Sie noch Hilfe?",
+     "fa": "هنوز کمک لازم دارید؟",
+     "en": "Do you still need help?"
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k33",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Unsere Kollegin Sie gern berät.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Unsere Kollegin berät Sie gern."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Unsere Kollegin berät Sie gern.",
+     "fa": "همکارمان با کمال میل شما را راهنمایی می‌کند.",
+     "en": "Our colleague will be happy to advise you."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k34",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Da ich im Mai umziehe, ich kündige meinen Vertrag.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Da ich im Mai umziehe, kündige ich meinen Vertrag."
+   },
+   "explanationAfterAnswerDE": "Der Nebensatz ist Position 1. Nach dem Komma beginnt der Hauptsatz mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی فرعی خودش جای اول است. بعد از ویرگول جمله‌ی اصلی با فعل شروع می‌شود.",
+     "en": "The subordinate clause counts as first position. After the comma the main clause begins with the verb."
+    },
+    {
+     "de": "Da ich im Mai umziehe, kündige ich meinen Vertrag.",
+     "fa": "چون در ماه مه اسباب‌کشی می‌کنم، قراردادم را فسخ می‌کنم.",
+     "en": "As I am moving in May, I am cancelling my contract."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k35",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich möchte kündigen meinen Vertrag.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Ich möchte meinen Vertrag kündigen."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Ich möchte meinen Vertrag kündigen.",
+     "fa": "می‌خواهم قراردادم را فسخ کنم.",
+     "en": "I would like to cancel my contract."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k36",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn Sie Fragen haben, Sie rufen mich bitte an.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Wenn Sie Fragen haben, rufen Sie mich bitte an."
+   },
+   "explanationAfterAnswerDE": "Der Nebensatz ist Position 1. Nach dem Komma beginnt der Hauptsatz mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی فرعی خودش جای اول است. بعد از ویرگول جمله‌ی اصلی با فعل شروع می‌شود.",
+     "en": "The subordinate clause counts as first position. After the comma the main clause begins with the verb."
+    },
+    {
+     "de": "Wenn Sie Fragen haben, rufen Sie mich bitte an.",
+     "fa": "اگر سؤالی دارید، لطفاً به من زنگ بزنید.",
+     "en": "If you have any questions, please call me."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k37",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Bitte Sie buchen keine Beiträge mehr ab.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Bitte buchen Sie keine Beiträge mehr ab."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Bitte buchen Sie keine Beiträge mehr ab.",
+     "fa": "لطفاً دیگر حق عضویت از حسابم برندارید.",
+     "en": "Please do not debit any more fees."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k38",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hoffe, dass Sie mir können helfen.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Ich hoffe, dass Sie mir helfen können."
+   },
+   "explanationAfterAnswerDE": "Das konjugierte Verb steht auf Position 2, der zweite Verbteil am Ende.",
+   "erklaerung": [
+    {
+     "fa": "فعل صرف‌شده جای دوم و بخش دوم فعل آخر جمله می‌آید.",
+     "en": "The conjugated verb is in second position; the second part of the verb goes to the end."
+    },
+    {
+     "de": "Ich hoffe, dass Sie mir helfen können.",
+     "fa": "امیدوارم بتوانید کمکم کنید.",
+     "en": "I hope that you can help me."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k39",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nächste Woche ich bin im Urlaub.",
+    "instructionDE": "Im Satz ist ein Fehler in der Wortstellung. Korrigiere ihn. Schreib den ganzen Satz.",
+    "instructionFA": "ترتیب کلمه‌ها یک غلط دارد. آن را درست کن. کل جمله را بنویس.",
+    "instructionEN": "There is one mistake in the word order. Correct it. Write the whole sentence.",
+    "correctAnswer": "Nächste Woche bin ich im Urlaub."
+   },
+   "explanationAfterAnswerDE": "Auf Position 1 steht genau ein Satzteil, auch wenn er lang ist. Dann kommt sofort das Verb, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "جای اول فقط یک بخش جمله می‌آید، حتی اگر بلند باشد. بعد فوراً فعل، بدون ویرگول.",
+     "en": "Exactly one part of the sentence stands in first position, even a long one. Then comes the verb at once, without a comma."
+    },
+    {
+     "de": "Nächste Woche bin ich im Urlaub.",
+     "fa": "هفته‌ی آینده در مرخصی‌ام.",
+     "en": "I am on holiday next week."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k40",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Heute sind mehr Leute als gestern gekommen.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Heute sind mehr Leute gekommen als gestern."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Heute sind mehr Leute gekommen als gestern.",
+     "fa": "امروز آدم‌های بیشتری آمدند تا دیروز.",
+     "en": "More people came today than yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k41",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das neue Auto hat weniger Benzin als das alte gebraucht.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Das neue Auto hat weniger Benzin gebraucht als das alte."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Das neue Auto hat weniger Benzin gebraucht als das alte.",
+     "fa": "ماشین نو کمتر از ماشین قدیمی بنزین مصرف کرد.",
+     "en": "The new car used less petrol than the old one."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k42",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man kann zu Hause genauso gut wie im Studio trainieren.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Man kann zu Hause genauso gut trainieren wie im Studio."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Man kann zu Hause genauso gut trainieren wie im Studio.",
+     "fa": "در خانه هم می‌شود به خوبی باشگاه تمرین کرد.",
+     "en": "You can train just as well at home as in a gym."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k43",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich weiß, dass er mehr als ich verdient.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Ich weiß, dass er mehr verdient als ich."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Ich weiß, dass er mehr verdient als ich.",
+     "fa": "می‌دانم که او بیشتر از من درآمد دارد.",
+     "en": "I know that he earns more than I do."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k44",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Altstadt ist dieselbe wie vor zwanzig Jahren geblieben.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Die Altstadt ist dieselbe geblieben wie vor zwanzig Jahren."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Die Altstadt ist dieselbe geblieben wie vor zwanzig Jahren.",
+     "fa": "بافت قدیمی شهر همان مانده که بیست سال پیش بود.",
+     "en": "The old town has remained the same as twenty years ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k45",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind früher als die anderen angekommen.",
+    "instructionDE": "Stell den Vergleich hinter das letzte Verb. Schreib den ganzen Satz.",
+    "instructionFA": "بخش مقایسه را بعد از آخرین فعل بگذار. کل جمله را بنویس.",
+    "instructionEN": "Move the comparison behind the last verb. Write the whole sentence.",
+    "correctAnswer": "Wir sind früher angekommen als die anderen."
+   },
+   "explanationAfterAnswerDE": "Ein Vergleich mit als oder wie kann hinter dem letzten Verb stehen. Bei langen Vergleichen ist das schöner.",
+   "erklaerung": [
+    {
+     "fa": "مقایسه با als یا wie می‌تواند بعد از آخرین فعل بیاید. در مقایسه‌های بلند این شکل بهتر است.",
+     "en": "A comparison with als or wie can follow the last verb. This is better style when the comparison is long."
+    },
+    {
+     "de": "Wir sind früher angekommen als die anderen.",
+     "fa": "ما زودتر از بقیه رسیدیم.",
+     "en": "We arrived earlier than the others."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k46",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Heute hat sich meine Tante gemeldet.",
+     "Heute sich hat meine Tante gemeldet.",
+     "Heute meine Tante hat sich gemeldet."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ist das Subjekt ein Nomen, kann sich davor stehen. Ein Pronomen wie er steht immer vor sich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعل اسم باشد، sich می‌تواند قبل از آن بیاید. ضمیری مثل er همیشه قبل از sich است.",
+     "en": "If the subject is a noun, sich can stand before it. A pronoun like er always comes before sich."
+    },
+    {
+     "de": "Heute hat sich meine Tante gemeldet.",
+     "fa": "امروز عمه‌ام خبر داد.",
+     "en": "My aunt got in touch today."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k47",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Morgen sich treffen die Nachbarn im Hof.",
+     "Morgen treffen sich die Nachbarn im Hof.",
+     "Morgen die Nachbarn treffen sich im Hof."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ist das Subjekt ein Nomen, kann sich davor stehen. Ein Pronomen wie er steht immer vor sich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعل اسم باشد، sich می‌تواند قبل از آن بیاید. ضمیری مثل er همیشه قبل از sich است.",
+     "en": "If the subject is a noun, sich can stand before it. A pronoun like er always comes before sich."
+    },
+    {
+     "de": "Morgen treffen sich die Nachbarn im Hof.",
+     "fa": "فردا همسایه‌ها در حیاط جمع می‌شوند.",
+     "en": "The neighbours are meeting in the courtyard tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k48",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zum Glück hat er sich nicht verletzt.",
+     "Zum Glück hat sich er nicht verletzt.",
+     "Zum Glück er hat sich nicht verletzt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ist das Subjekt ein Nomen, kann sich davor stehen. Ein Pronomen wie er steht immer vor sich.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعل اسم باشد، sich می‌تواند قبل از آن بیاید. ضمیری مثل er همیشه قبل از sich است.",
+     "en": "If the subject is a noun, sich can stand before it. A pronoun like er always comes before sich."
+    },
+    {
+     "de": "Zum Glück hat er sich nicht verletzt.",
+     "fa": "خوشبختانه آسیبی ندید.",
+     "en": "Luckily he wasn't hurt."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k49",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Nein, ich habe keine Zeit.",
+     "Nein, habe ich keine Zeit.",
+     "Nein ich habe, keine Zeit."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "ja und nein stehen vor dem Satz. Nach dem Komma beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های ja و nein بیرون از جمله‌اند. بعد از ویرگول جمله مثل همیشه شروع می‌شود.",
+     "en": "ja and nein stand outside the sentence. After the comma the sentence begins as usual."
+    },
+    {
+     "de": "Nein, ich habe keine Zeit.",
+     "fa": "نه، وقت ندارم.",
+     "en": "No, I don't have time."
+    }
+   ]
+  },
+  {
+   "id": "ex-verbposition-satzbruecke-k50",
+   "lessonSlug": "verbposition-satzbruecke",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ja, morgen komme ich mit.",
+     "Ja, morgen ich komme mit.",
+     "Ja, komme morgen ich mit."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "ja und nein stehen vor dem Satz. Nach dem Komma beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های ja و nein بیرون از جمله‌اند. بعد از ویرگول جمله مثل همیشه شروع می‌شود.",
+     "en": "ja and nein stand outside the sentence. After the comma the sentence begins as usual."
+    },
+    {
+     "de": "Ja, morgen komme ich mit.",
+     "fa": "بله، فردا همراهتان می‌آیم.",
+     "en": "Yes, I'll come along tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k1",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "matching",
+   "promptDE": "Der Satz beginnt mit dem Verb. Was ist es? Ordne zu.",
+   "promptFA": "جمله با فعل شروع می‌شود. چه نوع جمله‌ای است؟ وصل کن.",
+   "promptEN": "The sentence begins with the verb. What kind is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Kommst du mit?",
+      "right": "Ja/Nein-Frage"
+     },
+     {
+      "left": "Komm bitte mit!",
+      "right": "Aufforderung"
+     },
+     {
+      "left": "Kämst du doch mit!",
+      "right": "Wunsch"
+     },
+     {
+      "left": "Kommst du mit, freue ich mich.",
+      "right": "Bedingung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Frage, Aufforderung, Wunsch und Bedingung ohne wenn beginnen mit dem Verb. Satzzeichen und Verbform zeigen den Unterschied.",
+   "erklaerung": [
+    {
+     "fa": "سؤال، دستور، آرزو و شرطِ بدون wenn با فعل شروع می‌شوند. علامت آخر جمله و شکل فعل فرقشان را نشان می‌دهد.",
+     "en": "Questions, requests, wishes and conditions without wenn begin with the verb. Punctuation and verb form show the difference."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k2",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe leider keinen Garten. (Hätte)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Hätte ich doch einen Garten!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Hätte ich doch einen Garten!",
+     "fa": "کاش باغچه داشتم!",
+     "en": "If only I had a garden!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k3",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist leider so heiß. (Wäre)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Wäre es doch nicht so heiß!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Wäre es doch nicht so heiß!",
+     "fa": "کاش این‌قدر گرم نبود!",
+     "en": "If only it weren't so hot!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k4",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich muss leider arbeiten. (Müsste)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Müsste ich doch nicht arbeiten!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Müsste ich doch nicht arbeiten!",
+     "fa": "کاش مجبور نبودم کار کنم!",
+     "en": "If only I didn't have to work!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k5",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hilft mir leider nicht. (Würde)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Würde er mir doch helfen!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Würde er mir doch helfen!",
+     "fa": "کاش کمکم می‌کرد!",
+     "en": "If only he would help me!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k6",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe das leider gesagt. (Hätte)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Hätte ich das doch nicht gesagt!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Hätte ich das doch nicht gesagt!",
+     "fa": "کاش این را نگفته بودم!",
+     "en": "If only I hadn't said that!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k7",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ruft leider nicht an. (Würde)",
+    "instructionDE": "Schreib einen Wunsch ohne wenn, mit doch. Beginne mit dem Wort in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "یک آرزو بدون wenn و با doch بنویس. با کلمه‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a wish without wenn, using doch. Begin with the word in brackets. Write the whole sentence.",
+    "correctAnswer": "Würde er doch anrufen!"
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Würde er doch anrufen!",
+     "fa": "کاش زنگ می‌زد!",
+     "en": "If only he would call!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k8",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn es morgen schneit, bleiben wir hier.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Schneit es morgen, bleiben wir hier."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Schneit es morgen, bleiben wir hier.",
+     "fa": "اگر فردا برف بیاید، همین‌جا می‌مانیم.",
+     "en": "If it snows tomorrow, we'll stay here."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k9",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn ich Zeit hätte, würde ich mitkommen.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Hätte ich Zeit, würde ich mitkommen."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Hätte ich Zeit, würde ich mitkommen.",
+     "fa": "اگر وقت داشتم، همراهتان می‌آمدم.",
+     "en": "If I had time, I would come along."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k10",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn Sie Hilfe brauchen, rufen Sie uns an.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Brauchen Sie Hilfe, rufen Sie uns an."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Brauchen Sie Hilfe, rufen Sie uns an.",
+     "fa": "اگر کمک لازم دارید، به ما زنگ بزنید.",
+     "en": "If you need help, call us."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k11",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn der Schmerz stärker werden sollte, gehen Sie zum Arzt.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Sollte der Schmerz stärker werden, gehen Sie zum Arzt."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Sollte der Schmerz stärker werden, gehen Sie zum Arzt.",
+     "fa": "اگر درد بیشتر شد، پیش پزشک بروید.",
+     "en": "Should the pain get worse, see a doctor."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k12",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn Sie ein Konto eröffnen möchten, drücken Sie die Zwei.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Möchten Sie ein Konto eröffnen, drücken Sie die Zwei."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Möchten Sie ein Konto eröffnen, drücken Sie die Zwei.",
+     "fa": "اگر می‌خواهید حساب باز کنید، عدد دو را فشار دهید.",
+     "en": "If you would like to open an account, press two."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k13",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn man zu wenig schläft, macht man mehr Fehler.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Schläft man zu wenig, macht man mehr Fehler."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Schläft man zu wenig, macht man mehr Fehler.",
+     "fa": "اگر آدم کم بخوابد، بیشتر اشتباه می‌کند.",
+     "en": "If you sleep too little, you make more mistakes."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k14",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn die Ware beschädigt ist, schicken Sie sie zurück.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Ist die Ware beschädigt, schicken Sie sie zurück."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Ist die Ware beschädigt, schicken Sie sie zurück.",
+     "fa": "اگر کالا آسیب دیده است، آن را پس بفرستید.",
+     "en": "If the goods are damaged, send them back."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k15",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "matching",
+   "promptDE": "Wie geht das Sprichwort weiter? Ordne zu.",
+   "promptFA": "ضرب‌المثل چطور ادامه پیدا می‌کند؟ وصل کن.",
+   "promptEN": "How does the saying continue? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Kräht der Hahn auf dem Mist,",
+      "right": "ändert sich das Wetter oder es bleibt, wie es ist."
+     },
+     {
+      "left": "Gibt man ihm den kleinen Finger,",
+      "right": "nimmt er gleich die ganze Hand."
+     },
+     {
+      "left": "Hast du was,",
+      "right": "dann bist du was."
+     },
+     {
+      "left": "Will man etwas gut gemacht haben,",
+      "right": "muss man es selbst machen."
+     },
+     {
+      "left": "Ist das Kind in den Brunnen gefallen,",
+      "right": "ist es für Vorsicht zu spät."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k16",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn die Katze aus dem Haus ist, tanzen die Mäuse.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Ist die Katze aus dem Haus, tanzen die Mäuse."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Ist die Katze aus dem Haus, tanzen die Mäuse.",
+     "fa": "گربه که نباشد، موش‌ها می‌رقصند.",
+     "en": "When the cat's away, the mice will play."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k17",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn Zeit kommt, kommt Rat.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Kommt Zeit, kommt Rat."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Kommt Zeit, kommt Rat.",
+     "fa": "زمان که بگذرد، راه‌حل هم پیدا می‌شود.",
+     "en": "Time will bring an answer."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k18",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn man den Teufel nennt, kommt er gerennt.",
+    "instructionDE": "Lass wenn weg und beginne mit dem Verb. Schreib den ganzen Satz.",
+    "instructionFA": "wenn را حذف کن و با فعل شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out wenn and begin with the verb. Write the whole sentence.",
+    "correctAnswer": "Nennt man den Teufel, kommt er gerennt."
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Nennt man den Teufel, kommt er gerennt.",
+     "fa": "اسمش را که بیاوری، سروکله‌اش پیدا می‌شود.",
+     "en": "Speak of the devil and he shall appear."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k19",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Laut einer neuen Studie schlafen viele Menschen zu wenig.",
+     "Laut einer neuen Studie, schlafen viele Menschen zu wenig.",
+     "Laut einer neuen Studie viele Menschen schlafen zu wenig."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nach Position 1 steht kein Komma, auch nicht nach langen Ausdrücken mit laut oder nach.",
+   "erklaerung": [
+    {
+     "fa": "بعد از جای اول ویرگول نمی‌آید، حتی بعد از عبارت‌های بلند با laut یا nach.",
+     "en": "There is no comma after first position, not even after long phrases with laut or nach."
+    },
+    {
+     "de": "Laut einer neuen Studie schlafen viele Menschen zu wenig.",
+     "fa": "بر اساس یک پژوهش تازه خیلی‌ها کم می‌خوابند.",
+     "en": "According to a new study many people sleep too little."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k20",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Frage ist, wie stark beeinflusst Geld unser Glück.",
+     "Die Frage ist, wie stark Geld beeinflusst unser Glück.",
+     "Die Frage ist, wie stark Geld unser Glück beeinflusst."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "In der indirekten Frage steht das konjugierte Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در سؤال غیرمستقیم فعل صرف‌شده آخر می‌آید.",
+     "en": "In an indirect question the conjugated verb goes to the end."
+    },
+    {
+     "de": "Die Frage ist, wie stark Geld unser Glück beeinflusst.",
+     "fa": "سؤال این است که پول چقدر روی خوشبختی ما اثر دارد.",
+     "en": "The question is how strongly money influences our happiness."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k21",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man hat keine Arbeit, wird das Leben schnell schwierig.",
+     "Hat man keine Arbeit, wird das Leben schnell schwierig.",
+     "Hat man keine Arbeit, das Leben wird schnell schwierig."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Hat man keine Arbeit, wird das Leben schnell schwierig.",
+     "fa": "اگر آدم کار نداشته باشد، زندگی زود سخت می‌شود.",
+     "en": "If you have no work, life soon gets difficult."
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k22",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Erfolg macht zufrieden wirklich?",
+     "Macht zufrieden Erfolg wirklich?",
+     "Macht Erfolg wirklich zufrieden?"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Frage, Aufforderung, Wunsch und Bedingung ohne wenn beginnen mit dem Verb. Satzzeichen und Verbform zeigen den Unterschied.",
+   "erklaerung": [
+    {
+     "fa": "سؤال، دستور، آرزو و شرطِ بدون wenn با فعل شروع می‌شوند. علامت آخر جمله و شکل فعل فرقشان را نشان می‌دهد.",
+     "en": "Questions, requests, wishes and conditions without wenn begin with the verb. Punctuation and verb form show the difference."
+    },
+    {
+     "de": "Macht Erfolg wirklich zufrieden?",
+     "fa": "آیا موفقیت واقعاً آدم را راضی می‌کند؟",
+     "en": "Does success really make you content?"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k23",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Könnten wir doch immer so glücklich sein!",
+     "Wir doch könnten immer so glücklich sein!",
+     "Könnten wir doch immer so glücklich wären!"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Irrealer Wunsch: Konjunktiv II am Anfang, dazu doch, bloß oder nur. Was wirklich so ist, wird umgekehrt.",
+   "erklaerung": [
+    {
+     "fa": "آرزوی غیرواقعی: Konjunktiv II در اول جمله، با doch، bloß یا nur. واقعیت برعکس گفته می‌شود.",
+     "en": "Unreal wish: Konjunktiv II at the beginning, plus doch, bloß or nur. You say the opposite of reality."
+    },
+    {
+     "de": "Könnten wir doch immer so glücklich sein!",
+     "fa": "کاش همیشه می‌توانستیم این‌قدر خوشحال باشیم!",
+     "en": "If only we could always be this happy!"
+    }
+   ]
+  },
+  {
+   "id": "ex-saetze-mit-verb-am-anfang-k24",
+   "lessonSlug": "saetze-mit-verb-am-anfang",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Kann man sich alles leisten, man freut sich über nichts mehr.",
+     "Kann man sich alles leisten, freut man sich über nichts mehr.",
+     "Man kann sich alles leisten, freut man sich über nichts mehr."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Bedingung ohne wenn: Das Verb rückt an den Anfang. Der Hauptsatz beginnt nach dem Komma auch mit dem Verb.",
+   "erklaerung": [
+    {
+     "fa": "شرط بدون wenn: فعل به اول جمله می‌آید. بعد از ویرگول جمله‌ی اصلی هم با فعل شروع می‌شود.",
+     "en": "Condition without wenn: the verb moves to the front. After the comma the main clause also begins with the verb."
+    },
+    {
+     "de": "Kann man sich alles leisten, freut man sich über nichts mehr.",
+     "fa": "اگر آدم از پس خرید همه‌چیز بربیاید، دیگر از هیچ‌چیز خوشحال نمی‌شود.",
+     "en": "If you can afford everything, nothing makes you happy any more."
+    }
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k1",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich frage viel, weil die Arbeit neu für mich ist.",
+    "instructionDE": "Sag es mit denn. Schreib den ganzen Satz.",
+    "instructionFA": "با denn بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with denn. Write the whole sentence.",
+    "correctAnswer": "Ich frage viel, denn die Arbeit ist neu für mich."
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern, oder stehen auf Position 0. Danach beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های aber، denn، und، sondern و oder جای صفر دارند و بعد از آن‌ها جمله مثل همیشه شروع می‌شود.",
+     "en": "aber, denn, und, sondern and oder are in position 0. After them the sentence begins as usual."
+    },
+    {
+     "de": "Ich frage viel, denn die Arbeit ist neu für mich.",
+     "fa": "زیاد می‌پرسم، چون این کار برایم تازه است.",
+     "en": "I ask a lot because the work is new to me."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k2",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich sage heute nichts, denn ich will niemanden stören.",
+    "instructionDE": "Sag es mit weil. Schreib den ganzen Satz.",
+    "instructionFA": "با weil بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weil. Write the whole sentence.",
+    "correctAnswer": "Ich sage heute nichts, weil ich niemanden stören will."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Ich sage heute nichts, weil ich niemanden stören will.",
+     "fa": "امروز چیزی نمی‌گویم، چون نمی‌خواهم مزاحم کسی شوم.",
+     "en": "I'm not saying anything today because I don't want to disturb anyone."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k3",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kollegen mögen mich, weil ich ihnen oft helfe.",
+    "instructionDE": "Sag es mit denn. Schreib den ganzen Satz.",
+    "instructionFA": "با denn بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with denn. Write the whole sentence.",
+    "correctAnswer": "Die Kollegen mögen mich, denn ich helfe ihnen oft."
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern, oder stehen auf Position 0. Danach beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های aber، denn، und، sondern و oder جای صفر دارند و بعد از آن‌ها جمله مثل همیشه شروع می‌شود.",
+     "en": "aber, denn, und, sondern and oder are in position 0. After them the sentence begins as usual."
+    },
+    {
+     "de": "Die Kollegen mögen mich, denn ich helfe ihnen oft.",
+     "fa": "همکارها دوستم دارند، چون زیاد کمکشان می‌کنم.",
+     "en": "My colleagues like me because I often help them."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k4",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Niemand erklärt mir etwas, denn alle haben viel zu tun.",
+    "instructionDE": "Sag es mit weil. Schreib den ganzen Satz.",
+    "instructionFA": "با weil بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weil. Write the whole sentence.",
+    "correctAnswer": "Niemand erklärt mir etwas, weil alle viel zu tun haben."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Niemand erklärt mir etwas, weil alle viel zu tun haben.",
+     "fa": "هیچ‌کس چیزی به من توضیح نمی‌دهد، چون همه سرشان شلوغ است.",
+     "en": "Nobody explains anything to me because everyone has a lot to do."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k5",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich darf länger bleiben, denn mein Chef hat mich gelobt.",
+    "instructionDE": "Sag es mit weil. Schreib den ganzen Satz.",
+    "instructionFA": "با weil بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weil. Write the whole sentence.",
+    "correctAnswer": "Ich darf länger bleiben, weil mein Chef mich gelobt hat."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Ich darf länger bleiben, weil mein Chef mich gelobt hat.",
+     "fa": "اجازه دارم بیشتر بمانم، چون رئیسم از من تعریف کرد.",
+     "en": "I can stay longer because my boss praised me."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k6",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Am Freitag gehe ich früher, weil ich einen Zug erreichen muss.",
+    "instructionDE": "Sag es mit denn. Schreib den ganzen Satz.",
+    "instructionFA": "با denn بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with denn. Write the whole sentence.",
+    "correctAnswer": "Am Freitag gehe ich früher, denn ich muss einen Zug erreichen."
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern, oder stehen auf Position 0. Danach beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های aber، denn، und، sondern و oder جای صفر دارند و بعد از آن‌ها جمله مثل همیشه شروع می‌شود.",
+     "en": "aber, denn, und, sondern and oder are in position 0. After them the sentence begins as usual."
+    },
+    {
+     "de": "Am Freitag gehe ich früher, denn ich muss einen Zug erreichen.",
+     "fa": "جمعه زودتر می‌روم، چون باید به قطار برسم.",
+     "en": "I'm leaving earlier on Friday because I have to catch a train."
+    }
+   ],
+   "symbole": [
+    "denn=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k7",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir hatten viel Arbeit. Wir sind nicht verreist. (deshalb)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Wir hatten viel Arbeit, deshalb sind wir nicht verreist."
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, sonst, dann nehmen Position 1 ein. Danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem، sonst و dann جای اول را می‌گیرند. بعد فعل و بعد فاعل می‌آید.",
+     "en": "deshalb, trotzdem, sonst and dann take first position. Then comes the verb, then the subject."
+    },
+    {
+     "de": "Wir hatten viel Arbeit, deshalb sind wir nicht verreist.",
+     "fa": "کار زیاد داشتیم، برای همین سفر نرفتیم.",
+     "en": "We had a lot of work, so we didn't go away."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k8",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir müssen bald buchen. Die Flüge werden teurer. (sonst)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Wir müssen bald buchen, sonst werden die Flüge teurer."
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, sonst, dann nehmen Position 1 ein. Danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem، sonst و dann جای اول را می‌گیرند. بعد فعل و بعد فاعل می‌آید.",
+     "en": "deshalb, trotzdem, sonst and dann take first position. Then comes the verb, then the subject."
+    },
+    {
+     "de": "Wir müssen bald buchen, sonst werden die Flüge teurer.",
+     "fa": "باید زود رزرو کنیم، وگرنه پروازها گران‌تر می‌شوند.",
+     "en": "We have to book soon, otherwise the flights will get more expensive."
+    }
+   ],
+   "symbole": [
+    "sonst=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k9",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es regnet. Wir gehen spazieren. (trotzdem)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Es regnet, trotzdem gehen wir spazieren."
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, sonst, dann nehmen Position 1 ein. Danach kommt das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem، sonst و dann جای اول را می‌گیرند. بعد فعل و بعد فاعل می‌آید.",
+     "en": "deshalb, trotzdem, sonst and dann take first position. Then comes the verb, then the subject."
+    },
+    {
+     "de": "Es regnet, trotzdem gehen wir spazieren.",
+     "fa": "باران می‌آید، با این حال می‌رویم قدم بزنیم.",
+     "en": "It's raining, but we're going for a walk anyway."
+    }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k10",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich höre Musik. Ich fahre mit dem Bus. (während)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Ich höre Musik, während ich mit dem Bus fahre."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Ich höre Musik, während ich mit dem Bus fahre.",
+     "fa": "وقتی با اتوبوس می‌روم، موسیقی گوش می‌دهم.",
+     "en": "I listen to music while I'm on the bus."
+    }
+   ],
+   "symbole": [
+    "während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k11",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich rufe dich an. Ich bin angekommen. (sobald)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Ich rufe dich an, sobald ich angekommen bin."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Ich rufe dich an, sobald ich angekommen bin.",
+     "fa": "همین که رسیدم بهت زنگ می‌زنم.",
+     "en": "I'll call you as soon as I've arrived."
+    }
+   ],
+   "symbole": [
+    "sobald=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k12",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Hotel ist klein. Es gefällt uns. (aber)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Das Hotel ist klein, aber es gefällt uns."
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern, oder stehen auf Position 0. Danach beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های aber، denn، und، sondern و oder جای صفر دارند و بعد از آن‌ها جمله مثل همیشه شروع می‌شود.",
+     "en": "aber, denn, und, sondern and oder are in position 0. After them the sentence begins as usual."
+    },
+    {
+     "de": "Das Hotel ist klein, aber es gefällt uns.",
+     "fa": "هتل کوچک است، ولی از آن خوشمان می‌آید.",
+     "en": "The hotel is small, but we like it."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k13",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie trägt einen Mantel. Es ist warm. (obwohl)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن. ترتیب جمله‌ها عوض نمی‌شود. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets. Keep the order of the sentences. Write the whole sentence.",
+    "correctAnswer": "Sie trägt einen Mantel, obwohl es warm ist."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Sie trägt einen Mantel, obwohl es warm ist.",
+     "fa": "با اینکه هوا گرم است، پالتو پوشیده است.",
+     "en": "She is wearing a coat although it's warm."
+    }
+   ],
+   "symbole": [
+    "obwohl=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k14",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich muss heute kochen. Ich muss heute putzen. (und)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern und lass alles Doppelte weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن و هر چه تکراری است حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets and leave out everything that is repeated. Write the whole sentence.",
+    "correctAnswer": "Ich muss heute kochen und putzen."
+   },
+   "explanationAfterAnswerDE": "Nach und, oder, aber und sondern darf man weglassen, was doppelt ist.",
+   "erklaerung": [
+    {
+     "fa": "بعد از und، oder، aber و sondern می‌شود چیز تکراری را حذف کرد.",
+     "en": "After und, oder, aber and sondern you can leave out what is repeated."
+    },
+    {
+     "de": "Ich muss heute kochen und putzen.",
+     "fa": "امروز باید آشپزی و نظافت کنم.",
+     "en": "I have to cook and clean today."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k15",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir fliegen nicht. Wir nehmen den Zug. (sondern)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern und lass alles Doppelte weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن و هر چه تکراری است حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets and leave out everything that is repeated. Write the whole sentence.",
+    "correctAnswer": "Wir fliegen nicht, sondern nehmen den Zug."
+   },
+   "explanationAfterAnswerDE": "Nach und, oder, aber und sondern darf man weglassen, was doppelt ist.",
+   "erklaerung": [
+    {
+     "fa": "بعد از und، oder، aber و sondern می‌شود چیز تکراری را حذف کرد.",
+     "en": "After und, oder, aber and sondern you can leave out what is repeated."
+    },
+    {
+     "de": "Wir fliegen nicht, sondern nehmen den Zug.",
+     "fa": "با هواپیما نمی‌رویم، بلکه با قطار می‌رویم.",
+     "en": "We're not flying but taking the train."
+    }
+   ],
+   "symbole": [
+    "sondern=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k16",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Trinkst du Tee? Trinkst du Wasser? (oder)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern und lass alles Doppelte weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن و هر چه تکراری است حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets and leave out everything that is repeated. Write the whole sentence.",
+    "correctAnswer": "Trinkst du Tee oder Wasser?"
+   },
+   "explanationAfterAnswerDE": "Nach und, oder, aber und sondern darf man weglassen, was doppelt ist.",
+   "erklaerung": [
+    {
+     "fa": "بعد از und، oder، aber و sondern می‌شود چیز تکراری را حذف کرد.",
+     "en": "After und, oder, aber and sondern you can leave out what is repeated."
+    },
+    {
+     "de": "Trinkst du Tee oder Wasser?",
+     "fa": "چای می‌خوری یا آب؟",
+     "en": "Will you have tea or water?"
+    }
+   ],
+   "symbole": [
+    "oder=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k17",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat angerufen. Er hat nichts gesagt. (aber)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern und lass alles Doppelte weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن و هر چه تکراری است حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets and leave out everything that is repeated. Write the whole sentence.",
+    "correctAnswer": "Er hat angerufen, aber nichts gesagt."
+   },
+   "explanationAfterAnswerDE": "Nach und, oder, aber und sondern darf man weglassen, was doppelt ist.",
+   "erklaerung": [
+    {
+     "fa": "بعد از und، oder، aber و sondern می‌شود چیز تکراری را حذف کرد.",
+     "en": "After und, oder, aber and sondern you can leave out what is repeated."
+    },
+    {
+     "de": "Er hat angerufen, aber nichts gesagt.",
+     "fa": "زنگ زد، ولی چیزی نگفت.",
+     "en": "He called but didn't say anything."
+    }
+   ],
+   "symbole": [
+    "aber=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k18",
+   "lessonSlug": "drei-positionen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie will sprechen lernen. Sie will schreiben lernen. (und)",
+    "instructionDE": "Verbinde die Sätze mit dem Wort in Klammern und lass alles Doppelte weg. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با کلمه‌ی داخل پرانتز وصل کن و هر چه تکراری است حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with the word in brackets and leave out everything that is repeated. Write the whole sentence.",
+    "correctAnswer": "Sie will sprechen und schreiben lernen."
+   },
+   "explanationAfterAnswerDE": "Nach und, oder, aber und sondern darf man weglassen, was doppelt ist.",
+   "erklaerung": [
+    {
+     "fa": "بعد از und، oder، aber و sondern می‌شود چیز تکراری را حذف کرد.",
+     "en": "After und, oder, aber and sondern you can leave out what is repeated."
+    },
+    {
+     "de": "Sie will sprechen und schreiben lernen.",
+     "fa": "می‌خواهد حرف زدن و نوشتن را یاد بگیرد.",
+     "en": "She wants to learn to speak and write."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k19",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Viele trinken Kaffee, weil er sie wach macht.",
+     "Viele trinken Kaffee, weil er macht sie wach.",
+     "Viele trinken Kaffee, weil macht er sie wach."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Viele trinken Kaffee, weil er sie wach macht.",
+     "fa": "خیلی‌ها قهوه می‌خورند، چون سرحالشان می‌کند.",
+     "en": "Many people drink coffee because it wakes them up."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k20",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man fragt sich, warum ist Kaffee so beliebt.",
+     "Man fragt sich, warum Kaffee ist so beliebt.",
+     "Man fragt sich, warum Kaffee so beliebt ist."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Man fragt sich, warum Kaffee so beliebt ist.",
+     "fa": "آدم از خودش می‌پرسد چرا قهوه این‌قدر محبوب است.",
+     "en": "You wonder why coffee is so popular."
+    }
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k21",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das sind Fragen, die beschäftigen viele Forscher.",
+     "Das sind Fragen, die viele Forscher beschäftigen.",
+     "Das sind Fragen, die viele beschäftigen Forscher."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Das sind Fragen, die viele Forscher beschäftigen.",
+     "fa": "این‌ها سؤال‌هایی است که ذهن خیلی از پژوهشگرها را مشغول کرده است.",
+     "en": "These are questions that occupy many researchers."
+    }
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k22",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sicher ist, dass Kaffee es schon sehr lange gibt.",
+     "Sicher ist, dass es gibt Kaffee schon sehr lange.",
+     "Sicher ist, dass es Kaffee schon sehr lange gibt."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Sicher ist, dass es Kaffee schon sehr lange gibt.",
+     "fa": "مسلم است که قهوه از خیلی وقت پیش وجود دارد.",
+     "en": "What is certain is that coffee has been around for a very long time."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k23",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man weiß nicht genau, wer ihn zuerst getrunken hat.",
+     "Man weiß nicht genau, wer hat ihn zuerst getrunken.",
+     "Man weiß nicht genau, wer ihn zuerst hat getrunken."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Man weiß nicht genau, wer ihn zuerst getrunken hat.",
+     "fa": "دقیقاً معلوم نیست اولین بار چه کسی آن را خورده است.",
+     "en": "Nobody knows exactly who drank it first."
+    }
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k24",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Viele nehmen sich Zeit und gehen in ein Café.",
+     "Viele nehmen sich Zeit und gehen sie in ein Café.",
+     "Viele nehmen sich Zeit und in ein Café gehen sie."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "aber, denn, und, sondern, oder stehen auf Position 0. Danach beginnt der Satz ganz normal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های aber، denn، und، sondern و oder جای صفر دارند و بعد از آن‌ها جمله مثل همیشه شروع می‌شود.",
+     "en": "aber, denn, und, sondern and oder are in position 0. After them the sentence begins as usual."
+    },
+    {
+     "de": "Viele nehmen sich Zeit und gehen in ein Café.",
+     "fa": "خیلی‌ها وقت می‌گذارند و به کافه می‌روند.",
+     "en": "Many people take their time and go to a café."
+    }
+   ],
+   "symbole": [
+    "und=konnektor_nebenordnend"
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k25",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ein Getränk, das den einen weckt, macht den anderen nervös.",
+     "Ein Getränk, das den einen weckt, den anderen macht nervös.",
+     "Ein Getränk, das weckt den einen, macht den anderen nervös."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Subjekt direkt nach dem Konnektor und das konjugierte Verb am Ende, hinter dem zweiten Verbteil.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فاعل درست بعد از کلمه‌ی ربط است و فعل صرف‌شده آخر، بعد از بخش دوم فعل.",
+     "en": "In a subordinate clause the subject follows the connector and the conjugated verb goes to the end, after the second part of the verb."
+    },
+    {
+     "de": "Ein Getränk, das den einen weckt, macht den anderen nervös.",
+     "fa": "نوشیدنی‌ای که یکی را سرحال می‌کند، دیگری را عصبی می‌کند.",
+     "en": "A drink that wakes one person up makes another nervous."
+    }
+   ]
+  },
+  {
+   "id": "ex-drei-positionen-k26",
+   "lessonSlug": "drei-positionen",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es sieht so aus, als ob er das allein hätte machen können.",
+     "Es sieht so aus, als ob er das allein machen können hätte.",
+     "Es sieht so aus, als ob er hätte das allein machen gekonnt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Stehen im Nebensatz zwei Infinitive am Ende, kommt das konjugierte Verb davor: hätte machen können.",
+   "erklaerung": [
+    {
+     "fa": "اگر آخر جمله‌ی فرعی دو مصدر باشد، فعل صرف‌شده قبل از آن‌ها می‌آید: hätte machen können.",
+     "en": "If a subordinate clause ends with two infinitives, the conjugated verb comes before them: hätte machen können."
+    },
+    {
+     "de": "Es sieht so aus, als ob er das allein hätte machen können.",
+     "fa": "به نظر می‌رسد که می‌توانست این کار را تنهایی انجام دهد.",
+     "en": "It looks as if he could have done it on his own."
+    }
+   ]
+  },
+  {
+   "id": "ex-satzverbindende-adverbien-k1",
+   "lessonSlug": "satzverbindende-adverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist kalt, ich kaufe trotzdem mir ein Eis.",
+     "Es ist kalt, ich kaufe mir trotzdem ein Eis.",
+     "Es ist kalt, ich trotzdem kaufe mir ein Eis."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, jedoch können auch weiter hinten stehen, aber immer nach den Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem و jedoch می‌توانند عقب‌تر هم بیایند، ولی همیشه بعد از ضمیرها.",
+     "en": "deshalb, trotzdem and jedoch can also stand further back, but always after the pronouns."
+    },
+    {
+     "de": "Es ist kalt, ich kaufe mir trotzdem ein Eis.",
+     "fa": "هوا سرد است، با این حال برای خودم بستنی می‌خرم.",
+     "en": "It's cold; I'm buying myself an ice cream anyway."
+    }
+   ],
+   "symbole": [
+    "trotzdem=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-satzverbindende-adverbien-k2",
+   "lessonSlug": "satzverbindende-adverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es regnet, wir deshalb gehen ins Museum.",
+     "Es regnet, deshalb wir gehen ins Museum.",
+     "Es regnet, wir gehen deshalb ins Museum."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, jedoch können auch weiter hinten stehen, aber immer nach den Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem و jedoch می‌توانند عقب‌تر هم بیایند، ولی همیشه بعد از ضمیرها.",
+     "en": "deshalb, trotzdem and jedoch can also stand further back, but always after the pronouns."
+    },
+    {
+     "de": "Es regnet, wir gehen deshalb ins Museum.",
+     "fa": "باران می‌آید، برای همین به موزه می‌رویم.",
+     "en": "It's raining, so we're going to the museum."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-satzverbindende-adverbien-k3",
+   "lessonSlug": "satzverbindende-adverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er hat deshalb es ihr nicht gesagt.",
+     "Er deshalb hat es ihr nicht gesagt.",
+     "Er hat es ihr deshalb nicht gesagt."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, jedoch können auch weiter hinten stehen, aber immer nach den Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem و jedoch می‌توانند عقب‌تر هم بیایند، ولی همیشه بعد از ضمیرها.",
+     "en": "deshalb, trotzdem and jedoch can also stand further back, but always after the pronouns."
+    },
+    {
+     "de": "Er hat es ihr deshalb nicht gesagt.",
+     "fa": "برای همین به او نگفت.",
+     "en": "That's why he didn't tell her."
+    }
+   ],
+   "symbole": [
+    "deshalb=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-satzverbindende-adverbien-k4",
+   "lessonSlug": "satzverbindende-adverbien",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man jedoch kann die Wirkung nicht genau erklären.",
+     "Man kann erklären die Wirkung jedoch nicht genau.",
+     "Man kann die Wirkung jedoch nicht genau erklären."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "deshalb, trotzdem, jedoch können auch weiter hinten stehen, aber immer nach den Pronomen.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های deshalb، trotzdem و jedoch می‌توانند عقب‌تر هم بیایند، ولی همیشه بعد از ضمیرها.",
+     "en": "deshalb, trotzdem and jedoch can also stand further back, but always after the pronouns."
+    },
+    {
+     "de": "Man kann die Wirkung jedoch nicht genau erklären.",
+     "fa": "ولی نمی‌شود اثرش را دقیق توضیح داد.",
+     "en": "However, the effect cannot be explained exactly."
+    }
+   ],
+   "symbole": [
+    "jedoch=konnektor_adverb"
+   ]
+  },
+  {
+   "id": "ex-angaben-k1",
+   "lessonSlug": "angaben",
+   "type": "matching",
+   "promptDE": "Welche Art von Angabe ist das? Ordne zu.",
+   "promptFA": "این کدام نوع قید است؟ وصل کن.",
+   "promptEN": "What kind of adverbial is this? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "im Winter",
+      "right": "temporal"
+     },
+     {
+      "left": "aus Italien",
+      "right": "lokal"
+     },
+     {
+      "left": "aus Mitleid",
+      "right": "kausal"
+     },
+     {
+      "left": "mit Geduld",
+      "right": "modal"
+     },
+     {
+      "left": "zwei Wochen lang",
+      "right": "temporal"
+     },
+     {
+      "left": "wegen des Staus",
+      "right": "kausal"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "temporal: wann? wie lange? wie oft? · kausal: warum? · modal: wie? womit? · lokal: wo? wohin? woher?",
+   "erklaerung": [
+    {
+     "fa": "temporal زمان است، kausal علت، modal چگونگی و وسیله، و lokal مکان و جهت.",
+     "en": "temporal tells the time, kausal the reason, modal the manner or means, lokal the place or direction."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k2",
+   "lessonSlug": "angaben",
+   "type": "matching",
+   "promptDE": "Welche Art von Angabe ist das? Ordne zu.",
+   "promptFA": "این کدام نوع قید است؟ وصل کن.",
+   "promptEN": "What kind of adverbial is this? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sofort",
+      "right": "temporal"
+     },
+     {
+      "left": "nach Kanada",
+      "right": "lokal"
+     },
+     {
+      "left": "vor Angst",
+      "right": "kausal"
+     },
+     {
+      "left": "mit dem Rad",
+      "right": "modal"
+     },
+     {
+      "left": "gern",
+      "right": "modal"
+     },
+     {
+      "left": "im dritten Stock",
+      "right": "lokal"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "temporal: wann? wie lange? wie oft? · kausal: warum? · modal: wie? womit? · lokal: wo? wohin? woher?",
+   "erklaerung": [
+    {
+     "fa": "temporal زمان است، kausal علت، modal چگونگی و وسیله، و lokal مکان و جهت.",
+     "en": "temporal tells the time, kausal the reason, modal the manner or means, lokal the place or direction."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k3",
+   "lessonSlug": "angaben",
+   "type": "matching",
+   "promptDE": "Welche Art von Angabe ist das? Ordne zu.",
+   "promptFA": "این کدام نوع قید است؟ وصل کن.",
+   "promptEN": "What kind of adverbial is this? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "während der Sitzung",
+      "right": "temporal"
+     },
+     {
+      "left": "ganz leise",
+      "right": "modal"
+     },
+     {
+      "left": "aus Neugier",
+      "right": "kausal"
+     },
+     {
+      "left": "zur Arbeit",
+      "right": "lokal"
+     },
+     {
+      "left": "selten",
+      "right": "temporal"
+     },
+     {
+      "left": "in großer Eile",
+      "right": "modal"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "temporal: wann? wie lange? wie oft? · kausal: warum? · modal: wie? womit? · lokal: wo? wohin? woher?",
+   "erklaerung": [
+    {
+     "fa": "temporal زمان است، kausal علت، modal چگونگی و وسیله، و lokal مکان و جهت.",
+     "en": "temporal tells the time, kausal the reason, modal the manner or means, lokal the place or direction."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k4",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe mir ein Rad gekauft. (mit großer Freude · vor einer Woche)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Ich habe mir vor einer Woche mit großer Freude ein Rad gekauft."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Ich habe mir vor einer Woche mit großer Freude ein Rad gekauft.",
+     "fa": "یک هفته پیش با کلی ذوق برای خودم دوچرخه خریدم.",
+     "en": "A week ago, with great pleasure, I bought myself a bike."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k5",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist gefahren. (nach Hause · mit dem Taxi · gestern · wegen der Kälte)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Sie ist gestern wegen der Kälte mit dem Taxi nach Hause gefahren."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Sie ist gestern wegen der Kälte mit dem Taxi nach Hause gefahren.",
+     "fa": "دیروز به خاطر سرما با تاکسی به خانه رفت.",
+     "en": "Yesterday she took a taxi home because of the cold."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k6",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat sich entschuldigt. (per Mail · am nächsten Tag)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Er hat sich am nächsten Tag per Mail entschuldigt."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Er hat sich am nächsten Tag per Mail entschuldigt.",
+     "fa": "روز بعد با ایمیل عذرخواهی کرد.",
+     "en": "He apologised by email the next day."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k7",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind geblieben. (zu Hause · wegen des Sturms · den ganzen Tag)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Wir sind den ganzen Tag wegen des Sturms zu Hause geblieben."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Wir sind den ganzen Tag wegen des Sturms zu Hause geblieben.",
+     "fa": "تمام روز به خاطر طوفان در خانه ماندیم.",
+     "en": "We stayed at home all day because of the storm."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k8",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie muss das Auto reparieren lassen. (in einer Werkstatt · bald)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Sie muss das Auto bald in einer Werkstatt reparieren lassen."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Sie muss das Auto bald in einer Werkstatt reparieren lassen.",
+     "fa": "باید زود ماشین را در یک تعمیرگاه تعمیر کند.",
+     "en": "She has to have the car repaired at a garage soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k9",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er ist gekommen. (zu mir · zu Fuß · abends)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Er ist abends zu Fuß zu mir gekommen."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Er ist abends zu Fuß zu mir gekommen.",
+     "fa": "شب پیاده پیش من آمد.",
+     "en": "He came to my place on foot in the evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k10",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe mich geärgert. (wegen des Lärms · die ganze Nacht)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Ich habe mich die ganze Nacht wegen des Lärms geärgert."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Ich habe mich die ganze Nacht wegen des Lärms geärgert.",
+     "fa": "تمام شب از سروصدا حرص خوردم.",
+     "en": "I was annoyed all night because of the noise."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k11",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind ist gelaufen. (ins Haus · vor Angst · sofort)",
+    "instructionDE": "Setz die Angaben in der neutralen Reihenfolge ein: wann, warum, wie, wo. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را به ترتیب معمولی وارد کن: زمان، علت، چگونگی، مکان. کل جمله را بنویس.",
+    "instructionEN": "Put the adverbials in the neutral order: time, reason, manner, place. Write the whole sentence.",
+    "correctAnswer": "Das Kind ist sofort vor Angst ins Haus gelaufen."
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Das Kind ist sofort vor Angst ins Haus gelaufen.",
+     "fa": "بچه فوراً از ترس به داخل خانه دوید.",
+     "en": "The child immediately ran into the house out of fear."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k12",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir treffen uns. (um neun Uhr · nächste Woche · am Dienstag)",
+    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "correctAnswer": "Wir treffen uns nächste Woche am Dienstag um neun Uhr."
+   },
+   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "erklaerung": [
+    {
+     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
+     "en": "Several times: from large to small. Several places: from small to large."
+    },
+    {
+     "de": "Wir treffen uns nächste Woche am Dienstag um neun Uhr.",
+     "fa": "هفته‌ی آینده سه‌شنبه ساعت نه همدیگر را می‌بینیم.",
+     "en": "We're meeting next week on Tuesday at nine o'clock."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k13",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben Urlaub gemacht. (in Kroatien · auf einer Insel · in einem Zelt)",
+    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "correctAnswer": "Wir haben in einem Zelt auf einer Insel in Kroatien Urlaub gemacht."
+   },
+   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "erklaerung": [
+    {
+     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
+     "en": "Several times: from large to small. Several places: from small to large."
+    },
+    {
+     "de": "Wir haben in einem Zelt auf einer Insel in Kroatien Urlaub gemacht.",
+     "fa": "تعطیلات را در یک چادر، روی جزیره‌ای در کرواسی گذراندیم.",
+     "en": "We spent our holiday in a tent on an island in Croatia."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k14",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Unfall passierte. (in Graz · vor einer Schule)",
+    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "correctAnswer": "Der Unfall passierte vor einer Schule in Graz."
+   },
+   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "erklaerung": [
+    {
+     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
+     "en": "Several times: from large to small. Several places: from small to large."
+    },
+    {
+     "de": "Der Unfall passierte vor einer Schule in Graz.",
+     "fa": "تصادف جلوی مدرسه‌ای در گراتس اتفاق افتاد.",
+     "en": "The accident happened in front of a school in Graz."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k15",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin geboren. (um vier Uhr · im Mai 1990 · morgens)",
+    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "correctAnswer": "Ich bin im Mai 1990 morgens um vier Uhr geboren."
+   },
+   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "erklaerung": [
+    {
+     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
+     "en": "Several times: from large to small. Several places: from small to large."
+    },
+    {
+     "de": "Ich bin im Mai 1990 morgens um vier Uhr geboren.",
+     "fa": "من در ماه مه ۱۹۹۰ ساعت چهار صبح به دنیا آمده‌ام.",
+     "en": "I was born in May 1990 at four in the morning."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k16",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ziehen um. (in den Bergen · in zwei Jahren · in ein Dorf)",
+    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "correctAnswer": "Sie ziehen in zwei Jahren in ein Dorf in den Bergen um."
+   },
+   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "erklaerung": [
+    {
+     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
+     "en": "Several times: from large to small. Several places: from small to large."
+    },
+    {
+     "de": "Sie ziehen in zwei Jahren in ein Dorf in den Bergen um.",
+     "fa": "دو سال دیگر به دهی در کوهستان می‌روند.",
+     "en": "In two years they are moving to a village in the mountains."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k17",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er geht ins Kino jeden Freitag mit Freunden.",
+     "Er geht jeden Freitag mit Freunden ins Kino.",
+     "Er jeden Freitag geht mit Freunden ins Kino."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Er geht jeden Freitag mit Freunden ins Kino.",
+     "fa": "هر جمعه با دوستانش به سینما می‌رود.",
+     "en": "He goes to the cinema with friends every Friday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k18",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie hat mit Paul getanzt stundenlang am Samstag.",
+     "Sie hat am Samstag stundenlang mit Paul getanzt.",
+     "Sie hat getanzt am Samstag stundenlang mit Paul."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Sie hat am Samstag stundenlang mit Paul getanzt.",
+     "fa": "شنبه ساعت‌ها با پاول رقصید.",
+     "en": "She danced with Paul for hours on Saturday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k19",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er möchte in Wien bald sie wiedersehen.",
+     "Er möchte sie bald in Wien wiedersehen.",
+     "Er möchte bald sie in Wien wiedersehen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Er möchte sie bald in Wien wiedersehen.",
+     "fa": "می‌خواهد زود دوباره او را در وین ببیند.",
+     "en": "He wants to see her again in Vienna soon."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k20",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie wollen am Sonntag zusammen ans Meer fahren.",
+     "Sie wollen ans Meer am Sonntag zusammen fahren.",
+     "Sie wollen am Sonntag fahren zusammen ans Meer."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Sie wollen am Sonntag zusammen ans Meer fahren.",
+     "fa": "می‌خواهند یکشنبه با هم به دریا بروند.",
+     "en": "They want to go to the seaside together on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k21",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir machen hier Urlaub seit Jahren aus Gewohnheit.",
+     "Wir machen seit Jahren aus Gewohnheit hier Urlaub.",
+     "Wir seit Jahren machen aus Gewohnheit hier Urlaub."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Wir machen seit Jahren aus Gewohnheit hier Urlaub.",
+     "fa": "سال‌هاست که از روی عادت تعطیلات را اینجا می‌گذرانیم.",
+     "en": "For years we have been spending our holidays here out of habit."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k22",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man kann dort selten wegen des Windes sich sonnen.",
+     "Man kann sich dort wegen des Windes selten sonnen.",
+     "Man sich kann dort wegen des Windes selten sonnen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Man kann sich dort wegen des Windes selten sonnen.",
+     "fa": "آنجا به خاطر باد کم پیش می‌آید بشود آفتاب گرفت.",
+     "en": "Because of the wind you can rarely sunbathe there."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k23",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir sind aktiv meistens wegen des Wetters.",
+     "Wir sind meistens wegen des Wetters aktiv.",
+     "Wir meistens sind wegen des Wetters aktiv."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Wir sind meistens wegen des Wetters aktiv.",
+     "fa": "ما بیشتر وقت‌ها به خاطر هوا پرتحرکیم.",
+     "en": "We are mostly active because of the weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k24",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Als Kind er musste wegen seiner Allergie ans Meer fahren.",
+     "Als Kind musste er wegen seiner Allergie ans Meer fahren.",
+     "Als Kind musste ans Meer er wegen seiner Allergie fahren."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nur eine Angabe steht auf Position 1. Danach kommt sofort das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک قید جای اول می‌آید. بعد فوراً فعل و سپس فاعل.",
+     "en": "Only one adverbial stands in first position. Then comes the verb at once, then the subject."
+    },
+    {
+     "de": "Als Kind musste er wegen seiner Allergie ans Meer fahren.",
+     "fa": "در بچگی به خاطر حساسیتش باید به کنار دریا می‌رفت.",
+     "en": "As a child he had to go to the seaside because of his allergy."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k25",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich möchte Ihnen heute mit Bildern meine Heimat vorstellen.",
+     "Ich möchte heute mit Bildern meine Heimat Ihnen vorstellen.",
+     "Ich möchte vorstellen Ihnen heute mit Bildern meine Heimat."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Ich möchte Ihnen heute mit Bildern meine Heimat vorstellen.",
+     "fa": "می‌خواهم امروز با چند عکس زادگاهم را به شما معرفی کنم.",
+     "en": "Today I would like to introduce my home town to you with pictures."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k26",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich zuerst beginne mit einigen Zahlen zur Stadt.",
+     "Ich beginne zuerst mit einigen Zahlen zur Stadt.",
+     "Ich mit einigen Zahlen zur Stadt beginne zuerst."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neutrale Reihenfolge: wann, warum, wie, wo (Te-Ka-Mo-Lo). Der Ort steht in der Satzmitte nie vor der Zeit.",
+   "erklaerung": [
+    {
+     "fa": "ترتیب معمولی: زمان، علت، چگونگی، مکان (Te-Ka-Mo-Lo). در وسط جمله مکان هیچ‌وقت قبل از زمان نمی‌آید.",
+     "en": "Neutral order: time, reason, manner, place (Te-Ka-Mo-Lo). In the middle of the sentence the place never comes before the time."
+    },
+    {
+     "de": "Ich beginne zuerst mit einigen Zahlen zur Stadt.",
+     "fa": "اول با چند عدد درباره‌ی شهر شروع می‌کنم.",
+     "en": "I'll begin with a few figures about the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k27",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Danach zeige ich Ihnen anhand einer Karte die Altstadt.",
+     "Danach ich zeige Ihnen anhand einer Karte die Altstadt.",
+     "Danach zeige ich anhand einer Karte die Altstadt Ihnen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nur eine Angabe steht auf Position 1. Danach kommt sofort das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک قید جای اول می‌آید. بعد فوراً فعل و سپس فاعل.",
+     "en": "Only one adverbial stands in first position. Then comes the verb at once, then the subject."
+    },
+    {
+     "de": "Danach zeige ich Ihnen anhand einer Karte die Altstadt.",
+     "fa": "بعد با کمک یک نقشه بافت قدیمی شهر را به شما نشان می‌دهم.",
+     "en": "Then I'll show you the old town using a map."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k28",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Am Ende möchte ich mich herzlich für Ihr Interesse bedanken.",
+     "Am Ende ich möchte mich herzlich für Ihr Interesse bedanken.",
+     "Am Ende möchte mich ich herzlich für Ihr Interesse bedanken."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nur eine Angabe steht auf Position 1. Danach kommt sofort das Verb, dann das Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک قید جای اول می‌آید. بعد فوراً فعل و سپس فاعل.",
+     "en": "Only one adverbial stands in first position. Then comes the verb at once, then the subject."
+    },
+    {
+     "de": "Am Ende möchte ich mich herzlich für Ihr Interesse bedanken.",
+     "fa": "در پایان می‌خواهم صمیمانه از توجهتان تشکر کنم.",
+     "en": "Finally I would like to thank you warmly for your interest."
+    }
    ]
   }
  ]

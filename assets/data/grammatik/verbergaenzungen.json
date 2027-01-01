@@ -4106,6 +4106,67 @@
    "parentSlug": null,
    "explanationBlocks": [
     {
+     "id": "block-5",
+     "headingDE": "Drei Regeln für zwei Objekte",
+     "headingFA": "سه قاعده برای دو مفعول",
+     "headingEN": "Three rules for two objects",
+     "bodyDE": "Zwei Nomen: Dativ vor Akkusativ. Ein Pronomen und ein Nomen: das Pronomen zuerst. Zwei Pronomen: Akkusativ vor Dativ. Das Subjekt steht immer vor den Pronomen er, sie, es, wir …",
+     "teile": [
+      {
+       "fa": "دو اسم: اول شخص (Dativ)، بعد چیز (Akkusativ):",
+       "en": "Two nouns: first the person (Dativ), then the thing (Akkusativ):"
+      },
+      {
+       "de": "Die Ärztin gibt **dem Patienten das Rezept**.",
+       "fa": "پزشک نسخه را به بیمار می‌دهد.",
+       "en": "The doctor gives the patient the prescription.",
+       "symbole": [
+        "dem Patienten=mDan",
+        "das Rezept=nAan"
+       ]
+      },
+      {
+       "fa": "یک ضمیر و یک اسم: ضمیر همیشه اول، در هر حالتی:",
+       "en": "One pronoun and one noun: the pronoun always comes first, whatever its case:"
+      },
+      {
+       "de": "Die Ärztin gibt **ihm** das Rezept.",
+       "fa": "پزشک نسخه را به او می‌دهد.",
+       "en": "The doctor gives him the prescription.",
+       "symbole": [
+        "ihm=mDp"
+       ]
+      },
+      {
+       "de": "Die Ärztin gibt **es** dem Patienten.",
+       "fa": "پزشک آن را به بیمار می‌دهد.",
+       "en": "The doctor gives it to the patient.",
+       "symbole": [
+        "es=nAp"
+       ]
+      },
+      {
+       "fa": "دو ضمیر: اول Akkusativ، بعد Dativ:",
+       "en": "Two pronouns: first Akkusativ, then Dativ:"
+      },
+      {
+       "de": "Sie gibt **es ihm**.",
+       "fa": "آن را به او می‌دهد.",
+       "en": "She gives it to him.",
+       "symbole": [
+        "es=nAp",
+        "ihm=mDp"
+       ]
+      },
+      {
+       "de": "Sie gibt ihm es.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
      "id": "block-1",
      "headingDE": "Die Regel gilt in jedem Satz",
      "headingFA": "قاعده در همه‌ی جمله‌ها یکی است",
@@ -4196,6 +4257,42 @@
        "de": "Gestern hat **er mir** geholfen.",
        "fa": "دیروز او کمکم کرد.",
        "en": "He helped me yesterday."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Pronomen direkt nach dem Verb",
+     "headingFA": "ضمیر درست بعد از فعل",
+     "headingEN": "Pronouns right after the verb",
+     "bodyDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Das gilt auch für mir, dir, sich. Kommen Zeit oder Ort dazu, ändert sich die Reihenfolge der Objekte nicht.",
+     "teile": [
+      {
+       "fa": "ضمیر کوتاه جلوتر از زمان و مکان است، ولی اسم می‌تواند بعد از زمان بیاید:",
+       "en": "A short pronoun comes before time and place, while a noun can follow the time:"
+      },
+      {
+       "de": "Ich habe **es ihm** gestern im Büro gezeigt.",
+       "fa": "دیروز در دفتر آن را نشانش دادم.",
+       "en": "I showed it to him at the office yesterday."
+      },
+      {
+       "de": "Ich habe **mir** gestern die Haare geschnitten.",
+       "fa": "دیروز موهایم را کوتاه کردم.",
+       "en": "I cut my hair yesterday."
+      },
+      {
+       "fa": "زمان و مکان ترتیب مفعول‌ها را عوض نمی‌کند:",
+       "en": "Time and place do not change the order of the objects:"
+      },
+      {
+       "de": "Im Hof zeigt der Vater heute **dem Kind das Rad**.",
+       "fa": "پدر امروز در حیاط دوچرخه را به بچه نشان می‌دهد.",
+       "en": "In the yard the father is showing the child the bike today.",
+       "symbole": [
+        "dem Kind=nDan",
+        "das Rad=nAan"
+       ]
       }
      ]
     },
@@ -4387,7 +4484,53 @@
     "ex-dastell-5",
     "ex-dastell-6",
     "ex-dastell-7",
-    "ex-dastell-8"
+    "ex-dastell-8",
+    "ex-stellung-dativ-akkusativ-k1",
+    "ex-stellung-dativ-akkusativ-k2",
+    "ex-stellung-dativ-akkusativ-k3",
+    "ex-stellung-dativ-akkusativ-k4",
+    "ex-stellung-dativ-akkusativ-k5",
+    "ex-stellung-dativ-akkusativ-k6",
+    "ex-stellung-dativ-akkusativ-k7",
+    "ex-stellung-dativ-akkusativ-k8",
+    "ex-stellung-dativ-akkusativ-k9",
+    "ex-stellung-dativ-akkusativ-k10",
+    "ex-stellung-dativ-akkusativ-k11",
+    "ex-stellung-dativ-akkusativ-k12",
+    "ex-stellung-dativ-akkusativ-k13",
+    "ex-stellung-dativ-akkusativ-k14",
+    "ex-stellung-dativ-akkusativ-k15",
+    "ex-stellung-dativ-akkusativ-k16",
+    "ex-stellung-dativ-akkusativ-k17",
+    "ex-stellung-dativ-akkusativ-k18",
+    "ex-stellung-dativ-akkusativ-k19",
+    "ex-stellung-dativ-akkusativ-k20",
+    "ex-stellung-dativ-akkusativ-k21",
+    "ex-stellung-dativ-akkusativ-k22",
+    "ex-stellung-dativ-akkusativ-k23",
+    "ex-stellung-dativ-akkusativ-k24",
+    "ex-stellung-dativ-akkusativ-k25",
+    "ex-stellung-dativ-akkusativ-k26",
+    "ex-stellung-dativ-akkusativ-k27",
+    "ex-stellung-dativ-akkusativ-k28",
+    "ex-stellung-dativ-akkusativ-k29",
+    "ex-stellung-dativ-akkusativ-k30",
+    "ex-stellung-dativ-akkusativ-k31",
+    "ex-stellung-dativ-akkusativ-k32",
+    "ex-stellung-dativ-akkusativ-k33",
+    "ex-stellung-dativ-akkusativ-k34",
+    "ex-stellung-dativ-akkusativ-k35",
+    "ex-stellung-dativ-akkusativ-k36",
+    "ex-stellung-dativ-akkusativ-k37",
+    "ex-stellung-dativ-akkusativ-k38",
+    "ex-stellung-dativ-akkusativ-k39",
+    "ex-stellung-dativ-akkusativ-k40",
+    "ex-stellung-dativ-akkusativ-k41",
+    "ex-stellung-dativ-akkusativ-k42",
+    "ex-stellung-dativ-akkusativ-k43",
+    "ex-stellung-dativ-akkusativ-k44",
+    "ex-stellung-dativ-akkusativ-k45",
+    "ex-stellung-dativ-akkusativ-k46"
    ]
   },
   {
@@ -37691,6 +37834,1380 @@
      "de": "Interessierst du dich dafür, welche Berufe hier gesucht werden?",
      "fa": "برایت جالب است که اینجا چه شغل‌هایی لازم دارند؟",
      "en": "Are you interested in which jobs are in demand here?"
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k1",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben das alte Fahrrad im Keller gefunden. (das alte Fahrrad)",
+    "instructionDE": "Ersetze das Nomen in Klammern durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم داخل پرانتز ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun in brackets with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Wir haben es im Keller gefunden."
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Wir haben es im Keller gefunden.",
+     "fa": "آن را در زیرزمین پیدا کردیم.",
+     "en": "We found it in the cellar."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k2",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wollen unserem Neffen das Fahrrad schenken.",
+    "instructionDE": "Ersetze beide Objekte durch Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای هر دو مفعول ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
+    "correctAnswer": "Wir wollen es ihm schenken."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Wir wollen es ihm schenken.",
+     "fa": "می‌خواهیم آن را به او هدیه بدهیم.",
+     "en": "We want to give it to him."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k3",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mechaniker zeigt meiner Frau den Fehler.",
+    "instructionDE": "Ersetze beide Objekte durch Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای هر دو مفعول ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
+    "correctAnswer": "Der Mechaniker zeigt ihn ihr."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Der Mechaniker zeigt ihn ihr.",
+     "fa": "مکانیک آن را به او نشان می‌دهد.",
+     "en": "The mechanic shows it to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k4",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Mann kauft den Kindern die Helme.",
+    "instructionDE": "Ersetze beide Objekte durch Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای هر دو مفعول ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace both objects with pronouns. Write the whole sentence.",
+    "correctAnswer": "Mein Mann kauft sie ihnen."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Mein Mann kauft sie ihnen.",
+     "fa": "شوهرم آن‌ها را برایشان می‌خرد.",
+     "en": "My husband buys them for them."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k5",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich schicke meiner Schwester ein Foto. (meiner Schwester)",
+    "instructionDE": "Ersetze das Nomen in Klammern durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم داخل پرانتز ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun in brackets with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich schicke ihr ein Foto."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Ich schicke ihr ein Foto.",
+     "fa": "یک عکس برایش می‌فرستم.",
+     "en": "I'm sending her a photo."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k6",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich schicke meiner Schwester das Foto. (das Foto)",
+    "instructionDE": "Ersetze das Nomen in Klammern durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم داخل پرانتز ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun in brackets with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Ich schicke es meiner Schwester."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Ich schicke es meiner Schwester.",
+     "fa": "آن را برای خواهرم می‌فرستم.",
+     "en": "I'm sending it to my sister."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k7",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Unser Neffe möchte das Rad sofort sehen. (das Rad)",
+    "instructionDE": "Ersetze das Nomen in Klammern durch ein Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای اسم داخل پرانتز ضمیر بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the noun in brackets with a pronoun. Write the whole sentence.",
+    "correctAnswer": "Unser Neffe möchte es sofort sehen."
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Unser Neffe möchte es sofort sehen.",
+     "fa": "برادرزاده‌ام می‌خواهد فوراً آن را ببیند.",
+     "en": "Our nephew wants to see it at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k8",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat ihn ihr erklärt. (der Arzt · der Plan · die Patientin)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Arzt hat der Patientin den Plan erklärt."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Der Arzt hat der Patientin den Plan erklärt.",
+     "fa": "پزشک برنامه را برای بیمار توضیح داد.",
+     "en": "The doctor explained the plan to the patient."
+    }
+   ],
+   "symbole": [
+    "der Patientin=fDan",
+    "den Plan=mAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k9",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat sie ihm geschrieben. (die Schülerin · eine Karte · der Lehrer)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Schülerin hat dem Lehrer eine Karte geschrieben."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Die Schülerin hat dem Lehrer eine Karte geschrieben.",
+     "fa": "دانش‌آموز برای معلم یک کارت نوشت.",
+     "en": "The pupil wrote the teacher a card."
+    }
+   ],
+   "symbole": [
+    "dem Lehrer=mDan",
+    "eine Karte=fAun"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k10",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat es ihnen vorgelesen. (die Oma · das Märchen · die Kinder)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Oma hat den Kindern das Märchen vorgelesen."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Die Oma hat den Kindern das Märchen vorgelesen.",
+     "fa": "مادربزرگ قصه را برای بچه‌ها خواند.",
+     "en": "Grandma read the fairy tale to the children."
+    }
+   ],
+   "symbole": [
+    "den Kindern=pDan",
+    "das Märchen=nAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k11",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat sie ihr gebracht. (der Kellner · die Suppe · die Kundin)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Kellner hat der Kundin die Suppe gebracht."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Der Kellner hat der Kundin die Suppe gebracht.",
+     "fa": "گارسون سوپ را برای مشتری آورد.",
+     "en": "The waiter brought the customer the soup."
+    }
+   ],
+   "symbole": [
+    "der Kundin=fDan",
+    "die Suppe=fAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k12",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er besucht sie. (der Sohn · die Mutter)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Sohn besucht die Mutter."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Der Sohn besucht die Mutter.",
+     "fa": "پسر به دیدن مادر می‌رود.",
+     "en": "The son visits his mother."
+    }
+   ],
+   "symbole": [
+    "Der Sohn=mNan",
+    "die Mutter=fAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k13",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie leiht es ihm. (die Nachbarin · das Werkzeug · mein Bruder)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Nachbarin leiht meinem Bruder das Werkzeug."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Die Nachbarin leiht meinem Bruder das Werkzeug.",
+     "fa": "همسایه ابزار را به برادرم قرض می‌دهد.",
+     "en": "The neighbour lends my brother the tools."
+    }
+   ],
+   "symbole": [
+    "meinem Bruder=mDun",
+    "das Werkzeug=nAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k14",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es hilft ihr. (das Kind · die Tante)",
+    "instructionDE": "Ersetze die Pronomen durch die Nomen in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای ضمیرها اسم‌های داخل پرانتز را بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the pronouns with the nouns in brackets. Write the whole sentence.",
+    "correctAnswer": "Das Kind hilft der Tante."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Das Kind hilft der Tante.",
+     "fa": "بچه به خاله کمک می‌کند.",
+     "en": "The child helps the aunt."
+    }
+   ],
+   "symbole": [
+    "Das Kind=nNan",
+    "der Tante=fDan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k15",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Lehrerin",
+     "unserer",
+     "Buch",
+     "ein",
+     "Wir",
+     "kaufen"
+    ],
+    "correctSentence": "Wir kaufen unserer Lehrerin ein Buch."
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Wir kaufen unserer Lehrerin ein Buch.",
+     "fa": "برای معلممان یک کتاب می‌خریم.",
+     "en": "We are buying our teacher a book."
+    }
+   ],
+   "symbole": [
+    "unserer Lehrerin=fDun",
+    "ein Buch=nAun"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k16",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zum",
+     "Wir",
+     "ihr",
+     "Abschied",
+     "schenken",
+     "es"
+    ],
+    "correctSentence": "Wir schenken es ihr zum Abschied."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Wir schenken es ihr zum Abschied.",
+     "fa": "آن را برای خداحافظی به او هدیه می‌دهیم.",
+     "en": "We're giving it to her as a farewell present."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k17",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wir",
+     "ihr",
+     "schreiben",
+     "lange",
+     "Karte",
+     "eine"
+    ],
+    "correctSentence": "Wir schreiben ihr eine lange Karte."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Wir schreiben ihr eine lange Karte.",
+     "fa": "برایش یک کارت بلند می‌نویسیم.",
+     "en": "We are writing her a long card."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k18",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Alle",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Alle",
+   "promptEN": "Put the words in order. Start with: Alle",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Hand",
+     "ihr",
+     "Alle",
+     "geben",
+     "die"
+    ],
+    "correctSentence": "Alle geben ihr die Hand."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Alle geben ihr die Hand.",
+     "fa": "همه با او دست می‌دهند.",
+     "en": "Everyone shakes her hand."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k19",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Das",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Das",
+   "promptEN": "Put the words in order. Start with: Das",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Das",
+     "gefällt",
+     "sehr",
+     "ihr",
+     "gut",
+     "Buch"
+    ],
+    "correctSentence": "Das Buch gefällt ihr sehr gut."
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Das Buch gefällt ihr sehr gut.",
+     "fa": "از کتاب خیلی خوشش می‌آید.",
+     "en": "She likes the book very much."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k20",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "später",
+     "uns",
+     "es",
+     "leihen",
+     "will",
+     "Sie"
+    ],
+    "correctSentence": "Sie will es uns später leihen."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Sie will es uns später leihen.",
+     "fa": "می‌خواهد بعداً آن را به ما قرض بدهد.",
+     "en": "She wants to lend it to us later."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k21",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "uns",
+     "Kuchen",
+     "einen",
+     "spendiert",
+     "Die",
+     "Schule"
+    ],
+    "correctSentence": "Die Schule spendiert uns einen Kuchen."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Die Schule spendiert uns einen Kuchen.",
+     "fa": "مدرسه ما را به کیک مهمان می‌کند.",
+     "en": "The school is treating us to a cake."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k22",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "mit",
+     "Wir",
+     "ihn",
+     "ihr",
+     "essen"
+    ],
+    "correctSentence": "Wir essen ihn mit ihr."
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Wir essen ihn mit ihr.",
+     "fa": "آن را با او می‌خوریم.",
+     "en": "We eat it with her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k23",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "zeigt",
+     "alte",
+     "Fotos",
+     "uns",
+     "Sie"
+    ],
+    "correctSentence": "Sie zeigt uns alte Fotos."
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Sie zeigt uns alte Fotos.",
+     "fa": "عکس‌های قدیمی به ما نشان می‌دهد.",
+     "en": "She shows us old photos."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k24",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "geben",
+     "ihr",
+     "Wir",
+     "zurück",
+     "sie"
+    ],
+    "correctSentence": "Wir geben sie ihr zurück."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Wir geben sie ihr zurück.",
+     "fa": "آن‌ها را به او پس می‌دهیم.",
+     "en": "We give them back to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k25",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich möchte das Buch heute Abend ihm vorlesen.",
+     "Ich möchte ihm heute Abend das Buch vorlesen.",
+     "Ich ihm möchte heute Abend das Buch vorlesen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Ich möchte ihm heute Abend das Buch vorlesen.",
+     "fa": "می‌خواهم امشب کتاب را برایش بخوانم.",
+     "en": "I want to read him the book tonight."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k26",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er hat der Nachbarin es gestern gegeben.",
+     "Er hat gestern der Nachbarin es gegeben.",
+     "Er hat es gestern der Nachbarin gegeben."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein Pronomen steht immer vor einem Nomen, egal in welchem Kasus.",
+   "erklaerung": [
+    {
+     "fa": "ضمیر همیشه قبل از اسم می‌آید، در هر حالتی که باشد.",
+     "en": "A pronoun always comes before a noun, whatever its case."
+    },
+    {
+     "de": "Er hat es gestern der Nachbarin gegeben.",
+     "fa": "دیروز آن را به همسایه داد.",
+     "en": "He gave it to the neighbour yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k27",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie will es uns morgen bringen.",
+     "Sie will uns es morgen bringen.",
+     "Sie will morgen uns es bringen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Sie will es uns morgen bringen.",
+     "fa": "می‌خواهد فردا آن را برایمان بیاورد.",
+     "en": "She wants to bring it to us tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k28",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich bringe ihm ihn ans Bett.",
+     "Ich ihn ihm bringe ans Bett.",
+     "Ich bringe ihn ihm ans Bett."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ich bringe ihn ihm ans Bett.",
+     "fa": "آن را تا کنار تختش می‌برم.",
+     "en": "I'll bring it to him in bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k29",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe gestern die Haare mir gewaschen.",
+     "Ich habe mir gestern die Haare gewaschen.",
+     "Ich mir habe gestern die Haare gewaschen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Ich habe mir gestern die Haare gewaschen.",
+     "fa": "دیروز موهایم را شستم.",
+     "en": "I washed my hair yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k30",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Im Büro die Chefin zeigt dem Gast das Projekt.",
+     "Im Büro zeigt dem Gast das Projekt die Chefin.",
+     "Im Büro zeigt die Chefin dem Gast das Projekt."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Zwei Nomen: Die Person im Dativ steht vor der Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "دو اسم: شخص در Dativ قبل از چیز در Akkusativ می‌آید.",
+     "en": "Two nouns: the person in the Dativ comes before the thing in the Akkusativ."
+    },
+    {
+     "de": "Im Büro zeigt die Chefin dem Gast das Projekt.",
+     "fa": "در دفتر رئیس پروژه را به مهمان نشان می‌دهد.",
+     "en": "In the office the boss shows the guest the project."
+    }
+   ],
+   "symbole": [
+    "dem Gast=mDan",
+    "das Projekt=nAan"
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k31",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Kauft dein Bruder seiner Freundin die Blumen?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, er kauft sie ihr."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, er kauft sie ihr.",
+     "fa": "بله، آن‌ها را برایش می‌خرد.",
+     "en": "Yes, he's buying them for her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k32",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zeigst du deinen Eltern die Fotos?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, ich zeige sie ihnen."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, ich zeige sie ihnen.",
+     "fa": "بله، آن‌ها را نشانشان می‌دهم.",
+     "en": "Yes, I'll show them to them."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k33",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Leiht Anna ihrem Kollegen das Auto?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, sie leiht es ihm."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, sie leiht es ihm.",
+     "fa": "بله، آن را به او قرض می‌دهد.",
+     "en": "Yes, she lends it to him."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k34",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schickt der Arzt dem Patienten den Bericht?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, er schickt ihn ihm."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, er schickt ihn ihm.",
+     "fa": "بله، آن را برایش می‌فرستد.",
+     "en": "Yes, he sends it to him."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k35",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Gibt die Lehrerin den Kindern den Schlüssel?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, sie gibt ihn ihnen."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, sie gibt ihn ihnen.",
+     "fa": "بله، آن را به آن‌ها می‌دهد.",
+     "en": "Yes, she gives it to them."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k36",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Laden deine Eltern den Nachbarn ein?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, sie laden ihn ein."
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Ja, sie laden ihn ein.",
+     "fa": "بله، دعوتش می‌کنند.",
+     "en": "Yes, they're inviting him."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k37",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Erklärt der Chef der Praktikantin die Aufgabe?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, er erklärt sie ihr."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, er erklärt sie ihr.",
+     "fa": "بله، آن را برایش توضیح می‌دهد.",
+     "en": "Yes, he explains it to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k38",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Bringst du deiner Oma das Paket?",
+    "instructionDE": "Antworte mit Ja und benutze nur Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با Ja جواب بده و فقط ضمیر به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Answer with Ja and use only pronouns. Write the whole sentence.",
+    "correctAnswer": "Ja, ich bringe es ihr."
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ja, ich bringe es ihr.",
+     "fa": "بله، آن را برایش می‌برم.",
+     "en": "Yes, I'll take it to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k39",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Gastgeber hat ein schönes Haus. Gern hat ___ gezeigt.",
+    "correctAnswer": "er es uns",
+    "alternatives": [
+     "es er uns",
+     "er uns es"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Der Gastgeber hat ein schönes Haus. Gern hat er es uns gezeigt.",
+     "fa": "میزبان خانه‌ی قشنگی دارد. با کمال میل آن را نشانمان داد.",
+     "en": "The host has a lovely house. He was happy to show it to us."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k40",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben nach dem Garten gefragt. Stolz hat ___ gezeigt.",
+    "correctAnswer": "er ihn uns",
+    "alternatives": [
+     "er uns ihn",
+     "ihn er uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Wir haben nach dem Garten gefragt. Stolz hat er ihn uns gezeigt.",
+     "fa": "سراغ باغ را گرفتیم. با افتخار آن را نشانمان داد.",
+     "en": "We asked about the garden. He proudly showed it to us."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k41",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich hatte Durst und wollte Wasser. Sofort brachte ___.",
+    "correctAnswer": "er es mir",
+    "alternatives": [
+     "er mir es",
+     "es mir er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ich hatte Durst und wollte Wasser. Sofort brachte er es mir.",
+     "fa": "تشنه بودم و آب می‌خواستم. فوراً برایم آورد.",
+     "en": "I was thirsty and wanted water. He brought it to me at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k42",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Suppe war kalt. Leider schmeckte ___ nicht.",
+    "correctAnswer": "sie uns",
+    "alternatives": [
+     "uns sie",
+     "uns ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Pronomen stehen direkt nach Verb und Subjekt, vor Zeit und Ort. Auch mir, dir, sich.",
+   "erklaerung": [
+    {
+     "fa": "ضمیرها درست بعد از فعل و فاعل می‌آیند، قبل از زمان و مکان؛ mir، dir و sich هم همین‌طور.",
+     "en": "Pronouns stand right after verb and subject, before time and place. The same goes for mir, dir and sich."
+    },
+    {
+     "de": "Die Suppe war kalt. Leider schmeckte sie uns nicht.",
+     "fa": "سوپ سرد بود. متأسفانه به دلمان ننشست.",
+     "en": "The soup was cold. Unfortunately we didn't like it."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k43",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kennt viele Geschichten. Am Abend erzählte ___.",
+    "correctAnswer": "er sie uns",
+    "alternatives": [
+     "er uns sie",
+     "sie er uns"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Er kennt viele Geschichten. Am Abend erzählte er sie uns.",
+     "fa": "داستان‌های زیادی بلد است. شب آن‌ها را برایمان تعریف کرد.",
+     "en": "He knows many stories. In the evening he told them to us."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k44",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tochter mochte den Witz. Also erzählte ___ noch einmal.",
+    "correctAnswer": "er ihn ihr",
+    "alternatives": [
+     "er ihr ihn",
+     "ihr er ihn"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Meine Tochter mochte den Witz. Also erzählte er ihn ihr noch einmal.",
+     "fa": "دخترم از لطیفه خوشش آمد. پس یک بار دیگر برایش تعریف کرد.",
+     "en": "My daughter liked the joke. So he told it to her again."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k45",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich brauchte ein Taxi. Kurz vor Mitternacht bestellte ___.",
+    "correctAnswer": "er es mir",
+    "alternatives": [
+     "er mir es",
+     "es er mir"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Ich brauchte ein Taxi. Kurz vor Mitternacht bestellte er es mir.",
+     "fa": "تاکسی لازم داشتم. کمی قبل از نیمه‌شب برایم سفارش داد.",
+     "en": "I needed a taxi. He ordered it for me shortly before midnight."
+    }
+   ]
+  },
+  {
+   "id": "ex-stellung-dativ-akkusativ-k46",
+   "lessonSlug": "stellung-dativ-akkusativ",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Pronomen in der richtigen Reihenfolge.",
+   "promptFA": "ضمیرها را به ترتیب درست در جای خالی بگذار.",
+   "promptEN": "Fill in the pronouns in the right order.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Schal liegt noch dort. Morgen schickt ___.",
+    "correctAnswer": "er ihn mir",
+    "alternatives": [
+     "er mir ihn",
+     "ihn mir er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Pronomen: erst Akkusativ, dann Dativ. Das Subjekt steht davor.",
+   "erklaerung": [
+    {
+     "fa": "دو ضمیر: اول Akkusativ، بعد Dativ. فاعل قبل از هر دو است.",
+     "en": "Two pronouns: first Akkusativ, then Dativ. The subject comes before both."
+    },
+    {
+     "de": "Mein Schal liegt noch dort. Morgen schickt er ihn mir.",
+     "fa": "شالم هنوز آنجاست. فردا برایم می‌فرستدش.",
+     "en": "My scarf is still there. He's sending it to me tomorrow."
     }
    ]
   }
