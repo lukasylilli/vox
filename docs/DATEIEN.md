@@ -124,7 +124,8 @@ widgets/
   leitner_add_button.dart [x]  — X.3 (2026-11-17): دکمه‌ی لایتنر کلمه‌ی قدیمی ⇒ شیت انتخاب Deck (deck_auswahl_sheet.dart)
   grammar_link_button.dart[x]  — navigate به /grammatik یا /grammatik/$level
   quiz_launch_button.dart [x]  — navigate به /grammatik/lesson/$id/quiz
-  global_search_bar.dart  [x]  — GlobalSearchAction IconButton → /search (AppBar only)
+  ~~global_search_bar.dart~~ حذف شد (2027-01-01): جست‌وجوی صفحه‌ی اصلی = `features/home/widgets/start_suchleiste.dart`
+  such_filter_zeile.dart  [x]  — SuchFilterZeile (جست‌وجو + فیلتر + Chipها) و FilterKnopf (فقط دکمه‌ی فیلتر با عدد)
 
 theme/
   app_theme.dart          [x]  — AppTheme.light + AppTheme.dark (GoogleFonts.vazirmatn)
@@ -781,6 +782,9 @@ screens/search_results_screen.dart [x]  — G8 (2026-11-16): نتیجه‌ها �
 controllers/search_controller.dart [x]  — G8: suchIndexProvider (کاتالوگ گرامر + ۱۳ deck + محتوای import‌شده) و suchGruppenProvider
 data/such_index.dart               [x]  — G8: تنها منبع قاعده‌های جست‌وجوی سراسری (SuchBereich، SuchEintrag، رتبه، گروه‌ها) — Dart خالص
 widgets/section_grid_item.dart     [x]  — gradient card + shadow
+widgets/start_suchleiste.dart      [x]  — (Lukas 2027-01-01) نوار ثابت پایین صفحه‌ی اصلی: «چی میخوای؟» ⇒ /search، کنارش دکمه‌ی فیلتر ⇒ /search/filter
+data/such_filter.dart              [x]  — فیلتر جست‌وجوی سراسری (سطح · بخش)، Dart خالص؛ provider: suchFilterProvider در search_controller.dart
+screens/such_filter_screen.dart    [x]  — صفحه‌ی فیلتر جست‌وجوی سراسری (FilterSeite)؛ با جست‌وجو هر دکمه عدد دارد
 ```
 
 #### lib/features/sprechen/ [x]

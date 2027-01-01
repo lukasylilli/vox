@@ -8,16 +8,21 @@
 //          je Gruppe die ersten [suchVorschau] Treffer und ein Knopf
 //          «alle zeigen». Wörter sehen aus wie in «Alle Wörter» (Symbol, Ton,
 //          Leitner-Knopf) und kommen aus derselben Quelle wie dort — ohne die
-//          Filter der Liste, denn hier wird in ALLEM gesucht.
+//          Filter der Liste, denn hier wird in ALLEM gesucht. Eigener Filter
+//          (Niveau · Bereich, such_filter.dart) hinter dem Knopf neben dem
+//          Feld; auch von der Startseite aus wählbar (2027-01-01).
 import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 
+import '../../../core/constants/app_routes.dart';
 import '../../../core/constants/app_sizes.dart';
 import '../../../core/l10n/app_l10n.dart';
 import '../../../core/utils/formatters.dart';
+import '../../../core/widgets/filter_chip_bar.dart';
+import '../../../core/widgets/such_filter_zeile.dart';
 import '../../../core/widgets/vox_button.dart';
 import '../../vokabular/controllers/vokabular_controller.dart';
 import '../../wortschatz/controllers/wortschatz_filter_controller.dart';
@@ -25,7 +30,9 @@ import '../../wortschatz/data/such_rang.dart';
 import '../../wortschatz/data/wortschatz_filter.dart';
 import '../../wortschatz/widgets/wortschatz_zeile.dart';
 import '../controllers/search_controller.dart';
+import '../data/such_filter.dart';
 import '../data/such_index.dart';
+import 'such_filter_screen.dart';
 
 /// Symbol der Gruppe — dieselben wie auf den Kacheln der Bereiche.
 IconData suchBereichIcon(SuchBereich b) => switch (b) {
@@ -59,7 +66,7 @@ class SearchResultsScreen extends ConsumerStatefulWidget {
 
 class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
   /// Schlüssel der Gruppe «Wörter» in [_offen] (die übrigen: [SuchBereich]).
-  static const _woerter = 'woerter';
+  static const _woerter = suchWoerter;
 
   late final TextEditingController _ctrl;
   Timer? _warten;
@@ -104,6 +111,8 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final filter = ref.watch(suchFilterProvider);
+    final notifier = ref.read(suchFilterProvider.notifier);
     return Scaffold(
       appBar: AppBar(
         title: TextField(
@@ -127,8 +136,41 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
           onChanged: _getippt,
           onSubmitted: _suchen,
         ),
+        actions: [
+          FilterKnopf(
+            key: const ValueKey('such_filter_knopf'),
+            aktiv: filter.anzahlAktiv,
+            onPressed: () =>
+                context.push(AppRoutes.suchFilter(suche: _ctrl.text.trim())),
+          ),
+          const SizedBox(width: AppSizes.sm),
+        ],
       ),
-      body: _query.isEmpty ? _hinweis(context) : _ergebnisse(context),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (!filter.istLeer) ...[
+            const SizedBox(height: AppSizes.sm),
+            FilterChipBar(
+              activeFilters: {
+                for (final a in SuchFilterArt.values)
+                  for (final w in filter.werte(a))
+                    suchFilterBeschriftung(context, a, w): '${a.name}:$w',
+              },
+              onRemove: (v) {
+                final [art, wert] = v.split(':');
+                notifier.umschalten(SuchFilterArt.values.byName(art), wert);
+              },
+              onClearAll: notifier.allesLoeschen,
+            ),
+          ],
+          Expanded(
+            child: _query.isEmpty
+                ? _hinweis(context)
+                : _ergebnisse(context, filter),
+          ),
+        ],
+      ),
     );
   }
 
@@ -137,7 +179,7 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
         text: AppL10n.t(context, 'search_prompt'),
       );
 
-  Widget _ergebnisse(BuildContext context) {
+  Widget _ergebnisse(BuildContext context, SuchFilter filter) {
     final q = _query.toLowerCase();
 
     // ── Wörter: dieselbe Quelle und Reihenfolge wie «Alle Wörter» ──────────
@@ -149,14 +191,18 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
     };
     final karteNachId = ref.watch(vokabIndexByIdProvider).valueOrNull ??
         const <String, Map<String, dynamic>>{};
-    final woerter = basis == null
-        ? null
-        : wortschatzZeilen(basis, WortschatzFilter.leer,
-            formIds: formIds, karteNachId: karteNachId);
+    final woerter = !filter.bereichPasst(suchWoerter)
+        ? const <SuchTreffer<Object>>[]
+        : basis == null
+            ? null
+            : wortschatzZeilen(basis,
+                WortschatzFilter(niveaus: filter.werte(SuchFilterArt.niveau)),
+                formIds: formIds, karteNachId: karteNachId);
 
     // ── alles andere: Grammatik + Decks ────────────────────────────────────
     final gruppenAsync = ref.watch(suchGruppenProvider(_query));
-    final gruppen = gruppenAsync.valueOrNull;
+    final alle = gruppenAsync.valueOrNull;
+    final gruppen = alle == null ? null : suchGruppenFiltern(alle, filter);
 
     final laedt = woerter == null || gruppenAsync.isLoading;
     final nichts = (woerter?.isEmpty ?? true) && (gruppen?.isEmpty ?? true);
@@ -166,7 +212,9 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
     if (nichts && !gruppenAsync.hasError) {
       return _Mitte(
         icon: Icons.search_off_rounded,
-        text: '${AppL10n.t(context, 'empty')} «$_query»',
+        text: filter.istLeer
+            ? '${AppL10n.t(context, 'empty')} «$_query»'
+            : AppL10n.t(context, 'empty_filter'),
       );
     }
 

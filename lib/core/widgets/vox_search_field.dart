@@ -12,6 +12,7 @@ class VoxSearchField extends StatelessWidget {
     this.onChanged,
     this.onClear,
     this.showClear,
+    this.onTap,
   });
 
   final TextEditingController controller;
@@ -24,6 +25,10 @@ class VoxSearchField extends StatelessWidget {
   /// Override clear-button visibility; defaults to `controller.text.isNotEmpty`.
   final bool? showClear;
 
+  /// Gesetzt ⇒ das Feld ist nur der Weg zu einer Suchseite: Antippen ruft
+  /// [onTap], hier selbst wird nicht getippt (Startseite).
+  final VoidCallback? onTap;
+
   @override
   Widget build(BuildContext context) {
     final hasText = showClear ?? controller.text.isNotEmpty;
@@ -31,6 +36,9 @@ class VoxSearchField extends StatelessWidget {
     return TextField(
       controller     : controller,
       onChanged      : onChanged,
+      onTap          : onTap,
+      readOnly       : onTap != null,
+      canRequestFocus: onTap == null,
       textInputAction: TextInputAction.search,
       decoration: InputDecoration(
         hintText  : hint,

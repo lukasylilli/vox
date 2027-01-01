@@ -42,6 +42,7 @@ import '../../features/more/screens/settings_screen.dart';
 import '../../features/more/screens/privacy_policy_screen.dart';
 import '../../features/sozialmedien/screens/sozialmedien_screen.dart';
 import '../../features/home/screens/search_results_screen.dart';
+import '../../features/home/screens/such_filter_screen.dart';
 import '../../features/more/screens/import_screen.dart';
 import '../../features/sprechen/screens/sprech_text_screen.dart';
 import '../../features/sprechen/screens/sprechen_home_screen.dart';
@@ -391,6 +392,13 @@ final appRouter = GoRouter(
         final q = state.uri.queryParameters['q'] ?? '';
         return SearchResultsScreen(initialQuery: q);
       },
+      routes : [
+        GoRoute(
+          path   : 'filter',
+          builder: (ctx, state) => SuchFilterScreen(
+              suche: state.uri.queryParameters['suche'] ?? ''),
+        ),
+      ],
     ),
 
     // ── Import (فاز ۱۲ — LIVE) ───────────────────────────────

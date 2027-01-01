@@ -162,6 +162,10 @@ class AppRoutes {
 
   // Search
   static const search = '/search';
+  /// Filterseite der globalen Suche; [suche] = laufende Suche (für die Zahlen).
+  static String suchFilter({String suche = ''}) => suche.isEmpty
+      ? '/search/filter'
+      : '/search/filter?suche=${Uri.encodeQueryComponent(suche)}';
 
   // More
   static const more          = '/more';

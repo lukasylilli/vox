@@ -40,6 +40,7 @@ import '../../trennbar_verben/controllers/trennbar_controller.dart';
 import '../../unregelm_verben/controllers/unregelm_controller.dart';
 import '../../verb_praep/controllers/verb_praep_controller.dart';
 import '../../wortschatz/controllers/word_controller.dart' show databaseProvider;
+import '../data/such_filter.dart';
 import '../data/such_index.dart';
 
 /// Ist der Bereich freigeschaltet? Ein Deck, das «به‌زودی» oder verborgen
@@ -329,3 +330,19 @@ final suchGruppenProvider = FutureProvider.family<
   if (suchNormal(query).length < suchMindestLaenge) return const {};
   return suchGruppen(await ref.watch(suchIndexProvider.future), query);
 });
+
+/// Filter der globalen Suche, geteilt zwischen Startseite, Filterseite und
+/// Ergebnissen. Nicht auf dem Gerät gemerkt: ein vergessener Filter von
+/// gestern würde heute still Treffer verstecken.
+class SuchFilterNotifier extends StateNotifier<SuchFilter> {
+  SuchFilterNotifier() : super(SuchFilter.leer);
+
+  void umschalten(SuchFilterArt a, String wert) =>
+      state = state.umschalten(a, wert);
+
+  void allesLoeschen() => state = SuchFilter.leer;
+}
+
+final suchFilterProvider =
+    StateNotifierProvider<SuchFilterNotifier, SuchFilter>(
+        (_) => SuchFilterNotifier());

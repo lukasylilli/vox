@@ -2,6 +2,7 @@
 // PURPOSE: Design System — Kopf einer Liste mit Filter: Suchfeld, daneben der
 //          Filterknopf mit der Zahl aktiver Filter, darunter die Chips. Wie
 //          «Alle Wörter»; benutzt von Prüfungen::Übungen und Grammatik.
+//          [FilterKnopf] allein: Startseite und globale Suche.
 import 'package:flutter/material.dart';
 
 import '../l10n/app_l10n.dart';
@@ -39,7 +40,6 @@ class SuchFilterZeile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
@@ -56,20 +56,10 @@ class SuchFilterZeile extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              Badge(
+              FilterKnopf(
                 key: ValueKey('${name}_filter_knopf'),
-                isLabelVisible: aktiv > 0,
-                label: Text(Formatters.digits(aktiv)),
-                backgroundColor: cs.primary,
-                textColor: cs.onPrimary,
-                child: VoxIconButton(
-                  icon: Icons.tune_rounded,
-                  variant: aktiv == 0
-                      ? VoxIconVariant.outlined
-                      : VoxIconVariant.filled,
-                  tooltip: AppL10n.t(context, 'filter_title'),
-                  onPressed: onFilter,
-                ),
+                aktiv: aktiv,
+                onPressed: onFilter,
               ),
             ],
           ),
@@ -83,6 +73,32 @@ class SuchFilterZeile extends StatelessWidget {
           ),
         ],
       ],
+    );
+  }
+}
+
+/// Der Filterknopf neben einem Suchfeld: Zahl der aktiven Filter als Badge,
+/// gefüllt, sobald einer aktiv ist.
+class FilterKnopf extends StatelessWidget {
+  const FilterKnopf({super.key, required this.aktiv, required this.onPressed});
+
+  final int aktiv;
+  final VoidCallback onPressed;
+
+  @override
+  Widget build(BuildContext context) {
+    final cs = Theme.of(context).colorScheme;
+    return Badge(
+      isLabelVisible: aktiv > 0,
+      label: Text(Formatters.digits(aktiv)),
+      backgroundColor: cs.primary,
+      textColor: cs.onPrimary,
+      child: VoxIconButton(
+        icon: Icons.tune_rounded,
+        variant: aktiv == 0 ? VoxIconVariant.outlined : VoxIconVariant.filled,
+        tooltip: AppL10n.t(context, 'filter_title'),
+        onPressed: onPressed,
+      ),
     );
   }
 }
