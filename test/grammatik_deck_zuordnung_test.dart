@@ -70,6 +70,7 @@ const _ohneDeck = {
   'partizipialattribute',
   'passiv-ohne-subjekt',
   'passiv-von-durch',
+  'passiversatz-adjektive',
   'personalpronomen',
   'plural-regeln',
   'pluralbildung',
