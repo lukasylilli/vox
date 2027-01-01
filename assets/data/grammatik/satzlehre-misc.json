@@ -1845,7 +1845,8 @@
     }
    ],
    "relatedSlugs": [
-    "negation-verneinung"
+    "negation-verneinung",
+    "position-von-nicht"
    ],
    "exerciseSlugs": [
     "ex-negation-genauer-1",
@@ -2336,6 +2337,305 @@
     "ex-apposition-6",
     "ex-apposition-7",
     "ex-apposition-8"
+   ]
+  },
+  {
+   "id": "position-von-nicht",
+   "slug": "position-von-nicht",
+   "titleDE": "Das habe ich nicht gesagt: nicht für den ganzen Satz oder nur für einen Teil",
+   "titleFA": "جای nicht: منفی کردن کل جمله یا فقط یک بخش",
+   "titleEN": "The position of nicht: whole sentence or one part",
+   "levels": [
+    "B2"
+   ],
+   "category": "satzlehre",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ganzer Satz: weit rechts, aber nicht ganz am Ende",
+     "headingFA": "کل جمله: سمت راست، ولی نه همیشه آخر",
+     "headingEN": "Whole sentence: far right, but not always at the end",
+     "bodyDE": "Verneinst du den ganzen Satz, stehen Pronomen, bekannte Objekte, Zeit und Grund vor nicht. Art, Ort, Verbpartner und zweiter Verbteil stehen dahinter.",
+     "teile": [
+      {
+       "fa": "قبل از nicht: ضمیر، مفعول آشنا، زمان، علت. بعد از آن: چگونگی، مکان، بخش دوم فعل:",
+       "en": "Before nicht: pronoun, known object, time, reason. After it: manner, place, second part of the verb:"
+      },
+      {
+       "de": "Ich konnte meine Schwester gestern wegen der Arbeit **nicht** pünktlich am Flughafen abholen.",
+       "fa": "دیروز به خاطر کار نتوانستم خواهرم را سر وقت از فرودگاه بیاورم.",
+       "en": "Yesterday, because of work, I couldn’t pick up my sister from the airport on time.",
+       "symbole": [
+        "meine Schwester=fAun"
+       ]
+      },
+      {
+       "fa": "اگر بعد از آن چیزی نیست، nicht آخرین کلمه است:",
+       "en": "If nothing comes after it, nicht is the last word:"
+      },
+      {
+       "de": "Ich verstehe deinen Bruder **nicht**.",
+       "fa": "برادرت را نمی‌فهمم.",
+       "en": "I don’t understand your brother.",
+       "symbole": [
+        "deinen Bruder=mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "nicht vor dem Verbpartner",
+     "headingFA": "nicht قبل از شریک فعل",
+     "headingEN": "nicht before the partner of the verb",
+     "bodyDE": "Adjektiv, Präposition mit Nomen, Nomen ohne Artikel und zweites Verb gehören zum Verb. nicht steht davor.",
+     "teile": [
+      {
+       "fa": "هر چه به فعل چسبیده، بعد از nicht می‌آید:",
+       "en": "Whatever belongs closely to the verb comes after nicht:"
+      },
+      {
+       "de": "Sie ist heute **nicht müde**.",
+       "fa": "امروز خسته نیست.",
+       "en": "She isn’t tired today."
+      },
+      {
+       "de": "Ich kann mich heute **nicht um den Hund** kümmern.",
+       "fa": "امروز نمی‌توانم به سگ برسم.",
+       "en": "I can’t look after the dog today."
+      },
+      {
+       "de": "Wir sind am Sonntag **nicht spazieren** gegangen.",
+       "fa": "یکشنبه نرفتیم قدم بزنیم.",
+       "en": "We didn’t go for a walk on Sunday."
+      },
+      {
+       "de": "Sie ist heute müde nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Nur ein Teil: direkt davor",
+     "headingFA": "فقط یک بخش: درست قبل از همان",
+     "headingEN": "Only one part: right before it",
+     "bodyDE": "Jeder Satzteil kann allein verneint werden. Dann steht nicht direkt davor und man betont diesen Teil. Oft folgt sondern mit der richtigen Information.",
+     "teile": [
+      {
+       "fa": "جای nicht نشان می‌دهد کدام بخش غلط است. همان بخش را محکم‌تر می‌گویی:",
+       "en": "The place of nicht shows which part is wrong. You stress that part:"
+      },
+      {
+       "de": "**Nicht ich** bringe Lena heute das Buch, sondern Tom.",
+       "fa": "من نیستم که امروز کتاب را برای لنا می‌برم، تام است.",
+       "en": "It’s not me who’s taking Lena the book today but Tom.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Ich bringe **nicht Lena** heute das Buch, sondern Eva.",
+       "fa": "امروز کتاب را برای لنا نمی‌برم، برای اوا می‌برم.",
+       "en": "It’s not Lena I’m taking the book to today but Eva.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Ich bringe Lena **nicht heute** das Buch, sondern morgen.",
+       "fa": "کتاب را امروز برای لنا نمی‌برم، فردا می‌برم.",
+       "en": "I’m not taking Lena the book today but tomorrow.",
+       "symbole": [
+        "sondern=konnektor_nebenordnend"
+       ]
+      },
+      {
+       "de": "Ich bringe Lena heute **nicht das Buch**, sondern die CD.",
+       "fa": "امروز کتاب را برای لنا نمی‌برم، سی‌دی را می‌برم.",
+       "en": "It’s not the book I’m taking Lena today but the CD.",
+       "symbole": [
+        "das Buch=nAan",
+        "sondern=konnektor_nebenordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Gleiche Wörter, anderer Sinn",
+     "headingFA": "همان کلمه‌ها، معنی دیگر",
+     "headingEN": "Same words, different meaning",
+     "bodyDE": "Ich kann heute nicht kommen: Der ganze Satz ist verneint. Ich kann nicht heute kommen: Nur der Tag ist falsch, ein anderer Tag geht.",
+     "teile": [
+      {
+       "de": "Ich kann heute **nicht** kommen.",
+       "fa": "امروز نمی‌توانم بیایم.",
+       "en": "I can’t come today."
+      },
+      {
+       "de": "Ich kann **nicht heute** kommen, aber morgen.",
+       "fa": "امروز نه، ولی فردا می‌توانم بیایم.",
+       "en": "I can’t come today, but I can tomorrow.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Er hat mir den Grund nicht gesagt.",
+     "meaningFA": "دلیلش را به من نگفت.",
+     "meaningEN": "He didn’t tell me the reason."
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir fahren dieses Jahr nicht ans Meer.",
+     "meaningFA": "امسال به دریا نمی‌رویم.",
+     "meaningEN": "We’re not going to the seaside this year."
+    },
+    {
+     "id": "ex-3",
+     "german": "Ich habe die Datei nicht gelöscht.",
+     "meaningFA": "فایل را پاک نکردم.",
+     "meaningEN": "I didn’t delete the file."
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie interessiert sich nicht für Fußball.",
+     "meaningFA": "به فوتبال علاقه ندارد.",
+     "meaningEN": "She isn’t interested in football."
+    },
+    {
+     "id": "ex-5",
+     "german": "Nicht der Preis ist das Problem, sondern die Qualität.",
+     "meaningFA": "مشکل قیمت نیست، کیفیت است.",
+     "meaningEN": "The problem is not the price but the quality."
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich arbeite nicht gern am Wochenende.",
+     "meaningFA": "دوست ندارم آخر هفته کار کنم.",
+     "meaningEN": "I don’t like working at the weekend."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Links oder rechts von nicht",
+     "titleFA": "قبل یا بعد از nicht",
+     "titleEN": "Left or right of nicht",
+     "style": "simple",
+     "columns": [
+      "Stelle",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Pronomen",
+       "cells": [
+        "links",
+        "Ich sehe ihn nicht."
+       ]
+      },
+      {
+       "rowLabel": "bekanntes Objekt",
+       "cells": [
+        "links",
+        "Ich kenne den Mann nicht."
+       ]
+      },
+      {
+       "rowLabel": "Zeit",
+       "cells": [
+        "links",
+        "Er kommt morgen nicht."
+       ]
+      },
+      {
+       "rowLabel": "Grund",
+       "cells": [
+        "links",
+        "Sie kommt wegen des Regens nicht."
+       ]
+      },
+      {
+       "rowLabel": "Art",
+       "cells": [
+        "rechts",
+        "Er fährt nicht schnell."
+       ]
+      },
+      {
+       "rowLabel": "Ort",
+       "cells": [
+        "rechts",
+        "Wir wohnen nicht in Wien."
+       ]
+      },
+      {
+       "rowLabel": "Verbpartner",
+       "cells": [
+        "rechts",
+        "Ich spiele nicht Klavier."
+       ]
+      },
+      {
+       "rowLabel": "zweiter Verbteil",
+       "cells": [
+        "rechts",
+        "Ich habe nicht geschlafen."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "negation-genauer",
+    "verbgefaehrten",
+    "auch-fokuspartikeln"
+   ],
+   "exerciseSlugs": [
+    "ex-position-von-nicht-k1",
+    "ex-position-von-nicht-k2",
+    "ex-position-von-nicht-k3",
+    "ex-position-von-nicht-k4",
+    "ex-position-von-nicht-k5",
+    "ex-position-von-nicht-k6",
+    "ex-position-von-nicht-k7",
+    "ex-position-von-nicht-k8",
+    "ex-position-von-nicht-k9",
+    "ex-position-von-nicht-k10",
+    "ex-position-von-nicht-k11",
+    "ex-position-von-nicht-k12",
+    "ex-position-von-nicht-k13",
+    "ex-position-von-nicht-k14",
+    "ex-position-von-nicht-k15",
+    "ex-position-von-nicht-k16",
+    "ex-position-von-nicht-k17",
+    "ex-position-von-nicht-k18",
+    "ex-position-von-nicht-k19",
+    "ex-position-von-nicht-k20",
+    "ex-position-von-nicht-k21",
+    "ex-position-von-nicht-k22",
+    "ex-position-von-nicht-k23",
+    "ex-position-von-nicht-k24",
+    "ex-position-von-nicht-k25",
+    "ex-position-von-nicht-k26",
+    "ex-position-von-nicht-k27",
+    "ex-position-von-nicht-k28",
+    "ex-position-von-nicht-k29",
+    "ex-position-von-nicht-k30",
+    "ex-position-von-nicht-k31",
+    "ex-position-von-nicht-k32",
+    "ex-position-von-nicht-k33",
+    "ex-position-von-nicht-k34"
    ]
   }
  ],
@@ -5938,6 +6238,1039 @@
      "de": "Sie arbeitet nicht mehr hier.",
      "fa": "او دیگر اینجا کار نمی‌کند.",
      "en": "She doesn't work here any more."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k1",
+   "lessonSlug": "position-von-nicht",
+   "type": "matching",
+   "promptDE": "Der ganze Satz ist verneint. Steht das links oder rechts von nicht? Ordne zu.",
+   "promptFA": "کل جمله منفی است. این بخش قبل از nicht می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The whole sentence is negated. Does this stand to the left (links) or right (rechts) of nicht? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "heute",
+      "right": "links"
+     },
+     {
+      "left": "mir",
+      "right": "links"
+     },
+     {
+      "left": "mit Absicht",
+      "right": "rechts"
+     },
+     {
+      "left": "im Garten",
+      "right": "rechts"
+     },
+     {
+      "left": "meinem Vater",
+      "right": "links"
+     },
+     {
+      "left": "Gitarre (spielen)",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k2",
+   "lessonSlug": "position-von-nicht",
+   "type": "matching",
+   "promptDE": "Der ganze Satz ist verneint. Steht das links oder rechts von nicht? Ordne zu.",
+   "promptFA": "کل جمله منفی است. این بخش قبل از nicht می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The whole sentence is negated. Does this stand to the left (links) or right (rechts) of nicht? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "letzte Woche",
+      "right": "links"
+     },
+     {
+      "left": "wegen des Regens",
+      "right": "links"
+     },
+     {
+      "left": "gern",
+      "right": "rechts"
+     },
+     {
+      "left": "auf den Anruf (warten)",
+      "right": "rechts"
+     },
+     {
+      "left": "uns",
+      "right": "links"
+     },
+     {
+      "left": "nach Linz",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k3",
+   "lessonSlug": "position-von-nicht",
+   "type": "matching",
+   "promptDE": "Der ganze Satz ist verneint. Steht das links oder rechts von nicht? Ordne zu.",
+   "promptFA": "کل جمله منفی است. این بخش قبل از nicht می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The whole sentence is negated. Does this stand to the left (links) or right (rechts) of nicht? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Gitarre",
+      "right": "links"
+     },
+     {
+      "left": "trotz der Hitze",
+      "right": "links"
+     },
+     {
+      "left": "schwimmen (gehen)",
+      "right": "rechts"
+     },
+     {
+      "left": "dort drüben",
+      "right": "rechts"
+     },
+     {
+      "left": "den Nachbarn",
+      "right": "links"
+     },
+     {
+      "left": "schnell",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k4",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich konnte gestern einschlafen.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich konnte gestern nicht einschlafen."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich konnte gestern nicht einschlafen.",
+     "fa": "دیروز خوابم نبرد.",
+     "en": "I couldn't fall asleep yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k5",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin um sechs Uhr aus dem Bett gekommen.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich bin um sechs Uhr nicht aus dem Bett gekommen."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich bin um sechs Uhr nicht aus dem Bett gekommen.",
+     "fa": "ساعت شش نتوانستم از تخت بلند شوم.",
+     "en": "I didn't manage to get out of bed at six."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k6",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe heute in der Küche gefrühstückt.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich habe heute nicht in der Küche gefrühstückt."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich habe heute nicht in der Küche gefrühstückt.",
+     "fa": "امروز در آشپزخانه صبحانه نخوردم.",
+     "en": "I didn't have breakfast in the kitchen today."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k7",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus ist um acht in die Stadt gefahren.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Der Bus ist um acht nicht in die Stadt gefahren."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Der Bus ist um acht nicht in die Stadt gefahren.",
+     "fa": "اتوبوس ساعت هشت به شهر نرفت.",
+     "en": "The bus didn't go into town at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k8",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Meine Kollegin hat sich an diesem Tag geärgert.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Meine Kollegin hat sich an diesem Tag nicht geärgert."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Meine Kollegin hat sich an diesem Tag nicht geärgert.",
+     "fa": "همکارم آن روز عصبانی نشد.",
+     "en": "My colleague wasn't annoyed that day."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k9",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin danach ins Büro gegangen.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich bin danach nicht ins Büro gegangen."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich bin danach nicht ins Büro gegangen.",
+     "fa": "بعدش به دفتر نرفتم.",
+     "en": "I didn't go to the office afterwards."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k10",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hört mir zu.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Sie hört mir nicht zu."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Sie hört mir nicht zu.",
+     "fa": "به حرفم گوش نمی‌دهد.",
+     "en": "She isn't listening to me."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k11",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hört mir gut zu.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Sie hört mir nicht gut zu."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Sie hört mir nicht gut zu.",
+     "fa": "خوب به حرفم گوش نمی‌دهد.",
+     "en": "She doesn't listen to me properly."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k12",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wohnen gern in der Stadt.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Wir wohnen nicht gern in der Stadt."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Wir wohnen nicht gern in der Stadt.",
+     "fa": "زندگی در شهر را دوست نداریم.",
+     "en": "We don't like living in the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k13",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er wollte seinem Bruder das Auto leihen.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Er wollte seinem Bruder das Auto nicht leihen."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Er wollte seinem Bruder das Auto nicht leihen.",
+     "fa": "نمی‌خواست ماشین را به برادرش قرض بدهد.",
+     "en": "He didn't want to lend his brother the car."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k14",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie passt morgen auf meinen Hund auf.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Sie passt morgen nicht auf meinen Hund auf."
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Sie passt morgen nicht auf meinen Hund auf.",
+     "fa": "فردا مراقب سگم نیست.",
+     "en": "She isn't looking after my dog tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k15",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir treffen uns heute im Park.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Wir treffen uns heute nicht im Park."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Wir treffen uns heute nicht im Park.",
+     "fa": "امروز در پارک همدیگر را نمی‌بینیم.",
+     "en": "We're not meeting in the park today."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k16",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Konzert konnte letztes Jahr stattfinden.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Das Konzert konnte letztes Jahr nicht stattfinden."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Das Konzert konnte letztes Jahr nicht stattfinden.",
+     "fa": "کنسرت پارسال نتوانست برگزار شود.",
+     "en": "The concert couldn't take place last year."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k17",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kenne die neue Lehrerin.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich kenne die neue Lehrerin nicht."
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich kenne die neue Lehrerin nicht.",
+     "fa": "معلم جدید را نمی‌شناسم.",
+     "en": "I don't know the new teacher."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k18",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kann mich heute um die Kinder kümmern.",
+    "instructionDE": "Verneine den ganzen Satz mit nicht. Schreib den ganzen Satz.",
+    "instructionFA": "کل جمله را با nicht منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate the whole sentence with nicht. Write the whole sentence.",
+    "correctAnswer": "Ich kann mich heute nicht um die Kinder kümmern."
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Ich kann mich heute nicht um die Kinder kümmern.",
+     "fa": "امروز نمی‌توانم از بچه‌ها مراقبت کنم.",
+     "en": "I can't look after the children today."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k19",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Am Sonntag konnte Mara Sport nicht treiben.",
+     "Am Sonntag nicht konnte Mara Sport treiben.",
+     "Am Sonntag konnte Mara nicht Sport treiben."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Am Sonntag konnte Mara nicht Sport treiben.",
+     "fa": "یکشنبه مارا نتوانست ورزش کند.",
+     "en": "Mara couldn't do any sport on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k20",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie konnte leider nicht spazieren gehen.",
+     "Sie konnte leider spazieren nicht gehen.",
+     "Sie konnte nicht leider spazieren gehen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Sie konnte leider nicht spazieren gehen.",
+     "fa": "متأسفانه نتوانست برود قدم بزند.",
+     "en": "Unfortunately she couldn't go for a walk."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k21",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie will so faul nicht sein.",
+     "Sie will nicht so faul sein.",
+     "Sie nicht will so faul sein."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Sie will nicht so faul sein.",
+     "fa": "نمی‌خواهد این‌قدر تنبل باشد.",
+     "en": "She doesn't want to be so lazy."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k22",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er ist gestern krank nicht gewesen.",
+     "Er ist gestern nicht krank gewesen.",
+     "Er nicht ist gestern krank gewesen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Er ist gestern nicht krank gewesen.",
+     "fa": "دیروز مریض نبود.",
+     "en": "He wasn't ill yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k23",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir haben Klavier nicht gespielt.",
+     "Wir nicht haben Klavier gespielt.",
+     "Wir haben nicht Klavier gespielt."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Verbpartner steht hinter nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten.",
+   "erklaerung": [
+    {
+     "fa": "شریک فعل بعد از nicht می‌آید، مثل صفت با sein، حرف اضافه‌ی فعل یا اسم بدون آرتیکل.",
+     "en": "The partner of the verb comes after nicht: nicht müde sein, nicht Sport treiben, nicht auf ihn warten."
+    },
+    {
+     "de": "Wir haben nicht Klavier gespielt.",
+     "fa": "ما پیانو نزدیم.",
+     "en": "We didn't play the piano."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k24",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe nicht verkauft das Klavier.",
+     "Ich habe das Klavier nicht verkauft.",
+     "Ich nicht habe das Klavier verkauft."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich habe das Klavier nicht verkauft.",
+     "fa": "پیانو را نفروختم.",
+     "en": "I didn't sell the piano."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k25",
+   "lessonSlug": "position-von-nicht",
+   "type": "matching",
+   "promptDE": "Wie geht der Satz weiter? Ordne zu.",
+   "promptFA": "جمله چطور ادامه پیدا می‌کند؟ وصل کن.",
+   "promptEN": "How does the sentence continue? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er hat sie nicht oft angerufen,",
+      "right": "sondern nur zweimal."
+     },
+     {
+      "left": "Sie hat ihm nicht die Wahrheit gesagt,",
+      "right": "sondern eine Lüge."
+     },
+     {
+      "left": "Nicht ich habe das gesagt,",
+      "right": "sondern mein Bruder."
+     },
+     {
+      "left": "Wir fahren nicht wegen des Wetters hin,",
+      "right": "sondern weil dort Freunde wohnen."
+     },
+     {
+      "left": "Ich habe nicht dir geschrieben,",
+      "right": "sondern deiner Schwester."
+     },
+     {
+      "left": "Sie kommt nicht heute,",
+      "right": "sondern morgen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k26",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fahre morgen nach Wien. (morgen)",
+    "instructionDE": "Verneine nur den Satzteil in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "فقط بخش داخل پرانتز را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate only the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich fahre nicht morgen nach Wien."
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Ich fahre nicht morgen nach Wien.",
+     "fa": "فردا نیست که به وین می‌روم، روز دیگری می‌روم.",
+     "en": "It's not tomorrow that I'm going to Vienna."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k27",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Bruder hat das gekocht. (mein Bruder)",
+    "instructionDE": "Verneine nur den Satzteil in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "فقط بخش داخل پرانتز را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate only the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Nicht mein Bruder hat das gekocht."
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Nicht mein Bruder hat das gekocht.",
+     "fa": "برادرم نبود که این را پخت.",
+     "en": "It wasn't my brother who cooked this."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k28",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat ihm den Ring geschenkt. (den Ring)",
+    "instructionDE": "Verneine nur den Satzteil in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "فقط بخش داخل پرانتز را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate only the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Sie hat ihm nicht den Ring geschenkt."
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Sie hat ihm nicht den Ring geschenkt.",
+     "fa": "انگشتر نبود که به او هدیه داد.",
+     "en": "It wasn't the ring she gave him."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k29",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir treffen uns am Montag im Café. (am Montag)",
+    "instructionDE": "Verneine nur den Satzteil in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "فقط بخش داخل پرانتز را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate only the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Wir treffen uns nicht am Montag im Café."
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Wir treffen uns nicht am Montag im Café.",
+     "fa": "دوشنبه نیست که در کافه همدیگر را می‌بینیم.",
+     "en": "It's not on Monday that we're meeting at the café."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k30",
+   "lessonSlug": "position-von-nicht",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe dir geschrieben. (dir)",
+    "instructionDE": "Verneine nur den Satzteil in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "فقط بخش داخل پرانتز را منفی کن. کل جمله را بنویس.",
+    "instructionEN": "Negate only the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich habe nicht dir geschrieben."
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Ich habe nicht dir geschrieben.",
+     "fa": "برای تو نبود که نوشتم.",
+     "en": "It wasn't you I wrote to."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k31",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "„Ich kann heute nicht kommen.“ Was ist hier verneint?",
+   "promptFA": "اینجا چه چیزی منفی شده است؟",
+   "promptEN": "What is negated here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nur der Tag",
+     "der ganze Satz",
+     "nur die Person"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
+    },
+    {
+     "de": "Ich kann heute nicht kommen.",
+     "fa": "امروز نمی‌توانم بیایم.",
+     "en": "I can't come today."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k32",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "„Ich kann nicht heute kommen, aber morgen.“ Was ist hier verneint?",
+   "promptFA": "اینجا چه چیزی منفی شده است؟",
+   "promptEN": "What is negated here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der ganze Satz",
+     "nur der Tag",
+     "nur die Person"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Ich kann nicht heute kommen, aber morgen.",
+     "fa": "امروز نه، ولی فردا می‌توانم بیایم.",
+     "en": "I can't come today, but I can tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k33",
+   "lessonSlug": "position-von-nicht",
+   "type": "multipleChoice",
+   "promptDE": "„Nicht ich habe heute angerufen.“ Was ist hier verneint?",
+   "promptFA": "اینجا چه چیزی منفی شده است؟",
+   "promptEN": "What is negated here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "der ganze Satz",
+     "nur der Tag",
+     "nur die Person"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Nur ein Teil: nicht steht direkt vor diesem Teil. Man betont ihn, oft folgt sondern.",
+   "erklaerung": [
+    {
+     "fa": "فقط یک بخش: nicht درست قبل از همان بخش می‌آید. آن بخش تأکید می‌شود و اغلب sondern دنبالش است.",
+     "en": "Only one part: nicht stands right before it. That part is stressed, and sondern often follows."
+    },
+    {
+     "de": "Nicht ich habe heute angerufen.",
+     "fa": "من نبودم که امروز زنگ زدم.",
+     "en": "It wasn't me who called today."
+    }
+   ]
+  },
+  {
+   "id": "ex-position-von-nicht-k34",
+   "lessonSlug": "position-von-nicht",
+   "type": "matching",
+   "promptDE": "Der ganze Satz ist verneint. Steht das links oder rechts von nicht? Ordne zu.",
+   "promptFA": "کل جمله منفی است. این بخش قبل از nicht می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The whole sentence is negated. Does this stand to the left (links) or right (rechts) of nicht? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "aus Angst",
+      "right": "links"
+     },
+     {
+      "left": "mit Liebe",
+      "right": "rechts"
+     },
+     {
+      "left": "manchmal",
+      "right": "links"
+     },
+     {
+      "left": "oben",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ganzer Satz: nicht steht weit rechts, aber vor Art, Ort, Verbpartner und zweitem Verbteil. Pronomen, bekannte Objekte, Zeit und Grund stehen davor.",
+   "erklaerung": [
+    {
+     "fa": "کل جمله: nicht سمت راست می‌آید، ولی قبل از چگونگی، مکان، شریک فعل و بخش دوم فعل. ضمیر، مفعول آشنا، زمان و علت قبل از آن‌اند.",
+     "en": "Whole sentence: nicht stands far to the right, but before manner, place, the partner of the verb and the second part of the verb. Pronouns, known objects, time and reason come before it."
     }
    ]
   }

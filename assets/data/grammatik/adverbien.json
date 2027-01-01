@@ -3462,7 +3462,8 @@
    ],
    "relatedSlugs": [
     "partikeln",
-    "modaladverbien"
+    "modaladverbien",
+    "auch-fokuspartikeln"
    ],
    "exerciseSlugs": [
     "ex-partikeln-genauer-1",
@@ -3883,6 +3884,318 @@
     "ex-daneben-danach-dabei-k19",
     "ex-daneben-danach-dabei-k20",
     "ex-daneben-danach-dabei-k21"
+   ]
+  },
+  {
+   "id": "auch-fokuspartikeln",
+   "slug": "auch-fokuspartikeln",
+   "titleDE": "Auch ich, sogar du, ausgerechnet heute: auch und Fokuspartikeln",
+   "titleFA": "auch و کلمه‌های تأکیدی: sogar، nur، ausgerechnet",
+   "titleEN": "auch and focus particles: sogar, nur, ausgerechnet",
+   "levels": [
+    "C1"
+   ],
+   "category": "adverbien",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "auch für den ganzen Satz",
+     "headingFA": "auch برای کل جمله",
+     "headingEN": "auch for the whole sentence",
+     "bodyDE": "Gilt auch für den ganzen Satz, steht es dort, wo nicht stehen würde: nach Zeit und Grund, vor Art, Ort und Verbpartner. Zusammen heißt es auch nicht.",
+     "teile": [
+      {
+       "fa": "جای auch همان جای nicht است:",
+       "en": "auch stands where nicht would stand:"
+      },
+      {
+       "de": "Ich konnte meinen Chef heute dank deiner Hilfe **auch** schnell im Büro erreichen.",
+       "fa": "امروز هم به لطف کمک تو توانستم رئیسم را زود در دفتر پیدا کنم.",
+       "en": "Thanks to your help I was also able to reach my boss quickly at the office today.",
+       "symbole": [
+        "meinen Chef=mAun"
+       ]
+      },
+      {
+       "fa": "در جمله‌ی منفی درست قبل از nicht می‌آید:",
+       "en": "In a negative sentence it comes right before nicht:"
+      },
+      {
+       "de": "Ich kann mich heute **auch nicht** um die Kinder kümmern.",
+       "fa": "امروز هم نمی‌توانم از بچه‌ها مراقبت کنم.",
+       "en": "I can’t look after the children today either."
+      },
+      {
+       "de": "Ich kann mich heute nicht auch um die Kinder kümmern.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "auch für einen Teil",
+     "headingFA": "auch برای یک بخش",
+     "headingEN": "auch for one part",
+     "bodyDE": "Gilt auch nur für einen Satzteil, steht es direkt davor. Diesen Teil spricht man betont. Mit der Stelle ändert sich der Sinn.",
+     "teile": [
+      {
+       "fa": "جای auch معنی را عوض می‌کند. همیشه درست قبل از بخشی می‌آید که برجسته است:",
+       "en": "The place of auch changes the meaning. It always comes right before the part that is highlighted:"
+      },
+      {
+       "de": "**Auch ich** koche heute für Oma.",
+       "fa": "من هم امروز برای مادربزرگ آشپزی می‌کنم.",
+       "en": "I, too, am cooking for Grandma today.",
+       "analyse": [
+        {
+         "de": "auch ich",
+         "fa": "نه فقط تو",
+         "en": "not only you"
+        }
+       ]
+      },
+      {
+       "de": "Ich koche **auch heute** für Oma.",
+       "fa": "امروز هم برای مادربزرگ آشپزی می‌کنم.",
+       "en": "I’m cooking for Grandma today as well.",
+       "analyse": [
+        {
+         "de": "auch heute",
+         "fa": "نه فقط دیروز",
+         "en": "not only yesterday"
+        }
+       ]
+      },
+      {
+       "de": "Ich koche heute **auch für Oma**.",
+       "fa": "امروز برای مادربزرگ هم آشپزی می‌کنم.",
+       "en": "Today I’m cooking for Grandma as well.",
+       "analyse": [
+        {
+         "de": "auch für Oma",
+         "fa": "نه فقط برای خودم",
+         "en": "not only for myself"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Andere Fokuspartikeln",
+     "headingFA": "کلمه‌های تأکیدی دیگر",
+     "headingEN": "Other focus particles",
+     "bodyDE": "Dazu: ebenfalls, ebenso, gleichfalls. Nur das: nur, bloß, lediglich, allein, ausschließlich. Überraschend: sogar, selbst, negativ nicht einmal. Besonders: gerade, genau, eben, ausgerechnet, insbesondere.",
+     "teile": [
+      {
+       "fa": "«هم»، کمی رسمی:",
+       "en": "Also, a little formal:"
+      },
+      {
+       "de": "Meine Schwester hat **ebenfalls** Medizin studiert.",
+       "fa": "خواهرم هم پزشکی خوانده است.",
+       "en": "My sister also studied medicine."
+      },
+      {
+       "fa": "«فقط»:",
+       "en": "Only:"
+      },
+      {
+       "de": "Ich habe heute **lediglich** zwei Seiten geschafft.",
+       "fa": "امروز فقط دو صفحه توانستم جلو بروم.",
+       "en": "I only managed two pages today."
+      },
+      {
+       "fa": "«حتی»، چیزی که انتظارش نمی‌رفت:",
+       "en": "Even, for something you would not have expected:"
+      },
+      {
+       "de": "**Sogar** mein Vater hat mitgesungen.",
+       "fa": "حتی پدرم هم همراه بقیه خواند.",
+       "en": "Even my father sang along.",
+       "symbole": [
+        "mein Vater=mNun"
+       ]
+      },
+      {
+       "de": "Er hat **nicht einmal** gegrüßt.",
+       "fa": "حتی سلام هم نکرد.",
+       "en": "He didn’t even say hello."
+      },
+      {
+       "fa": "«درست همین»، اغلب با حس بدشانسی:",
+       "en": "This one of all, often with a feeling of bad luck:"
+      },
+      {
+       "de": "**Ausgerechnet** heute ist der Lift kaputt.",
+       "fa": "درست امروز آسانسور خراب است.",
+       "en": "Today of all days the lift is broken."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Nicht allein auf Position 1",
+     "headingFA": "تنها در جای اول نمی‌آید",
+     "headingEN": "Not alone in first position",
+     "bodyDE": "Eine Fokuspartikel bildet mit ihrem Satzteil eine Einheit. Zusammen können sie auf Position 1 stehen, die Partikel allein nicht.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی تأکیدی و بخش خودش با هم یک جای اول را پر می‌کنند:",
+       "en": "The particle and its part of the sentence fill first position together:"
+      },
+      {
+       "de": "**Nur am Sonntag** habe ich Zeit.",
+       "fa": "فقط یکشنبه وقت دارم.",
+       "en": "I only have time on Sunday."
+      },
+      {
+       "de": "Auch habe ich gestern gekocht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "de": "Ich habe gestern **auch** gekocht.",
+       "fa": "دیروز هم آشپزی کردم.",
+       "en": "I also cooked yesterday."
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Auch im Winter fährt sie mit dem Rad zur Arbeit.",
+     "meaningFA": "زمستان هم با دوچرخه سر کار می‌رود.",
+     "meaningEN": "Even in winter she cycles to work."
+    },
+    {
+     "id": "ex-2",
+     "german": "Ich habe das auch nicht gewusst.",
+     "meaningFA": "من هم این را نمی‌دانستم.",
+     "meaningEN": "I didn’t know that either."
+    },
+    {
+     "id": "ex-3",
+     "german": "Selbst die Kinder fanden den Film langweilig.",
+     "meaningFA": "حتی بچه‌ها هم فیلم را خسته‌کننده دیدند.",
+     "meaningEN": "Even the children found the film boring."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ausgerechnet mein Koffer ist nicht angekommen.",
+     "meaningFA": "درست چمدان من نرسید.",
+     "meaningEN": "My suitcase of all suitcases didn’t arrive."
+    },
+    {
+     "id": "ex-5",
+     "german": "Wir brauchen bloß ein bisschen mehr Zeit.",
+     "meaningFA": "فقط کمی وقت بیشتر لازم داریم.",
+     "meaningEN": "We just need a little more time."
+    },
+    {
+     "id": "ex-6",
+     "german": "Gerade am Anfang macht man viele Fehler.",
+     "meaningFA": "درست اول کار آدم اشتباه زیاد می‌کند.",
+     "meaningEN": "You make a lot of mistakes, especially at the beginning."
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Fokuspartikeln",
+     "titleFA": "کلمه‌های تأکیدی",
+     "titleEN": "Focus particles",
+     "style": "simple",
+     "columns": [
+      "Wörter",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "dazu",
+       "cells": [
+        "auch, ebenfalls, ebenso, gleichfalls",
+        "Er kommt ebenfalls."
+       ]
+      },
+      {
+       "rowLabel": "nur das",
+       "cells": [
+        "nur, bloß, lediglich, ausschließlich",
+        "Ich habe nur eine Frage."
+       ]
+      },
+      {
+       "rowLabel": "überraschend",
+       "cells": [
+        "sogar, selbst",
+        "Sogar er hat gelacht."
+       ]
+      },
+      {
+       "rowLabel": "überraschend, negativ",
+       "cells": [
+        "nicht einmal",
+        "Er hat nicht einmal gelacht."
+       ]
+      },
+      {
+       "rowLabel": "besonders",
+       "cells": [
+        "gerade, genau, ausgerechnet, insbesondere",
+        "Genau das meine ich."
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "position-von-nicht",
+    "partikeln-genauer",
+    "bekannt-und-neu"
+   ],
+   "exerciseSlugs": [
+    "ex-auch-fokuspartikeln-k1",
+    "ex-auch-fokuspartikeln-k2",
+    "ex-auch-fokuspartikeln-k3",
+    "ex-auch-fokuspartikeln-k4",
+    "ex-auch-fokuspartikeln-k5",
+    "ex-auch-fokuspartikeln-k6",
+    "ex-auch-fokuspartikeln-k7",
+    "ex-auch-fokuspartikeln-k8",
+    "ex-auch-fokuspartikeln-k9",
+    "ex-auch-fokuspartikeln-k10",
+    "ex-auch-fokuspartikeln-k11",
+    "ex-auch-fokuspartikeln-k12",
+    "ex-auch-fokuspartikeln-k13",
+    "ex-auch-fokuspartikeln-k14",
+    "ex-auch-fokuspartikeln-k15",
+    "ex-auch-fokuspartikeln-k16",
+    "ex-auch-fokuspartikeln-k17",
+    "ex-auch-fokuspartikeln-k18",
+    "ex-auch-fokuspartikeln-k19",
+    "ex-auch-fokuspartikeln-k20",
+    "ex-auch-fokuspartikeln-k21",
+    "ex-auch-fokuspartikeln-k22",
+    "ex-auch-fokuspartikeln-k23",
+    "ex-auch-fokuspartikeln-k24",
+    "ex-auch-fokuspartikeln-k25",
+    "ex-auch-fokuspartikeln-k26",
+    "ex-auch-fokuspartikeln-k27",
+    "ex-auch-fokuspartikeln-k28",
+    "ex-auch-fokuspartikeln-k29",
+    "ex-auch-fokuspartikeln-k30",
+    "ex-auch-fokuspartikeln-k31",
+    "ex-auch-fokuspartikeln-k32",
+    "ex-auch-fokuspartikeln-k33",
+    "ex-auch-fokuspartikeln-k34",
+    "ex-auch-fokuspartikeln-k35",
+    "ex-auch-fokuspartikeln-k36"
    ]
   }
  ],
@@ -9758,6 +10071,1086 @@
    ],
    "symbole": [
     "danach=adverb_grundform"
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k1",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "matching",
+   "promptDE": "Das Wort auch gilt für den ganzen Satz. Steht das links oder rechts von auch? Ordne zu.",
+   "promptFA": "کلمه‌ی auch برای کل جمله است. این بخش قبل از آن می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The word auch refers to the whole sentence. Does this stand to the left (links) or right (rechts) of it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gestern",
+      "right": "links"
+     },
+     {
+      "left": "nicht mehr",
+      "right": "rechts"
+     },
+     {
+      "left": "freundlich",
+      "right": "rechts"
+     },
+     {
+      "left": "zu Hause",
+      "right": "rechts"
+     },
+     {
+      "left": "wegen der Kälte",
+      "right": "links"
+     },
+     {
+      "left": "Radio (hören)",
+      "right": "rechts"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k2",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "matching",
+   "promptDE": "Das Wort auch gilt für den ganzen Satz. Steht das links oder rechts von auch? Ordne zu.",
+   "promptFA": "کلمه‌ی auch برای کل جمله است. این بخش قبل از آن می‌آید (links) یا بعد از آن (rechts)؟ وصل کن.",
+   "promptEN": "The word auch refers to the whole sentence. Does this stand to the left (links) or right (rechts) of it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "noch nie",
+      "right": "rechts"
+     },
+     {
+      "left": "mit dem Zug",
+      "right": "rechts"
+     },
+     {
+      "left": "nächste Woche",
+      "right": "links"
+     },
+     {
+      "left": "im Keller",
+      "right": "rechts"
+     },
+     {
+      "left": "eine Rede (halten)",
+      "right": "rechts"
+     },
+     {
+      "left": "aufgrund des Streiks",
+      "right": "links"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k3",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin gestern ohne Frühstück losgegangen.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Ich bin heute auch ohne Frühstück losgegangen."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Ich bin heute auch ohne Frühstück losgegangen.",
+     "fa": "امروز هم بدون صبحانه راه افتادم.",
+     "en": "I set off without breakfast today too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k4",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind gestern mit dem Hund spazieren gegangen.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Wir sind heute auch mit dem Hund spazieren gegangen."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Wir sind heute auch mit dem Hund spazieren gegangen.",
+     "fa": "امروز هم با سگ رفتیم قدم زدیم.",
+     "en": "We went for a walk with the dog today too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k5",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat gestern Radio gehört.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Sie hat heute auch Radio gehört."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Sie hat heute auch Radio gehört.",
+     "fa": "امروز هم رادیو گوش داد.",
+     "en": "She listened to the radio today too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k6",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind gestern essen gegangen.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Wir sind heute auch essen gegangen."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Wir sind heute auch essen gegangen.",
+     "fa": "امروز هم رفتیم بیرون غذا خوردیم.",
+     "en": "We went out to eat today too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k7",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich musste gestern wegen der Baustelle lange warten.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Ich musste heute wegen der Baustelle auch lange warten."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Ich musste heute wegen der Baustelle auch lange warten.",
+     "fa": "امروز هم به خاطر کارگاه ساختمانی مدت زیادی منتظر ماندم.",
+     "en": "I had to wait a long time because of the roadworks today too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k8",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Essen hat mir gestern nicht geschmeckt.",
+    "instructionDE": "Heute ist es genauso. Ersetze gestern durch heute und setz auch für den ganzen Satz ein. Schreib den ganzen Satz.",
+    "instructionFA": "امروز هم همین‌طور است. به‌جای gestern بگو heute و auch را برای کل جمله وارد کن. کل جمله را بنویس.",
+    "instructionEN": "It is the same today. Replace gestern with heute and add auch for the whole sentence. Write the whole sentence.",
+    "correctAnswer": "Das Essen hat mir heute auch nicht geschmeckt."
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Das Essen hat mir heute auch nicht geschmeckt.",
+     "fa": "امروز هم از غذا خوشم نیامد.",
+     "en": "I didn't like the food today either."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k9",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Moderne Technik spielt bei alten Leuten eine große auch Rolle.",
+     "Moderne Technik spielt bei alten Leuten auch eine große Rolle.",
+     "Moderne Technik auch spielt bei alten Leuten eine große Rolle."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Moderne Technik spielt bei alten Leuten auch eine große Rolle.",
+     "fa": "فناوری تازه برای سالمندان هم نقش بزرگی دارد.",
+     "en": "Modern technology also plays a big role for old people."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k10",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Drohnen auch können bald selbstständig fliegen.",
+     "Drohnen können bald selbstständig fliegen auch.",
+     "Drohnen können bald auch selbstständig fliegen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Drohnen können bald auch selbstständig fliegen.",
+     "fa": "پهپادها به‌زودی مستقل هم می‌توانند پرواز کنند.",
+     "en": "Soon drones will also be able to fly on their own."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k11",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "In Kliniken werden Roboter jetzt nachts eingesetzt auch.",
+     "In Kliniken auch werden Roboter jetzt nachts eingesetzt.",
+     "In Kliniken werden Roboter jetzt auch nachts eingesetzt."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "In Kliniken werden Roboter jetzt auch nachts eingesetzt.",
+     "fa": "در بیمارستان‌ها حالا شب‌ها هم از ربات استفاده می‌شود.",
+     "en": "In hospitals robots are now used at night too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k12",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich kann mich heute nicht auch konzentrieren.",
+     "Ich kann mich heute auch nicht konzentrieren.",
+     "Ich auch kann mich heute nicht konzentrieren."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Ich kann mich heute auch nicht konzentrieren.",
+     "fa": "امروز هم نمی‌توانم تمرکز کنم.",
+     "en": "I can't concentrate today either."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k13",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er hat mich auch noch nie besucht.",
+     "Er hat mich noch nie auch besucht.",
+     "Er auch hat mich noch nie besucht."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Gilt auch für den ganzen Satz, steht es wie nicht: nach Zeit und Grund, vor Art, Ort und Verbpartner. Kommt nicht dazu, heißt es auch nicht.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch برای کل جمله باشد، جایش مثل nicht است: بعد از زمان و علت، قبل از چگونگی، مکان و شریک فعل. با منفی می‌شود auch nicht.",
+     "en": "If auch refers to the whole sentence, it stands where nicht would: after time and reason, before manner, place and the partner of the verb. With a negation it is auch nicht."
+    },
+    {
+     "de": "Er hat mich auch noch nie besucht.",
+     "fa": "او هم تا حالا به دیدنم نیامده است.",
+     "en": "He has never visited me either."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k14",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "matching",
+   "promptDE": "Was sagt das Wort auch hier? Ordne zu.",
+   "promptFA": "اینجا auch چه می‌گوید؟ وصل کن.",
+   "promptEN": "What does auch express here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Auch ich habe Lea geholfen.",
+      "right": "nicht nur du"
+     },
+     {
+      "left": "Ich habe auch Lea geholfen.",
+      "right": "nicht nur Tom"
+     },
+     {
+      "left": "Ich habe Lea auch gestern geholfen.",
+      "right": "nicht nur heute"
+     },
+     {
+      "left": "Ich habe Lea gestern auch beim Umzug geholfen.",
+      "right": "nicht nur beim Lernen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k15",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "matching",
+   "promptDE": "Was sagt das Wort auch hier? Ordne zu.",
+   "promptFA": "اینجا auch چه می‌گوید؟ وصل کن.",
+   "promptEN": "What does auch express here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Auch mein Chef hat heute im Büro gekocht.",
+      "right": "nicht nur ich"
+     },
+     {
+      "left": "Mein Chef hat auch heute im Büro gekocht.",
+      "right": "nicht nur gestern"
+     },
+     {
+      "left": "Mein Chef hat heute auch im Büro gekocht.",
+      "right": "nicht nur zu Hause"
+     },
+     {
+      "left": "Mein Chef hat heute im Büro auch gekocht.",
+      "right": "nicht nur gearbeitet"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k16",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Bus fährt sonntags bis Hohenems. (sonntags)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Mein Bus fährt auch sonntags bis Hohenems."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Mein Bus fährt auch sonntags bis Hohenems.",
+     "fa": "اتوبوس من یکشنبه‌ها هم تا هوهن‌امس می‌رود.",
+     "en": "My bus goes as far as Hohenems on Sundays too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k17",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Bus fährt sonntags bis Hohenems. (mein Bus)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Auch mein Bus fährt sonntags bis Hohenems."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Auch mein Bus fährt sonntags bis Hohenems.",
+     "fa": "اتوبوس من هم یکشنبه‌ها تا هوهن‌امس می‌رود.",
+     "en": "My bus, too, goes as far as Hohenems on Sundays."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k18",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe meiner Tante Blumen gebracht. (Blumen)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich habe meiner Tante auch Blumen gebracht."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Ich habe meiner Tante auch Blumen gebracht.",
+     "fa": "برای خاله‌ام گل هم بردم.",
+     "en": "I took my aunt flowers as well."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k19",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In der Mensa habe ich alte Freunde getroffen. (in der Mensa)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib den ganzen Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write the whole sentence.",
+    "correctAnswer": "Auch in der Mensa habe ich alte Freunde getroffen."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Auch in der Mensa habe ich alte Freunde getroffen.",
+     "fa": "در سلف هم دوستان قدیمی‌ام را دیدم.",
+     "en": "In the canteen, too, I met old friends."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k20",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Talent reicht nicht. Man braucht dabei viel Geduld. (viel Geduld)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib nur den zweiten Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. فقط جمله‌ی دوم؛ کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write only the second sentence.",
+    "correctAnswer": "Man braucht dabei auch viel Geduld."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Man braucht dabei auch viel Geduld.",
+     "fa": "برای این کار صبر زیاد هم لازم است.",
+     "en": "You also need a lot of patience for it."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k21",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man gewinnt nicht immer. Man muss mit Niederlagen leben können. (mit Niederlagen)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib nur den zweiten Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. فقط جمله‌ی دوم؛ کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write only the second sentence.",
+    "correctAnswer": "Man muss auch mit Niederlagen leben können."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Man muss auch mit Niederlagen leben können.",
+     "fa": "باید بتوان با شکست هم کنار آمد.",
+     "en": "You also have to be able to live with defeats."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k22",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Viele Musiker verdienen wenig. Sie arbeiten deshalb in einem anderen Beruf. (in einem anderen Beruf)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib nur den zweiten Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. فقط جمله‌ی دوم؛ کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write only the second sentence.",
+    "correctAnswer": "Sie arbeiten deshalb auch in einem anderen Beruf."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Sie arbeiten deshalb auch in einem anderen Beruf.",
+     "fa": "برای همین در شغل دیگری هم کار می‌کنند.",
+     "en": "That's why they also work in another job."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k23",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hobbyköche lesen viele Kochbücher. Sie kaufen sich teure Messer. (teure Messer)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib nur den zweiten Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. فقط جمله‌ی دوم؛ کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write only the second sentence.",
+    "correctAnswer": "Sie kaufen sich auch teure Messer."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Sie kaufen sich auch teure Messer.",
+     "fa": "چاقوهای گران هم برای خودشان می‌خرند.",
+     "en": "They also buy themselves expensive knives."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k24",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Im Fernsehen laufen viele Kochshows. Jugendliche interessieren sich deshalb fürs Kochen. (Jugendliche)",
+    "instructionDE": "Betone den Satzteil in Klammern mit auch. Schreib nur den zweiten Satz.",
+    "instructionFA": "بخش داخل پرانتز را با auch برجسته کن. فقط جمله‌ی دوم؛ کل جمله را بنویس.",
+    "instructionEN": "Use auch to highlight the part in brackets. Write only the second sentence.",
+    "correctAnswer": "Auch Jugendliche interessieren sich deshalb fürs Kochen."
+   },
+   "explanationAfterAnswerDE": "Gilt auch nur für einen Teil, steht es direkt davor. Dieser Teil wird betont.",
+   "erklaerung": [
+    {
+     "fa": "اگر auch فقط برای یک بخش باشد، درست قبل از آن می‌آید و همان بخش تأکید می‌شود.",
+     "en": "If auch refers to one part only, it stands right before it, and that part is stressed."
+    },
+    {
+     "de": "Auch Jugendliche interessieren sich deshalb fürs Kochen.",
+     "fa": "برای همین نوجوان‌ها هم به آشپزی علاقه پیدا می‌کنند.",
+     "en": "That's why teenagers, too, are interested in cooking."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k25",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle haben getanzt, ___ mein strenger Opa!",
+    "correctAnswer": "sogar",
+    "alternatives": [
+     "bloß",
+     "lediglich"
+    ]
+   },
+   "explanationAfterAnswerDE": "sogar und selbst: Das hätte man nicht erwartet. Negativ: nicht einmal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های sogar و selbst: انتظارش نمی‌رفت. منفی‌اش nicht einmal است.",
+     "en": "sogar and selbst: you would not have expected it. The negative is nicht einmal."
+    },
+    {
+     "de": "Alle haben getanzt, sogar mein strenger Opa!",
+     "fa": "همه رقصیدند، حتی پدربزرگ سخت‌گیرم!",
+     "en": "Everyone danced, even my strict grandpa!"
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k26",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Nachbarn haben uns eingeladen. Nun laden wir sie ___ ein.",
+    "correctAnswer": "ebenfalls",
+    "alternatives": [
+     "ausgerechnet",
+     "lediglich"
+    ]
+   },
+   "explanationAfterAnswerDE": "ebenfalls, ebenso, gleichfalls bedeuten auch und klingen etwas formeller.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های ebenfalls، ebenso و gleichfalls همان auch هستند، کمی رسمی‌تر.",
+     "en": "ebenfalls, ebenso and gleichfalls mean auch and sound a little more formal."
+    },
+    {
+     "de": "Unsere Nachbarn haben uns eingeladen. Nun laden wir sie ebenfalls ein.",
+     "fa": "همسایه‌هایمان ما را دعوت کردند. حالا ما هم آن‌ها را دعوت می‌کنیم.",
+     "en": "Our neighbours invited us. Now we're inviting them too."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k27",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ fünf Euro dabei, das reicht nicht.",
+    "correctAnswer": "nur",
+    "alternatives": [
+     "sogar",
+     "ebenfalls"
+    ]
+   },
+   "explanationAfterAnswerDE": "nur, bloß, lediglich, ausschließlich: diese eine Sache und sonst nichts.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های nur، bloß، lediglich و ausschließlich: فقط همین یکی و نه چیز دیگر.",
+     "en": "nur, bloß, lediglich and ausschließlich: this one thing and nothing else."
+    },
+    {
+     "de": "Ich habe nur fünf Euro dabei, das reicht nicht.",
+     "fa": "فقط پنج یورو همراهم است، کافی نیست.",
+     "en": "I've only got five euros on me; that's not enough."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k28",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Den ganzen Monat war es trocken, und ___ an meiner Hochzeit regnet es!",
+    "correctAnswer": "ausgerechnet",
+    "alternatives": [
+     "lediglich",
+     "ebenfalls"
+    ]
+   },
+   "explanationAfterAnswerDE": "gerade, ausgerechnet, insbesondere heben etwas Besonderes hervor. ausgerechnet klingt nach Pech.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های gerade، ausgerechnet و insbesondere چیز خاصی را برجسته می‌کنند؛ ausgerechnet حس بدشانسی دارد.",
+     "en": "gerade, ausgerechnet and insbesondere single something out. ausgerechnet sounds like bad luck."
+    },
+    {
+     "de": "Den ganzen Monat war es trocken, und ausgerechnet an meiner Hochzeit regnet es!",
+     "fa": "تمام ماه خشک بود و درست روز عروسی من باران می‌آید!",
+     "en": "It was dry all month, and on my wedding day of all days it rains!"
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k29",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er war so krank, dass er ___ seinen Tee trinken konnte.",
+    "correctAnswer": "nicht einmal",
+    "alternatives": [
+     "ausgerechnet",
+     "ebenfalls"
+    ]
+   },
+   "explanationAfterAnswerDE": "sogar und selbst: Das hätte man nicht erwartet. Negativ: nicht einmal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های sogar و selbst: انتظارش نمی‌رفت. منفی‌اش nicht einmal است.",
+     "en": "sogar and selbst: you would not have expected it. The negative is nicht einmal."
+    },
+    {
+     "de": "Er war so krank, dass er nicht einmal seinen Tee trinken konnte.",
+     "fa": "آن‌قدر مریض بود که حتی نتوانست چایش را بخورد.",
+     "en": "He was so ill that he couldn't even drink his tea."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k30",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle haben beim Aufräumen geholfen, ___ der Chef war dabei.",
+    "correctAnswer": "selbst",
+    "alternatives": [
+     "lediglich",
+     "nicht einmal"
+    ]
+   },
+   "explanationAfterAnswerDE": "sogar und selbst: Das hätte man nicht erwartet. Negativ: nicht einmal.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های sogar و selbst: انتظارش نمی‌رفت. منفی‌اش nicht einmal است.",
+     "en": "sogar and selbst: you would not have expected it. The negative is nicht einmal."
+    },
+    {
+     "de": "Alle haben beim Aufräumen geholfen, selbst der Chef war dabei.",
+     "fa": "همه در جمع‌وجور کردن کمک کردند، حتی رئیس هم بود.",
+     "en": "Everyone helped to clear up; even the boss was there."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k31",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es fehlte ___ eine Unterschrift, sonst war alles vollständig.",
+    "correctAnswer": "lediglich",
+    "alternatives": [
+     "sogar",
+     "nicht einmal"
+    ]
+   },
+   "explanationAfterAnswerDE": "nur, bloß, lediglich, ausschließlich: diese eine Sache und sonst nichts.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های nur، bloß، lediglich و ausschließlich: فقط همین یکی و نه چیز دیگر.",
+     "en": "nur, bloß, lediglich and ausschließlich: this one thing and nothing else."
+    },
+    {
+     "de": "Es fehlte lediglich eine Unterschrift, sonst war alles vollständig.",
+     "fa": "فقط یک امضا کم بود، بقیه‌اش کامل بود.",
+     "en": "Only one signature was missing; otherwise everything was complete."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k32",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Angebot gilt ___ für Mitglieder, für niemanden sonst.",
+    "correctAnswer": "ausschließlich",
+    "alternatives": [
+     "sogar",
+     "ebenfalls"
+    ]
+   },
+   "explanationAfterAnswerDE": "nur, bloß, lediglich, ausschließlich: diese eine Sache und sonst nichts.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های nur، bloß، lediglich و ausschließlich: فقط همین یکی و نه چیز دیگر.",
+     "en": "nur, bloß, lediglich and ausschließlich: this one thing and nothing else."
+    },
+    {
+     "de": "Das Angebot gilt ausschließlich für Mitglieder, für niemanden sonst.",
+     "fa": "این پیشنهاد فقط برای اعضاست و نه کس دیگر.",
+     "en": "The offer is exclusively for members and nobody else."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k33",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "fillBlank",
+   "promptDE": "Welche Fokuspartikel passt? Ergänze.",
+   "promptFA": "کدام کلمه‌ی تأکیدی می‌خورد؟ کامل کن.",
+   "promptEN": "Which focus particle fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Obst ist gesund, ___ Beeren enthalten viele Vitamine.",
+    "correctAnswer": "insbesondere",
+    "alternatives": [
+     "lediglich",
+     "nicht einmal"
+    ]
+   },
+   "explanationAfterAnswerDE": "gerade, ausgerechnet, insbesondere heben etwas Besonderes hervor. ausgerechnet klingt nach Pech.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های gerade، ausgerechnet و insbesondere چیز خاصی را برجسته می‌کنند؛ ausgerechnet حس بدشانسی دارد.",
+     "en": "gerade, ausgerechnet and insbesondere single something out. ausgerechnet sounds like bad luck."
+    },
+    {
+     "de": "Obst ist gesund, insbesondere Beeren enthalten viele Vitamine.",
+     "fa": "میوه سالم است، به‌خصوص توت‌ها ویتامین زیادی دارند.",
+     "en": "Fruit is healthy; berries in particular contain a lot of vitamins."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k34",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "matching",
+   "promptDE": "Was bedeutet ungefähr dasselbe? Ordne zu.",
+   "promptFA": "کدام‌ها تقریباً یک معنی دارند؟ وصل کن.",
+   "promptEN": "Which words mean about the same? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gleichfalls",
+      "right": "auch"
+     },
+     {
+      "left": "lediglich",
+      "right": "nur"
+     },
+     {
+      "left": "selbst",
+      "right": "sogar"
+     },
+     {
+      "left": "insbesondere",
+      "right": "vor allem"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "ebenfalls, ebenso, gleichfalls bedeuten auch und klingen etwas formeller.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌های ebenfalls، ebenso و gleichfalls همان auch هستند، کمی رسمی‌تر.",
+     "en": "ebenfalls, ebenso and gleichfalls mean auch and sound a little more formal."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k35",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sogar meine Oma hat mitgemacht.",
+     "Sogar hat meine Oma mitgemacht.",
+     "Meine Oma sogar hat mitgemacht."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Eine Fokuspartikel steht nicht allein auf Position 1, sondern zusammen mit ihrem Satzteil.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی تأکیدی تنها در جای اول نمی‌آید، بلکه همراه بخش خودش.",
+     "en": "A focus particle does not stand alone in first position but together with its part of the sentence."
+    },
+    {
+     "de": "Sogar meine Oma hat mitgemacht.",
+     "fa": "حتی مادربزرگم هم شرکت کرد.",
+     "en": "Even my grandma joined in."
+    }
+   ]
+  },
+  {
+   "id": "ex-auch-fokuspartikeln-k36",
+   "lessonSlug": "auch-fokuspartikeln",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Am Montag nur ich habe Zeit.",
+     "Nur am Montag ich habe Zeit.",
+     "Nur am Montag habe ich Zeit."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Eine Fokuspartikel steht nicht allein auf Position 1, sondern zusammen mit ihrem Satzteil.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی تأکیدی تنها در جای اول نمی‌آید، بلکه همراه بخش خودش.",
+     "en": "A focus particle does not stand alone in first position but together with its part of the sentence."
+    },
+    {
+     "de": "Nur am Montag habe ich Zeit.",
+     "fa": "فقط دوشنبه وقت دارم.",
+     "en": "I only have time on Monday."
+    }
    ]
   }
  ]

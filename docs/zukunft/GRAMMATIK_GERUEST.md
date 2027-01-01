@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۱ ✅ (2027-01-01):** فصل‌های B5 تا B8 (شریک فعل، جای nicht، auch و Fokuspartikeln، چیز آشنا و تازه) کامل شد. چهار درس تازه: `verbgefaehrten` و `position-von-nicht` (B2)، `auch-fokuspartikeln` و `bekannt-und-neu` (C1)؛ ۱۴۸ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۰ ✅ (2027-01-01)، شروع کتاب B:** فصل‌های B1 تا B4 (جای فعل در جمله‌ی ساده و پیوسته، ترتیب Dativ و Akkusativ، ترتیب قیدها) کامل شد؛ فصل B1 خالی بود و دو درس گرفت: `verbposition-satzbruecke` (B2) و `saetze-mit-verb-am-anfang` (C1). در `angaben-genauer` قاعده‌ی «دو مکان» درست شد (اول کوچک‌تر، مثل کتاب). ۷ بخش توضیح تازه در درس‌های موجود، ۱۷۸ تمرین، بدون تصویر.
 
 **🏁 کتاب A تمام شد. مرحله‌ی ۴، دور ۱۹ ✅ (2027-01-01):** فصل‌های A77 تا A80 (حرف اضافه با Genitiv، زمان ۲، صرف صفت با و بدون آرتیکل، Partizip I) کامل شد؛ ۱۱ بخش توضیح تازه، ۲۰۲ تمرین، بدون تصویر. بعد **کنترل نهایی کل کتاب A:** نوع هر ۲۵۵ صفحه‌ی سه فایل مرور شد (هیچ نوع صفحه‌ای جا نمانده)، صفحه‌ی توضیح هر ۸۰ فصل دوباره کنار درس‌ها گذاشته شد و نکته‌های کوچک جامانده در ۹ فصل A7، A13، A14، A15، A25، A39، A48، A49 و A64 اضافه شد؛ صفحه‌های تمرین در دور همان فصل خوانده و شمرده شده بود و تعداد سؤال هیچ فصلی از کتاب کمتر نیست (جدول بند ۱۱).
@@ -311,10 +313,10 @@
 | B2 | Verbposition in Satzverbindungen | B2 | 14 | ✅ | ✅ | ✅ |
 | B3 | Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 | ✅ | ✅ | ✅ |
 | B4 | Angaben: Reihenfolge | B2 | 18 | ✅ | ✅ | ✅ |
-| B5 | Ergänzungen dicht beim Verb | B2 | 20 | ✅ | ✅ | [ ] |
-| B6 | Position von nicht | B2 | 22 | ✅ | خالی | [ ] |
-| B7 | Position von auch und Fokuspartikeln | C1 | 24 | ✅ | خالی | [ ] |
-| B8 | Informationsverteilung im Satz | C1 | 26 | ✅ | خالی | [ ] |
+| B5 | Ergänzungen dicht beim Verb | B2 | 20 | ✅ | ✅ | ✅ |
+| B6 | Position von nicht | B2 | 22 | ✅ | ✅ | ✅ |
+| B7 | Position von auch und Fokuspartikeln | C1 | 24 | ✅ | ✅ | ✅ |
+| B8 | Informationsverteilung im Satz | C1 | 26 | ✅ | ✅ | ✅ |
 
 #### B-2. Konjunktiv 2
 
@@ -588,7 +590,10 @@
 | B2 Verbposition in Satzverbindungen | B2 | 14 تا 15 | `drei-positionen` (A2 ⇐ حالا B2) · `satzverbindende-adverbien` (B1 ⇐ حالا B2) |
 | B3 Dativ- und Akkusativobjekt: Reihenfolge | B2 | 16 تا 17 | `stellung-dativ-akkusativ` (B1 ⇐ حالا B2) · `reflexiv-stellung` (B1 ⇐ حالا B2) |
 | B4 Angaben: Reihenfolge | B2 | 18 تا 19 | `angaben` (B1 ⇐ حالا B2) · `angaben-genauer` |
-| B5 Ergänzungen dicht beim Verb | B2 | 20 تا 21 | `verb-praep-satzstellung` (B1 ⇐ حالا B2) |
+| B5 Ergänzungen dicht beim Verb | B2 | 20 تا 21 | `verbgefaehrten` (تازه، دور ۲۱) · `verb-praep-satzstellung` (B1 ⇐ حالا B2) |
+| B6 Position von nicht | B2 | 22 تا 23 | `position-von-nicht` (تازه، دور ۲۱) |
+| B7 Position von auch und Fokuspartikeln | C1 | 24 تا 25 | `auch-fokuspartikeln` (تازه، دور ۲۱) |
+| B8 Informationsverteilung im Satz | C1 | 26 تا 27 | `bekannt-und-neu` (تازه، دور ۲۱) |
 | B9 Konjunktiv II Gegenwart: Formen | B2 | 30 تا 31 | `konjunktiv-2-formen` |
 | B10 Konjunktiv II Vergangenheit: Formen | B2 | 32 تا 33 | `konjunktiv-2-vergangenheit` |
 | B11 Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 تا 35 | `haette-sollen` |
@@ -794,6 +799,10 @@
 | **B2** | 30 | 19 | 49 |
 | **B3** | 56 | 16 | 62 |
 | **B4** | 49 | 22 | 65 |
+| **B5** | 52 | 10 | 63 |
+| **B6** | 49 | 0 | 57 |
+| **B7** | 46 | 0 | 55 |
+| **B8** | 37 | 0 | 42 |
 
 ### کتاب A: شمارش از روی صفحه
 
