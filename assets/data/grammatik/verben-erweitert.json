@@ -18998,6 +18998,41 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Noch möglich oder zu spät?",
+     "headingFA": "هنوز می‌شود یا دیر شده؟",
+     "headingEN": "Still possible or too late?",
+     "bodyDE": "Rat für jetzt: du solltest gehen, an deiner Stelle würde ich gehen. Ist es vorbei, wird daraus ein Vorwurf oder Bedauern: du hättest gehen sollen, an deiner Stelle wäre ich gegangen.",
+     "teile": [
+      {
+       "fa": "هنوز می‌شود، پس نصیحت است:",
+       "en": "It is still possible, so this is advice:"
+      },
+      {
+       "de": "An deiner Stelle **würde** ich ihn **fragen**.",
+       "fa": "من جای تو بودم از او می‌پرسیدم.",
+       "en": "In your place I would ask him."
+      },
+      {
+       "fa": "دیگر دیر شده، پس سرزنش یا افسوس است:",
+       "en": "It is too late, so this is a reproach or regret:"
+      },
+      {
+       "de": "An deiner Stelle **hätte** ich ihn **gefragt**.",
+       "fa": "من جای تو بودم از او پرسیده بودم.",
+       "en": "In your place I would have asked him."
+      },
+      {
+       "de": "Wir **hätten** ins Kino gehen **können**, aber du bist zu spät gekommen.",
+       "fa": "می‌توانستیم به سینما برویم، ولی تو دیر آمدی.",
+       "en": "We could have gone to the cinema, but you came too late.",
+       "symbole": [
+        "aber=konnektor_nebenordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -19156,7 +19191,23 @@
     "ex-mvhae-5",
     "ex-mvhae-6",
     "ex-mvhae-7",
-    "ex-mvhae-8"
+    "ex-mvhae-8",
+    "ex-haette-sollen-k1",
+    "ex-haette-sollen-k2",
+    "ex-haette-sollen-k3",
+    "ex-haette-sollen-k4",
+    "ex-haette-sollen-k5",
+    "ex-haette-sollen-k6",
+    "ex-haette-sollen-k7",
+    "ex-haette-sollen-k8",
+    "ex-haette-sollen-k9",
+    "ex-haette-sollen-k10",
+    "ex-haette-sollen-k11",
+    "ex-haette-sollen-k12",
+    "ex-haette-sollen-k13",
+    "ex-haette-sollen-k14",
+    "ex-haette-sollen-k15",
+    "ex-haette-sollen-k16"
    ]
   },
   {
@@ -68157,6 +68208,459 @@
      "de": "Wir lassen die Kinder heute fernsehen.",
      "fa": "امروز می‌گذاریم بچه‌ها تلویزیون ببینند.",
      "en": "We're letting the children watch TV today."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k1",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe so schlecht geschlafen. (keinen Kaffee trinken)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest keinen Kaffee trinken sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest keinen Kaffee trinken sollen.",
+     "fa": "نباید قهوه می‌خوردی.",
+     "en": "You shouldn't have drunk any coffee."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k2",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe mich auf der Reise so gelangweilt. (ein Buch mitnehmen)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest ein Buch mitnehmen sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest ein Buch mitnehmen sollen.",
+     "fa": "باید یک کتاب با خودت می‌بردی.",
+     "en": "You should have taken a book with you."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k3",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In der neuen Firma verstehe ich niemanden. (vorher Deutsch lernen)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest vorher Deutsch lernen sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest vorher Deutsch lernen sollen.",
+     "fa": "باید قبلش آلمانی یاد می‌گرفتی.",
+     "en": "You should have learnt German first."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k4",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe den Termin verpasst. (früher losfahren)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest früher losfahren sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest früher losfahren sollen.",
+     "fa": "باید زودتر راه می‌افتادی.",
+     "en": "You should have set off earlier."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k5",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Stelle ist schon weg. (dich sofort bewerben)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest dich sofort bewerben sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest dich sofort bewerben sollen.",
+     "fa": "باید فوراً درخواست می‌دادی.",
+     "en": "You should have applied at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k6",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie redet nicht mehr mit mir. (keinen Streit anfangen)",
+    "instructionDE": "Mach einen Vorwurf mit sollen im Konjunktiv II der Vergangenheit. Beginne mit Du. Schreib den ganzen Satz.",
+    "instructionFA": "با sollen و Konjunktiv II گذشته سرزنش کن. با Du شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a reproach with sollen in the Konjunktiv II of the past. Begin with Du. Write the whole sentence.",
+    "correctAnswer": "Du hättest keinen Streit anfangen sollen."
+   },
+   "explanationAfterAnswerDE": "Ein Rat über früher ist ein Vorwurf: hätte + Infinitiv + sollen.",
+   "erklaerung": [
+    {
+     "fa": "نصیحت درباره‌ی گذشته یعنی سرزنش: hätte، بعد مصدر و sollen.",
+     "en": "Advice about the past is a reproach: hätte plus infinitive plus sollen."
+    },
+    {
+     "de": "Du hättest keinen Streit anfangen sollen.",
+     "fa": "نباید دعوا راه می‌انداختی.",
+     "en": "You shouldn't have started an argument."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k7",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du hast die Karten vergessen. (ins Theater gehen)",
+    "instructionDE": "Es ist zu spät. Sag mit können, was möglich war. Beginne mit Wir. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده است. با können بگو چه کاری ممکن بود. با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "It is too late. Use können to say what was possible. Begin with Wir. Write the whole sentence.",
+    "correctAnswer": "Wir hätten ins Theater gehen können."
+   },
+   "explanationAfterAnswerDE": "Eine Chance, die vorbei ist: hätte + Infinitiv + können.",
+   "erklaerung": [
+    {
+     "fa": "فرصتی که از دست رفته: hätte، بعد مصدر و können.",
+     "en": "A chance that is gone: hätte plus infinitive plus können."
+    },
+    {
+     "de": "Wir hätten ins Theater gehen können.",
+     "fa": "می‌توانستیم به تئاتر برویم.",
+     "en": "We could have gone to the theatre."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k8",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Schlange ist jetzt zu lang. (das Museum besuchen)",
+    "instructionDE": "Es ist zu spät. Sag mit können, was möglich war. Beginne mit Wir. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده است. با können بگو چه کاری ممکن بود. با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "It is too late. Use können to say what was possible. Begin with Wir. Write the whole sentence.",
+    "correctAnswer": "Wir hätten das Museum besuchen können."
+   },
+   "explanationAfterAnswerDE": "Eine Chance, die vorbei ist: hätte + Infinitiv + können.",
+   "erklaerung": [
+    {
+     "fa": "فرصتی که از دست رفته: hätte، بعد مصدر و können.",
+     "en": "A chance that is gone: hätte plus infinitive plus können."
+    },
+    {
+     "de": "Wir hätten das Museum besuchen können.",
+     "fa": "می‌توانستیم از موزه دیدن کنیم.",
+     "en": "We could have visited the museum."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k9",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du hast keine Sportschuhe dabei. (zusammen laufen)",
+    "instructionDE": "Es ist zu spät. Sag mit können, was möglich war. Beginne mit Wir. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده است. با können بگو چه کاری ممکن بود. با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "It is too late. Use können to say what was possible. Begin with Wir. Write the whole sentence.",
+    "correctAnswer": "Wir hätten zusammen laufen können."
+   },
+   "explanationAfterAnswerDE": "Eine Chance, die vorbei ist: hätte + Infinitiv + können.",
+   "erklaerung": [
+    {
+     "fa": "فرصتی که از دست رفته: hätte، بعد مصدر و können.",
+     "en": "A chance that is gone: hätte plus infinitive plus können."
+    },
+    {
+     "de": "Wir hätten zusammen laufen können.",
+     "fa": "می‌توانستیم با هم بدویم.",
+     "en": "We could have gone running together."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k10",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Geschäfte sind schon zu. (bei mir kochen)",
+    "instructionDE": "Es ist zu spät. Sag mit können, was möglich war. Beginne mit Wir. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده است. با können بگو چه کاری ممکن بود. با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "It is too late. Use können to say what was possible. Begin with Wir. Write the whole sentence.",
+    "correctAnswer": "Wir hätten bei mir kochen können."
+   },
+   "explanationAfterAnswerDE": "Eine Chance, die vorbei ist: hätte + Infinitiv + können.",
+   "erklaerung": [
+    {
+     "fa": "فرصتی که از دست رفته: hätte، بعد مصدر و können.",
+     "en": "A chance that is gone: hätte plus infinitive plus können."
+    },
+    {
+     "de": "Wir hätten bei mir kochen können.",
+     "fa": "می‌توانستیم خانه‌ی من آشپزی کنیم.",
+     "en": "We could have cooked at my place."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k11",
+   "lessonSlug": "haette-sollen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Spiel ist vorbei. (gewinnen)",
+    "instructionDE": "Es ist zu spät. Sag mit können, was möglich war. Beginne mit Wir. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده است. با können بگو چه کاری ممکن بود. با Wir شروع کن. کل جمله را بنویس.",
+    "instructionEN": "It is too late. Use können to say what was possible. Begin with Wir. Write the whole sentence.",
+    "correctAnswer": "Wir hätten gewinnen können."
+   },
+   "explanationAfterAnswerDE": "Eine Chance, die vorbei ist: hätte + Infinitiv + können.",
+   "erklaerung": [
+    {
+     "fa": "فرصتی که از دست رفته: hätte، بعد مصدر و können.",
+     "en": "A chance that is gone: hätte plus infinitive plus können."
+    },
+    {
+     "de": "Wir hätten gewinnen können.",
+     "fa": "می‌توانستیم ببریم.",
+     "en": "We could have won."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k12",
+   "lessonSlug": "haette-sollen",
+   "type": "fillBlank",
+   "promptDE": "Geht es noch oder ist es schon zu spät? Ergänze.",
+   "promptFA": "هنوز می‌شود یا دیگر دیر شده است؟ کامل کن.",
+   "promptEN": "Is it still possible or already too late? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An deiner Stelle ___ ich nicht zum Chef gegangen. Jetzt sind alle sauer.",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "würde",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zu spät: hätte oder wäre + Partizip II. Noch möglich: würde + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "دیر شده: hätte یا wäre و Partizip II. هنوز می‌شود: würde و مصدر.",
+     "en": "Too late: hätte or wäre plus the Partizip II. Still possible: würde plus an infinitive."
+    },
+    {
+     "de": "An deiner Stelle wäre ich nicht zum Chef gegangen. Jetzt sind alle sauer.",
+     "fa": "من جای تو بودم پیش رئیس نمی‌رفتم. حالا همه ناراحت‌اند.",
+     "en": "In your place I wouldn't have gone to the boss. Now everyone's annoyed."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k13",
+   "lessonSlug": "haette-sollen",
+   "type": "fillBlank",
+   "promptDE": "Geht es noch oder ist es schon zu spät? Ergänze.",
+   "promptFA": "هنوز می‌شود یا دیگر دیر شده است؟ کامل کن.",
+   "promptEN": "Is it still possible or already too late? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An deiner Stelle ___ ich den Computer neu starten. Vielleicht hilft es.",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wäre",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zu spät: hätte oder wäre + Partizip II. Noch möglich: würde + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "دیر شده: hätte یا wäre و Partizip II. هنوز می‌شود: würde و مصدر.",
+     "en": "Too late: hätte or wäre plus the Partizip II. Still possible: würde plus an infinitive."
+    },
+    {
+     "de": "An deiner Stelle würde ich den Computer neu starten. Vielleicht hilft es.",
+     "fa": "من جای تو بودم کامپیوتر را دوباره روشن می‌کردم. شاید کمک کند.",
+     "en": "In your place I would restart the computer. Perhaps it'll help."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k14",
+   "lessonSlug": "haette-sollen",
+   "type": "fillBlank",
+   "promptDE": "Geht es noch oder ist es schon zu spät? Ergänze.",
+   "promptFA": "هنوز می‌شود یا دیگر دیر شده است؟ کامل کن.",
+   "promptEN": "Is it still possible or already too late? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An deiner Stelle ___ ich jetzt etwas essen. Dann geht es dir besser.",
+    "correctAnswer": "würde",
+    "alternatives": [
+     "wäre",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zu spät: hätte oder wäre + Partizip II. Noch möglich: würde + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "دیر شده: hätte یا wäre و Partizip II. هنوز می‌شود: würde و مصدر.",
+     "en": "Too late: hätte or wäre plus the Partizip II. Still possible: würde plus an infinitive."
+    },
+    {
+     "de": "An deiner Stelle würde ich jetzt etwas essen. Dann geht es dir besser.",
+     "fa": "من جای تو بودم الان چیزی می‌خوردم. بعدش حالت بهتر می‌شود.",
+     "en": "In your place I would eat something now. Then you'll feel better."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k15",
+   "lessonSlug": "haette-sollen",
+   "type": "fillBlank",
+   "promptDE": "Geht es noch oder ist es schon zu spät? Ergänze.",
+   "promptFA": "هنوز می‌شود یا دیگر دیر شده است؟ کامل کن.",
+   "promptEN": "Is it still possible or already too late? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An deiner Stelle ___ ich vorher gefragt. Jetzt ist sie böse.",
+    "correctAnswer": "hätte",
+    "alternatives": [
+     "würde",
+     "wäre"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zu spät: hätte oder wäre + Partizip II. Noch möglich: würde + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "دیر شده: hätte یا wäre و Partizip II. هنوز می‌شود: würde و مصدر.",
+     "en": "Too late: hätte or wäre plus the Partizip II. Still possible: würde plus an infinitive."
+    },
+    {
+     "de": "An deiner Stelle hätte ich vorher gefragt. Jetzt ist sie böse.",
+     "fa": "من جای تو بودم قبلش می‌پرسیدم. حالا عصبانی است.",
+     "en": "In your place I would have asked first. Now she's angry."
+    }
+   ]
+  },
+  {
+   "id": "ex-haette-sollen-k16",
+   "lessonSlug": "haette-sollen",
+   "type": "fillBlank",
+   "promptDE": "Geht es noch oder ist es schon zu spät? Ergänze.",
+   "promptFA": "هنوز می‌شود یا دیگر دیر شده است؟ کامل کن.",
+   "promptEN": "Is it still possible or already too late? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "An deiner Stelle ___ ich in der Pause hinausgegangen. Jetzt regnet es.",
+    "correctAnswer": "wäre",
+    "alternatives": [
+     "würde",
+     "hätte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zu spät: hätte oder wäre + Partizip II. Noch möglich: würde + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "دیر شده: hätte یا wäre و Partizip II. هنوز می‌شود: würde و مصدر.",
+     "en": "Too late: hätte or wäre plus the Partizip II. Still possible: würde plus an infinitive."
+    },
+    {
+     "de": "An deiner Stelle wäre ich in der Pause hinausgegangen. Jetzt regnet es.",
+     "fa": "من جای تو بودم در زنگ تفریح بیرون می‌رفتم. حالا باران می‌آید.",
+     "en": "In your place I would have gone out during the break. Now it's raining."
     }
    ]
   }

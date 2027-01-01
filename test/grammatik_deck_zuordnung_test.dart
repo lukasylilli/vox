@@ -73,7 +73,6 @@ const _ohneDeck = {
   'personalpronomen',
   'plural-regeln',
   'pluralbildung',
-  'position-von-nicht',
   'possessivartikel',
   'praepositionen-akkusativ',
   'praepositionen-dativ',

@@ -142,6 +142,57 @@ void main() {
     expect(ordner.deck(ordnerId)!.name, deckName);
   });
 
+  // Lukas, 2027-01-01: neue Inhalte erscheinen von selbst in Grammatik,
+  // Prüfungen und den passenden Decks — für JEDE Lektion, nicht nur die Probe.
+  test('jede Lektion mit allen Übungen: Prüfungen, Leitner, Prüfung, Decks',
+      () async {
+    SharedPreferences.setMockInitialValues({});
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    final c =
+        ProviderContainer(overrides: [databaseProvider.overrideWithValue(db)]);
+    addTearDown(() async {
+      c.dispose();
+      await db.close();
+    });
+    final quelle = await c.read(grammatikUebungenProvider.future);
+    final katalog = await c.read(grammatikKatalogProvider.future);
+    final ordner = await c.read(uebungenOrdnerProvider.future);
+    final k = await c.read(uebungenKatalogProvider.future);
+    final std = await c.read(standardDecksProvider.future);
+    final pruefungen = await c.read(grammatikPruefungenProvider.future);
+    final jeDeck = {
+      for (final d in katalog.decks)
+        d.id: {
+          for (final u in uebungenFiltern(
+              k, UebungenFilter(bereiche: {'deck:${d.id}'})))
+            u.schluessel,
+        },
+    };
+    final slugs = {for (final e in katalog.eintraege) e.slug};
+    expect(quelle.keys.toSet().difference(slugs), isEmpty);
+    for (final e in katalog.eintraege) {
+      final soll = {
+        for (final u in quelle[e.slug] ?? const <GrammatikUebung>[])
+          u.schluessel,
+      };
+      if (soll.isEmpty) continue;
+      final id = 'std:uebungen:${e.niveau}:grammatik:${e.slug}';
+      final inOrdner = {for (final u in ordner.uebungen(id)) u.schluessel};
+      expect(soll.difference(inOrdner), isEmpty, reason: 'Ordner ${e.slug}');
+      expect(soll.difference({...?std.woerter[id]}), isEmpty,
+          reason: 'Leitner ${e.slug}');
+      expect(
+          soll.difference(
+              {for (final f in pruefungen[e.slug]!.fragen) f.schluessel}),
+          isEmpty,
+          reason: 'Prüfung ${e.slug}');
+      for (final d in e.decks) {
+        expect(soll.difference(jeDeck[d]!), isEmpty,
+            reason: 'Deck $d: ${e.slug}');
+      }
+    }
+  });
+
   test('Katalog und Lektion nennen dasselbe (Titel)', () {
     final titel = {
       for (final f in grammatikContentFiles)

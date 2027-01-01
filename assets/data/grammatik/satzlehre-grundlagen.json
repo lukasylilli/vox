@@ -1596,7 +1596,7 @@
      "headingDE": "Mehrere Zeiten, mehrere Orte",
      "headingFA": "چند زمان، چند مکان",
      "headingEN": "Several times, several places",
-     "bodyDE": "Mehrere Zeitangaben gehen vom Großen zum Kleinen: Jahr, Monat, Tag, Uhrzeit. Mehrere Ortsangaben gehen meistens vom Kleinen zum Großen: Haus, Stadt, Land.",
+     "bodyDE": "Mehrere Zeitangaben gehen vom Großen zum Kleinen: Jahr, Monat, Tag, Uhrzeit. Selbstständige Ortsangaben auch, vom Allgemeinen zum Besonderen: Land, Stadt, Gebäude, Raum.",
      "teile": [
       {
        "fa": "زمان از بزرگ به کوچک می‌رود:",
@@ -1608,13 +1608,57 @@
        "en": "The exam is next week on Monday at nine o’clock."
       },
       {
-       "fa": "مکان برعکس است، از کوچک به بزرگ:",
-       "en": "Places go the other way, from small to large:"
+       "fa": "مکان‌های مستقل هم همین‌طور، از کلی به جزئی: کشور، ایالت، شهر، ساختمان، اتاق:",
+       "en": "Separate places work the same way, from general to specific: country, region, town, building, room:"
       },
       {
-       "de": "Wir wohnen **in einer Wohnung in der Altstadt von Graz**.",
-       "fa": "در آپارتمانی در بافت قدیمی گراتس زندگی می‌کنیم.",
-       "en": "We live in a flat in the old town of Graz."
+       "de": "Ich arbeite **in Österreich, in Vorarlberg, in Dornbirn, im Krankenhaus**.",
+       "fa": "در اتریش، در فورآرلبرگ، در دورنبیرن، در بیمارستان کار می‌کنم.",
+       "en": "I work in Austria, in Vorarlberg, in Dornbirn, at the hospital."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Verbundene Orte: eine einzige Angabe",
+     "headingFA": "مکان‌های به‌هم‌وصل: یک عبارت واحد",
+     "headingEN": "Connected places: one single phrase",
+     "bodyDE": "Hängen die Orte zusammen, bilden sie eine einzige Ortsangabe. Dann steht der kleinere Ort zuerst, der größere beschreibt ihn: mit Genitiv, von oder in. Die ganze Gruppe kann zusammen auf Position 1 stehen.",
+     "teile": [
+      {
+       "fa": "اینجا مکان بزرگ‌تر فقط مکان کوچک‌تر را توصیف می‌کند. پس از کوچک به بزرگ می‌رویم:",
+       "en": "Here the larger place only describes the smaller one. So you go from small to large:"
+      },
+      {
+       "de": "Ich bin gestern **im Schwimmbad eines Hotels in Wien** geschwommen.",
+       "fa": "دیروز در استخر یک هتل در وین شنا کردم.",
+       "en": "Yesterday I swam in the pool of a hotel in Vienna.",
+       "analyse": [
+        {
+         "de": "im Schwimmbad",
+         "fa": "مکان",
+         "en": "the place"
+        },
+        {
+         "de": "eines Hotels",
+         "fa": "Genitiv: استخرِ کجا؟",
+         "en": "Genitiv: whose pool?"
+        },
+        {
+         "de": "in Wien",
+         "fa": "کدام هتل؟",
+         "en": "which hotel?"
+        }
+       ]
+      },
+      {
+       "fa": "همه با هم یک بخش‌اند و با هم به جای اول می‌روند:",
+       "en": "Together they are one part of the sentence and move to first position together:"
+      },
+      {
+       "de": "**Im Schwimmbad eines Hotels in Wien** habe ich ihn getroffen.",
+       "fa": "او را در استخر یک هتل در وین دیدم.",
+       "en": "I met him in the pool of a hotel in Vienna."
       }
      ]
     },
@@ -1850,7 +1894,12 @@
     "ex-angaben-k25",
     "ex-angaben-k26",
     "ex-angaben-k27",
-    "ex-angaben-k28"
+    "ex-angaben-k28",
+    "ex-angaben-k29",
+    "ex-angaben-k30",
+    "ex-angaben-k31",
+    "ex-angaben-k32",
+    "ex-angaben-k33"
    ]
   },
   {
@@ -5167,10 +5216,10 @@
     },
     {
      "id": "block-2",
-     "headingDE": "Meinung und mehrere Zeiten",
-     "headingFA": "نظر گوینده و چند قید زمان",
-     "headingEN": "Opinion words and several times",
-     "bodyDE": "Wörter wie leider, wahrscheinlich, vielleicht stehen meist nach der Zeit und vor Art und Ort. Gibt es zwei Zeiten, steht die größere zuerst. Bei zwei Orten steht meistens der kleinere zuerst: im Hotel in Wien.",
+     "headingDE": "Meinung, mehrere Zeiten, mehrere Orte",
+     "headingFA": "نظر گوینده، چند زمان و چند مکان",
+     "headingEN": "Opinion words, several times, several places",
+     "bodyDE": "Wörter wie leider, wahrscheinlich, vielleicht stehen meist nach der Zeit und vor Art und Ort. Gibt es zwei Zeiten, steht die größere zuerst. Selbstständige Orte gehen vom Allgemeinen zum Besonderen. Gehören die Orte zusammen, steht der kleinere zuerst: im Hotel in Wien.",
      "teile": [
       {
        "fa": "کلمه‌ای مثل leider بعد از زمان می‌آید:",
@@ -5191,8 +5240,17 @@
        "en": "The course starts on Monday at eight."
       },
       {
-       "fa": "دو مکان معمولاً برعکس: اول کوچک‌تر، بعد بزرگ‌تر:",
-       "en": "Two places usually the other way round: first the smaller, then the larger:"
+       "fa": "دو مکان مستقل هم از کلی به جزئی:",
+       "en": "Two separate places also go from general to specific:"
+      },
+      {
+       "de": "Wir haben **in Tirol, in einem kleinen Dorf** übernachtet.",
+       "fa": "در تیرول، در روستایی کوچک شب ماندیم.",
+       "en": "We spent the night in Tyrol, in a small village."
+      },
+      {
+       "fa": "ولی اگر به هم وصل باشند و یک عبارت بسازند، کوچک‌تر اول می‌آید:",
+       "en": "But if they are connected and form one phrase, the smaller one comes first:"
       },
       {
        "de": "Wir schlafen **im Hotel in Wien**.",
@@ -19705,16 +19763,16 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Wir treffen uns. (um neun Uhr · nächste Woche · am Dienstag)",
-    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
-    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
-    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "instructionDE": "Setz die Angaben ein, Zeit und Ort: vom Großen zum Kleinen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان و مکان: از بزرگ به کوچک. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time and place: from large to small. Write the whole sentence.",
     "correctAnswer": "Wir treffen uns nächste Woche am Dienstag um neun Uhr."
    },
-   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "explanationAfterAnswerDE": "Mehrere Zeiten und mehrere selbstständige Orte: vom Großen zum Kleinen.",
    "erklaerung": [
     {
-     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
-     "en": "Several times: from large to small. Several places: from small to large."
+     "fa": "چند زمان و چند مکان مستقل: از بزرگ به کوچک.",
+     "en": "Several times and several separate places: from large to small."
     },
     {
      "de": "Wir treffen uns nächste Woche am Dienstag um neun Uhr.",
@@ -19732,22 +19790,22 @@
    "promptEN": "Rewrite the sentence.",
    "payload": {
     "type": "transform",
-    "sourceSentence": "Wir haben Urlaub gemacht. (in Kroatien · auf einer Insel · in einem Zelt)",
-    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
-    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
-    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
-    "correctAnswer": "Wir haben in einem Zelt auf einer Insel in Kroatien Urlaub gemacht."
+    "sourceSentence": "Wir haben Urlaub gemacht. (in einem Zelt · auf einer Insel · in Kroatien)",
+    "instructionDE": "Setz die Angaben ein, Zeit und Ort: vom Großen zum Kleinen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان و مکان: از بزرگ به کوچک. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time and place: from large to small. Write the whole sentence.",
+    "correctAnswer": "Wir haben in Kroatien auf einer Insel in einem Zelt Urlaub gemacht."
    },
-   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "explanationAfterAnswerDE": "Mehrere Zeiten und mehrere selbstständige Orte: vom Großen zum Kleinen.",
    "erklaerung": [
     {
-     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
-     "en": "Several times: from large to small. Several places: from small to large."
+     "fa": "چند زمان و چند مکان مستقل: از بزرگ به کوچک.",
+     "en": "Several times and several separate places: from large to small."
     },
     {
-     "de": "Wir haben in einem Zelt auf einer Insel in Kroatien Urlaub gemacht.",
-     "fa": "تعطیلات را در یک چادر، روی جزیره‌ای در کرواسی گذراندیم.",
-     "en": "We spent our holiday in a tent on an island in Croatia."
+     "de": "Wir haben in Kroatien auf einer Insel in einem Zelt Urlaub gemacht.",
+     "fa": "در کرواسی، در یک جزیره، در چادر تعطیلات گذراندیم.",
+     "en": "We spent our holiday in Croatia, on an island, in a tent."
     }
    ]
   },
@@ -19760,22 +19818,22 @@
    "promptEN": "Rewrite the sentence.",
    "payload": {
     "type": "transform",
-    "sourceSentence": "Der Unfall passierte. (in Graz · vor einer Schule)",
-    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
-    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
-    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
-    "correctAnswer": "Der Unfall passierte vor einer Schule in Graz."
+    "sourceSentence": "Der Unfall passierte. (vor einer Schule · in Graz)",
+    "instructionDE": "Setz die Angaben ein, Zeit und Ort: vom Großen zum Kleinen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان و مکان: از بزرگ به کوچک. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time and place: from large to small. Write the whole sentence.",
+    "correctAnswer": "Der Unfall passierte in Graz vor einer Schule."
    },
-   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "explanationAfterAnswerDE": "Mehrere Zeiten und mehrere selbstständige Orte: vom Großen zum Kleinen.",
    "erklaerung": [
     {
-     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
-     "en": "Several times: from large to small. Several places: from small to large."
+     "fa": "چند زمان و چند مکان مستقل: از بزرگ به کوچک.",
+     "en": "Several times and several separate places: from large to small."
     },
     {
-     "de": "Der Unfall passierte vor einer Schule in Graz.",
-     "fa": "تصادف جلوی مدرسه‌ای در گراتس اتفاق افتاد.",
-     "en": "The accident happened in front of a school in Graz."
+     "de": "Der Unfall passierte in Graz vor einer Schule.",
+     "fa": "تصادف در گراتس، جلوی یک مدرسه اتفاق افتاد.",
+     "en": "The accident happened in Graz, in front of a school."
     }
    ]
   },
@@ -19789,16 +19847,16 @@
    "payload": {
     "type": "transform",
     "sourceSentence": "Ich bin geboren. (um vier Uhr · im Mai 1990 · morgens)",
-    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
-    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
-    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
+    "instructionDE": "Setz die Angaben ein, Zeit und Ort: vom Großen zum Kleinen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان و مکان: از بزرگ به کوچک. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time and place: from large to small. Write the whole sentence.",
     "correctAnswer": "Ich bin im Mai 1990 morgens um vier Uhr geboren."
    },
-   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "explanationAfterAnswerDE": "Mehrere Zeiten und mehrere selbstständige Orte: vom Großen zum Kleinen.",
    "erklaerung": [
     {
-     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
-     "en": "Several times: from large to small. Several places: from small to large."
+     "fa": "چند زمان و چند مکان مستقل: از بزرگ به کوچک.",
+     "en": "Several times and several separate places: from large to small."
     },
     {
      "de": "Ich bin im Mai 1990 morgens um vier Uhr geboren.",
@@ -19816,22 +19874,22 @@
    "promptEN": "Rewrite the sentence.",
    "payload": {
     "type": "transform",
-    "sourceSentence": "Sie ziehen um. (in den Bergen · in zwei Jahren · in ein Dorf)",
-    "instructionDE": "Setz die Angaben ein. Zeit: vom Großen zum Kleinen. Ort: vom Kleinen zum Großen. Schreib den ganzen Satz.",
-    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان: از بزرگ به کوچک. مکان: از کوچک به بزرگ. کل جمله را بنویس.",
-    "instructionEN": "Put in the adverbials. Time: from large to small. Place: from small to large. Write the whole sentence.",
-    "correctAnswer": "Sie ziehen in zwei Jahren in ein Dorf in den Bergen um."
+    "sourceSentence": "Sie hat gewohnt. (in der Altstadt · zwei Jahre · in Salzburg)",
+    "instructionDE": "Setz die Angaben ein, Zeit und Ort: vom Großen zum Kleinen. Schreib den ganzen Satz.",
+    "instructionFA": "بخش‌های داخل پرانتز را وارد کن. زمان و مکان: از بزرگ به کوچک. کل جمله را بنویس.",
+    "instructionEN": "Put in the adverbials. Time and place: from large to small. Write the whole sentence.",
+    "correctAnswer": "Sie hat zwei Jahre in Salzburg in der Altstadt gewohnt."
    },
-   "explanationAfterAnswerDE": "Mehrere Zeiten: vom Großen zum Kleinen. Mehrere Orte: vom Kleinen zum Großen.",
+   "explanationAfterAnswerDE": "Mehrere Zeiten und mehrere selbstständige Orte: vom Großen zum Kleinen.",
    "erklaerung": [
     {
-     "fa": "چند زمان: از بزرگ به کوچک. چند مکان: از کوچک به بزرگ.",
-     "en": "Several times: from large to small. Several places: from small to large."
+     "fa": "چند زمان و چند مکان مستقل: از بزرگ به کوچک.",
+     "en": "Several times and several separate places: from large to small."
     },
     {
-     "de": "Sie ziehen in zwei Jahren in ein Dorf in den Bergen um.",
-     "fa": "دو سال دیگر به دهی در کوهستان می‌روند.",
-     "en": "In two years they are moving to a village in the mountains."
+     "de": "Sie hat zwei Jahre in Salzburg in der Altstadt gewohnt.",
+     "fa": "دو سال در زالتسبورگ، در بافت قدیمی شهر زندگی کرد.",
+     "en": "She lived for two years in Salzburg, in the old town."
     }
    ]
   },
@@ -22545,6 +22603,156 @@
      "de": "Um acht stehe ich auf.",
      "fa": "ساعت هشت بیدار می‌شوم.",
      "en": "I get up at eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k29",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir wohnen in Graz in einem Hotel.",
+    "instructionDE": "Mach aus den beiden Orten eine einzige Ortsangabe. Der kleinere Ort steht zuerst. Schreib den ganzen Satz.",
+    "instructionFA": "از دو مکان یک عبارت واحد بساز. مکان کوچک‌تر اول می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Turn the two places into one single phrase. The smaller place comes first. Write the whole sentence.",
+    "correctAnswer": "Wir wohnen in einem Hotel in Graz."
+   },
+   "explanationAfterAnswerDE": "Verbundene Orte bilden eine einzige Angabe. Dann steht der kleinere zuerst und der größere beschreibt ihn: im Schwimmbad eines Hotels in Wien.",
+   "erklaerung": [
+    {
+     "fa": "مکان‌های به‌هم‌وصل یک عبارت واحدند. آن وقت مکان کوچک‌تر اول می‌آید و مکان بزرگ‌تر آن را توصیف می‌کند، با Genitiv، von یا in.",
+     "en": "Connected places form one single phrase. Then the smaller one comes first and the larger one describes it, using a Genitiv, von or in."
+    },
+    {
+     "de": "Wir wohnen in einem Hotel in Graz.",
+     "fa": "در هتلی در گراتس اقامت داریم.",
+     "en": "We're staying at a hotel in Graz."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k30",
+   "lessonSlug": "angaben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie arbeitet in Bregenz in einer Bäckerei.",
+    "instructionDE": "Mach aus den beiden Orten eine einzige Ortsangabe. Der kleinere Ort steht zuerst. Schreib den ganzen Satz.",
+    "instructionFA": "از دو مکان یک عبارت واحد بساز. مکان کوچک‌تر اول می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Turn the two places into one single phrase. The smaller place comes first. Write the whole sentence.",
+    "correctAnswer": "Sie arbeitet in einer Bäckerei in Bregenz."
+   },
+   "explanationAfterAnswerDE": "Verbundene Orte bilden eine einzige Angabe. Dann steht der kleinere zuerst und der größere beschreibt ihn: im Schwimmbad eines Hotels in Wien.",
+   "erklaerung": [
+    {
+     "fa": "مکان‌های به‌هم‌وصل یک عبارت واحدند. آن وقت مکان کوچک‌تر اول می‌آید و مکان بزرگ‌تر آن را توصیف می‌کند، با Genitiv، von یا in.",
+     "en": "Connected places form one single phrase. Then the smaller one comes first and the larger one describes it, using a Genitiv, von or in."
+    },
+    {
+     "de": "Sie arbeitet in einer Bäckerei in Bregenz.",
+     "fa": "در یک نانوایی در برگنتس کار می‌کند.",
+     "en": "She works at a bakery in Bregenz."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k31",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich war im Schwimmbad eines Hotels in Wien.",
+     "Ich war eines Hotels im Schwimmbad in Wien.",
+     "Ich war im Schwimmbad in Wien eines Hotels."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Verbundene Orte bilden eine einzige Angabe. Dann steht der kleinere zuerst und der größere beschreibt ihn: im Schwimmbad eines Hotels in Wien.",
+   "erklaerung": [
+    {
+     "fa": "مکان‌های به‌هم‌وصل یک عبارت واحدند. آن وقت مکان کوچک‌تر اول می‌آید و مکان بزرگ‌تر آن را توصیف می‌کند، با Genitiv، von یا in.",
+     "en": "Connected places form one single phrase. Then the smaller one comes first and the larger one describes it, using a Genitiv, von or in."
+    },
+    {
+     "de": "Ich war im Schwimmbad eines Hotels in Wien.",
+     "fa": "در استخر یک هتل در وین بودم.",
+     "en": "I was at the swimming pool of a hotel in Vienna."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k32",
+   "lessonSlug": "angaben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er arbeitet im Krankenhaus, in Österreich, in Dornbirn.",
+     "Er arbeitet in Dornbirn, im Krankenhaus, in Österreich.",
+     "Er arbeitet in Österreich, in Dornbirn, im Krankenhaus."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Selbstständige Orte gehen vom Allgemeinen zum Besonderen: Land, Stadt, Gebäude, Raum.",
+   "erklaerung": [
+    {
+     "fa": "مکان‌های مستقل از کلی به جزئی می‌آیند: کشور، شهر، ساختمان، اتاق.",
+     "en": "Separate places go from general to specific: country, town, building, room."
+    },
+    {
+     "de": "Er arbeitet in Österreich, in Dornbirn, im Krankenhaus.",
+     "fa": "در اتریش، در دورنبیرن، در بیمارستان کار می‌کند.",
+     "en": "He works in Austria, in Dornbirn, at the hospital."
+    }
+   ]
+  },
+  {
+   "id": "ex-angaben-k33",
+   "lessonSlug": "angaben",
+   "type": "matching",
+   "promptDE": "Ein Ort oder zwei Orte? Ordne zu.",
+   "promptFA": "یک مکان واحد است یا دو مکان مستقل؟ وصل کن.",
+   "promptEN": "One single place or two separate places? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "im Garten eines Hauses",
+      "right": "ein Ort"
+     },
+     {
+      "left": "in Linz, im dritten Stock",
+      "right": "zwei Orte"
+     },
+     {
+      "left": "am Ufer des Sees",
+      "right": "ein Ort"
+     },
+     {
+      "left": "in Italien, in Rom",
+      "right": "zwei Orte"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verbundene Orte bilden eine einzige Angabe. Dann steht der kleinere zuerst und der größere beschreibt ihn: im Schwimmbad eines Hotels in Wien.",
+   "erklaerung": [
+    {
+     "fa": "مکان‌های به‌هم‌وصل یک عبارت واحدند. آن وقت مکان کوچک‌تر اول می‌آید و مکان بزرگ‌تر آن را توصیف می‌کند، با Genitiv، von یا in.",
+     "en": "Connected places form one single phrase. Then the smaller one comes first and the larger one describes it, using a Genitiv, von or in."
     }
    ]
   }

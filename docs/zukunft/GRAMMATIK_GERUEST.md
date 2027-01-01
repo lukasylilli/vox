@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۲ ✅ (2027-01-01):** فصل‌های B9 تا B12 (Konjunktiv II: شکل‌ها، گذشته، خواهش و نصیحت و سرزنش، آرزو و شرط غیرواقعی) کامل شد. سه درس تازه: `hoeflich-bitten-raten` و `irreale-bedingung-ohne-mit` (B2)، `haette-im-nebensatz` (C1)؛ ۱۸۲ تمرین، بدون تصویر. در `angaben` و `angaben-genauer` قاعده‌ی «چند مکان» طبق متن Lukas درست شد: مکان‌های مستقل از کلی به جزئی (in Österreich, in Dornbirn, im Krankenhaus)؛ مکان‌های به‌هم‌وصل یک عبارت‌اند و از کوچک به بزرگ می‌روند (im Schwimmbad eines Hotels in Wien). **این قاعده مرجع است، نه کتاب.**
+
 **مرحله‌ی ۴، دور ۲۱ ✅ (2027-01-01):** فصل‌های B5 تا B8 (شریک فعل، جای nicht، auch و Fokuspartikeln، چیز آشنا و تازه) کامل شد. چهار درس تازه: `verbgefaehrten` و `position-von-nicht` (B2)، `auch-fokuspartikeln` و `bekannt-und-neu` (C1)؛ ۱۴۸ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۰ ✅ (2027-01-01)، شروع کتاب B:** فصل‌های B1 تا B4 (جای فعل در جمله‌ی ساده و پیوسته، ترتیب Dativ و Akkusativ، ترتیب قیدها) کامل شد؛ فصل B1 خالی بود و دو درس گرفت: `verbposition-satzbruecke` (B2) و `saetze-mit-verb-am-anfang` (C1). در `angaben-genauer` قاعده‌ی «دو مکان» درست شد (اول کوچک‌تر، مثل کتاب). ۷ بخش توضیح تازه در درس‌های موجود، ۱۷۸ تمرین، بدون تصویر.
@@ -322,10 +324,10 @@
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B9 | Konjunktiv II Gegenwart: Formen | B2 | 30 | ✅ | ✅ | [ ] |
-| B10 | Konjunktiv II Vergangenheit: Formen | B2·C1 | 32 | ✅ | ✅ | [ ] |
-| B11 | Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 | ✅ | ✅ | [ ] |
-| B12 | Wünsche und irreale Bedingungen | B2·C1 | 36 | ✅ | ✅ | [ ] |
+| B9 | Konjunktiv II Gegenwart: Formen | B2 | 30 | ✅ | ✅ | ✅ |
+| B10 | Konjunktiv II Vergangenheit: Formen | B2·C1 | 32 | ✅ | ✅ | ✅ |
+| B11 | Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 | ✅ | ✅ | ✅ |
+| B12 | Wünsche und irreale Bedingungen | B2·C1 | 36 | ✅ | ✅ | ✅ |
 | B13 | Irreale Vergleiche und Folgen | B2·C1 | 38 | ✅ | ✅ | [ ] |
 
 #### B-3. Passiv
@@ -596,8 +598,9 @@
 | B8 Informationsverteilung im Satz | C1 | 26 تا 27 | `bekannt-und-neu` (تازه، دور ۲۱) |
 | B9 Konjunktiv II Gegenwart: Formen | B2 | 30 تا 31 | `konjunktiv-2-formen` |
 | B10 Konjunktiv II Vergangenheit: Formen | B2 | 32 تا 33 | `konjunktiv-2-vergangenheit` |
-| B11 Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 تا 35 | `haette-sollen` |
-| B12 Wünsche und irreale Bedingungen | B2 | 36 تا 37 | `wunschsaetze` (B1 ⇐ حالا B2) · `wunschsaetze-genauer` |
+| B10 Konjunktiv II Vergangenheit: Formen | C1 | 32 تا 33 | `haette-im-nebensatz` (تازه، دور ۲۲) |
+| B11 Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 تا 35 | `haette-sollen` · `hoeflich-bitten-raten` (تازه، دور ۲۲) |
+| B12 Wünsche und irreale Bedingungen | B2 | 36 تا 37 | `wunschsaetze` (B1 ⇐ حالا B2) · `wunschsaetze-genauer` · `irreale-bedingung-ohne-mit` (تازه، دور ۲۲) |
 | B12 Wünsche und irreale Bedingungen | C1 | 36 تا 37 | `irreale-bedingung-genauer` (B2 ⇐ حالا C1) |
 | B13 Irreale Vergleiche und Folgen | B2 | 38 تا 39 | `irreale-vergleichssaetze` |
 | B13 Irreale Vergleiche und Folgen | C1 | 38 تا 39 | `irreale-saetze-genauer` |
@@ -798,11 +801,15 @@
 | **B1** | 71 | 0 | 86 |
 | **B2** | 30 | 19 | 49 |
 | **B3** | 56 | 16 | 62 |
-| **B4** | 49 | 22 | 65 |
+| **B4** | 49 | 22 | 73 |
 | **B5** | 52 | 10 | 63 |
 | **B6** | 49 | 0 | 57 |
 | **B7** | 46 | 0 | 55 |
 | **B8** | 37 | 0 | 42 |
+| **B9** | 45 | 11 | 57 |
+| **B10** | 63 | 11 | 75 |
+| **B11** | 36 | 10 | 54 |
+| **B12** | 31 | 33 | 75 |
 
 ### کتاب A: شمارش از روی صفحه
 
