@@ -46,7 +46,7 @@ class SuchFilterScreen extends ConsumerWidget {
     final bereiche = [
       suchWoerter,
       for (final b in SuchBereich.values)
-        if (vorhanden.contains(b)) b.name,
+        if (b == SuchBereich.leitner || vorhanden.contains(b)) b.name,
     ];
 
     final q = suche.trim();

@@ -209,3 +209,4 @@
 - `temp/stufe4-b09-b12`
 - `temp/stufe4-b13-b16`
 - `temp/start-suche`
+- `temp/suche-bereiche`

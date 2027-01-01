@@ -782,7 +782,8 @@ screens/search_results_screen.dart [x]  — G8 (2026-11-16): نتیجه‌ها �
 controllers/search_controller.dart [x]  — G8: suchIndexProvider (کاتالوگ گرامر + ۱۳ deck + محتوای import‌شده) و suchGruppenProvider
 data/such_index.dart               [x]  — G8: تنها منبع قاعده‌های جست‌وجوی سراسری (SuchBereich، SuchEintrag، رتبه، گروه‌ها) — Dart خالص
 widgets/section_grid_item.dart     [x]  — gradient card + shadow
-widgets/start_suchleiste.dart      [x]  — (Lukas 2027-01-01) نوار ثابت پایین صفحه‌ی اصلی: «چی میخوای؟» ⇒ /search، کنارش دکمه‌ی فیلتر ⇒ /search/filter
+widgets/start_suchleiste.dart      [x]  — (Lukas 2027-01-01) سرچ‌بار زیر کاشی‌های صفحه‌ی اصلی، هم‌شکل Wortschatz، بدون خط و زمینه: «چی میخوای؟» ⇒ /search، کنارش دکمه‌ی فیلتر ⇒ /search/filter
+data/app_bereiche.dart             [x]  — (Lukas 2027-01-01) صفحه‌های اپ و دک‌ها برای جست‌وجوی سراسری؛ صفحه‌ی تازه ⇒ یک خط اینجا، دک تازه خودکار؛ Deckهای لایتنر: suchLeitnerDecksProvider
 data/such_filter.dart              [x]  — فیلتر جست‌وجوی سراسری (سطح · بخش)، Dart خالص؛ provider: suchFilterProvider در search_controller.dart
 screens/such_filter_screen.dart    [x]  — صفحه‌ی فیلتر جست‌وجوی سراسری (FilterSeite)؛ با جست‌وجو هر دکمه عدد دارد
 ```

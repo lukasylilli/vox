@@ -4,7 +4,7 @@
 //       wortschatz_filter_controller.dart (wortschatzBasisLesen),
 //       wortschatz_zeile.dart
 // PURPOSE: Ergebnisse der globalen Suche, GRUPPIERT (Entscheidung Lukas
-//          2026-11-16): zuerst «Wörter», dann Grammatik, dann jedes Deck —
+//          2026-11-16): Seiten der App (2027-01-01), «Wörter», dann Grammatik, dann jedes Deck —
 //          je Gruppe die ersten [suchVorschau] Treffer und ein Knopf
 //          «alle zeigen». Wörter sehen aus wie in «Alle Wörter» (Symbol, Ton,
 //          Leitner-Knopf) und kommen aus derselben Quelle wie dort — ohne die
@@ -36,6 +36,8 @@ import 'such_filter_screen.dart';
 
 /// Symbol der Gruppe — dieselben wie auf den Kacheln der Bereiche.
 IconData suchBereichIcon(SuchBereich b) => switch (b) {
+      SuchBereich.seiten             => Icons.apps_rounded,
+      SuchBereich.leitner            => Icons.style_rounded,
       SuchBereich.grammatik          => Icons.menu_book_rounded,
       SuchBereich.konnektoren        => Icons.link_rounded,
       SuchBereich.dativVerben        => Icons.swap_horiz_rounded,
@@ -218,8 +220,20 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
       );
     }
 
+    Iterable<Widget> eintraege(SuchBereich b) => _gruppe<SuchEintrag>(
+          context,
+          schluessel: b,
+          icon: suchBereichIcon(b),
+          titel: b.titel,
+          deutsch: true,
+          treffer: gruppen![b]!,
+          zeile: (e) => _EintragZeile(eintrag: e, query: _query),
+        );
+
     return CustomScrollView(
       slivers: [
+        if (gruppen?.containsKey(SuchBereich.seiten) ?? false)
+          ...eintraege(SuchBereich.seiten),
         if (woerter != null && woerter.isNotEmpty)
           ..._gruppe<SuchTreffer<Object>>(
             context,
@@ -231,16 +245,8 @@ class _SearchResultsScreenState extends ConsumerState<SearchResultsScreen> {
             zeile: (t) => WortschatzZeile(treffer: t, suchText: _query),
           ),
         if (gruppen != null)
-          for (final g in gruppen.entries)
-            ..._gruppe<SuchEintrag>(
-              context,
-              schluessel: g.key,
-              icon: suchBereichIcon(g.key),
-              titel: g.key.titel,
-              deutsch: true,
-              treffer: g.value,
-              zeile: (e) => _EintragZeile(eintrag: e, query: _query),
-            ),
+          for (final b in gruppen.keys)
+            if (b != SuchBereich.seiten) ...eintraege(b),
         if (gruppenAsync.hasError)
           SliverToBoxAdapter(
             child: Padding(

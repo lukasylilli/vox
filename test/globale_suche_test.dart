@@ -84,6 +84,8 @@ void main() {
         anzahl[e.bereich] = (anzahl[e.bereich] ?? 0) + 1;
       }
       for (final b in SuchBereich.values) {
+        // Kommt aus der Datenbank des Nutzers (suchLeitnerDecksProvider).
+        if (b == SuchBereich.leitner) continue;
         expect(anzahl[b] ?? 0, greaterThan(0),
             reason: '${b.name}: nichts durchsuchbar — Deck umbenannt '
                 'oder in search_controller.dart vergessen?');
@@ -125,7 +127,8 @@ void main() {
     test('«Dativ» findet Grammatik und das Deck', () {
       final g = suchGruppen(index, 'Dativ');
       expect(g[SuchBereich.grammatik], isNotEmpty);
-      expect(g.keys.first, SuchBereich.grammatik,
+      expect(g.keys.where((b) => b != SuchBereich.seiten).first,
+          SuchBereich.grammatik,
           reason: 'Grammatik steht vor den Decks');
     });
 
@@ -178,6 +181,15 @@ void main() {
                 karte('verb_abwarten', 'abwarten'),
               ]),
           vokabFormenStueckeProvider.overrideWith((ref) async => <String>{}),
+          suchLeitnerDecksProvider.overrideWith((ref) async => const [
+                SuchEintrag(
+                  bereich: SuchBereich.leitner,
+                  titel: 'Wartung',
+                  fa: 'Leitner',
+                  en: 'Leitner',
+                  route: '/leitner/deck/x',
+                ),
+              ]),
           suchIndexProvider.overrideWith((ref) async => [
                 for (var i = 0; i < 8; i++)
                   SuchEintrag(
@@ -221,7 +233,8 @@ void main() {
       // Reihenfolge der Gruppen von oben nach unten.
       double y(String name) =>
           tester.getTopLeft(find.byKey(ValueKey('such_gruppe_$name'))).dy;
-      expect(y('woerter'), lessThan(y('grammatik')));
+      expect(y('woerter'), lessThan(y('leitner')));
+      expect(y('leitner'), lessThan(y('grammatik')));
       expect(y('grammatik'), lessThan(y('verbPraep')));
 
       // Wörter wie in «Alle Wörter»: Karte + Leitner/Ton (WortActions).

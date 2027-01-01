@@ -23,6 +23,12 @@
 /// Gruppen in den Ergebnissen (Grammatik, dann die Decks wie in
 /// Auswendiglernen).
 enum SuchBereich {
+  /// Seiten der App und Decks (app_bereiche.dart) — stehen noch VOR den
+  /// Wörtern, damit «لایتنر» sofort den Leitner zeigt.
+  seiten('Bereiche der App', ''),
+
+  /// Decks im Leitner, auch die eigenen des Nutzers.
+  leitner('Leitner-Decks', ''),
   grammatik('Grammatik', ''),
   konnektoren('Satzkonnektoren', 'deck.konnektoren'),
   dativVerben('Dativ und Akkusativ Verben', 'deck.dativ_verben'),
@@ -124,6 +130,23 @@ SuchEintragRang? suchEintragRang(SuchEintrag e, String query) {
   if (query.length < suchMindestLaenge) return null;
   final t = suchNormal(e.titel);
   if (t == query) return SuchEintragRang.genau;
+  // Seiten und Leitner-Decks sucht man beim Namen: nur am Wortanfang, sonst
+  // stünden bei fast jeder Wortsuche zufällige Seiten über den Wörtern.
+  if (e.bereich == SuchBereich.seiten || e.bereich == SuchBereich.leitner) {
+    if (t.startsWith(query)) return SuchEintragRang.anfang;
+    bool amWortanfang(String text) =>
+        text.startsWith(query) || text.contains(' $query');
+    if (amWortanfang(t.replaceAll(_wortGrenze, ' '))) {
+      return SuchEintragRang.wortAnfang;
+    }
+    for (final f in e.formen) {
+      if (suchNormal(f) == query) return SuchEintragRang.form;
+    }
+    return [if (e.bereich == SuchBereich.seiten) ...[e.fa, e.en], ...e.formen]
+            .any((x) => amWortanfang(suchNormal(x)))
+        ? SuchEintragRang.bedeutung
+        : null;
+  }
   if (t.startsWith(query)) return SuchEintragRang.anfang;
   if (t.contains(query)) {
     return t.split(_wortGrenze).any((w) => w.startsWith(query))

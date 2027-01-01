@@ -1,7 +1,7 @@
 // FILE: test/start_suche_test.dart
 // PHASE: Suchleiste der Startseite (Lukas 2027-01-01)
 //
-// Wächter: die Startseite hat ganz unten ein Suchfeld mit «چی میخوای؟» und
+// Wächter: die Startseite hat unter den Kacheln ein Suchfeld mit «چی میخوای؟» und
 // daneben den Filterknopf (kein Suchsymbol oben mehr); beide führen zur
 // globalen Suche bzw. zu deren Filterseite, und der Filter wirkt dort.
 import 'package:drift/native.dart';
@@ -11,14 +11,17 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vox/core/constants/app_routes.dart';
 import 'package:vox/core/database/app_database.dart';
 import 'package:vox/core/grammatikon/wort_card.dart';
 import 'package:vox/features/home/controllers/search_controller.dart';
+import 'package:vox/features/home/data/app_bereiche.dart';
 import 'package:vox/features/home/data/such_filter.dart';
 import 'package:vox/features/home/data/such_index.dart';
 import 'package:vox/features/home/screens/home_screen.dart';
 import 'package:vox/features/home/screens/search_results_screen.dart';
 import 'package:vox/features/home/screens/such_filter_screen.dart';
+import 'package:vox/features/home/widgets/section_grid_item.dart';
 import 'package:vox/features/leitner/controllers/leitner_controller.dart'
     show imLeitnerMengeProvider;
 import 'package:vox/features/vokabular/controllers/vokabular_controller.dart';
@@ -81,6 +84,29 @@ void main() {
     });
   });
 
+  group('Bereiche der App', () {
+    List<String> titel(String q) => [
+          for (final e in suchGruppen(appBereiche(), q)[SuchBereich.seiten] ??
+              const <SuchEintrag>[])
+            e.titel,
+        ];
+
+    test('Leitner, Decks und Seiten in beiden Sprachen', () {
+      expect(titel('لایتنر').first, 'Leitner');
+      expect(titel('leit').first, 'Leitner');
+      expect(titel('گرامر').first, 'Grammatik');
+      expect(titel('settings').first, 'Einstellungen');
+      expect(titel('Reflexiv'), contains('Reflexivverben'));
+      expect(titel('دک').length, greaterThan(10), reason: 'alle Decks');
+      expect(titel('goethe'), contains('Goethe B2 Redemittel'));
+    });
+
+    test('nur am Wortanfang: «ute», «zen» finden keine Seite', () {
+      expect(titel('ute'), isEmpty);
+      expect(titel('zen'), isEmpty);
+    });
+  });
+
   group('Startseite', () {
     Future<AppDatabase> zeigen(WidgetTester tester, String sprache) async {
       SharedPreferences.setMockInitialValues({});
@@ -115,6 +141,8 @@ void main() {
               ]),
           vokabFormenStueckeProvider.overrideWith((ref) async => <String>{}),
           suchIndexProvider.overrideWith((ref) async => _index),
+          suchLeitnerDecksProvider
+              .overrideWith((ref) async => const <SuchEintrag>[]),
         ],
         child: MaterialApp.router(
           locale: Locale(sprache),
@@ -141,7 +169,7 @@ void main() {
       ('fa', 'چی میخوای؟'),
       ('en', 'What are you looking for?'),
     ]) {
-      testWidgets('Leiste ganz unten, Filterknopf daneben ($sprache)',
+      testWidgets('Leiste direkt unter den Kacheln, Filterknopf daneben ($sprache)',
           (tester) async {
         final db = await zeigen(tester, sprache);
         expect(find.text(text), findsOneWidget);
@@ -149,11 +177,21 @@ void main() {
             tester.getRect(find.byKey(const ValueKey('start_such_feld')));
         final knopf =
             tester.getRect(find.byKey(const ValueKey('start_filter_knopf')));
-        expect(740 - feld.bottom, lessThan(24));
+        final kachel = tester.getRect(find.byType(SectionGridItem).last);
+        expect(feld.top - kachel.bottom, inInclusiveRange(8, 32));
+        expect(740 - feld.bottom, greaterThan(24),
+            reason: 'nicht am unteren Rand klebend');
         expect((feld.center.dy - knopf.center.dy).abs(), lessThan(2));
         expect(feld.overlaps(knopf), isFalse);
         expect(find.byIcon(Icons.search_rounded), findsOneWidget,
             reason: 'nur noch in der Leiste, nicht mehr oben');
+        // Jede Kachel der Startseite ist auch über die Suche zu finden.
+        final seiten = {for (final e in appBereiche()) e.route};
+        for (final k in tester
+            .widgetList<SectionGridItem>(find.byType(SectionGridItem))) {
+          if (k.section.route == AppRoutes.schreiben) continue; // به‌زودی
+          expect(seiten, contains(k.section.route));
+        }
         await tester.pumpWidget(const SizedBox());
         await db.close();
       });

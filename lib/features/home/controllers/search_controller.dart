@@ -26,6 +26,9 @@ import '../../auswendiglernen/controllers/auswendiglernen_controller.dart'
     show memorizeCategories;
 import '../../dativ_verben/controllers/dativ_verben_controller.dart';
 import '../../grammatik/controllers/grammar_catalog_controller.dart';
+import '../../leitner/controllers/leitner_controller.dart'
+    show deckListeProvider, standardDecksEinrichtenProvider;
+import '../../leitner/data/standard_decks.dart' show istStandardLektion;
 import '../../konnektoren/controllers/konnektoren_controller.dart';
 import '../../modalverben/controllers/modalverben_controller.dart';
 import '../../nvv/controllers/nvv_controller.dart';
@@ -40,6 +43,7 @@ import '../../trennbar_verben/controllers/trennbar_controller.dart';
 import '../../unregelm_verben/controllers/unregelm_controller.dart';
 import '../../verb_praep/controllers/verb_praep_controller.dart';
 import '../../wortschatz/controllers/word_controller.dart' show databaseProvider;
+import '../data/app_bereiche.dart';
 import '../data/such_filter.dart';
 import '../data/such_index.dart';
 
@@ -71,7 +75,7 @@ List<SuchEintrag> _redemittel(
 /// Alle durchsuchbaren Einträge außer den Wörtern. Einmal geladen, bleibt im
 /// Speicher (~2.500 kurze Einträge); die Suche selbst ist [suchGruppen].
 final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
-  final eintraege = <SuchEintrag>[];
+  final eintraege = <SuchEintrag>[...appBereiche()];
   Future<void> wenn(
       SuchBereich b, Future<List<SuchEintrag>> Function() laden) async {
     if (suchBereichAktiv(b)) eintraege.addAll(await laden());
@@ -328,7 +332,40 @@ final suchIndexProvider = FutureProvider<List<SuchEintrag>>((ref) async {
 final suchGruppenProvider = FutureProvider.family<
     Map<SuchBereich, List<SuchEintrag>>, String>((ref, query) async {
   if (suchNormal(query).length < suchMindestLaenge) return const {};
-  return suchGruppen(await ref.watch(suchIndexProvider.future), query);
+  return suchGruppen([
+    ...await ref.watch(suchIndexProvider.future),
+    // Kommt nach, sobald die Decks da sind — die übrige Suche wartet nicht.
+    ...ref.watch(suchLeitnerDecksProvider).valueOrNull ?? const <SuchEintrag>[],
+  ], query);
+});
+
+/// Alle Decks des Leitners (Standard-Decks und eigene) außer den einzelnen
+/// Lektionen. Die Standard-Decks werden dabei eingerichtet wie beim Öffnen
+/// des Leitners, damit sie auch davor schon gefunden werden.
+final suchLeitnerDecksProvider = FutureProvider<List<SuchEintrag>>((ref) async {
+  await ref.watch(standardDecksEinrichtenProvider.future);
+  final decks = await ref.watch(deckListeProvider.future);
+  final nachId = {for (final d in decks) d.id: d};
+  String pfad(String? id) {
+    final namen = <String>['Leitner'];
+    final ab = <String>[];
+    for (var d = nachId[id]; d != null; d = nachId[d.elternId]) {
+      ab.insert(0, d.name);
+    }
+    return [...namen, ...ab].join(' › ');
+  }
+
+  return [
+    for (final d in decks)
+      if (!istStandardLektion(d.id))
+        SuchEintrag(
+          bereich: SuchBereich.leitner,
+          titel: d.name,
+          fa: pfad(d.elternId),
+          en: pfad(d.elternId),
+          route: AppRoutes.leitnerDeckSeite(d.id),
+        ),
+  ];
 });
 
 /// Filter der globalen Suche, geteilt zwischen Startseite, Filterseite und

@@ -1,8 +1,8 @@
 // FILE: lib/features/home/screens/home_screen.dart
 // DEPS: section_grid_item.dart, app_routes.dart, app_l10n.dart, app_colors.dart, app_sizes.dart
 // EXPORTS: HomeScreen
-// PURPOSE: Entry screen — 3×4 grid of 12 learning sections, darunter fest die
-//          Suchleiste mit Filterknopf (start_suchleiste.dart)
+// PURPOSE: Entry screen — 3×4 grid of 12 learning sections, direkt darunter
+//          die Suchleiste mit Filterknopf (start_suchleiste.dart)
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import '../../../core/constants/app_colors.dart';
@@ -21,7 +21,6 @@ class HomeScreen extends StatelessWidget {
     final sections = _sections(context);
 
     return Scaffold(
-      bottomNavigationBar: const StartSuchleiste(),
       body: SafeArea(
         child: CustomScrollView(
           slivers: [
@@ -60,6 +59,7 @@ class HomeScreen extends StatelessWidget {
                 ),
               ),
             ),
+            const SliverToBoxAdapter(child: StartSuchleiste()),
           ],
         ),
       ),

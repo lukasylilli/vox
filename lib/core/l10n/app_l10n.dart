@@ -35,6 +35,11 @@ class AppL10n {
   static String ts(String key) =>
       _s[activeLang]?[key] ?? _s['en']![key] ?? key;
 
+  /// Text in einer bestimmten Sprache — für Daten, die beide Sprachen
+  /// zugleich brauchen (globale Suche).
+  static String inSprache(String lang, String key) =>
+      _s[lang]?[key] ?? _s['en']![key] ?? key;
+
   /// Liest `<base>_en` im EN-Modus aus einer JSON-Map, Fallback `<base>_fa`.
   /// فاز L3 — Standard für alle Content-JSON-Reads in Screens.
   static String loc(BuildContext context, Map<String, dynamic> m, String base) =>

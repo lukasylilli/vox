@@ -1,7 +1,7 @@
 // FILE: lib/features/home/widgets/start_suchleiste.dart
-// PHASE: Suchleiste der Startseite (Lukas 2027-01-01: «بیارش کاملا پایین
-//        صفحه و تبدیل کن به سرچ بار همراه دکمه فیلتر کنارش»)
-// PURPOSE: Feste Leiste ganz unten auf der Startseite: Suchfeld («چی
+// PHASE: Suchleiste der Startseite (Lukas 2027-01-01)
+// PURPOSE: Unter den Kacheln der Startseite, ohne Trennlinie und eigenen
+//          Hintergrund, im Aussehen der Suche in Wortschatz: Suchfeld («چی
 //          میخوای؟») und daneben der Filterknopf. Das Feld öffnet die
 //          globale Suche, wo sofort getippt wird; der Filter gilt dort.
 import 'package:flutter/material.dart';
@@ -33,36 +33,26 @@ class _StartSuchleisteState extends ConsumerState<StartSuchleiste> {
 
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: cs.surface,
-        border: Border(top: BorderSide(color: cs.outlineVariant)),
-      ),
-      child: SafeArea(
-        top: false,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(
-              horizontal: AppSizes.gridPadding, vertical: AppSizes.sm),
-          child: Row(
-            children: [
-              Expanded(
-                child: VoxSearchField(
-                  key: const ValueKey('start_such_feld'),
-                  controller: _ctrl,
-                  hint: AppL10n.t(context, 'start_such_hinweis'),
-                  onTap: () => context.push(AppRoutes.search),
-                ),
-              ),
-              const SizedBox(width: AppSizes.sm),
-              FilterKnopf(
-                key: const ValueKey('start_filter_knopf'),
-                aktiv: ref.watch(suchFilterProvider).anzahlAktiv,
-                onPressed: () => context.push(AppRoutes.suchFilter()),
-              ),
-            ],
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
+          AppSizes.gridPadding, 0, AppSizes.gridPadding, AppSizes.lg),
+      child: Row(
+        children: [
+          Expanded(
+            child: VoxSearchField(
+              key: const ValueKey('start_such_feld'),
+              controller: _ctrl,
+              hint: AppL10n.t(context, 'start_such_hinweis'),
+              onTap: () => context.push(AppRoutes.search),
+            ),
           ),
-        ),
+          const SizedBox(width: AppSizes.sm),
+          FilterKnopf(
+            key: const ValueKey('start_filter_knopf'),
+            aktiv: ref.watch(suchFilterProvider).anzahlAktiv,
+            onPressed: () => context.push(AppRoutes.suchFilter()),
+          ),
+        ],
       ),
     );
   }
