@@ -19292,14 +19292,14 @@
     },
     {
      "id": "block-3",
-     "headingDE": "Perfekt, Plusquamperfekt, Futur I",
-     "headingFA": "Perfekt، Plusquamperfekt، Futur I",
-     "headingEN": "Perfect, past perfect, future",
-     "bodyDE": "Am Ende stehen drei Verben: Partizip II + werden + Modalverb. Das Auto hat repariert werden müssen. Der Fehler hat korrigiert werden müssen. Plusquamperfekt mit 'hatte', Futur I mit 'wird'. Es heißt 'werden', nicht 'worden'.",
+     "headingDE": "Perfekt: selten",
+     "headingFA": "Perfekt: کم به کار می‌رود",
+     "headingEN": "Perfekt: rare",
+     "bodyDE": "Im Perfekt stehen am Ende drei Verben: Partizip II + werden + Modalverb im Infinitiv: Der Fehler hat korrigiert werden müssen. Meistens nimmt man lieber das Präteritum: Das Auto musste repariert werden.",
      "teile": [
       {
-       "fa": "آخر جمله سه فعل می‌آید: Partizip II + werden + فعل وجهی.",
-       "en": "Three verbs stand at the end: Partizip II + werden + modal verb."
+       "fa": "آخر جمله سه فعل می‌آید: Partizip II، بعد werden، بعد مصدر فعل وجهی. اینجا werden درست است، نه worden:",
+       "en": "There are three verbs at the end: Partizip II, then werden, then the modal infinitive. It is werden here, not worden:"
       },
       {
        "de": "Das Auto hat **repariert werden müssen**.",
@@ -19307,8 +19307,8 @@
        "en": "The car had to be repaired.",
        "symbole": [
         "hat=v.wl",
-        "repariert=v.k.p2",
-        "werden=v.wl"
+        "werden=v.wl",
+        "müssen=v.wo"
        ]
       },
       {
@@ -19317,13 +19317,26 @@
        "en": "The mistake had to be corrected.",
        "symbole": [
         "hat=v.wl",
-        "korrigiert=v.k.p2",
         "werden=v.wl"
        ]
       },
       {
-       "fa": "Plusquamperfekt با hatte و Futur I با wird ساخته می‌شود. اینجا werden درست است، نه worden.",
-       "en": "Past perfect with 'hatte', future with 'wird'. It is 'werden', not 'worden'."
+       "de": "Das Auto hat repariert worden müssen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در عمل بیشتر Präteritum می‌گویند:",
+       "en": "In practice people prefer the Präteritum:"
+      },
+      {
+       "de": "Das Auto **musste** repariert werden.",
+       "fa": "ماشین باید تعمیر می‌شد.",
+       "en": "The car had to be repaired.",
+       "symbole": [
+        "werden=v.wl"
+       ]
       }
      ]
     },
@@ -19332,65 +19345,99 @@
      "headingDE": "Vom Aktiv zum Passiv",
      "headingFA": "از معلوم به مجهول",
      "headingEN": "From active to passive",
-     "bodyDE": "Man muss den Patienten operieren. ⇒ Der Patient muss operiert werden. Der Akkusativ wird zum Nominativ, 'man' fällt weg. 'wollen' passt meistens nicht: Aus 'Man will das Haus verkaufen' wird 'Das Haus soll verkauft werden'.",
+     "bodyDE": "Der Akkusativ wird zum Subjekt, man fällt weg. Das Modalverb richtet sich nach dem neuen Subjekt.",
      "teile": [
+      {
+       "fa": "مفعول Akkusativ فاعل می‌شود و man حذف می‌شود. فعل وجهی با فاعل تازه جور می‌آید:",
+       "en": "The Akkusativ object becomes the subject and man disappears. The modal verb agrees with the new subject:"
+      },
       {
        "de": "Man muss **den Patienten** operieren.",
        "fa": "باید بیمار را عمل کنند.",
        "en": "They have to operate on the patient.",
-       "analyse": [
-        {
-         "de": "Aktiv",
-         "fa": "معلوم",
-         "en": "active"
-        }
+       "symbole": [
+        "muss=v.wo"
        ]
       },
       {
        "de": "**Der Patient** muss **operiert werden**.",
        "fa": "بیمار باید عمل شود.",
        "en": "The patient has to be operated on.",
-       "analyse": [
-        {
-         "de": "Passiv",
-         "fa": "مجهول",
-         "en": "passive"
-        }
-       ],
        "symbole": [
-        "operiert=v.k.p2",
+        "muss=v.wo",
         "werden=v.wl"
        ]
       },
       {
-       "fa": "مفعول Akkusativ می‌شود Nominativ و man حذف می‌شود. wollen معمولاً در مجهول جور درنمی‌آید و به‌جایش sollen می‌آید:",
-       "en": "The Akkusativ object becomes the Nominativ and man disappears. wollen usually doesn't fit in the passive; sollen takes its place:"
+       "de": "**Die Patienten müssen** operiert werden.",
+       "fa": "بیمارها باید عمل شوند.",
+       "en": "The patients have to be operated on.",
+       "symbole": [
+        "müssen=v.wo",
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Eigentlich müsste, könnte, sollte",
+     "headingFA": "در اصل: müsste، könnte و sollte",
+     "headingEN": "Actually: müsste, könnte, sollte",
+     "bodyDE": "Mit dem Konjunktiv II sagt man, was richtig oder möglich wäre, aber nicht passiert. Oft beginnt der Satz mit eigentlich.",
+     "teile": [
+      {
+       "fa": "برای کاری که درست یا ممکن است، ولی انجام نمی‌شود:",
+       "en": "For something that would be right or possible but is not happening:"
       },
       {
-       "de": "Man **will** das Haus verkaufen.",
-       "fa": "می‌خواهند خانه را بفروشند.",
-       "en": "They want to sell the house.",
-       "analyse": [
-        {
-         "de": "Aktiv",
-         "fa": "معلوم",
-         "en": "active"
-        }
+       "de": "Eigentlich **müsste** der Flur jeden Tag **gewischt werden**.",
+       "fa": "در اصل راهرو باید هر روز تی کشیده شود.",
+       "en": "The corridor should really be mopped every day.",
+       "symbole": [
+        "müsste=v.w.k2",
+        "werden=v.wl"
        ]
       },
       {
-       "de": "Das Haus **soll** verkauft werden.",
-       "fa": "قرار است خانه فروخته شود.",
-       "en": "The house is to be sold.",
-       "analyse": [
-        {
-         "de": "Passiv",
-         "fa": "مجهول",
-         "en": "passive"
-        }
-       ],
+       "de": "Eigentlich **könnten** die Lampen **ausgeschaltet werden**.",
+       "fa": "در اصل می‌شود چراغ‌ها را خاموش کرد.",
+       "en": "The lamps could actually be switched off.",
        "symbole": [
-        "verkauft=v.k.p2",
+        "könnten=v.w.k2",
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Im Nebensatz und in der indirekten Rede",
+     "headingFA": "در جمله‌ی فرعی و نقل قول",
+     "headingEN": "In subordinate clauses and reported speech",
+     "bodyDE": "Im Nebensatz steht das Modalverb ganz am Ende: weil das Auto repariert werden musste. In der indirekten Rede steht müsse, könne, dürfe, solle.",
+     "teile": [
+      {
+       "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است:",
+       "en": "In a subordinate clause the modal verb comes last of all:"
+      },
+      {
+       "de": "Ich bin zu spät, weil das Rad noch **aufgepumpt werden musste**.",
+       "fa": "دیر کردم، چون اول باید چرخ باد می‌شد.",
+       "en": "I am late because the bike still had to be pumped up.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      },
+      {
+       "fa": "در نقل قول رسمی شکل Konjunktiv I می‌آید:",
+       "en": "Formal reported speech uses the Konjunktiv I:"
+      },
+      {
+       "de": "Die Ärztin sagt, die Wunde **müsse genäht werden**.",
+       "fa": "دکتر می‌گوید زخم باید بخیه بخورد.",
+       "en": "The doctor says the wound has to be stitched.",
+       "symbole": [
         "werden=v.wl"
        ]
       }
@@ -19502,36 +19549,19 @@
     },
     {
      "id": "ex-6",
-     "german": "Viele Bäume werden gefällt werden müssen.",
-     "meaningFA": "درخت‌های زیادی باید قطع شوند.",
-     "meaningEN": "Many trees will have to be cut down.",
-     "noteDE": "Futur I",
-     "note": [
-      {
-       "analyse": [
-        {
-         "de": "werden … werden müssen",
-         "fa": "زمان Futur I",
-         "en": "future"
-        }
-       ]
-      }
-     ],
-     "symbole": [
-      "werden=v.wl",
-      "gefällt=v.k.p2"
-     ]
+     "german": "Eigentlich sollten die Blumen täglich gegossen werden.",
+     "meaningFA": "در اصل گل‌ها باید هر روز آب داده شوند.",
+     "meaningEN": "The flowers should really be watered every day."
     }
    ],
    "tables": [
     {
      "id": "table-1",
-     "titleDE": "Alle Zeiten",
-     "titleFA": "همه‌ی زمان‌ها",
-     "titleEN": "All tenses",
+     "titleDE": "Die wichtigsten Formen",
+     "titleFA": "شکل‌های مهم",
+     "titleEN": "The most important forms",
      "style": "simple",
      "columns": [
-      "Zeit",
       "Satz"
      ],
      "rows": [
@@ -19548,21 +19578,21 @@
        ]
       },
       {
-       "rowLabel": "Perfekt",
+       "rowLabel": "Perfekt (selten)",
        "cells": [
         "Das Auto hat repariert werden müssen."
        ]
       },
       {
-       "rowLabel": "Plusquamperfekt",
+       "rowLabel": "Konjunktiv II",
        "cells": [
-        "Das Auto hatte repariert werden müssen."
+        "Das Auto müsste repariert werden."
        ]
       },
       {
-       "rowLabel": "Futur I",
+       "rowLabel": "Konjunktiv I",
        "cells": [
-        "Das Auto wird repariert werden müssen."
+        "Er sagt, das Auto müsse repariert werden."
        ]
       }
      ]
@@ -19571,7 +19601,8 @@
    "relatedSlugs": [
     "vorgangspassiv",
     "passiversatz",
-    "modalverben-verbalkomplex"
+    "modalverben-verbalkomplex",
+    "passiv-mit-modalverb-genauer"
    ],
    "exerciseSlugs": [
     "ex-mvpas-1",
@@ -19581,7 +19612,444 @@
     "ex-mvpas-5",
     "ex-mvpas-6",
     "ex-mvpas-7",
-    "ex-mvpas-8"
+    "ex-mvpas-8",
+    "ex-passiv-mit-modalverb-k1",
+    "ex-passiv-mit-modalverb-k2",
+    "ex-passiv-mit-modalverb-k3",
+    "ex-passiv-mit-modalverb-k4",
+    "ex-passiv-mit-modalverb-k5",
+    "ex-passiv-mit-modalverb-k6",
+    "ex-passiv-mit-modalverb-k7",
+    "ex-passiv-mit-modalverb-k8",
+    "ex-passiv-mit-modalverb-k9",
+    "ex-passiv-mit-modalverb-k10",
+    "ex-passiv-mit-modalverb-k11",
+    "ex-passiv-mit-modalverb-k12",
+    "ex-passiv-mit-modalverb-k13",
+    "ex-passiv-mit-modalverb-k14",
+    "ex-passiv-mit-modalverb-k15",
+    "ex-passiv-mit-modalverb-k16",
+    "ex-passiv-mit-modalverb-k17",
+    "ex-passiv-mit-modalverb-k18",
+    "ex-passiv-mit-modalverb-k19",
+    "ex-passiv-mit-modalverb-k20",
+    "ex-passiv-mit-modalverb-k21",
+    "ex-passiv-mit-modalverb-k22",
+    "ex-passiv-mit-modalverb-k23",
+    "ex-passiv-mit-modalverb-k24",
+    "ex-passiv-mit-modalverb-k25",
+    "ex-passiv-mit-modalverb-k26",
+    "ex-passiv-mit-modalverb-k27",
+    "ex-passiv-mit-modalverb-k28",
+    "ex-passiv-mit-modalverb-k29",
+    "ex-passiv-mit-modalverb-k30",
+    "ex-passiv-mit-modalverb-k31",
+    "ex-passiv-mit-modalverb-k32",
+    "ex-passiv-mit-modalverb-k33",
+    "ex-passiv-mit-modalverb-k34"
+   ]
+  },
+  {
+   "id": "passiv-mit-modalverb-genauer",
+   "slug": "passiv-mit-modalverb-genauer",
+   "titleDE": "Das hätte längst erledigt werden müssen: Passiv mit Modalverb genauer",
+   "titleFA": "مجهول با فعل وجهی دقیق‌تر: همه‌ی زمان‌ها، جمله‌ی فرعی، نقل قول",
+   "titleEN": "Passive with a modal verb in detail: all tenses, subordinate clauses, reported speech",
+   "levels": [
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Drei Verben am Ende: hatte und wird",
+     "headingFA": "سه فعل در آخر: با hatte و wird",
+     "headingEN": "Three verbs at the end: hatte and wird",
+     "bodyDE": "Im Plusquamperfekt und im Futur I bleibt das Ende gleich: Partizip II + werden + Modalverb. Nur das erste Verb wechselt. Statt des Plusquamperfekts nimmt man oft das Präteritum.",
+     "teile": [
+      {
+       "fa": "آخر جمله همیشه یکی است، فقط فعل جای دوم عوض می‌شود:",
+       "en": "The end is always the same, only the verb in position 2 changes:"
+      },
+      {
+       "de": "Der Weg **hatte gesperrt werden müssen**.",
+       "fa": "راه را مجبور شده بودند ببندند.",
+       "en": "The path had had to be closed.",
+       "symbole": [
+        "hatte=v.w.pt",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "de": "Der Weg **wird gesperrt werden müssen**.",
+       "fa": "راه را باید ببندند.",
+       "en": "The path will have to be closed.",
+       "symbole": [
+        "wird=v.wl",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "fa": "شکل Futur II خیلی کم دیده می‌شود:",
+       "en": "The Futur II is hardly ever used:"
+      },
+      {
+       "de": "Der Weg **wird gesperrt worden sein müssen**.",
+       "fa": "راه لابد باید بسته شده باشد.",
+       "en": "The path will have had to be closed.",
+       "symbole": [
+        "wird=v.wl",
+        "worden=v.w.p2",
+        "müssen=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Zu spät: hätte … werden müssen",
+     "headingFA": "دیر شده: hätte … werden müssen",
+     "headingEN": "Too late: hätte … werden müssen",
+     "bodyDE": "Der Konjunktiv II der Vergangenheit sagt: Es war nötig oder möglich, aber es ist nicht passiert. Oft steht schon längst dabei.",
+     "teile": [
+      {
+       "fa": "کاری که لازم یا ممکن بود، ولی انجام نشد:",
+       "en": "Something that was necessary or possible but did not happen:"
+      },
+      {
+       "de": "Die Rechnung **hätte** schon längst **bezahlt werden müssen**.",
+       "fa": "صورت‌حساب باید مدت‌ها پیش پرداخت می‌شد.",
+       "en": "The bill should have been paid long ago.",
+       "symbole": [
+        "hätte=v.w.k2",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "fa": "سه قدم را با هم مقایسه کن:",
+       "en": "Compare the three steps:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "könnte morgen bezahlt werden",
+         "fa": "ممکن است، عجله نیست",
+         "en": "possible, no hurry"
+        },
+        {
+         "de": "müsste sofort bezahlt werden",
+         "fa": "همین حالا لازم است",
+         "en": "needed right now"
+        },
+        {
+         "de": "hätte bezahlt werden müssen",
+         "fa": "دیگر دیر شده",
+         "en": "it is already too late"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Im Nebensatz: das erste Verb vor die drei",
+     "headingFA": "در جمله‌ی فرعی: قبل از سه فعل",
+     "headingEN": "In a subordinate clause: in front of the three verbs",
+     "bodyDE": "Steht am Ende ein Modalverb im Infinitiv, kommen hätte, hatte und wird vor die ganze Gruppe. Das Präteritum steht dagegen normal am Ende: dass es bezahlt werden musste.",
+     "teile": [
+      {
+       "fa": "شکل‌های hätte، hatte و wird آخر نمی‌روند، بلکه قبل از هر سه فعل می‌آیند:",
+       "en": "hätte, hatte and wird do not go to the end but in front of all three verbs:"
+      },
+      {
+       "de": "Ich finde, dass die Rechnung **hätte bezahlt werden müssen**.",
+       "fa": "به نظرم صورت‌حساب باید پرداخت می‌شد.",
+       "en": "I think the bill should have been paid.",
+       "symbole": [
+        "hätte=v.w.k2",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "de": "Ich glaube, dass der Weg **wird gesperrt werden müssen**.",
+       "fa": "فکر می‌کنم راه را باید ببندند.",
+       "en": "I believe the path will have to be closed.",
+       "symbole": [
+        "wird=v.wl",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "de": "Ich finde, dass die Rechnung bezahlt werden müssen hätte.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "با Präteritum همه چیز عادی است:",
+       "en": "With the Präteritum everything is normal:"
+      },
+      {
+       "de": "Ich weiß, dass der Weg **gesperrt werden musste**.",
+       "fa": "می‌دانم که راه باید بسته می‌شد.",
+       "en": "I know that the path had to be closed.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Indirekte Rede: müsse und habe … müssen",
+     "headingFA": "نقل قول: müsse و habe … müssen",
+     "headingEN": "Reported speech: müsse and habe … müssen",
+     "bodyDE": "Geht es um jetzt, steht müsse, könne, dürfe. Geht es um früher, steht habe + Partizip II + werden + Modalverb. In der Mehrzahl nimmt man müssten, könnten und hätten.",
+     "teile": [
+      {
+       "fa": "درباره‌ی حال:",
+       "en": "About the present:"
+      },
+      {
+       "de": "Der Trainer sagt, das Spiel **müsse verschoben werden**.",
+       "fa": "مربی می‌گوید بازی باید عقب بیفتد.",
+       "en": "The coach says the match has to be postponed.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      },
+      {
+       "fa": "درباره‌ی گذشته:",
+       "en": "About the past:"
+      },
+      {
+       "de": "Der Trainer sagt, das Spiel **habe verschoben werden müssen**.",
+       "fa": "مربی می‌گوید بازی باید عقب می‌افتاد.",
+       "en": "The coach says the match had to be postponed.",
+       "symbole": [
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      },
+      {
+       "fa": "در جمع hätten می‌آید:",
+       "en": "In the plural use hätten:"
+      },
+      {
+       "de": "Er sagt, zwei Spiele **hätten verschoben werden müssen**.",
+       "fa": "می‌گوید دو بازی باید عقب می‌افتاد.",
+       "en": "He says two matches had to be postponed.",
+       "symbole": [
+        "hätten=v.w.k2",
+        "werden=v.wl",
+        "müssen=v.wo"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Aus wollen wird sollen",
+     "headingFA": "wollen می‌شود sollen",
+     "headingEN": "wollen becomes sollen",
+     "bodyDE": "Im Aktiv will jemand etwas. Im Passiv ist das Subjekt eine Sache, und eine Sache will nichts. Deshalb steht dort sollen.",
+     "teile": [
+      {
+       "fa": "یک چیز نمی‌تواند بخواهد. پس در مجهول به‌جای wollen فعل sollen می‌آید:",
+       "en": "A thing cannot want anything. So the passive uses sollen instead of wollen:"
+      },
+      {
+       "de": "Man **will** im Park ein Café eröffnen.",
+       "fa": "می‌خواهند در پارک یک کافه باز کنند.",
+       "en": "They want to open a café in the park."
+      },
+      {
+       "de": "Im Park **soll** ein Café **eröffnet werden**.",
+       "fa": "قرار است در پارک یک کافه باز شود.",
+       "en": "A café is to be opened in the park.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Termin hätte rechtzeitig abgesagt werden müssen.",
+     "meaningFA": "وقت باید به‌موقع لغو می‌شد.",
+     "meaningEN": "The appointment should have been cancelled in time.",
+     "symbole": [
+      "hätte=v.w.k2",
+      "werden=v.wl",
+      "müssen=v.wo"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Preise werden bald erhöht werden müssen.",
+     "meaningFA": "قیمت‌ها را به‌زودی باید بالا ببرند.",
+     "meaningEN": "Prices will soon have to be raised.",
+     "symbole": [
+      "werden=v.wl",
+      "müssen=v.wo"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Es ist schade, dass der Baum hat gefällt werden müssen.",
+     "meaningFA": "حیف که درخت باید بریده می‌شد.",
+     "meaningEN": "It is a pity that the tree had to be cut down.",
+     "symbole": [
+      "ist=v.wl",
+      "hat=v.wl",
+      "werden=v.wl",
+      "müssen=v.wo"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Firma teilt mit, der Fehler habe behoben werden können.",
+     "meaningFA": "شرکت اعلام می‌کند که خطا را توانسته‌اند رفع کنند.",
+     "meaningEN": "The company says the fault could be fixed.",
+     "symbole": [
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Am Bahnhof soll ein Hotel gebaut werden.",
+     "meaningFA": "قرار است کنار ایستگاه یک هتل ساخته شود.",
+     "meaningEN": "A hotel is to be built at the station.",
+     "symbole": [
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Aufzug hatte mehrmals repariert werden müssen.",
+     "meaningFA": "آسانسور چند بار لازم شده بود تعمیر شود.",
+     "meaningEN": "The lift had needed to be repaired several times.",
+     "symbole": [
+      "hatte=v.w.pt",
+      "werden=v.wl",
+      "müssen=v.wo"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Passiv mit Modalverb: alle Formen",
+     "titleFA": "مجهول با فعل وجهی: همه‌ی شکل‌ها",
+     "titleEN": "Passive with a modal verb: all forms",
+     "style": "simple",
+     "columns": [
+      "Hauptsatz",
+      "Nebensatz"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "es musste gemacht werden",
+        "…, dass es gemacht werden musste"
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "es hatte gemacht werden müssen",
+        "…, dass es hatte gemacht werden müssen"
+       ]
+      },
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "es wird gemacht werden müssen",
+        "…, dass es wird gemacht werden müssen"
+       ]
+      },
+      {
+       "rowLabel": "Konjunktiv II, früher",
+       "cells": [
+        "es hätte gemacht werden müssen",
+        "…, dass es hätte gemacht werden müssen"
+       ]
+      },
+      {
+       "rowLabel": "Konjunktiv I, früher",
+       "cells": [
+        "es habe gemacht werden müssen",
+        "…, dass es habe gemacht werden müssen"
+       ]
+      }
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "passiv-mit-modalverb",
+    "konjunktiv-2-passiv",
+    "haette-im-nebensatz",
+    "modalverben-indirekte-rede"
+   ],
+   "exerciseSlugs": [
+    "ex-passiv-mit-modalverb-genauer-k1",
+    "ex-passiv-mit-modalverb-genauer-k2",
+    "ex-passiv-mit-modalverb-genauer-k3",
+    "ex-passiv-mit-modalverb-genauer-k4",
+    "ex-passiv-mit-modalverb-genauer-k5",
+    "ex-passiv-mit-modalverb-genauer-k6",
+    "ex-passiv-mit-modalverb-genauer-k7",
+    "ex-passiv-mit-modalverb-genauer-k8",
+    "ex-passiv-mit-modalverb-genauer-k9",
+    "ex-passiv-mit-modalverb-genauer-k10",
+    "ex-passiv-mit-modalverb-genauer-k11",
+    "ex-passiv-mit-modalverb-genauer-k12",
+    "ex-passiv-mit-modalverb-genauer-k13",
+    "ex-passiv-mit-modalverb-genauer-k14",
+    "ex-passiv-mit-modalverb-genauer-k15",
+    "ex-passiv-mit-modalverb-genauer-k16",
+    "ex-passiv-mit-modalverb-genauer-k17",
+    "ex-passiv-mit-modalverb-genauer-k18",
+    "ex-passiv-mit-modalverb-genauer-k19",
+    "ex-passiv-mit-modalverb-genauer-k20",
+    "ex-passiv-mit-modalverb-genauer-k21",
+    "ex-passiv-mit-modalverb-genauer-k22",
+    "ex-passiv-mit-modalverb-genauer-k23",
+    "ex-passiv-mit-modalverb-genauer-k24",
+    "ex-passiv-mit-modalverb-genauer-k25",
+    "ex-passiv-mit-modalverb-genauer-k26",
+    "ex-passiv-mit-modalverb-genauer-k27",
+    "ex-passiv-mit-modalverb-genauer-k28",
+    "ex-passiv-mit-modalverb-genauer-k29",
+    "ex-passiv-mit-modalverb-genauer-k30",
+    "ex-passiv-mit-modalverb-genauer-k31",
+    "ex-passiv-mit-modalverb-genauer-k32",
+    "ex-passiv-mit-modalverb-genauer-k33",
+    "ex-passiv-mit-modalverb-genauer-k34",
+    "ex-passiv-mit-modalverb-genauer-k35",
+    "ex-passiv-mit-modalverb-genauer-k36",
+    "ex-passiv-mit-modalverb-genauer-k37",
+    "ex-passiv-mit-modalverb-genauer-k38",
+    "ex-passiv-mit-modalverb-genauer-k39",
+    "ex-passiv-mit-modalverb-genauer-k40",
+    "ex-passiv-mit-modalverb-genauer-k41",
+    "ex-passiv-mit-modalverb-genauer-k42",
+    "ex-passiv-mit-modalverb-genauer-k43",
+    "ex-passiv-mit-modalverb-genauer-k44",
+    "ex-passiv-mit-modalverb-genauer-k45",
+    "ex-passiv-mit-modalverb-genauer-k46",
+    "ex-passiv-mit-modalverb-genauer-k47",
+    "ex-passiv-mit-modalverb-genauer-k48",
+    "ex-passiv-mit-modalverb-genauer-k49"
    ]
   },
   {
@@ -39436,12 +39904,12 @@
       "right": "Perfekt"
      },
      {
-      "left": "Das wird geändert werden können.",
-      "right": "Futur I"
+      "left": "Das müsste geändert werden.",
+      "right": "Konjunktiv II"
      }
     ]
    },
-   "explanationAfterAnswerDE": "kann: Präsens · konnte: Präteritum · hat: Perfekt · wird: Futur I.",
+   "explanationAfterAnswerDE": "kann: Präsens · konnte: Präteritum · hat: Perfekt · müsste: Konjunktiv II.",
    "erklaerung": [
     {
      "analyse": [
@@ -39461,9 +39929,9 @@
        "en": "perfect"
       },
       {
-       "de": "wird",
-       "fa": "Futur I",
-       "en": "future"
+       "de": "müsste",
+       "fa": "Konjunktiv II",
+       "en": "Konjunktiv II"
       }
      ]
     }
@@ -68661,6 +69129,2672 @@
      "de": "An deiner Stelle wäre ich in der Pause hinausgegangen. Jetzt regnet es.",
      "fa": "من جای تو بودم در زنگ تفریح بیرون می‌رفتم. حالا باران می‌آید.",
      "en": "In your place I would have gone out during the break. Now it's raining."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k1",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Anmeldung · müssen · heute · abgeben",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Die Anmeldung muss heute abgegeben werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Die Anmeldung muss heute abgegeben werden.",
+     "fa": "فرم ثبت‌نام باید امروز تحویل داده شود.",
+     "en": "The registration has to be handed in today."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k2",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "ich · wollen · jetzt nicht · stören",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Ich will jetzt nicht gestört werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Ich will jetzt nicht gestört werden.",
+     "fa": "الان نمی‌خواهم کسی مزاحمم شود.",
+     "en": "I don't want to be disturbed now."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k3",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Drucker · sollen · morgen · reparieren",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Der Drucker soll morgen repariert werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Der Drucker soll morgen repariert werden.",
+     "fa": "قرار است چاپگر فردا تعمیر شود.",
+     "en": "The printer is to be repaired tomorrow."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k4",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "du · können · um neun · untersuchen",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Du kannst um neun untersucht werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Du kannst um neun untersucht werden.",
+     "fa": "می‌توانند ساعت نه معاینه‌ات کنند.",
+     "en": "You can be examined at nine."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k5",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wir · möchten · pünktlich · bezahlen",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Wir möchten pünktlich bezahlt werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Wir möchten pünktlich bezahlt werden.",
+     "fa": "می‌خواهیم حقوقمان سر وقت پرداخت شود.",
+     "en": "We would like to be paid on time."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k6",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "was · dürfen · im Flugzeug nicht · mitnehmen · ?",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens in dieser Reihenfolge, das Modalverb steht auf Position 2. Schreib den ganzen Satz.",
+    "instructionFA": "با همین ترتیب یک جمله‌ی مجهول در زمان حال بساز؛ فعل وجهی جای دوم می‌آید. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence in this order, with the modal verb in position 2. Write the whole sentence.",
+    "correctAnswer": "Was darf im Flugzeug nicht mitgenommen werden?"
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Was darf im Flugzeug nicht mitgenommen werden?",
+     "fa": "چه چیزی را نباید با خود به هواپیما برد؟",
+     "en": "What must not be taken on the plane?"
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k7",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Hände desinfizieren! (die Hände · müssen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier müssen die Hände desinfiziert werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier müssen die Hände desinfiziert werden.",
+     "fa": "اینجا باید دست‌ها ضدعفونی شوند.",
+     "en": "Hands must be disinfected here."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k8",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Keine Tiere füttern! (keine Tiere · dürfen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier dürfen keine Tiere gefüttert werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier dürfen keine Tiere gefüttert werden.",
+     "fa": "اینجا نباید به حیوان‌ها غذا داد.",
+     "en": "Animals must not be fed here."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k9",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Ticket zeigen! (das Ticket · müssen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier muss das Ticket gezeigt werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier muss das Ticket gezeigt werden.",
+     "fa": "اینجا باید بلیت نشان داده شود.",
+     "en": "Tickets must be shown here."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k10",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Nicht telefonieren! (nicht · dürfen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf nicht telefoniert werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier darf nicht telefoniert werden.",
+     "fa": "اینجا نباید با تلفن حرف زد.",
+     "en": "Phone calls are not allowed here."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k11",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Bitte Schuhe ausziehen! (die Schuhe · sollen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier sollen die Schuhe ausgezogen werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier sollen die Schuhe ausgezogen werden.",
+     "fa": "اینجا باید کفش‌ها را درآورد.",
+     "en": "Shoes are to be taken off here."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k12",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Schild: Kein Eis im Museum! (kein Eis · dürfen · essen)",
+    "instructionDE": "Was steht auf dem Schild? Schreib einen Satz im Passiv. Beginne mit Hier. Schreib den ganzen Satz.",
+    "instructionFA": "روی تابلو چه نوشته است؟ یک جمله‌ی مجهول بساز. با Hier شروع کن. کل جمله را بنویس.",
+    "instructionEN": "What does the sign say? Write a passive sentence. Start with Hier. Write the whole sentence.",
+    "correctAnswer": "Hier darf kein Eis gegessen werden."
+   },
+   "explanationAfterAnswerDE": "Verbote: nicht dürfen oder kein + dürfen. Regeln: müssen oder sollen.",
+   "erklaerung": [
+    {
+     "fa": "ممنوعیت با nicht dürfen یا kein و dürfen گفته می‌شود، قانون با müssen یا sollen.",
+     "en": "Bans use nicht dürfen or kein with dürfen, rules use müssen or sollen."
+    },
+    {
+     "de": "Hier darf kein Eis gegessen werden.",
+     "fa": "اینجا نباید بستنی خورد.",
+     "en": "No ice cream may be eaten here."
+    }
+   ],
+   "symbole": [
+    "darf=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k13",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "matching",
+   "promptDE": "In welcher Reihenfolge? Ordne zu.",
+   "promptFA": "به چه ترتیبی؟ وصل کن.",
+   "promptEN": "In what order? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zuerst",
+      "right": "Die Maschine muss ausgepackt werden."
+     },
+     {
+      "left": "dann",
+      "right": "Der Wassertank muss gefüllt werden."
+     },
+     {
+      "left": "danach",
+      "right": "Der Kaffee kann gekocht werden."
+     },
+     {
+      "left": "am Ende",
+      "right": "Die Tasse muss gespült werden."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k14",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "zuerst · die Maschine · auspacken",
+    "instructionDE": "Schreib die Anleitung im Passiv mit müssen. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "راهنما را به‌صورت مجهول با müssen بنویس. ترتیب همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the instructions in the passive with müssen. Keep the order. Write the whole sentence.",
+    "correctAnswer": "Zuerst muss die Maschine ausgepackt werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Zuerst muss die Maschine ausgepackt werden.",
+     "fa": "اول باید دستگاه از جعبه درآورده شود.",
+     "en": "First the machine has to be unpacked."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k15",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "dann · der Wassertank · füllen",
+    "instructionDE": "Schreib die Anleitung im Passiv mit müssen. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "راهنما را به‌صورت مجهول با müssen بنویس. ترتیب همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the instructions in the passive with müssen. Keep the order. Write the whole sentence.",
+    "correctAnswer": "Dann muss der Wassertank gefüllt werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Dann muss der Wassertank gefüllt werden.",
+     "fa": "بعد باید مخزن آب پر شود.",
+     "en": "Then the water tank has to be filled."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k16",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "danach · das Kabel · einstecken",
+    "instructionDE": "Schreib die Anleitung im Passiv mit müssen. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "راهنما را به‌صورت مجهول با müssen بنویس. ترتیب همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the instructions in the passive with müssen. Keep the order. Write the whole sentence.",
+    "correctAnswer": "Danach muss das Kabel eingesteckt werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Danach muss das Kabel eingesteckt werden.",
+     "fa": "بعد از آن باید کابل وصل شود.",
+     "en": "After that the cable has to be plugged in."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k17",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "am Ende · beide Lampen · prüfen",
+    "instructionDE": "Schreib die Anleitung im Passiv mit müssen. Die Reihenfolge bleibt. Schreib den ganzen Satz.",
+    "instructionFA": "راهنما را به‌صورت مجهول با müssen بنویس. ترتیب همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the instructions in the passive with müssen. Keep the order. Write the whole sentence.",
+    "correctAnswer": "Am Ende müssen beide Lampen geprüft werden."
+   },
+   "explanationAfterAnswerDE": "Modalverb auf Position 2, am Ende Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی در جای دوم است و آخر جمله Partizip II و werden می‌آید.",
+     "en": "The modal verb is in position 2, the Partizip II and werden go to the end."
+    },
+    {
+     "de": "Am Ende müssen beide Lampen geprüft werden.",
+     "fa": "آخر سر باید هر دو چراغ کنترل شوند.",
+     "en": "At the end both lights have to be checked."
+    }
+   ],
+   "symbole": [
+    "müssen=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k18",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich wusste nicht, dass … (das Gerät · vorher · reinigen · müssen)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Ich wusste nicht, dass das Gerät vorher gereinigt werden musste."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Ich wusste nicht, dass das Gerät vorher gereinigt werden musste.",
+     "fa": "نمی‌دانستم که دستگاه باید قبلش تمیز می‌شد.",
+     "en": "I didn't know that the device had to be cleaned first."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k19",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hatte vergessen, dass … (der Stecker · zuerst · ziehen · müssen)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Ich hatte vergessen, dass der Stecker zuerst gezogen werden musste."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Ich hatte vergessen, dass der Stecker zuerst gezogen werden musste.",
+     "fa": "یادم رفته بود که اول باید دوشاخه کشیده می‌شد.",
+     "en": "I had forgotten that the plug had to be pulled out first."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k20",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich war verärgert, weil … (das Passwort · nicht · ändern · können)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Ich war verärgert, weil das Passwort nicht geändert werden konnte."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Ich war verärgert, weil das Passwort nicht geändert werden konnte.",
+     "fa": "عصبانی بودم، چون رمز را نمی‌شد عوض کرد.",
+     "en": "I was annoyed because the password could not be changed."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k21",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich hatte übersehen, dass … (der Deckel · nicht · öffnen · dürfen)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Ich hatte übersehen, dass der Deckel nicht geöffnet werden durfte."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Ich hatte übersehen, dass der Deckel nicht geöffnet werden durfte.",
+     "fa": "ندیده بودم که در دستگاه را نباید باز کرد.",
+     "en": "I had overlooked that the lid must not be opened."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k22",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir mussten warten, weil … (das Formular · neu · ausdrucken · müssen)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Wir mussten warten, weil das Formular neu ausgedruckt werden musste."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Wir mussten warten, weil das Formular neu ausgedruckt werden musste.",
+     "fa": "مجبور شدیم صبر کنیم، چون فرم باید دوباره چاپ می‌شد.",
+     "en": "We had to wait because the form had to be printed again."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k23",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ging nicht, weil … (die Batterien · noch · laden · müssen)",
+    "instructionDE": "Setze den Satz fort: Passiv im Präteritum mit dem Modalverb. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را ادامه بده: مجهول در Präteritum با فعل وجهی. کل جمله را بنویس.",
+    "instructionEN": "Complete the sentence: Präteritum passive with the modal verb. Write the whole sentence.",
+    "correctAnswer": "Es ging nicht, weil die Batterien noch geladen werden mussten."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Es ging nicht, weil die Batterien noch geladen werden mussten.",
+     "fa": "نمی‌شد، چون باتری‌ها اول باید شارژ می‌شدند.",
+     "en": "It didn't work because the batteries still had to be charged."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k24",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Garten wird selten benutzt. (können · öfter)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich könnte der Garten öfter benutzt werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich könnte der Garten öfter benutzt werden.",
+     "fa": "در اصل می‌شود از باغ بیشتر استفاده کرد.",
+     "en": "The garden could actually be used more often."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k25",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Fenster werden nicht geputzt. (müssen)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich müssten die Fenster geputzt werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich müssten die Fenster geputzt werden.",
+     "fa": "در اصل پنجره‌ها باید تمیز شوند.",
+     "en": "The windows should really be cleaned."
+    }
+   ],
+   "symbole": [
+    "müssten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k26",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kinder werden nicht gefragt. (sollen)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich sollten die Kinder gefragt werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich sollten die Kinder gefragt werden.",
+     "fa": "در اصل باید از بچه‌ها پرسید.",
+     "en": "The children should really be asked."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k27",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das alte Klavier wird nicht verkauft. (können)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich könnte das alte Klavier verkauft werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich könnte das alte Klavier verkauft werden.",
+     "fa": "در اصل می‌شود پیانوی قدیمی را فروخت.",
+     "en": "The old piano could actually be sold."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k28",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich werde nicht informiert. (müssen)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich müsste ich informiert werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich müsste ich informiert werden.",
+     "fa": "در اصل باید به من خبر بدهند.",
+     "en": "I should really be informed."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k29",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Müll wird nicht getrennt. (sollen)",
+    "instructionDE": "Was wäre richtig oder möglich? Beginne mit Eigentlich und benutze das Modalverb im Konjunktiv II. Schreib den ganzen Satz.",
+    "instructionFA": "چه چیزی درست یا ممکن بود؟ با Eigentlich شروع کن و فعل وجهی را در Konjunktiv II بیاور. کل جمله را بنویس.",
+    "instructionEN": "What would be right or possible? Start with Eigentlich and put the modal verb in the Konjunktiv II. Write the whole sentence.",
+    "correctAnswer": "Eigentlich sollte der Müll getrennt werden."
+   },
+   "explanationAfterAnswerDE": "Konjunktiv II des Modalverbs + Partizip II + werden.",
+   "erklaerung": [
+    {
+     "fa": "شکل Konjunktiv II فعل وجهی، بعد Partizip II و werden.",
+     "en": "The Konjunktiv II of the modal verb, then the Partizip II and werden."
+    },
+    {
+     "de": "Eigentlich sollte der Müll getrennt werden.",
+     "fa": "در اصل زباله باید تفکیک شود.",
+     "en": "The rubbish should really be separated."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k30",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv I.",
+   "promptFA": "شکل Konjunktiv I را کامل کن.",
+   "promptEN": "Complete with the Konjunktiv I form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Ärztin sagt, der Verband ___ täglich gewechselt werden.",
+    "correctAnswer": "müsse",
+    "alternatives": [
+     "müssen",
+     "muss"
+    ]
+   },
+   "explanationAfterAnswerDE": "In der indirekten Rede steht das Modalverb im Konjunktiv I: müsse, dürfe, könne.",
+   "erklaerung": [
+    {
+     "fa": "در نقل قول فعل وجهی در Konjunktiv I می‌آید: müsse، dürfe، könne.",
+     "en": "In reported speech the modal verb is in the Konjunktiv I: müsse, dürfe, könne."
+    },
+    {
+     "de": "Die Ärztin sagt, der Verband müsse täglich gewechselt werden.",
+     "fa": "دکتر می‌گوید پانسمان باید هر روز عوض شود.",
+     "en": "The doctor says the dressing has to be changed every day."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k31",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Form im Konjunktiv I.",
+   "promptFA": "شکل Konjunktiv I را کامل کن.",
+   "promptEN": "Complete with the Konjunktiv I form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hausmeister sagt, die Tür ___ nicht geöffnet werden.",
+    "correctAnswer": "dürfe",
+    "alternatives": [
+     "dürfen",
+     "darf"
+    ]
+   },
+   "explanationAfterAnswerDE": "In der indirekten Rede steht das Modalverb im Konjunktiv I: müsse, dürfe, könne.",
+   "erklaerung": [
+    {
+     "fa": "در نقل قول فعل وجهی در Konjunktiv I می‌آید: müsse، dürfe، könne.",
+     "en": "In reported speech the modal verb is in the Konjunktiv I: müsse, dürfe, könne."
+    },
+    {
+     "de": "Der Hausmeister sagt, die Tür dürfe nicht geöffnet werden.",
+     "fa": "سرایدار می‌گوید در را نباید باز کرد.",
+     "en": "The caretaker says the door must not be opened."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k32",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Flug hat verschoben werden ___.",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "gemusst",
+     "musste"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht das Modalverb als Infinitiv ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt فعل وجهی به شکل مصدر آخر جمله می‌آید.",
+     "en": "In the Perfekt the modal verb is an infinitive at the very end."
+    },
+    {
+     "de": "Der Flug hat verschoben werden müssen.",
+     "fa": "پرواز باید عقب می‌افتاد.",
+     "en": "The flight had to be postponed."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k33",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Straße hat gestern nicht geräumt ___ können.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "worden",
+     "geworden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht das Modalverb als Infinitiv ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt فعل وجهی به شکل مصدر آخر جمله می‌آید.",
+     "en": "In the Perfekt the modal verb is an infinitive at the very end."
+    },
+    {
+     "de": "Die Straße hat gestern nicht geräumt werden können.",
+     "fa": "دیروز نتوانستند خیابان را باز کنند.",
+     "en": "The road could not be cleared yesterday."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-k34",
+   "lessonSlug": "passiv-mit-modalverb",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich hoffe, dass der Zahn kann gerettet werden.",
+     "Ich hoffe, dass der Zahn gerettet kann werden.",
+     "Ich hoffe, dass der Zahn gerettet werden kann."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht das Modalverb ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی فعل وجهی آخر از همه است.",
+     "en": "In a subordinate clause the modal verb comes last of all."
+    },
+    {
+     "de": "Ich hoffe, dass der Zahn gerettet werden kann.",
+     "fa": "امیدوارم بشود دندان را نجات داد.",
+     "en": "I hope the tooth can be saved."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k1",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man musste das Treffen verschieben.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Das Treffen musste verschoben werden."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Das Treffen musste verschoben werden.",
+     "fa": "جلسه باید عقب می‌افتاد.",
+     "en": "The meeting had to be postponed."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k2",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hatte die Brücke sperren müssen.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Die Brücke hatte gesperrt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Die Brücke hatte gesperrt werden müssen.",
+     "fa": "پل را مجبور شده بودند ببندند.",
+     "en": "The bridge had had to be closed."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k3",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat den Hund retten können.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Der Hund hat gerettet werden können."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Der Hund hat gerettet werden können.",
+     "fa": "توانستند سگ را نجات دهند.",
+     "en": "The dog could be rescued."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k4",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man wird die Preise erhöhen müssen.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Die Preise werden erhöht werden müssen."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Die Preise werden erhöht werden müssen.",
+     "fa": "قیمت‌ها را باید بالا ببرند.",
+     "en": "Prices will have to be raised."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k5",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hätte die Wanderer warnen sollen.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Die Wanderer hätten gewarnt werden sollen."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Die Wanderer hätten gewarnt werden sollen.",
+     "fa": "باید به کوهنوردها هشدار داده می‌شد.",
+     "en": "The hikers should have been warned."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k6",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man konnte das Feuer nicht löschen.",
+    "instructionDE": "Schreib den Satz im Passiv. Die Zeit bleibt gleich. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. زمان همان می‌ماند. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Keep the tense. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Das Feuer konnte nicht gelöscht werden."
+   },
+   "explanationAfterAnswerDE": "Nur das erste Verb zeigt die Zeit, am Ende steht Partizip II + werden. Bei zusammengesetzten Zeiten folgt das Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "فقط فعل اول زمان را نشان می‌دهد و آخر جمله Partizip II و werden است. در زمان‌های مرکب بعدش مصدر فعل وجهی می‌آید.",
+     "en": "Only the first verb shows the tense, and the end is Partizip II and werden. In compound tenses the modal infinitive follows."
+    },
+    {
+     "de": "Das Feuer konnte nicht gelöscht werden.",
+     "fa": "نتوانستند آتش را خاموش کنند.",
+     "en": "The fire could not be put out."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k7",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem die Gleise ___, fuhren wieder Züge.",
+    "correctAnswer": "hatten repariert werden können",
+    "alternatives": [
+     "repariert werden können hatten",
+     "hatten repariert worden können"
+    ]
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Nachdem die Gleise hatten repariert werden können, fuhren wieder Züge.",
+     "fa": "بعد از اینکه توانستند ریل‌ها را تعمیر کنند، قطارها دوباره راه افتادند.",
+     "en": "After it had been possible to repair the tracks, trains ran again."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k8",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bevor die Gäste kamen, ___ die Tische gedeckt werden.",
+    "correctAnswer": "mussten",
+    "alternatives": [
+     "hatten",
+     "müssten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was vorher war, steht im Plusquamperfekt, sonst Präteritum. Das Präteritum steht im Nebensatz ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کاری که قبل‌تر بوده Plusquamperfekt است، بقیه Präteritum. شکل Präteritum در جمله‌ی فرعی آخر می‌آید.",
+     "en": "What happened earlier is in the Plusquamperfekt, the rest in the Präteritum. The Präteritum goes to the very end of a subordinate clause."
+    },
+    {
+     "de": "Bevor die Gäste kamen, mussten die Tische gedeckt werden.",
+     "fa": "قبل از آمدن مهمان‌ها میزها باید چیده می‌شد.",
+     "en": "Before the guests came, the tables had to be laid."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k9",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bevor das Museum ___, mussten alle Bilder versichert werden.",
+    "correctAnswer": "eröffnet werden konnte",
+    "alternatives": [
+     "konnte eröffnet werden",
+     "eröffnet worden konnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was vorher war, steht im Plusquamperfekt, sonst Präteritum. Das Präteritum steht im Nebensatz ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کاری که قبل‌تر بوده Plusquamperfekt است، بقیه Präteritum. شکل Präteritum در جمله‌ی فرعی آخر می‌آید.",
+     "en": "What happened earlier is in the Plusquamperfekt, the rest in the Präteritum. The Präteritum goes to the very end of a subordinate clause."
+    },
+    {
+     "de": "Bevor das Museum eröffnet werden konnte, mussten alle Bilder versichert werden.",
+     "fa": "قبل از اینکه بشود موزه را باز کرد، همه‌ی تابلوها باید بیمه می‌شد.",
+     "en": "Before the museum could be opened, all the pictures had to be insured."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k10",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem der Fehler ___, ging die Arbeit weiter.",
+    "correctAnswer": "hatte gefunden werden können",
+    "alternatives": [
+     "gefunden werden können hatte",
+     "hatte gefunden geworden können"
+    ]
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Nachdem der Fehler hatte gefunden werden können, ging die Arbeit weiter.",
+     "fa": "بعد از اینکه توانستند خطا را پیدا کنند، کار ادامه پیدا کرد.",
+     "en": "After it had been possible to find the mistake, work continued."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k11",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bevor sie entlassen werden durfte, ___ sie noch einmal untersucht werden.",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "hatte",
+     "müsse"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was vorher war, steht im Plusquamperfekt, sonst Präteritum. Das Präteritum steht im Nebensatz ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کاری که قبل‌تر بوده Plusquamperfekt است، بقیه Präteritum. شکل Präteritum در جمله‌ی فرعی آخر می‌آید.",
+     "en": "What happened earlier is in the Plusquamperfekt, the rest in the Präteritum. The Präteritum goes to the very end of a subordinate clause."
+    },
+    {
+     "de": "Bevor sie entlassen werden durfte, musste sie noch einmal untersucht werden.",
+     "fa": "قبل از مرخص شدن باید یک بار دیگر معاینه می‌شد.",
+     "en": "Before she was allowed to go home, she had to be examined once more."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k12",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem wochenlang Überstunden ___, wurde endlich neues Personal gesucht.",
+    "correctAnswer": "hatten gemacht werden müssen",
+    "alternatives": [
+     "gemacht werden müssen hatten",
+     "hatten gemacht worden müssen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Nachdem wochenlang Überstunden hatten gemacht werden müssen, wurde endlich neues Personal gesucht.",
+     "fa": "بعد از چند هفته اضافه‌کاری اجباری، بالاخره دنبال نیروی تازه گشتند.",
+     "en": "After overtime had had to be worked for weeks, new staff were finally sought."
+    }
+   ],
+   "symbole": [
+    "hatten=v.w.pt",
+    "werden=v.wl",
+    "müssen=v.wo",
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k13",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Sieger ___ erst gefeiert werden, nachdem alle Stimmen gezählt worden waren.",
+    "correctAnswer": "konnten",
+    "alternatives": [
+     "hatten",
+     "können"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was vorher war, steht im Plusquamperfekt, sonst Präteritum. Das Präteritum steht im Nebensatz ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کاری که قبل‌تر بوده Plusquamperfekt است، بقیه Präteritum. شکل Präteritum در جمله‌ی فرعی آخر می‌آید.",
+     "en": "What happened earlier is in the Plusquamperfekt, the rest in the Präteritum. The Präteritum goes to the very end of a subordinate clause."
+    },
+    {
+     "de": "Die Sieger konnten erst gefeiert werden, nachdem alle Stimmen gezählt worden waren.",
+     "fa": "برنده‌ها را تازه بعد از شمردن همه‌ی رأی‌ها توانستند جشن بگیرند.",
+     "en": "The winners could only be celebrated after all the votes had been counted."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "worden=v.w.p2",
+    "waren=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k14",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را کامل کن.",
+   "promptEN": "Complete with the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Raum wurde geheizt, damit dort gearbeitet werden ___.",
+    "correctAnswer": "konnte",
+    "alternatives": [
+     "können",
+     "gekonnt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Was vorher war, steht im Plusquamperfekt, sonst Präteritum. Das Präteritum steht im Nebensatz ganz am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کاری که قبل‌تر بوده Plusquamperfekt است، بقیه Präteritum. شکل Präteritum در جمله‌ی فرعی آخر می‌آید.",
+     "en": "What happened earlier is in the Plusquamperfekt, the rest in the Präteritum. The Präteritum goes to the very end of a subordinate clause."
+    },
+    {
+     "de": "Der Raum wurde geheizt, damit dort gearbeitet werden konnte.",
+     "fa": "اتاق را گرم کردند تا بشود آنجا کار کرد.",
+     "en": "The room was heated so that people could work there."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k15",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Programm muss geändert werden.",
+    "instructionDE": "Schreib den Satz im Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Futur I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the Futur I. Write the whole sentence.",
+    "correctAnswer": "Das Programm wird geändert werden müssen."
+   },
+   "explanationAfterAnswerDE": "Futur I: wird oder werden auf Position 2, am Ende Partizip II + werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "شکل Futur I: در جای دوم werden صرف‌شده و آخر جمله Partizip II، werden و فعل وجهی.",
+     "en": "Futur I: a form of werden in position 2, then Partizip II, werden and the modal verb at the end."
+    },
+    {
+     "de": "Das Programm wird geändert werden müssen.",
+     "fa": "برنامه باید عوض شود.",
+     "en": "The programme will have to be changed."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k16",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Daten können schneller gefunden werden.",
+    "instructionDE": "Schreib den Satz im Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Futur I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the Futur I. Write the whole sentence.",
+    "correctAnswer": "Die Daten werden schneller gefunden werden können."
+   },
+   "explanationAfterAnswerDE": "Futur I: wird oder werden auf Position 2, am Ende Partizip II + werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "شکل Futur I: در جای دوم werden صرف‌شده و آخر جمله Partizip II، werden و فعل وجهی.",
+     "en": "Futur I: a form of werden in position 2, then Partizip II, werden and the modal verb at the end."
+    },
+    {
+     "de": "Die Daten werden schneller gefunden werden können.",
+     "fa": "داده‌ها را می‌شود زودتر پیدا کرد.",
+     "en": "It will be possible to find the data faster."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k17",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Neue Geräte müssen gekauft werden.",
+    "instructionDE": "Schreib den Satz im Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Futur I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the Futur I. Write the whole sentence.",
+    "correctAnswer": "Neue Geräte werden gekauft werden müssen."
+   },
+   "explanationAfterAnswerDE": "Futur I: wird oder werden auf Position 2, am Ende Partizip II + werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "شکل Futur I: در جای دوم werden صرف‌شده و آخر جمله Partizip II، werden و فعل وجهی.",
+     "en": "Futur I: a form of werden in position 2, then Partizip II, werden and the modal verb at the end."
+    },
+    {
+     "de": "Neue Geräte werden gekauft werden müssen.",
+     "fa": "باید دستگاه‌های تازه خریده شود.",
+     "en": "New devices will have to be bought."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k18",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die alte Software kann nicht mehr benutzt werden.",
+    "instructionDE": "Schreib den Satz im Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Futur I بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the Futur I. Write the whole sentence.",
+    "correctAnswer": "Die alte Software wird nicht mehr benutzt werden können."
+   },
+   "explanationAfterAnswerDE": "Futur I: wird oder werden auf Position 2, am Ende Partizip II + werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "شکل Futur I: در جای دوم werden صرف‌شده و آخر جمله Partizip II، werden و فعل وجهی.",
+     "en": "Futur I: a form of werden in position 2, then Partizip II, werden and the modal verb at the end."
+    },
+    {
+     "de": "Die alte Software wird nicht mehr benutzt werden können.",
+     "fa": "دیگر نمی‌شود از نرم‌افزار قدیمی استفاده کرد.",
+     "en": "It will no longer be possible to use the old software."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k19",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Dach wird erneuert werden müssen. (Ich bin sicher, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich bin sicher, dass das Dach wird erneuert werden müssen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich bin sicher, dass das Dach wird erneuert werden müssen.",
+     "fa": "مطمئنم که سقف باید نو شود.",
+     "en": "I am sure that the roof will have to be replaced."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k20",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle Mitarbeiter werden geschult werden müssen. (Ich glaube, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich glaube, dass alle Mitarbeiter werden geschult werden müssen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich glaube, dass alle Mitarbeiter werden geschult werden müssen.",
+     "fa": "فکر می‌کنم همه‌ی کارمندها باید آموزش ببینند.",
+     "en": "I think all employees will have to be trained."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k21",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Termin wird verschoben werden müssen. (Ich fürchte, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich fürchte, dass der Termin wird verschoben werden müssen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich fürchte, dass der Termin wird verschoben werden müssen.",
+     "fa": "می‌ترسم که وقت باید عوض شود.",
+     "en": "I'm afraid the appointment will have to be postponed."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k22",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Wäsche · morgen · waschen",
+    "instructionDE": "Schreib einen Satz im Passiv mit könnte oder könnten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با könnte یا könnten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with könnte or könnten. Write the whole sentence.",
+    "correctAnswer": "Die Wäsche könnte morgen gewaschen werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Wäsche könnte morgen gewaschen werden.",
+     "fa": "لباس‌ها را می‌شود فردا شست.",
+     "en": "The laundry could be washed tomorrow."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k23",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Wäsche · schon längst · waschen",
+    "instructionDE": "Es ist zu spät: Schreib einen Satz im Passiv mit hätte oder hätten und müssen. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده: یک جمله‌ی مجهول با hätte یا hätten و müssen بساز. کل جمله را بنویس.",
+    "instructionEN": "It is too late: write a passive sentence with hätte or hätten and müssen. Write the whole sentence.",
+    "correctAnswer": "Die Wäsche hätte schon längst gewaschen werden müssen."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Wäsche hätte schon längst gewaschen werden müssen.",
+     "fa": "لباس‌ها باید مدت‌ها پیش شسته می‌شد.",
+     "en": "The laundry should have been washed long ago."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k24",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Wäsche · sofort · waschen",
+    "instructionDE": "Schreib einen Satz im Passiv mit müsste oder müssten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با müsste یا müssten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with müsste or müssten. Write the whole sentence.",
+    "correctAnswer": "Die Wäsche müsste sofort gewaschen werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Wäsche müsste sofort gewaschen werden.",
+     "fa": "لباس‌ها باید فوراً شسته شود.",
+     "en": "The laundry ought to be washed at once."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k25",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Brief · nach dem Essen · schreiben",
+    "instructionDE": "Schreib einen Satz im Passiv mit könnte oder könnten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با könnte یا könnten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with könnte or könnten. Write the whole sentence.",
+    "correctAnswer": "Der Brief könnte nach dem Essen geschrieben werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Der Brief könnte nach dem Essen geschrieben werden.",
+     "fa": "نامه را می‌شود بعد از غذا نوشت.",
+     "en": "The letter could be written after the meal."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k26",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Brief · schon gestern · schreiben",
+    "instructionDE": "Es ist zu spät: Schreib einen Satz im Passiv mit hätte oder hätten und müssen. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده: یک جمله‌ی مجهول با hätte یا hätten و müssen بساز. کل جمله را بنویس.",
+    "instructionEN": "It is too late: write a passive sentence with hätte or hätten and müssen. Write the whole sentence.",
+    "correctAnswer": "Der Brief hätte schon gestern geschrieben werden müssen."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Der Brief hätte schon gestern geschrieben werden müssen.",
+     "fa": "نامه باید همان دیروز نوشته می‌شد.",
+     "en": "The letter should have been written yesterday."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k27",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Brief · jetzt gleich · schreiben",
+    "instructionDE": "Schreib einen Satz im Passiv mit müsste oder müssten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با müsste یا müssten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with müsste or müssten. Write the whole sentence.",
+    "correctAnswer": "Der Brief müsste jetzt gleich geschrieben werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Der Brief müsste jetzt gleich geschrieben werden.",
+     "fa": "نامه باید همین حالا نوشته شود.",
+     "en": "The letter ought to be written right now."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k28",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Termine · nächste Woche · absagen",
+    "instructionDE": "Schreib einen Satz im Passiv mit könnte oder könnten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با könnte یا könnten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with könnte or könnten. Write the whole sentence.",
+    "correctAnswer": "Die Termine könnten nächste Woche abgesagt werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Termine könnten nächste Woche abgesagt werden.",
+     "fa": "وقت‌ها را می‌شود هفته‌ی آینده لغو کرد.",
+     "en": "The appointments could be cancelled next week."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k29",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Termine · schon vorige Woche · absagen",
+    "instructionDE": "Es ist zu spät: Schreib einen Satz im Passiv mit hätte oder hätten und müssen. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده: یک جمله‌ی مجهول با hätte یا hätten و müssen بساز. کل جمله را بنویس.",
+    "instructionEN": "It is too late: write a passive sentence with hätte or hätten and müssen. Write the whole sentence.",
+    "correctAnswer": "Die Termine hätten schon vorige Woche abgesagt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Termine hätten schon vorige Woche abgesagt werden müssen.",
+     "fa": "وقت‌ها باید همان هفته‌ی پیش لغو می‌شد.",
+     "en": "The appointments should have been cancelled last week."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k30",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Termine · noch heute · absagen",
+    "instructionDE": "Schreib einen Satz im Passiv mit müsste oder müssten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با müsste یا müssten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with müsste or müssten. Write the whole sentence.",
+    "correctAnswer": "Die Termine müssten noch heute abgesagt werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Die Termine müssten noch heute abgesagt werden.",
+     "fa": "وقت‌ها باید همین امروز لغو شود.",
+     "en": "The appointments ought to be cancelled today."
+    }
+   ],
+   "symbole": [
+    "müssten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k31",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "über den Streit · beim nächsten Treffen · sprechen",
+    "instructionDE": "Schreib einen Satz im Passiv mit könnte oder könnten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با könnte یا könnten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with könnte or könnten. Write the whole sentence.",
+    "correctAnswer": "Über den Streit könnte beim nächsten Treffen gesprochen werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Über den Streit könnte beim nächsten Treffen gesprochen werden.",
+     "fa": "درباره‌ی دعوا می‌شود در جلسه‌ی بعد حرف زد.",
+     "en": "The argument could be discussed at the next meeting."
+    }
+   ],
+   "symbole": [
+    "könnte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k32",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "über den Streit · schon längst · sprechen",
+    "instructionDE": "Es ist zu spät: Schreib einen Satz im Passiv mit hätte oder hätten und müssen. Schreib den ganzen Satz.",
+    "instructionFA": "دیگر دیر شده: یک جمله‌ی مجهول با hätte یا hätten و müssen بساز. کل جمله را بنویس.",
+    "instructionEN": "It is too late: write a passive sentence with hätte or hätten and müssen. Write the whole sentence.",
+    "correctAnswer": "Über den Streit hätte schon längst gesprochen werden müssen."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Über den Streit hätte schon längst gesprochen werden müssen.",
+     "fa": "باید خیلی زودتر درباره‌ی دعوا حرف زده می‌شد.",
+     "en": "The argument should have been discussed long ago."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k33",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "über den Streit · sofort · sprechen",
+    "instructionDE": "Schreib einen Satz im Passiv mit müsste oder müssten. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول با müsste یا müssten بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive sentence with müsste or müssten. Write the whole sentence.",
+    "correctAnswer": "Über den Streit müsste sofort gesprochen werden."
+   },
+   "explanationAfterAnswerDE": "Möglich: könnte. Jetzt nötig: müsste. Zu spät: hätte … werden müssen.",
+   "erklaerung": [
+    {
+     "fa": "ممکن: könnte. همین حالا لازم: müsste. دیگر دیر شده: hätte … werden müssen.",
+     "en": "Possible: könnte. Needed now: müsste. Too late: hätte … werden müssen."
+    },
+    {
+     "de": "Über den Streit müsste sofort gesprochen werden.",
+     "fa": "باید فوراً درباره‌ی دعوا حرف زد.",
+     "en": "The argument ought to be discussed at once."
+    }
+   ],
+   "symbole": [
+    "müsste=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k34",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Keller hätte schon längst aufgeräumt werden müssen. (Ich finde, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich finde, dass der Keller schon längst hätte aufgeräumt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich finde, dass der Keller schon längst hätte aufgeräumt werden müssen.",
+     "fa": "به نظرم زیرزمین باید مدت‌ها پیش مرتب می‌شد.",
+     "en": "I think the cellar should have been tidied up long ago."
+    }
+   ],
+   "symbole": [
+    "hätte=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k35",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Reifen hätten früher gewechselt werden müssen. (Ich denke, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich denke, dass die Reifen früher hätten gewechselt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich denke, dass die Reifen früher hätten gewechselt werden müssen.",
+     "fa": "فکر می‌کنم لاستیک‌ها باید زودتر عوض می‌شد.",
+     "en": "I think the tyres should have been changed earlier."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k36",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Nachbarn hätten gefragt werden sollen. (Ich meine, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Ich meine, dass die Nachbarn hätten gefragt werden sollen."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Ich meine, dass die Nachbarn hätten gefragt werden sollen.",
+     "fa": "به نظرم باید از همسایه‌ها سؤال می‌شد.",
+     "en": "In my view the neighbours should have been asked."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k37",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Unfall hätte verhindert werden können. (Es ist traurig, dass …)",
+    "instructionDE": "Beginne mit dem Satz in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با جمله‌ی داخل پرانتز شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Start with the words in brackets. Write the whole sentence.",
+    "correctAnswer": "Es ist traurig, dass der Unfall hätte verhindert werden können."
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    },
+    {
+     "de": "Es ist traurig, dass der Unfall hätte verhindert werden können.",
+     "fa": "ناراحت‌کننده است که می‌شد جلوی تصادف را گرفت.",
+     "en": "It is sad that the accident could have been prevented."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "hätte=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k38",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Direktor sagt: „Das Museum muss geschlossen werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Der Direktor sagt, das Museum müsse geschlossen werden."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Der Direktor sagt, das Museum müsse geschlossen werden.",
+     "fa": "مدیر می‌گوید موزه باید بسته شود.",
+     "en": "The director says the museum has to be closed."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k39",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Leiterin sagt: „Alle Räume können genutzt werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Die Leiterin sagt, alle Räume könnten genutzt werden."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Die Leiterin sagt, alle Räume könnten genutzt werden.",
+     "fa": "مدیر می‌گوید از همه‌ی اتاق‌ها می‌شود استفاده کرد.",
+     "en": "The manager says all the rooms can be used."
+    }
+   ],
+   "symbole": [
+    "könnten=v.w.k2",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k40",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Umweltgruppe betont: „Der Wald darf nicht zerstört werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Die Umweltgruppe betont, der Wald dürfe nicht zerstört werden."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Die Umweltgruppe betont, der Wald dürfe nicht zerstört werden.",
+     "fa": "گروه محیط‌زیست تأکید می‌کند که جنگل نباید نابود شود.",
+     "en": "The environmental group stresses that the forest must not be destroyed."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k41",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Sprecher erklärt: „Der Zug musste gestoppt werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Der Sprecher erklärt, der Zug habe gestoppt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Der Sprecher erklärt, der Zug habe gestoppt werden müssen.",
+     "fa": "سخنگو توضیح می‌دهد که قطار باید متوقف می‌شد.",
+     "en": "The spokesman explains that the train had to be stopped."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k42",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Firma schreibt: „Der Schaden konnte nicht verhindert werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Die Firma schreibt, der Schaden habe nicht verhindert werden können."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Die Firma schreibt, der Schaden habe nicht verhindert werden können.",
+     "fa": "شرکت می‌نویسد که نمی‌شد جلوی خسارت را گرفت.",
+     "en": "The company writes that the damage could not be prevented."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k43",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Krankenhaus meldet: „Die Patienten mussten verlegt werden.“",
+    "instructionDE": "Schreib die indirekte Rede ohne dass. Achte auf die Zeit. Schreib den ganzen Satz.",
+    "instructionFA": "نقل قول را بدون dass بنویس. به زمان دقت کن. کل جمله را بنویس.",
+    "instructionEN": "Write reported speech without dass. Watch the tense. Write the whole sentence.",
+    "correctAnswer": "Das Krankenhaus meldet, die Patienten hätten verlegt werden müssen."
+   },
+   "explanationAfterAnswerDE": "Jetzt: müsse, könne, dürfe, im Plural müssten, könnten. Früher: habe oder hätten … werden + Modalverb.",
+   "erklaerung": [
+    {
+     "fa": "الان: müsse، könne، dürfe و در جمع müssten و könnten. گذشته: habe یا hätten، بعد werden و فعل وجهی.",
+     "en": "Now: müsse, könne, dürfe, in the plural müssten, könnten. Past: habe or hätten, then werden and the modal verb."
+    },
+    {
+     "de": "Das Krankenhaus meldet, die Patienten hätten verlegt werden müssen.",
+     "fa": "بیمارستان خبر می‌دهد که بیمارها باید منتقل می‌شدند.",
+     "en": "The hospital reports that the patients had to be moved."
+    }
+   ],
+   "symbole": [
+    "hätten=v.w.k2",
+    "werden=v.wl",
+    "müssen=v.wo"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k44",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man will das alte Kino abreißen.",
+    "instructionDE": "Schreib den Satz im Passiv. Achte auf das Modalverb. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. به فعل وجهی دقت کن. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Watch the modal verb. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Das alte Kino soll abgerissen werden."
+   },
+   "explanationAfterAnswerDE": "Aus wollen im Aktiv wird im Passiv sollen. Die anderen Modalverben bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فعل wollen در مجهول به sollen تبدیل می‌شود. بقیه‌ی فعل‌های وجهی می‌مانند.",
+     "en": "Active wollen becomes sollen in the passive. The other modal verbs stay."
+    },
+    {
+     "de": "Das alte Kino soll abgerissen werden.",
+     "fa": "قرار است سینمای قدیمی خراب شود.",
+     "en": "The old cinema is to be torn down."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k45",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man kann die Wohnungen bald vermieten.",
+    "instructionDE": "Schreib den Satz im Passiv. Achte auf das Modalverb. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. به فعل وجهی دقت کن. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Watch the modal verb. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Die Wohnungen können bald vermietet werden."
+   },
+   "explanationAfterAnswerDE": "Aus wollen im Aktiv wird im Passiv sollen. Die anderen Modalverben bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فعل wollen در مجهول به sollen تبدیل می‌شود. بقیه‌ی فعل‌های وجهی می‌مانند.",
+     "en": "Active wollen becomes sollen in the passive. The other modal verbs stay."
+    },
+    {
+     "de": "Die Wohnungen können bald vermietet werden.",
+     "fa": "خانه‌ها را به‌زودی می‌شود اجاره داد.",
+     "en": "The flats can soon be let."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k46",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man will mehr Bäume pflanzen.",
+    "instructionDE": "Schreib den Satz im Passiv. Achte auf das Modalverb. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. به فعل وجهی دقت کن. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Watch the modal verb. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Mehr Bäume sollen gepflanzt werden."
+   },
+   "explanationAfterAnswerDE": "Aus wollen im Aktiv wird im Passiv sollen. Die anderen Modalverben bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فعل wollen در مجهول به sollen تبدیل می‌شود. بقیه‌ی فعل‌های وجهی می‌مانند.",
+     "en": "Active wollen becomes sollen in the passive. The other modal verbs stay."
+    },
+    {
+     "de": "Mehr Bäume sollen gepflanzt werden.",
+     "fa": "قرار است درخت‌های بیشتری کاشته شود.",
+     "en": "More trees are to be planted."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k47",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man wollte die Schule schließen.",
+    "instructionDE": "Schreib den Satz im Passiv. Achte auf das Modalverb. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. به فعل وجهی دقت کن. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Watch the modal verb. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Die Schule sollte geschlossen werden."
+   },
+   "explanationAfterAnswerDE": "Aus wollen im Aktiv wird im Passiv sollen. Die anderen Modalverben bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فعل wollen در مجهول به sollen تبدیل می‌شود. بقیه‌ی فعل‌های وجهی می‌مانند.",
+     "en": "Active wollen becomes sollen in the passive. The other modal verbs stay."
+    },
+    {
+     "de": "Die Schule sollte geschlossen werden.",
+     "fa": "قرار بود مدرسه بسته شود.",
+     "en": "The school was to be closed."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k48",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man muss den Sperrmüll abholen.",
+    "instructionDE": "Schreib den Satz im Passiv. Achte auf das Modalverb. Beginne mit dem neuen Subjekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. به فعل وجهی دقت کن. با فاعل تازه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Watch the modal verb. Start with the new subject. Write the whole sentence.",
+    "correctAnswer": "Der Sperrmüll muss abgeholt werden."
+   },
+   "explanationAfterAnswerDE": "Aus wollen im Aktiv wird im Passiv sollen. Die anderen Modalverben bleiben.",
+   "erklaerung": [
+    {
+     "fa": "فعل wollen در مجهول به sollen تبدیل می‌شود. بقیه‌ی فعل‌های وجهی می‌مانند.",
+     "en": "Active wollen becomes sollen in the passive. The other modal verbs stay."
+    },
+    {
+     "de": "Der Sperrmüll muss abgeholt werden.",
+     "fa": "باید زباله‌های بزرگ را ببرند.",
+     "en": "The bulky waste has to be collected."
+    }
+   ],
+   "symbole": [
+    "muss=v.wo",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-mit-modalverb-genauer-k49",
+   "lessonSlug": "passiv-mit-modalverb-genauer",
+   "type": "matching",
+   "promptDE": "Hauptsatz und Nebensatz: Was gehört zusammen?",
+   "promptFA": "جمله‌ی اصلی و فرعی: کدام‌ها به هم می‌خورند؟",
+   "promptEN": "Main clause and subordinate clause: what goes together?",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Es musste gesagt werden.",
+      "right": "…, weil es gesagt werden musste."
+     },
+     {
+      "left": "Es hätte gesagt werden müssen.",
+      "right": "…, weil es hätte gesagt werden müssen."
+     },
+     {
+      "left": "Es wird gesagt werden müssen.",
+      "right": "…, weil es wird gesagt werden müssen."
+     },
+     {
+      "left": "Es hatte gesagt werden müssen.",
+      "right": "…, weil es hatte gesagt werden müssen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Steht das Modalverb im Infinitiv am Ende, kommt das konjugierte Verb vor die ganze Gruppe.",
+   "erklaerung": [
+    {
+     "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
+     "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
     }
    ]
   }

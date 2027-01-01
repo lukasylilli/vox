@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۳ ✅ (2027-01-01):** فصل‌های B13 تا B16 (مقایسه و نتیجه‌ی غیرواقعی، مجهول در همه‌ی زمان‌ها، مجهول با فعل وجهی، جایگزین‌های مجهول) کامل شد. پنج درس تازه: `passiv-alle-zeiten`، `passiversatz-adjektive`، `passiversatz-zeiten` (B2)، `passiv-zeiten-genauer`، `passiv-mit-modalverb-genauer` (C1). از `passiv-mit-modalverb` شکل‌های C1 (Plusquamperfekt، Futur I، wollen ⇒ sollen) به درس C1 رفت. ۳۳۵ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۲ ✅ (2027-01-01):** فصل‌های B9 تا B12 (Konjunktiv II: شکل‌ها، گذشته، خواهش و نصیحت و سرزنش، آرزو و شرط غیرواقعی) کامل شد. سه درس تازه: `hoeflich-bitten-raten` و `irreale-bedingung-ohne-mit` (B2)، `haette-im-nebensatz` (C1)؛ ۱۸۲ تمرین، بدون تصویر. در `angaben` و `angaben-genauer` قاعده‌ی «چند مکان» طبق متن Lukas درست شد: مکان‌های مستقل از کلی به جزئی (in Österreich, in Dornbirn, im Krankenhaus)؛ مکان‌های به‌هم‌وصل یک عبارت‌اند و از کوچک به بزرگ می‌روند (im Schwimmbad eines Hotels in Wien). **این قاعده مرجع است، نه کتاب.**
 
 **مرحله‌ی ۴، دور ۲۱ ✅ (2027-01-01):** فصل‌های B5 تا B8 (شریک فعل، جای nicht، auch و Fokuspartikeln، چیز آشنا و تازه) کامل شد. چهار درس تازه: `verbgefaehrten` و `position-von-nicht` (B2)، `auch-fokuspartikeln` و `bekannt-und-neu` (C1)؛ ۱۴۸ تمرین، بدون تصویر.
@@ -328,15 +330,15 @@
 | B10 | Konjunktiv II Vergangenheit: Formen | B2·C1 | 32 | ✅ | ✅ | ✅ |
 | B11 | Höflichkeit, Rat, Vorschlag, Vorwurf | B2 | 34 | ✅ | ✅ | ✅ |
 | B12 | Wünsche und irreale Bedingungen | B2·C1 | 36 | ✅ | ✅ | ✅ |
-| B13 | Irreale Vergleiche und Folgen | B2·C1 | 38 | ✅ | ✅ | [ ] |
+| B13 | Irreale Vergleiche und Folgen | B2·C1 | 38 | ✅ | ✅ | ✅ |
 
 #### B-3. Passiv
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B14 | Passiv in allen Zeiten | B2·C1 | 42 | ✅ | ✅ | [ ] |
-| B15 | Passiv mit Modalverben in allen Zeiten | B2·C1 | 46 | ✅ | ✅ | [ ] |
-| B16 | Passiversatz | B2 | 50 | ✅ | ✅ | [ ] |
+| B14 | Passiv in allen Zeiten | B2·C1 | 42 | ✅ | ✅ | ✅ |
+| B15 | Passiv mit Modalverben in allen Zeiten | B2·C1 | 46 | ✅ | ✅ | ✅ |
+| B16 | Passiversatz | B2 | 50 | ✅ | ✅ | ✅ |
 | B17 | Weitere Formen mit passiver Bedeutung | C1 | 54 | ✅ | ✅ | [ ] |
 | B18 | Passiv ohne Subjekt | C1 | 56 | ✅ | ✅ | [ ] |
 | B19 | Wann ist ein Passiv möglich? | C1 | 58 | ✅ | ✅ | [ ] |
@@ -604,10 +606,11 @@
 | B12 Wünsche und irreale Bedingungen | C1 | 36 تا 37 | `irreale-bedingung-genauer` (B2 ⇐ حالا C1) |
 | B13 Irreale Vergleiche und Folgen | B2 | 38 تا 39 | `irreale-vergleichssaetze` |
 | B13 Irreale Vergleiche und Folgen | C1 | 38 تا 39 | `irreale-saetze-genauer` |
-| B14 Passiv in allen Zeiten | B2 | 42 تا 45 | `passiv-ueberblick` (B1 ⇐ حالا B2) · `passiv-von-durch` |
-| B14 Passiv in allen Zeiten | C1 | 42 تا 45 | `konjunktiv-2-passiv` |
+| B14 Passiv in allen Zeiten | B2 | 42 تا 45 | `passiv-ueberblick` (B1 ⇐ حالا B2) · `passiv-alle-zeiten` (تازه، دور ۲۳) · `passiv-von-durch` |
+| B14 Passiv in allen Zeiten | C1 | 42 تا 45 | `konjunktiv-2-passiv` · `passiv-zeiten-genauer` (تازه، دور ۲۳) |
 | B15 Passiv mit Modalverben in allen Zeiten | B2 | 46 تا 49 | `passiv-mit-modalverb` |
-| B16 Passiversatz | B2 | 50 تا 53 | `passiversatz` |
+| B15 Passiv mit Modalverben in allen Zeiten | C1 | 46 تا 49 | `passiv-mit-modalverb-genauer` (تازه، دور ۲۳) |
+| B16 Passiversatz | B2 | 50 تا 53 | `passiversatz` · `passiversatz-adjektive` · `passiversatz-zeiten` (هر دو تازه، دور ۲۳) |
 | B17 Weitere Formen mit passiver Bedeutung | C1 | 54 تا 55 | `reflexiv-statt-passiv` (B2 ⇐ حالا C1) · `passiversatz-genauer` |
 | B18 Passiv ohne Subjekt | C1 | 56 تا 57 | `passiv-ohne-subjekt` (B2 ⇐ حالا C1) · `akkusativ-dativ-im-passiv` (B2 ⇐ حالا C1) · `verb-praep-passiv` (B2 ⇐ حالا C1) |
 | B19 Wann ist ein Passiv möglich? | C1 | 58 تا 59 | `nicht-passivfaehige-verben` (B2 ⇐ حالا C1) |
@@ -810,6 +813,10 @@
 | **B10** | 63 | 11 | 75 |
 | **B11** | 36 | 10 | 54 |
 | **B12** | 31 | 33 | 75 |
+| **B13** | 40 | 22 | 76 |
+| **B14** | 118 | 33 | 157 |
+| **B15** | 91 | 11 | 100 |
+| **B16** | 100 | 11 | 121 |
 
 ### کتاب A: شمارش از روی صفحه
 
