@@ -2738,37 +2738,78 @@
    "explanationBlocks": [
     {
      "id": "block-1",
-     "headingDE": null,
-     "headingFA": null,
-     "headingEN": null,
-     "bodyDE": "Manche Verben können kein Passiv bilden: reflexive Verben, Verben ohne Akkusativobjekt (z.B. 'schlafen', 'bleiben'), sowie Verben wie 'haben', 'besitzen', 'kennen', 'wissen' in ihrer Grundbedeutung.",
+     "headingDE": "Tut jemand etwas?",
+     "headingFA": "کسی کاری می‌کند؟",
+     "headingEN": "Is somebody doing something?",
+     "bodyDE": "Ein Passiv gibt es nur, wenn das Subjekt im Aktiv etwas tut. Mit Akkusativobjekt gibt es alle Formen, ohne Akkusativobjekt nur das Passiv ohne Subjekt.",
      "teile": [
       {
-       "fa": "بعضی فعل‌ها مجهول ندارند:",
-       "en": "Some verbs have no passive:"
+       "fa": "سؤال همیشه این است: کسی کاری می‌کند؟ اگر بله، مجهول ممکن است:",
+       "en": "The question is always: is somebody doing something? If yes, a passive is possible:"
+      },
+      {
+       "de": "Der Koch schneidet das Brot.",
+       "fa": "آشپز نان را می‌برد.",
+       "en": "The cook is cutting the bread."
+      },
+      {
+       "de": "Das Brot **wird geschnitten**.",
+       "fa": "نان بریده می‌شود.",
+       "en": "The bread is being cut.",
+       "symbole": [
+        "wird=v.wl",
+        "geschnitten=v.w.p2"
+       ]
+      },
+      {
+       "fa": "بدون مفعول Akkusativ هم می‌شود، ولی بدون فاعل:",
+       "en": "It also works without an Akkusativ object, but then there is no subject:"
+      },
+      {
+       "de": "Im Saal **wird geklatscht**.",
+       "fa": "در سالن دست می‌زنند.",
+       "en": "There is applause in the hall.",
+       "symbole": [
+        "wird=v.wl",
+        "geklatscht=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Besitz, Zustand, Veränderung",
+     "headingFA": "داشتن، حالت، تغییر",
+     "headingEN": "Possession, state, change",
+     "bodyDE": "Bei diesen Verben tut niemand etwas: haben, besitzen, bekommen, wohnen, dauern, wachsen, sterben. Sie haben kein Passiv.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها کار نیستند، پس مجهول ندارند:",
+       "en": "These verbs are not actions, so they have no passive:"
       },
       {
        "analyse": [
         {
-         "de": "sich freuen",
-         "fa": "فعل انعکاسی",
-         "en": "reflexive verb"
+         "de": "haben, besitzen",
+         "fa": "داشتن",
+         "en": "to have, to own"
         },
         {
-         "de": "schlafen, bleiben",
-         "fa": "بدون مفعول Akkusativ",
-         "en": "without an Akkusativ object"
+         "de": "bekommen, erhalten",
+         "fa": "گرفتن",
+         "en": "to get, to receive"
         },
         {
-         "de": "haben, besitzen, kennen, wissen",
-         "fa": "داشتن و دانستن",
-         "en": "having and knowing"
+         "de": "wohnen, dauern",
+         "fa": "حالت",
+         "en": "state"
+        },
+        {
+         "de": "wachsen, sterben",
+         "fa": "تغییر",
+         "en": "change"
         }
        ]
-      },
-      {
-       "fa": "مقایسه کن:",
-       "en": "Compare:"
       },
       {
        "de": "Er **hat** ein Auto.",
@@ -2779,63 +2820,126 @@
        ]
       },
       {
-       "de": "Ein Auto **wird** von ihm **gehabt**.",
-       "fa": "",
-       "en": "",
-       "richtig": false
-      }
-     ]
-    },
-    {
-     "id": "block-2",
-     "headingDE": "Preis, Gewicht, Inhalt",
-     "headingFA": "قیمت، وزن، محتوا",
-     "headingEN": "Price, weight, contents",
-     "bodyDE": "kosten, wiegen (5 Kilo), dauern, enthalten und passen beschreiben nur, wie etwas ist. Niemand tut etwas, also gibt es kein Passiv.",
-     "teile": [
-      {
-       "fa": "این فعل‌ها کاری را نشان نمی‌دهند، فقط می‌گویند چیزی چطور است:",
-       "en": "These verbs show no action; they only say what something is like:"
-      },
-      {
-       "analyse": [
-        {
-         "de": "kosten",
-         "fa": "قیمت داشتن",
-         "en": "to cost"
-        },
-        {
-         "de": "dauern",
-         "fa": "طول کشیدن",
-         "en": "to last"
-        },
-        {
-         "de": "enthalten",
-         "fa": "داشتن (داخل خود)",
-         "en": "to contain"
-        },
-        {
-         "de": "passen",
-         "fa": "اندازه بودن",
-         "en": "to fit"
-        }
-       ]
-      },
-      {
-       "de": "Der Saft **enthält** viel Zucker.",
-       "fa": "این آبمیوه قند زیادی دارد.",
-       "en": "The juice contains a lot of sugar."
-      },
-      {
-       "de": "Viel Zucker wird vom Saft enthalten.",
-       "fa": "",
-       "en": "",
+       "de": "Ein Auto wird von ihm gehabt.",
        "richtig": false
       }
      ]
     },
     {
      "id": "block-3",
+     "headingDE": "Wissen und Gefühl",
+     "headingFA": "دانستن و حس",
+     "headingEN": "Knowledge and feeling",
+     "bodyDE": "Auch wissen, kennen, kennenlernen und erfahren sind keine Handlungen. Dasselbe gilt für Gefühle, die man nicht steuert: Mich friert, mich juckt es.",
+     "teile": [
+      {
+       "fa": "دانستن و حس هم کار نیست:",
+       "en": "Knowing and feeling are not actions either:"
+      },
+      {
+       "de": "Ich **kenne** den Weg.",
+       "fa": "راه را بلدم.",
+       "en": "I know the way."
+      },
+      {
+       "de": "Der Weg wird von mir gekannt.",
+       "richtig": false
+      },
+      {
+       "de": "Mich **friert**.",
+       "fa": "سردم است.",
+       "en": "I am cold."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Dativverben: zwei Gruppen",
+     "headingFA": "فعل‌های Dativ: دو گروه",
+     "headingEN": "Dativ verbs: two groups",
+     "bodyDE": "helfen, danken, raten, antworten, glauben: Hier tut jemand etwas, also Passiv ohne Subjekt. gefallen, gehören, schmecken, ähneln: kein Passiv.",
+     "teile": [
+      {
+       "fa": "کار است، مجهول دارد:",
+       "en": "An action, so there is a passive:"
+      },
+      {
+       "de": "Dem Gast **wird** sofort **geantwortet**.",
+       "fa": "به مهمان فوراً جواب می‌دهند.",
+       "en": "The guest is answered at once.",
+       "symbole": [
+        "wird=v.wl",
+        "geantwortet=v.k.p2"
+       ]
+      },
+      {
+       "fa": "کار نیست، مجهول ندارد:",
+       "en": "Not an action, so there is no passive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "gefallen",
+         "fa": "خوش آمدن",
+         "en": "to please"
+        },
+        {
+         "de": "gehören",
+         "fa": "مال کسی بودن",
+         "en": "to belong"
+        },
+        {
+         "de": "schmecken",
+         "fa": "مزه دادن",
+         "en": "to taste good"
+        },
+        {
+         "de": "ähneln",
+         "fa": "شبیه بودن",
+         "en": "to resemble"
+        }
+       ]
+      },
+      {
+       "de": "Der Mantel **gehört** dem Gast.",
+       "fa": "این پالتو مال مهمان است.",
+       "en": "The coat belongs to the guest."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Modalverb, Wetter, sich",
+     "headingFA": "فعل وجهی، هوا، sich",
+     "headingEN": "Modal verb, weather, sich",
+     "bodyDE": "Kein Passiv haben auch Modalverben ohne zweites Verb, Wetterverben und reflexive Verben. Nur als Aufforderung hört man: Jetzt wird sich beeilt!",
+     "teile": [
+      {
+       "fa": "این سه گروه هم مجهول ندارند:",
+       "en": "These three groups have no passive either:"
+      },
+      {
+       "de": "Sie **kann** drei Sprachen.",
+       "fa": "سه زبان بلد است.",
+       "en": "She can speak three languages."
+      },
+      {
+       "de": "Gestern **hat** es **gedonnert**.",
+       "fa": "دیروز رعد زد.",
+       "en": "There was thunder yesterday.",
+       "symbole": [
+        "hat=v.wl"
+       ]
+      },
+      {
+       "de": "Wir **freuen uns** auf den Sommer.",
+       "fa": "برای تابستان ذوق داریم.",
+       "en": "We are looking forward to the summer."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
      "headingDE": "Gleiches Verb, andere Bedeutung",
      "headingFA": "همان فعل، معنی دیگر",
      "headingEN": "Same verb, different meaning",
@@ -2853,7 +2957,7 @@
         {
          "de": "wiegen",
          "fa": "وزن داشتن: بدون مجهول",
-         "en": "to have a weight: no passive"
+         "en": "to weigh: no passive"
         }
        ]
       },
@@ -2865,7 +2969,7 @@
         {
          "de": "wiegen",
          "fa": "وزن کردن: با مجهول",
-         "en": "to weigh something: passive possible"
+         "en": "to put on the scales: passive possible"
         }
        ],
        "symbole": [
@@ -2879,21 +2983,21 @@
    "examples": [
     {
      "id": "ex-1",
-     "german": "Er besitzt ein großes Haus. (kein Passiv möglich)",
-     "meaningFA": "او یک خانهٔ بزرگ دارد. (مجهول ممکن نیست)",
-     "meaningEN": "He owns a big house. (no passive possible)"
+     "german": "Er besitzt ein großes Haus.",
+     "meaningFA": "او یک خانه‌ی بزرگ دارد.",
+     "meaningEN": "He owns a big house."
     },
     {
      "id": "ex-2",
-     "german": "Sie schläft jeden Tag acht Stunden.",
-     "meaningFA": "او هر روز هشت ساعت می‌خوابد.",
-     "meaningEN": "She sleeps eight hours every day."
+     "german": "Das Konzert dauert ungefähr zwei Stunden.",
+     "meaningFA": "کنسرت حدود دو ساعت طول می‌کشد.",
+     "meaningEN": "The concert lasts about two hours."
     },
     {
      "id": "ex-3",
-     "german": "Wir bleiben heute zu Hause.",
-     "meaningFA": "ما امروز خانه می‌مانیم.",
-     "meaningEN": "We are staying home today."
+     "german": "Der Baum ist schnell gewachsen.",
+     "meaningFA": "درخت زود رشد کرده.",
+     "meaningEN": "The tree has grown quickly."
     },
     {
      "id": "ex-4",
@@ -2912,9 +3016,9 @@
     },
     {
      "id": "ex-6",
-     "german": "Sie interessiert sich für Kunst. (reflexiv, kein Passiv)",
-     "meaningFA": "او به هنر علاقه‌مند است. (انعکاسی، بدون مجهول)",
-     "meaningEN": "She is interested in art. (reflexive, no passive)"
+     "german": "Sie interessiert sich für Kunst.",
+     "meaningFA": "او به هنر علاقه دارد.",
+     "meaningEN": "She is interested in art."
     }
    ],
    "tables": [
@@ -2968,6 +3072,8 @@
     }
    ],
    "relatedSlugs": [
+    "akkusativ-ohne-passiv",
+    "passiv-ohne-subjekt",
     "vorgangspassiv"
    ],
    "exerciseSlugs": [
@@ -2978,7 +3084,319 @@
     "ex-nicht-passivfaehige-verben-5",
     "ex-nicht-passivfaehige-verben-6",
     "ex-nicht-passivfaehige-verben-7",
-    "ex-nicht-passivfaehige-verben-8"
+    "ex-nicht-passivfaehige-verben-8",
+    "ex-nicht-passivfaehige-verben-k1",
+    "ex-nicht-passivfaehige-verben-k2",
+    "ex-nicht-passivfaehige-verben-k3",
+    "ex-nicht-passivfaehige-verben-k4",
+    "ex-nicht-passivfaehige-verben-k5",
+    "ex-nicht-passivfaehige-verben-k6",
+    "ex-nicht-passivfaehige-verben-k7",
+    "ex-nicht-passivfaehige-verben-k8",
+    "ex-nicht-passivfaehige-verben-k9",
+    "ex-nicht-passivfaehige-verben-k10",
+    "ex-nicht-passivfaehige-verben-k11",
+    "ex-nicht-passivfaehige-verben-k12",
+    "ex-nicht-passivfaehige-verben-k13",
+    "ex-nicht-passivfaehige-verben-k14",
+    "ex-nicht-passivfaehige-verben-k15",
+    "ex-nicht-passivfaehige-verben-k16",
+    "ex-nicht-passivfaehige-verben-k17",
+    "ex-nicht-passivfaehige-verben-k18",
+    "ex-nicht-passivfaehige-verben-k19",
+    "ex-nicht-passivfaehige-verben-k20",
+    "ex-nicht-passivfaehige-verben-k21",
+    "ex-nicht-passivfaehige-verben-k22",
+    "ex-nicht-passivfaehige-verben-k23",
+    "ex-nicht-passivfaehige-verben-k24",
+    "ex-nicht-passivfaehige-verben-k25",
+    "ex-nicht-passivfaehige-verben-k26",
+    "ex-nicht-passivfaehige-verben-k27",
+    "ex-nicht-passivfaehige-verben-k28",
+    "ex-nicht-passivfaehige-verben-k29",
+    "ex-nicht-passivfaehige-verben-k30",
+    "ex-nicht-passivfaehige-verben-k31",
+    "ex-nicht-passivfaehige-verben-k32",
+    "ex-nicht-passivfaehige-verben-k33"
+   ]
+  },
+  {
+   "id": "akkusativ-ohne-passiv",
+   "slug": "akkusativ-ohne-passiv",
+   "titleDE": "den ganzen Tag, den Arm, die Geduld: Akkusativ, aber kein Passiv",
+   "titleFA": "Akkusativ هست، ولی مجهول نیست: den ganzen Tag، den Arm",
+   "titleEN": "Akkusativ but no passive: den ganzen Tag, den Arm",
+   "levels": [
+    "C1"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Nicht jeder Akkusativ ist ein Objekt",
+     "headingFA": "هر Akkusativ مفعول نیست",
+     "headingEN": "Not every Akkusativ is an object",
+     "bodyDE": "Nur ein echtes Objekt wird im Passiv zum Subjekt. Eine Zeitangabe im Akkusativ sagt nur, wie lange etwas dauert.",
+     "teile": [
+      {
+       "fa": "اینجا کتاب مفعول است، پس مجهول می‌شود:",
+       "en": "Here the book is the object, so there is a passive:"
+      },
+      {
+       "de": "Sie liest **das Buch**.",
+       "fa": "کتاب را می‌خواند.",
+       "en": "She is reading the book.",
+       "symbole": [
+        "das Buch=nAan"
+       ]
+      },
+      {
+       "de": "**Das Buch** wird gelesen.",
+       "fa": "کتاب خوانده می‌شود.",
+       "en": "The book is being read.",
+       "symbole": [
+        "Das Buch=nNan",
+        "wird=v.wl",
+        "gelesen=v.w.p2"
+       ]
+      },
+      {
+       "fa": "اینجا Akkusativ فقط مدت را می‌گوید، پس فاعل نمی‌شود:",
+       "en": "Here the Akkusativ only says how long, so it cannot be the subject:"
+      },
+      {
+       "de": "Sie liest **den ganzen Abend**.",
+       "fa": "تمام شب کتاب می‌خواند.",
+       "en": "She reads all evening."
+      },
+      {
+       "de": "Der ganze Abend wird gelesen.",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Der eigene Körper",
+     "headingFA": "بدن خود آدم",
+     "headingEN": "One's own body",
+     "bodyDE": "Bewegt man den eigenen Körper, gibt es kein Passiv. Tut es eine andere Person, ist das Passiv möglich.",
+     "teile": [
+      {
+       "fa": "کسی بدن خودش را حرکت می‌دهد، مجهول نیست:",
+       "en": "Somebody moves their own body: no passive:"
+      },
+      {
+       "de": "Er **hebt** die Hand.",
+       "fa": "دستش را بالا می‌برد.",
+       "en": "He raises his hand."
+      },
+      {
+       "de": "Die Hand wird von ihm gehoben.",
+       "richtig": false
+      },
+      {
+       "fa": "کس دیگری این کار را می‌کند، مجهول ممکن است:",
+       "en": "Somebody else does it: a passive is possible:"
+      },
+      {
+       "de": "Die Hand **wird** vom Arzt **verbunden**.",
+       "fa": "دکتر دست را پانسمان می‌کند.",
+       "en": "The hand is being bandaged by the doctor.",
+       "symbole": [
+        "wird=v.wl",
+        "verbunden=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Maß, Preis, Menge",
+     "headingFA": "اندازه، قیمت، مقدار",
+     "headingEN": "Measure, price, quantity",
+     "bodyDE": "Nach wiegen, kosten, umfassen, fassen steht oft eine Zahl. Das ist kein Objekt.",
+     "teile": [
+      {
+       "fa": "بعد از این فعل‌ها عدد یا مقدار می‌آید، نه مفعول:",
+       "en": "These verbs are followed by a number or amount, not by an object:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "umfassen",
+         "fa": "شامل … بودن",
+         "en": "to comprise"
+        },
+        {
+         "de": "fassen",
+         "fa": "گنجایش داشتن",
+         "en": "to hold"
+        },
+        {
+         "de": "wiegen",
+         "fa": "وزن داشتن",
+         "en": "to weigh"
+        }
+       ]
+      },
+      {
+       "de": "Der Tank **fasst** fünfzig Liter.",
+       "fa": "باک پنجاه لیتر جا دارد.",
+       "en": "The tank holds fifty litres."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Feste Wendungen",
+     "headingFA": "ترکیب‌های ثابت",
+     "headingEN": "Fixed phrases",
+     "bodyDE": "In vielen festen Wendungen hat das Verb eine übertragene Bedeutung, dann gibt es kein Passiv: die Nerven verlieren, Abschied nehmen. Andere beschreiben eine Handlung und haben ein Passiv: eine Entscheidung treffen, eine Frage stellen.",
+     "teile": [
+      {
+       "fa": "معنی فعل اینجا واقعی نیست، مجهول ندارد:",
+       "en": "The verb is not meant literally here, so there is no passive:"
+      },
+      {
+       "de": "Sie **verlor die Nerven**.",
+       "fa": "اعصابش به هم ریخت.",
+       "en": "She lost her nerve."
+      },
+      {
+       "de": "Die Nerven wurden von ihr verloren.",
+       "richtig": false
+      },
+      {
+       "fa": "بعضی ترکیب‌ها واقعاً یک کارند و مجهول دارند:",
+       "en": "Some phrases really describe an action and do have a passive:"
+      },
+      {
+       "de": "Viele Fragen **wurden gestellt**.",
+       "fa": "سؤال‌های زیادی پرسیده شد.",
+       "en": "Many questions were asked.",
+       "symbole": [
+        "wurden=v.w.pt",
+        "gestellt=v.k.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Objekt oder nicht?",
+     "titleFA": "مفعول است یا نه؟",
+     "titleEN": "Object or not?",
+     "style": "simple",
+     "columns": [
+      "Aktiv",
+      "Passiv"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Objekt",
+       "cells": [
+        "Er streicht die Wand.",
+        "Die Wand wird gestrichen."
+       ]
+      },
+      {
+       "rowLabel": "Zeitangabe",
+       "cells": [
+        "Er streicht den ganzen Tag.",
+        "Es geht nicht."
+       ]
+      },
+      {
+       "rowLabel": "eigener Körper",
+       "cells": [
+        "Er senkt den Kopf.",
+        "Es geht nicht."
+       ]
+      },
+      {
+       "rowLabel": "Maß",
+       "cells": [
+        "Das Heft kostet einen Euro.",
+        "Es geht nicht."
+       ]
+      },
+      {
+       "rowLabel": "feste Wendung",
+       "cells": [
+        "Er nimmt Abschied.",
+        "Es geht nicht."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Kinder haben den ganzen Nachmittag gespielt.",
+     "meaningFA": "بچه‌ها تمام بعدازظهر بازی کردند.",
+     "meaningEN": "The children played all afternoon."
+    },
+    {
+     "id": "ex-2",
+     "german": "Der Patient kann den linken Fuß nicht bewegen.",
+     "meaningFA": "بیمار نمی‌تواند پای چپش را تکان دهد.",
+     "meaningEN": "The patient cannot move his left foot."
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Ordner umfasst mehr als hundert Seiten.",
+     "meaningFA": "این پوشه بیشتر از صد صفحه دارد.",
+     "meaningEN": "The folder contains more than a hundred pages."
+    },
+    {
+     "id": "ex-4",
+     "german": "Nach dem Streit verlor er die Beherrschung.",
+     "meaningFA": "بعد از دعوا کنترلش را از دست داد.",
+     "meaningEN": "After the argument he lost his self-control."
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Fuß wird vorsichtig geröntgt.",
+     "meaningFA": "از پا با احتیاط عکس می‌گیرند.",
+     "meaningEN": "The foot is carefully X-rayed."
+    },
+    {
+     "id": "ex-6",
+     "german": "Endlich wurde eine Lösung gefunden.",
+     "meaningFA": "بالاخره یک راه‌حل پیدا شد.",
+     "meaningEN": "At last a solution was found."
+    }
+   ],
+   "relatedSlugs": [
+    "nicht-passivfaehige-verben",
+    "akkusativ-dativ-im-passiv"
+   ],
+   "exerciseSlugs": [
+    "ex-akkusativ-ohne-passiv-k1",
+    "ex-akkusativ-ohne-passiv-k2",
+    "ex-akkusativ-ohne-passiv-k3",
+    "ex-akkusativ-ohne-passiv-k4",
+    "ex-akkusativ-ohne-passiv-k5",
+    "ex-akkusativ-ohne-passiv-k6",
+    "ex-akkusativ-ohne-passiv-k7",
+    "ex-akkusativ-ohne-passiv-k8",
+    "ex-akkusativ-ohne-passiv-k9",
+    "ex-akkusativ-ohne-passiv-k10",
+    "ex-akkusativ-ohne-passiv-k11",
+    "ex-akkusativ-ohne-passiv-k12",
+    "ex-akkusativ-ohne-passiv-k13",
+    "ex-akkusativ-ohne-passiv-k14",
+    "ex-akkusativ-ohne-passiv-k15",
+    "ex-akkusativ-ohne-passiv-k16",
+    "ex-akkusativ-ohne-passiv-k17",
+    "ex-akkusativ-ohne-passiv-k18",
+    "ex-akkusativ-ohne-passiv-k19",
+    "ex-akkusativ-ohne-passiv-k20"
    ]
   },
   {
@@ -4732,6 +5150,74 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "sich bleibt stehen",
+     "headingFA": "sich می‌ماند",
+     "headingEN": "sich stays",
+     "bodyDE": "Auch reflexive Verben können so stehen, aber nur als Aufforderung in der Umgangssprache, oft mit aber oder mal. sich bleibt im Satz. Höflich ist das nicht.",
+     "teile": [
+      {
+       "fa": "فعل انعکاسی هم می‌شود، ولی فقط به‌عنوان دستور خودمانی، اغلب به بچه‌ها. sich می‌ماند:",
+       "en": "Reflexive verbs work too, but only as an informal order, often to children. sich stays:"
+      },
+      {
+       "de": "Jetzt **wird sich** aber **entschuldigt**!",
+       "fa": "حالا دیگر عذرخواهی می‌کنی!",
+       "en": "Now say you are sorry!",
+       "symbole": [
+        "wird=v.wl"
+       ]
+      },
+      {
+       "fa": "این جمله مؤدبانه نیست. مؤدبانه این است:",
+       "en": "This is not polite. The polite way is:"
+      },
+      {
+       "de": "Entschuldige dich bitte.",
+       "fa": "لطفاً عذرخواهی کن.",
+       "en": "Please apologise."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Besser ohne es, und wo man es benutzt",
+     "headingFA": "بهتر بدون es، و کجا به کار می‌رود",
+     "headingEN": "Better without es, and where it is used",
+     "bodyDE": "Gibt es eine Angabe, stellt man sie gern auf Platz 1, dann braucht man kein es. In formellen Texten ist dieses Passiv selten. Es bedeutet dasselbe wie man.",
+     "teile": [
+      {
+       "fa": "هر دو درست است، ولی دومی زیباتر است:",
+       "en": "Both are correct, but the second sounds better:"
+      },
+      {
+       "de": "**Es** wurde auf dem Platz getanzt.",
+       "fa": "در میدان رقصیدند.",
+       "en": "There was dancing in the square.",
+       "symbole": [
+        "wurde=v.w.pt"
+       ]
+      },
+      {
+       "de": "**Auf dem Platz** wurde getanzt.",
+       "fa": "در میدان رقصیدند.",
+       "en": "There was dancing in the square.",
+       "symbole": [
+        "wurde=v.w.pt"
+       ]
+      },
+      {
+       "fa": "همین معنی با man:",
+       "en": "The same meaning with man:"
+      },
+      {
+       "de": "**Man** tanzte auf dem Platz.",
+       "fa": "در میدان رقصیدند.",
+       "en": "People danced in the square."
+      }
+     ]
     }
    ],
    "examples": [
@@ -4852,7 +5338,39 @@
     "ex-passiv-ohne-subjekt-5",
     "ex-passiv-ohne-subjekt-6",
     "ex-passiv-ohne-subjekt-7",
-    "ex-passiv-ohne-subjekt-8"
+    "ex-passiv-ohne-subjekt-8",
+    "ex-passiv-ohne-subjekt-k1",
+    "ex-passiv-ohne-subjekt-k2",
+    "ex-passiv-ohne-subjekt-k3",
+    "ex-passiv-ohne-subjekt-k4",
+    "ex-passiv-ohne-subjekt-k5",
+    "ex-passiv-ohne-subjekt-k6",
+    "ex-passiv-ohne-subjekt-k7",
+    "ex-passiv-ohne-subjekt-k8",
+    "ex-passiv-ohne-subjekt-k9",
+    "ex-passiv-ohne-subjekt-k10",
+    "ex-passiv-ohne-subjekt-k11",
+    "ex-passiv-ohne-subjekt-k12",
+    "ex-passiv-ohne-subjekt-k13",
+    "ex-passiv-ohne-subjekt-k14",
+    "ex-passiv-ohne-subjekt-k15",
+    "ex-passiv-ohne-subjekt-k16",
+    "ex-passiv-ohne-subjekt-k17",
+    "ex-passiv-ohne-subjekt-k18",
+    "ex-passiv-ohne-subjekt-k19",
+    "ex-passiv-ohne-subjekt-k20",
+    "ex-passiv-ohne-subjekt-k21",
+    "ex-passiv-ohne-subjekt-k22",
+    "ex-passiv-ohne-subjekt-k23",
+    "ex-passiv-ohne-subjekt-k24",
+    "ex-passiv-ohne-subjekt-k25",
+    "ex-passiv-ohne-subjekt-k26",
+    "ex-passiv-ohne-subjekt-k27",
+    "ex-passiv-ohne-subjekt-k28",
+    "ex-passiv-ohne-subjekt-k29",
+    "ex-passiv-ohne-subjekt-k30",
+    "ex-passiv-ohne-subjekt-k31",
+    "ex-passiv-ohne-subjekt-k32"
    ]
   },
   {
@@ -4986,6 +5504,122 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "muss, kann oder darf nicht?",
+     "headingFA": "باید، می‌شود یا نباید؟",
+     "headingEN": "must, can or must not?",
+     "bodyDE": "zu + Partizip I kann müssen, sollen, können oder mit nicht auch nicht dürfen bedeuten. Der Zusammenhang entscheidet. Es geht nur bei Verben, die ein Passiv bilden können.",
+     "teile": [
+      {
+       "fa": "معنی را از جمله می‌فهمی. باید:",
+       "en": "The sentence tells you the meaning. Must:"
+      },
+      {
+       "de": "Die **zu gießenden** Pflanzen stehen am Fenster.",
+       "fa": "گیاه‌هایی که باید آب داده شود کنار پنجره است.",
+       "en": "The plants to be watered are by the window."
+      },
+      {
+       "fa": "می‌شود، اغلب با قیدی مثل leicht یا kaum:",
+       "en": "Can, often with an adverb such as leicht or kaum:"
+      },
+      {
+       "de": "Das ist ein **leicht zu findender** Ort.",
+       "fa": "این جایی است که راحت پیدا می‌شود.",
+       "en": "It is an easy place to find.",
+       "symbole": [
+        "ist=v.wl"
+       ]
+      },
+      {
+       "fa": "نباید، با nicht:",
+       "en": "Must not, with nicht:"
+      },
+      {
+       "de": "Das ist ein **nicht zu ignorierendes** Zeichen.",
+       "fa": "این نشانه‌ای است که نباید نادیده گرفت.",
+       "en": "It is a sign that must not be ignored.",
+       "symbole": [
+        "ist=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Vom Relativsatz zum Partizip",
+     "headingFA": "از جمله‌ی وصفی به Partizip",
+     "headingEN": "From relative clause to participle",
+     "bodyDE": "Der Relativsatz mit Passiv und Modalverb wird kurz: Das Pronomen, werden und das Modalverb fallen weg. Alles andere kommt vor das Nomen.",
+     "teile": [
+      {
+       "fa": "این دو یک معنی دارند. بلند:",
+       "en": "These two mean the same. Long:"
+      },
+      {
+       "de": "Die Briefe, die heute verschickt **werden müssen**, liegen hier.",
+       "fa": "نامه‌هایی که باید امروز فرستاده شود اینجاست.",
+       "en": "The letters that have to be sent today are here."
+      },
+      {
+       "fa": "کوتاه، بیشتر در متن رسمی:",
+       "en": "Short, mostly in formal texts:"
+      },
+      {
+       "de": "Die **heute zu verschickenden** Briefe liegen hier.",
+       "fa": "نامه‌هایی که باید امروز فرستاده شود اینجاست.",
+       "en": "The letters to be sent today are here."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Feste Verbindungen mit Passivbedeutung",
+     "headingFA": "ترکیب‌های ثابت با معنی مجهول",
+     "headingEN": "Fixed phrases with passive meaning",
+     "bodyDE": "Manche Nomen-Verb-Verbindungen haben Passivbedeutung, obwohl das Verb im Aktiv steht. Oft sind es finden, genießen, kommen, stehen, erfahren.",
+     "teile": [
+      {
+       "fa": "فعل معلوم است، ولی معنی مجهول است:",
+       "en": "The verb is active but the meaning is passive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "Anwendung finden",
+         "fa": "به کار رفتن",
+         "en": "to be applied"
+        },
+        {
+         "de": "Ansehen genießen",
+         "fa": "مورد احترام بودن",
+         "en": "to be respected"
+        },
+        {
+         "de": "zur Sprache kommen",
+         "fa": "مطرح شدن",
+         "en": "to be mentioned"
+        },
+        {
+         "de": "zur Verfügung stehen",
+         "fa": "در دسترس بودن",
+         "en": "to be available"
+        },
+        {
+         "de": "Kritik erfahren",
+         "fa": "نقد شدن",
+         "en": "to be criticised"
+        }
+       ]
+      },
+      {
+       "de": "Die Methode **findet** in der Praxis **Anwendung**.",
+       "fa": "این روش در عمل به کار می‌رود.",
+       "en": "The method is applied in practice."
+      }
+     ]
     }
    ],
    "examples": [
@@ -5098,7 +5732,354 @@
     "ex-passiversatz-genauer-5",
     "ex-passiversatz-genauer-6",
     "ex-passiversatz-genauer-7",
-    "ex-passiversatz-genauer-8"
+    "ex-passiversatz-genauer-8",
+    "ex-passiversatz-genauer-k1",
+    "ex-passiversatz-genauer-k2",
+    "ex-passiversatz-genauer-k3",
+    "ex-passiversatz-genauer-k4",
+    "ex-passiversatz-genauer-k5",
+    "ex-passiversatz-genauer-k6",
+    "ex-passiversatz-genauer-k7",
+    "ex-passiversatz-genauer-k8",
+    "ex-passiversatz-genauer-k9",
+    "ex-passiversatz-genauer-k10",
+    "ex-passiversatz-genauer-k11",
+    "ex-passiversatz-genauer-k12",
+    "ex-passiversatz-genauer-k13",
+    "ex-passiversatz-genauer-k14",
+    "ex-passiversatz-genauer-k15",
+    "ex-passiversatz-genauer-k16",
+    "ex-passiversatz-genauer-k17",
+    "ex-passiversatz-genauer-k18",
+    "ex-passiversatz-genauer-k19",
+    "ex-passiversatz-genauer-k20",
+    "ex-passiversatz-genauer-k21",
+    "ex-passiversatz-genauer-k22",
+    "ex-passiversatz-genauer-k23",
+    "ex-passiversatz-genauer-k24",
+    "ex-passiversatz-genauer-k25",
+    "ex-passiversatz-genauer-k26",
+    "ex-passiversatz-genauer-k27",
+    "ex-passiversatz-genauer-k28",
+    "ex-passiversatz-genauer-k29",
+    "ex-passiversatz-genauer-k30",
+    "ex-passiversatz-genauer-k31",
+    "ex-passiversatz-genauer-k32",
+    "ex-passiversatz-genauer-k33"
+   ]
+  },
+  {
+   "id": "bekommen-passiv",
+   "slug": "bekommen-passiv",
+   "titleDE": "Ich bekomme das Paket gebracht: Passiv mit bekommen und kriegen",
+   "titleFA": "مجهول با bekommen و kriegen",
+   "titleEN": "The passive with bekommen and kriegen",
+   "levels": [
+    "C1"
+   ],
+   "category": "passiv",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die Person wird zum Subjekt",
+     "headingFA": "شخص فاعل می‌شود",
+     "headingEN": "The person becomes the subject",
+     "bodyDE": "Im Passiv mit werden steht die Person im Dativ. Mit bekommen + Partizip II wird sie zum Subjekt. Die Sache bleibt im Akkusativ.",
+     "teile": [
+      {
+       "fa": "در مجهول با werden شخص Dativ است:",
+       "en": "In the passive with werden the person is in the Dativ:"
+      },
+      {
+       "de": "**Mir** wird das Paket gebracht.",
+       "fa": "بسته را برایم می‌آورند.",
+       "en": "The parcel is brought to me.",
+       "symbole": [
+        "wird=v.wl",
+        "gebracht=v.h.p2"
+       ]
+      },
+      {
+       "fa": "با bekommen همان شخص فاعل می‌شود:",
+       "en": "With bekommen the same person is the subject:"
+      },
+      {
+       "de": "**Ich bekomme** das Paket **gebracht**.",
+       "fa": "بسته را برایم می‌آورند.",
+       "en": "I have the parcel brought to me.",
+       "symbole": [
+        "gebracht=v.h.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur bei Verben mit Dativ",
+     "headingFA": "فقط با فعل‌هایی که Dativ دارند",
+     "headingEN": "Only with verbs that take a Dativ",
+     "bodyDE": "Es geht bei Verben wie schicken, zeigen, erklären, anbieten, vorlesen. Bei loben, fragen, sehen geht es nicht, denn dort steht die Person im Akkusativ.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها شخص را با Dativ می‌گیرند:",
+       "en": "These verbs take the person in the Dativ:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "schicken",
+         "fa": "فرستادن",
+         "en": "to send"
+        },
+        {
+         "de": "zeigen",
+         "fa": "نشان دادن",
+         "en": "to show"
+        },
+        {
+         "de": "erklären",
+         "fa": "توضیح دادن",
+         "en": "to explain"
+        },
+        {
+         "de": "anbieten",
+         "fa": "پیشنهاد دادن",
+         "en": "to offer"
+        },
+        {
+         "de": "vorlesen",
+         "fa": "بلند خواندن برای کسی",
+         "en": "to read to somebody"
+        }
+       ]
+      },
+      {
+       "de": "Sie **bekommt** die Regeln **erklärt**.",
+       "fa": "قاعده‌ها را برایش توضیح می‌دهند.",
+       "en": "She has the rules explained to her.",
+       "symbole": [
+        "erklärt=v.k.p2"
+       ]
+      },
+      {
+       "fa": "در loben شخص Akkusativ است، پس نمی‌شود:",
+       "en": "With loben the person is in the Akkusativ, so it is impossible:"
+      },
+      {
+       "de": "Ich bekomme gelobt.",
+       "richtig": false
+      },
+      {
+       "de": "Ich **werde gelobt**.",
+       "fa": "از من تعریف می‌کنند.",
+       "en": "I am praised.",
+       "symbole": [
+        "werde=v.wl",
+        "gelobt=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Auch wenn man etwas verliert",
+     "headingFA": "حتی وقتی چیزی را از دست می‌دهی",
+     "headingEN": "Even if you lose something",
+     "bodyDE": "bekommen hat hier nicht die Bedeutung erhalten. Man kann auch etwas weggenommen bekommen.",
+     "teile": [
+      {
+       "fa": "اینجا bekommen یعنی «برای من انجام می‌شود»، نه «به دستم می‌رسد»:",
+       "en": "Here bekommen means that something is done to you, not that you receive something:"
+      },
+      {
+       "de": "Er **bekam** den Schlüssel **weggenommen**.",
+       "fa": "کلید را از او گرفتند.",
+       "en": "He had the key taken away from him.",
+       "symbole": [
+        "weggenommen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Die Zeiten",
+     "headingFA": "زمان‌ها",
+     "headingEN": "The tenses",
+     "bodyDE": "Nur bekommen ändert sich. Im Perfekt steht bekommen nach dem Partizip II: hat geschickt bekommen.",
+     "teile": [
+      {
+       "fa": "فقط خود bekommen صرف می‌شود. در Perfekt بعد از Partizip II می‌آید:",
+       "en": "Only bekommen changes. In the Perfekt it follows the Partizip II:"
+      },
+      {
+       "de": "Wir **haben** die Karten **geschickt bekommen**.",
+       "fa": "بلیت‌ها را برایمان فرستادند.",
+       "en": "We were sent the tickets.",
+       "symbole": [
+        "haben=v.wl"
+       ]
+      },
+      {
+       "fa": "با فعل وجهی:",
+       "en": "With a modal verb:"
+      },
+      {
+       "de": "Du **kannst** es per Post **geschickt bekommen**.",
+       "fa": "می‌توانند آن را با پست برایت بفرستند.",
+       "en": "You can have it sent by post."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "bekommen, kriegen, erhalten",
+     "headingFA": "bekommen، kriegen، erhalten",
+     "headingEN": "bekommen, kriegen, erhalten",
+     "bodyDE": "Diese Form gehört vor allem zur gesprochenen Sprache. kriegen ist umgangssprachlich, erhalten klingt formell. Bei helfen hört man sie nur in der Umgangssprache.",
+     "teile": [
+      {
+       "fa": "این شکل بیشتر در گفت‌وگو می‌آید. فرق فقط در لحن است:",
+       "en": "This form is mostly spoken. The only difference is the tone:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "bekommen",
+         "fa": "معمولی",
+         "en": "neutral"
+        },
+        {
+         "de": "kriegen",
+         "fa": "خودمانی",
+         "en": "informal"
+        },
+        {
+         "de": "erhalten",
+         "fa": "رسمی و نوشتاری",
+         "en": "formal, written"
+        }
+       ]
+      },
+      {
+       "de": "Ich **krieg** das Rad morgen **repariert**.",
+       "fa": "فردا دوچرخه‌ام را برایم تعمیر می‌کنند.",
+       "en": "I am getting my bike repaired tomorrow.",
+       "symbole": [
+        "repariert=v.k.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Zwei Formen, eine Bedeutung",
+     "titleFA": "دو شکل، یک معنی",
+     "titleEN": "Two forms, one meaning",
+     "style": "simple",
+     "columns": [
+      "mit werden",
+      "mit bekommen"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "Ihr wird alles erklärt.",
+        "Sie bekommt alles erklärt."
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "Ihr wurde alles erklärt.",
+        "Sie bekam alles erklärt."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Ihr ist alles erklärt worden.",
+        "Sie hat alles erklärt bekommen."
+       ]
+      },
+      {
+       "rowLabel": "mit Modalverb",
+       "cells": [
+        "Ihr muss alles erklärt werden.",
+        "Sie muss alles erklärt bekommen."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Meine Tochter bekommt jeden Abend etwas vorgesungen.",
+     "meaningFA": "هر شب برای دخترم آواز می‌خوانند.",
+     "meaningEN": "My daughter is sung to every evening."
+    },
+    {
+     "id": "ex-2",
+     "german": "Habt ihr den Termin bestätigt bekommen?",
+     "meaningFA": "وقت را به شما تأیید کردند؟",
+     "meaningEN": "Have you had the appointment confirmed?"
+    },
+    {
+     "id": "ex-3",
+     "german": "Alle Gäste bekamen einen Platz zugewiesen.",
+     "meaningFA": "به همه‌ی مهمان‌ها یک جا دادند.",
+     "meaningEN": "All the guests were given a seat."
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich kriege das Gepäck aufs Zimmer gebracht.",
+     "meaningFA": "چمدانم را به اتاقم می‌آورند.",
+     "meaningEN": "I get my luggage brought to my room."
+    },
+    {
+     "id": "ex-5",
+     "german": "Die Siegerin erhielt einen Pokal überreicht.",
+     "meaningFA": "به برنده یک جام دادند.",
+     "meaningEN": "The winner was presented with a cup."
+    },
+    {
+     "id": "ex-6",
+     "german": "Er hat zwei Zähne gezogen bekommen.",
+     "meaningFA": "دو دندانش را کشیدند.",
+     "meaningEN": "He has had two teeth pulled out."
+    }
+   ],
+   "relatedSlugs": [
+    "passiversatz-genauer",
+    "akkusativ-dativ-im-passiv"
+   ],
+   "exerciseSlugs": [
+    "ex-bekommen-passiv-k1",
+    "ex-bekommen-passiv-k2",
+    "ex-bekommen-passiv-k3",
+    "ex-bekommen-passiv-k4",
+    "ex-bekommen-passiv-k5",
+    "ex-bekommen-passiv-k6",
+    "ex-bekommen-passiv-k7",
+    "ex-bekommen-passiv-k8",
+    "ex-bekommen-passiv-k9",
+    "ex-bekommen-passiv-k10",
+    "ex-bekommen-passiv-k11",
+    "ex-bekommen-passiv-k12",
+    "ex-bekommen-passiv-k13",
+    "ex-bekommen-passiv-k14",
+    "ex-bekommen-passiv-k15",
+    "ex-bekommen-passiv-k16",
+    "ex-bekommen-passiv-k17",
+    "ex-bekommen-passiv-k18",
+    "ex-bekommen-passiv-k19",
+    "ex-bekommen-passiv-k20",
+    "ex-bekommen-passiv-k21"
    ]
   }
  ],
@@ -5685,17 +6666,17 @@
     "type": "multipleChoice",
     "options": [
      "Er liest das Buch.",
-     "Sie schläft acht Stunden.",
+     "Sie besitzt zwei Häuser.",
      "Wir kaufen ein Auto.",
      "Sie schreibt einen Brief."
     ],
     "correctIndex": 1
    },
-   "explanationAfterAnswerDE": "'schlafen' hat kein Akkusativobjekt und kann kein Passiv bilden.",
+   "explanationAfterAnswerDE": "besitzen ist keine Handlung und hat kein Passiv.",
    "erklaerung": [
     {
-     "fa": "«schlafen» مفعول Akkusativ ندارد و نمی‌تواند مجهول شود.",
-     "en": "'schlafen' has no Akkusativ object and cannot form the passive."
+     "fa": "«besitzen» کار نیست و مجهول ندارد.",
+     "en": "besitzen is not an action and has no passive."
     }
    ]
   },
@@ -5710,8 +6691,8 @@
     "type": "matching",
     "pairs": [
      {
-      "left": "schlafen",
-      "right": "kein Akkusativobjekt"
+      "left": "dauern",
+      "right": "Zustand"
      },
      {
       "left": "sich interessieren",
@@ -5719,19 +6700,19 @@
      },
      {
       "left": "besitzen",
-      "right": "Grundbedeutung von Zustand"
+      "right": "Besitz"
      },
      {
-      "left": "bleiben",
-      "right": "kein Akkusativobjekt"
+      "left": "wachsen",
+      "right": "Veränderung"
      }
     ]
    },
-   "explanationAfterAnswerDE": "Diese Verbtypen erlauben grammatisch kein Passiv.",
+   "explanationAfterAnswerDE": "Bei diesen Verben tut niemand etwas.",
    "erklaerung": [
     {
-     "fa": "این نوع افعال از نظر گرامری اجازهٔ ساخت مجهول ندارند.",
-     "en": "These verb types grammatically do not allow the passive."
+     "fa": "در این فعل‌ها کسی کاری نمی‌کند.",
+     "en": "With these verbs nobody does anything."
     }
    ]
   },
@@ -5774,7 +6755,7 @@
      "bleiben",
      "haben (Besitz)",
      "schreiben",
-     "schlafen"
+     "wissen"
     ],
     "correctIndex": 2
    },
@@ -17438,6 +18419,4039 @@
    ],
    "symbole": [
     "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k1",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze zu + Partizip I mit Endung.",
+   "promptFA": "عبارت zu + Partizip I را با پایانه بنویس.",
+   "promptEN": "Fill in zu + Partizip I with its ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ Rechnungen liegen auf dem Tisch. (bezahlen)",
+    "correctAnswer": "zu bezahlenden",
+    "alternatives": [
+     "zu bezahlten",
+     "bezahlenden"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die zu bezahlenden Rechnungen liegen auf dem Tisch.",
+     "fa": "قبض‌هایی که باید پرداخت شود روی میز است.",
+     "en": "The bills to be paid are on the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k2",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze zu + Partizip I mit Endung.",
+   "promptFA": "عبارت zu + Partizip I را با پایانه بنویس.",
+   "promptEN": "Fill in zu + Partizip I with its ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der ___ Betrag steht unten. (überweisen)",
+    "correctAnswer": "zu überweisende",
+    "alternatives": [
+     "zu überweisenden",
+     "überweisende"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Der zu überweisende Betrag steht unten.",
+     "fa": "مبلغی که باید واریز شود پایین نوشته شده.",
+     "en": "The amount to be transferred is at the bottom."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k3",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze zu + Partizip I mit Endung.",
+   "promptFA": "عبارت zu + Partizip I را با پایانه بنویس.",
+   "promptEN": "Fill in zu + Partizip I with its ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Alle ___ Geräte stehen im Keller. (reparieren)",
+    "correctAnswer": "zu reparierenden",
+    "alternatives": [
+     "zu reparierten",
+     "reparierenden"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Alle zu reparierenden Geräte stehen im Keller.",
+     "fa": "همه‌ی دستگاه‌هایی که باید تعمیر شود در زیرزمین است.",
+     "en": "All the appliances to be repaired are in the basement."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k4",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze zu + Partizip I mit Endung.",
+   "promptFA": "عبارت zu + Partizip I را با پایانه بنویس.",
+   "promptEN": "Fill in zu + Partizip I with its ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ Tabletten sind weiß. (einnehmen)",
+    "correctAnswer": "einzunehmenden",
+    "alternatives": [
+     "zu einnehmenden",
+     "eingenommenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die einzunehmenden Tabletten sind weiß.",
+     "fa": "قرص‌هایی که باید خورده شود سفید است.",
+     "en": "The tablets to be taken are white."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k5",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Fenster, die geputzt werden müssen, sind im dritten Stock.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Die zu putzenden Fenster sind im dritten Stock."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die zu putzenden Fenster sind im dritten Stock.",
+     "fa": "پنجره‌هایی که باید تمیز شود در طبقه‌ی سوم است.",
+     "en": "The windows to be cleaned are on the third floor."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k6",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Medikamente, die täglich eingenommen werden müssen, stehen im Schrank.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Die täglich einzunehmenden Medikamente stehen im Schrank."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die täglich einzunehmenden Medikamente stehen im Schrank.",
+     "fa": "داروهایی که باید هر روز خورده شود در کمد است.",
+     "en": "The medicines to be taken daily are in the cupboard."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k7",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Formulare, die unterschrieben werden müssen, liegen hier.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Die zu unterschreibenden Formulare liegen hier."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die zu unterschreibenden Formulare liegen hier.",
+     "fa": "فرم‌هایی که باید امضا شود اینجاست.",
+     "en": "The forms to be signed are here."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k8",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Raum, der renoviert werden soll, ist leer.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Der zu renovierende Raum ist leer."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Der zu renovierende Raum ist leer.",
+     "fa": "اتاقی که قرار است بازسازی شود خالی است.",
+     "en": "The room to be renovated is empty."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k9",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Paket, das abgeholt werden muss, ist schwer.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Das abzuholende Paket ist schwer."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Das abzuholende Paket ist schwer.",
+     "fa": "بسته‌ای که باید تحویل گرفته شود سنگین است.",
+     "en": "The parcel to be collected is heavy."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k10",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Patientin, die untersucht werden soll, wartet draußen.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Die zu untersuchende Patientin wartet draußen."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die zu untersuchende Patientin wartet draußen.",
+     "fa": "بیماری که باید معاینه شود بیرون منتظر است.",
+     "en": "The patient to be examined is waiting outside."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k11",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kosten, die erwartet werden können, sind hoch.",
+    "instructionDE": "Ersetze den Relativsatz durch zu + Partizip I vor dem Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی وصفی قبل از اسم zu + Partizip I بگذار. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with zu + Partizip I before the noun. Write the whole sentence.",
+    "correctAnswer": "Die zu erwartenden Kosten sind hoch."
+   },
+   "explanationAfterAnswerDE": "zu + Partizip I + Adjektivendung. Bei trennbaren Verben steht zu in der Mitte.",
+   "erklaerung": [
+    {
+     "fa": "اول zu، بعد Partizip I با پایانه‌ی صفت. در فعل جداشدنی zu وسط می‌آید.",
+     "en": "zu + Partizip I + adjective ending. With separable verbs zu goes in the middle."
+    },
+    {
+     "de": "Die zu erwartenden Kosten sind hoch.",
+     "fa": "هزینه‌ای که می‌شود انتظار داشت زیاد است.",
+     "en": "The costs that can be expected are high."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k12",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die zu korrigierenden Tests sind in der Mappe. (müssen)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Tests, die korrigiert werden müssen, sind in der Mappe."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Die Tests, die korrigiert werden müssen, sind in der Mappe.",
+     "fa": "آزمون‌هایی که باید تصحیح شود در پوشه است.",
+     "en": "The tests that have to be marked are in the folder."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k13",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das schnell zu lösende Problem kommt zuerst. (können)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Das Problem, das schnell gelöst werden kann, kommt zuerst."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Das Problem, das schnell gelöst werden kann, kommt zuerst.",
+     "fa": "مشکلی که زود حل می‌شود اول می‌آید.",
+     "en": "The problem that can be solved quickly comes first."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k14",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der noch auszufüllende Antrag liegt bei. (müssen)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Antrag, der noch ausgefüllt werden muss, liegt bei."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Der Antrag, der noch ausgefüllt werden muss, liegt bei.",
+     "fa": "درخواستی که هنوز باید پر شود پیوست است.",
+     "en": "The application that still has to be filled in is enclosed."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k15",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die nicht zu unterschätzende Gefahr ist das Eis. (dürfen)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Gefahr, die nicht unterschätzt werden darf, ist das Eis."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Die Gefahr, die nicht unterschätzt werden darf, ist das Eis.",
+     "fa": "خطری که نباید دست‌کم گرفت یخ است.",
+     "en": "The danger that must not be underestimated is the ice."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k16",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die anzurufenden Kunden stehen auf der Liste. (sollen)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Kunden, die angerufen werden sollen, stehen auf der Liste."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Die Kunden, die angerufen werden sollen, stehen auf der Liste.",
+     "fa": "مشتری‌هایی که باید به آن‌ها زنگ زد در فهرست‌اند.",
+     "en": "The customers who are to be called are on the list."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k17",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die leicht zu öffnende Tür ist kein Schutz. (können)",
+    "instructionDE": "Schreib einen Relativsatz im Passiv mit dem Modalverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "با فعل وجهی داخل پرانتز یک جمله‌ی وصفی مجهول بساز. کل جمله را بنویس.",
+    "instructionEN": "Write a passive relative clause with the modal verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Die Tür, die leicht geöffnet werden kann, ist kein Schutz."
+   },
+   "explanationAfterAnswerDE": "Im Relativsatz steht Partizip II + werden + Modalverb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی وصفی آخر می‌آید: Partizip II، werden و فعل وجهی.",
+     "en": "The relative clause ends with Partizip II + werden + modal verb."
+    },
+    {
+     "de": "Die Tür, die leicht geöffnet werden kann, ist kein Schutz.",
+     "fa": "دری که راحت باز می‌شود محافظت نمی‌کند.",
+     "en": "A door that can be opened easily is no protection."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k18",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Die kaum zu hörende Musik störte niemanden.“ Was bedeutet die Form mit zu?",
+   "promptFA": "شکل با zu یعنی چه؟",
+   "promptEN": "What does the form with zu mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "muss kaum gehört werden",
+     "kann kaum gehört werden",
+     "darf kaum gehört werden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Zusammenhang zeigt: müssen, können oder nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "از خود جمله می‌فهمی: باید، می‌شود یا نباید.",
+     "en": "The context shows whether it is must, can or must not."
+    },
+    {
+     "de": "Die kaum zu hörende Musik störte niemanden.",
+     "fa": "موسیقی که به‌زحمت شنیده می‌شد مزاحم کسی نبود.",
+     "en": "The barely audible music did not bother anyone."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k19",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Ein nicht zu vergessender Punkt ist die Versicherung.“ Was bedeutet die Form mit zu?",
+   "promptFA": "شکل با zu یعنی چه؟",
+   "promptEN": "What does the form with zu mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kann leicht vergessen werden",
+     "darf nicht vergessen werden",
+     "muss vergessen werden"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Zusammenhang zeigt: müssen, können oder nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "از خود جمله می‌فهمی: باید، می‌شود یا نباید.",
+     "en": "The context shows whether it is must, can or must not."
+    },
+    {
+     "de": "Ein nicht zu vergessender Punkt ist die Versicherung.",
+     "fa": "نکته‌ای که نباید فراموش کرد بیمه است.",
+     "en": "One point not to be forgotten is the insurance."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k20",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Die bis morgen zu erledigenden Aufgaben sind rot markiert.“ Was bedeutet die Form mit zu?",
+   "promptFA": "شکل با zu یعنی چه؟",
+   "promptEN": "What does the form with zu mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "können bis morgen vergessen werden",
+     "dürfen nicht erledigt werden",
+     "müssen bis morgen erledigt werden"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Zusammenhang zeigt: müssen, können oder nicht dürfen.",
+   "erklaerung": [
+    {
+     "fa": "از خود جمله می‌فهمی: باید، می‌شود یا نباید.",
+     "en": "The context shows whether it is must, can or must not."
+    },
+    {
+     "de": "Die bis morgen zu erledigenden Aufgaben sind rot markiert.",
+     "fa": "کارهایی که باید تا فردا انجام شود قرمز است.",
+     "en": "The tasks to be done by tomorrow are marked in red."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k21",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Hund muss an die Leine genommen werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Der Hund gehört an die Leine genommen."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Der Hund gehört an die Leine genommen.",
+     "fa": "سگ را باید با قلاده بست.",
+     "en": "That dog ought to be on a lead."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k22",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Solche Raser müssen gestoppt werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Solche Raser gehören gestoppt."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Solche Raser gehören gestoppt.",
+     "fa": "باید جلوی چنین راننده‌هایی را گرفت.",
+     "en": "Speeders like that ought to be stopped."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k23",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Bad muss mal geputzt werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Das Bad gehört mal geputzt."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Das Bad gehört mal geputzt.",
+     "fa": "حمام را باید یک بار تمیز کرد.",
+     "en": "The bathroom could do with a clean."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k24",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die alte Brücke muss gesperrt werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Die alte Brücke gehört gesperrt."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Die alte Brücke gehört gesperrt.",
+     "fa": "پل قدیمی را باید بست.",
+     "en": "The old bridge ought to be closed."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k25",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zahn muss gezogen werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Der Zahn gehört gezogen."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Der Zahn gehört gezogen.",
+     "fa": "این دندان را باید کشید.",
+     "en": "That tooth ought to come out."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k26",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Nachbarn müssen gewarnt werden.",
+    "instructionDE": "Schreib den Satz mit gehören + Partizip II (Präsens). Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با gehören + Partizip II در زمان حال بنویس. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with gehören + Partizip II (present). Write the whole sentence.",
+    "correctAnswer": "Die Nachbarn gehören gewarnt."
+   },
+   "explanationAfterAnswerDE": "gehören + Partizip II: Das sollte man tun. Umgangssprache.",
+   "erklaerung": [
+    {
+     "fa": "شکل gehören + Partizip II یعنی «باید این کار را کرد»، خودمانی.",
+     "en": "gehören + Partizip II: it ought to be done. Informal."
+    },
+    {
+     "de": "Die Nachbarn gehören gewarnt.",
+     "fa": "باید به همسایه‌ها هشدار داد.",
+     "en": "The neighbours ought to be warned."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k27",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Vorschlag wurde oft kritisiert. (auf Kritik stoßen)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Vorschlag stieß oft auf Kritik."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Der Vorschlag stieß oft auf Kritik.",
+     "fa": "این پیشنهاد بارها نقد شد.",
+     "en": "The proposal often met with criticism."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k28",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Regel wird nur selten angewendet. (Anwendung finden)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Die Regel findet nur selten Anwendung."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Die Regel findet nur selten Anwendung.",
+     "fa": "این قاعده به‌ندرت به کار می‌رود.",
+     "en": "The rule is rarely applied."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k29",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Sängerin wird überall geachtet. (Ansehen genießen)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Die Sängerin genießt überall Ansehen."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Die Sängerin genießt überall Ansehen.",
+     "fa": "این خواننده همه‌جا مورد احترام است.",
+     "en": "The singer is respected everywhere."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k30",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Thema wurde gestern besprochen. (zur Sprache kommen)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Das Thema kam gestern zur Sprache."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Das Thema kam gestern zur Sprache.",
+     "fa": "این موضوع دیروز مطرح شد.",
+     "en": "The topic came up yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k31",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihre Arbeit wurde endlich anerkannt. (Anerkennung finden)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Ihre Arbeit fand endlich Anerkennung."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Ihre Arbeit fand endlich Anerkennung.",
+     "fa": "بالاخره قدر کارش را دانستند.",
+     "en": "Her work was finally recognised."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k32",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Drei Zimmer können benutzt werden. (zur Verfügung stehen)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Drei Zimmer stehen zur Verfügung."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Drei Zimmer stehen zur Verfügung.",
+     "fa": "سه اتاق در دسترس است.",
+     "en": "Three rooms are available."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiversatz-genauer-k33",
+   "lessonSlug": "passiversatz-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Stück wird im Mai aufgeführt. (zur Aufführung kommen)",
+    "instructionDE": "Benutze die Verbindung in Klammern statt des Passivs. Die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای مجهول ترکیب داخل پرانتز را به کار ببر. زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Use the phrase in brackets instead of the passive. Keep the tense. Write the whole sentence.",
+    "correctAnswer": "Das Stück kommt im Mai zur Aufführung."
+   },
+   "explanationAfterAnswerDE": "Die feste Verbindung hat Passivbedeutung, das Verb steht im Aktiv.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب ثابت معنی مجهول دارد، ولی فعل معلوم است.",
+     "en": "The fixed phrase has a passive meaning, but its verb is active."
+    },
+    {
+     "de": "Das Stück kommt im Mai zur Aufführung.",
+     "fa": "این نمایش ماه مه اجرا می‌شود.",
+     "en": "The play will be performed in May."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k1",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mir wird der Weg gezeigt.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Ich bekomme den Weg gezeigt."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Ich bekomme den Weg gezeigt.",
+     "fa": "راه را به من نشان می‌دهند.",
+     "en": "I am shown the way."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k2",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihm wurden Blumen geschickt.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Er bekam Blumen geschickt."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Er bekam Blumen geschickt.",
+     "fa": "برایش گل فرستادند.",
+     "en": "He was sent flowers."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k3",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Uns ist alles genau erklärt worden.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Wir haben alles genau erklärt bekommen."
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht bekommen ganz am Ende: hat … geschickt bekommen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt خود bekommen آخر آخر می‌آید.",
+     "en": "In the Perfekt bekommen comes right at the end."
+    },
+    {
+     "de": "Wir haben alles genau erklärt bekommen.",
+     "fa": "همه‌چیز را دقیق برایمان توضیح دادند.",
+     "en": "Everything was explained to us in detail."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k4",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Den Kindern wird jeden Abend vorgelesen.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Die Kinder bekommen jeden Abend vorgelesen."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Die Kinder bekommen jeden Abend vorgelesen.",
+     "fa": "هر شب برای بچه‌ها کتاب می‌خوانند.",
+     "en": "The children are read to every evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k5",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihr wurde der Pass abgenommen. (Singular)",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Sie bekam den Pass abgenommen."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Sie bekam den Pass abgenommen.",
+     "fa": "پاسپورتش را از او گرفتند.",
+     "en": "She had her passport taken away."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k6",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Dir wird das Essen gebracht.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Du bekommst das Essen gebracht."
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Du bekommst das Essen gebracht.",
+     "fa": "غذا را برایت می‌آورند.",
+     "en": "The food is brought to you."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k7",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat mir eine neue Wohnung angeboten.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Ich habe eine neue Wohnung angeboten bekommen."
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht bekommen ganz am Ende: hat … geschickt bekommen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt خود bekommen آخر آخر می‌آید.",
+     "en": "In the Perfekt bekommen comes right at the end."
+    },
+    {
+     "de": "Ich habe eine neue Wohnung angeboten bekommen.",
+     "fa": "یک خانه‌ی تازه به من پیشنهاد دادند.",
+     "en": "I have been offered a new flat."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k8",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Dem Azubi ist ein Laptop gestellt worden.",
+    "instructionDE": "Schreib den Satz mit bekommen + Partizip II. Die Person ist das Subjekt, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با bekommen + Partizip II بنویس. شخص فاعل است و زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with bekommen + Partizip II. The person is the subject; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Azubi hat einen Laptop gestellt bekommen."
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht bekommen ganz am Ende: hat … geschickt bekommen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt خود bekommen آخر آخر می‌آید.",
+     "en": "In the Perfekt bekommen comes right at the end."
+    },
+    {
+     "de": "Der Azubi hat einen Laptop gestellt bekommen.",
+     "fa": "به کارآموز یک لپ‌تاپ دادند.",
+     "en": "The trainee has been provided with a laptop."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k9",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bekomme das Gehalt pünktlich überwiesen.",
+    "instructionDE": "Schreib den Satz im Passiv mit werden. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با werden مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive with werden. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Mir wird das Gehalt pünktlich überwiesen."
+   },
+   "explanationAfterAnswerDE": "Zurück zu werden: Die Person steht wieder im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در شکل با werden شخص دوباره Dativ می‌شود.",
+     "en": "With werden the person is in the Dativ again."
+    },
+    {
+     "de": "Mir wird das Gehalt pünktlich überwiesen.",
+     "fa": "حقوقم سر وقت واریز می‌شود.",
+     "en": "My salary is paid in on time."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k10",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bekam die Haare geschnitten.",
+    "instructionDE": "Schreib den Satz im Passiv mit werden. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با werden مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive with werden. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Ihm wurden die Haare geschnitten."
+   },
+   "explanationAfterAnswerDE": "Zurück zu werden: Die Person steht wieder im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در شکل با werden شخص دوباره Dativ می‌شود.",
+     "en": "With werden the person is in the Dativ again."
+    },
+    {
+     "de": "Ihm wurden die Haare geschnitten.",
+     "fa": "موهایش را کوتاه کردند.",
+     "en": "He had his hair cut."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k11",
+   "lessonSlug": "bekommen-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben die Stadt gezeigt bekommen.",
+    "instructionDE": "Schreib den Satz im Passiv mit werden. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با werden مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive with werden. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Uns ist die Stadt gezeigt worden."
+   },
+   "explanationAfterAnswerDE": "Zurück zu werden: Die Person steht wieder im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "در شکل با werden شخص دوباره Dativ می‌شود.",
+     "en": "With werden the person is in the Dativ again."
+    },
+    {
+     "de": "Uns ist die Stadt gezeigt worden.",
+     "fa": "شهر را به ما نشان دادند.",
+     "en": "We were shown the city."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k12",
+   "lessonSlug": "bekommen-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Oma kriegt die Einkäufe nach Hause ___. (liefern)",
+    "correctAnswer": "geliefert",
+    "alternatives": [
+     "liefern",
+     "zu liefern"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Meine Oma kriegt die Einkäufe nach Hause geliefert.",
+     "fa": "خریدهای مادربزرگم را به خانه‌اش می‌آورند.",
+     "en": "My grandma gets her shopping delivered."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k13",
+   "lessonSlug": "bekommen-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe die neue Nummer leider nicht gesagt ___.",
+    "correctAnswer": "bekommen",
+    "alternatives": [
+     "worden",
+     "geworden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht bekommen ganz am Ende: hat … geschickt bekommen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt خود bekommen آخر آخر می‌آید.",
+     "en": "In the Perfekt bekommen comes right at the end."
+    },
+    {
+     "de": "Ich habe die neue Nummer leider nicht gesagt bekommen.",
+     "fa": "متأسفانه شماره‌ی جدید را به من نگفتند.",
+     "en": "Unfortunately I wasn't told the new number."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k14",
+   "lessonSlug": "bekommen-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Letzte Woche ___ wir den Vertrag zugeschickt. (bekommen)",
+    "correctAnswer": "bekamen",
+    "alternatives": [
+     "bekommt",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person im Dativ wird Subjekt von bekommen, das Partizip II steht am Ende.",
+   "erklaerung": [
+    {
+     "fa": "شخصی که Dativ بود فاعل bekommen می‌شود و Partizip II آخر می‌آید.",
+     "en": "The person in the Dativ becomes the subject of bekommen; the Partizip II goes at the end."
+    },
+    {
+     "de": "Letzte Woche bekamen wir den Vertrag zugeschickt.",
+     "fa": "هفته‌ی پیش قرارداد برایمان فرستاده شد.",
+     "en": "Last week we were sent the contract."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k15",
+   "lessonSlug": "bekommen-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich habe heute gelobt bekommen.",
+     "Mir ist heute gelobt worden.",
+     "Ich bin heute gelobt worden."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das geht nur bei Verben mit Dativ: Ich zeige dir etwas.",
+   "erklaerung": [
+    {
+     "fa": "فقط با فعل‌هایی که Dativ دارند ممکن است.",
+     "en": "This only works with verbs that take a Dativ."
+    },
+    {
+     "de": "Ich bin heute gelobt worden.",
+     "fa": "امروز از من تعریف کردند.",
+     "en": "I was praised today."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k16",
+   "lessonSlug": "bekommen-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie bekommt das Problem erklärt.",
+     "Sie bekommt erklärt zu das Problem.",
+     "Ihr bekommt das Problem erklärt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das geht nur bei Verben mit Dativ: Ich zeige dir etwas.",
+   "erklaerung": [
+    {
+     "fa": "فقط با فعل‌هایی که Dativ دارند ممکن است.",
+     "en": "This only works with verbs that take a Dativ."
+    },
+    {
+     "de": "Sie bekommt das Problem erklärt.",
+     "fa": "مشکل را برایش توضیح می‌دهند.",
+     "en": "She has the problem explained to her."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k17",
+   "lessonSlug": "bekommen-passiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Wir",
+     "in",
+     "Wohnung",
+     "bis",
+     "Sofa",
+     "das",
+     "getragen",
+     "die",
+     "bekommen",
+     "haben"
+    ],
+    "correctSentence": "Wir haben das Sofa bis in die Wohnung getragen bekommen."
+   },
+   "explanationAfterAnswerDE": "Im Perfekt steht bekommen ganz am Ende: hat … geschickt bekommen.",
+   "erklaerung": [
+    {
+     "fa": "در Perfekt خود bekommen آخر آخر می‌آید.",
+     "en": "In the Perfekt bekommen comes right at the end."
+    },
+    {
+     "de": "Wir haben das Sofa bis in die Wohnung getragen bekommen.",
+     "fa": "مبل را تا داخل خانه برایمان آوردند.",
+     "en": "We had the sofa carried right into the flat."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k18",
+   "lessonSlug": "bekommen-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb geht bekommen + Partizip II?",
+   "promptFA": "با کدام فعل می‌شود bekommen + Partizip II ساخت؟",
+   "promptEN": "Which verb works with bekommen + Partizip II?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "loben",
+     "schenken",
+     "wecken"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das geht nur bei Verben mit Dativ: Ich zeige dir etwas.",
+   "erklaerung": [
+    {
+     "fa": "فقط با فعل‌هایی که Dativ دارند ممکن است.",
+     "en": "This only works with verbs that take a Dativ."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k19",
+   "lessonSlug": "bekommen-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb geht bekommen + Partizip II?",
+   "promptFA": "با کدام فعل می‌شود bekommen + Partizip II ساخت؟",
+   "promptEN": "Which verb works with bekommen + Partizip II?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "retten",
+     "zeigen",
+     "verhaften"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das geht nur bei Verben mit Dativ: Ich zeige dir etwas.",
+   "erklaerung": [
+    {
+     "fa": "فقط با فعل‌هایی که Dativ دارند ممکن است.",
+     "en": "This only works with verbs that take a Dativ."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k20",
+   "lessonSlug": "bekommen-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb geht bekommen + Partizip II?",
+   "promptFA": "با کدام فعل می‌شود bekommen + Partizip II ساخت؟",
+   "promptEN": "Which verb works with bekommen + Partizip II?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "besuchen",
+     "vorlesen",
+     "beobachten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das geht nur bei Verben mit Dativ: Ich zeige dir etwas.",
+   "erklaerung": [
+    {
+     "fa": "فقط با فعل‌هایی که Dativ دارند ممکن است.",
+     "en": "This only works with verbs that take a Dativ."
+    }
+   ]
+  },
+  {
+   "id": "ex-bekommen-passiv-k21",
+   "lessonSlug": "bekommen-passiv",
+   "type": "matching",
+   "promptDE": "Wie klingt das Verb? Ordne zu.",
+   "promptFA": "این فعل چه لحنی دارد؟ وصل کن.",
+   "promptEN": "How does the verb sound? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bekommen",
+      "right": "neutral"
+     },
+     {
+      "left": "kriegen",
+      "right": "umgangssprachlich"
+     },
+     {
+      "left": "erhalten",
+      "right": "formell"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "bekommen ist neutral, kriegen umgangssprachlich, erhalten formell.",
+   "erklaerung": [
+    {
+     "fa": "فعل bekommen معمولی است، kriegen خودمانی و erhalten رسمی.",
+     "en": "bekommen is neutral, kriegen informal and erhalten formal."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k1",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in Österreich · viel · wandern",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "In Österreich wird viel gewandert."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "In Österreich wird viel gewandert.",
+     "fa": "در اتریش زیاد کوهپیمایی می‌کنند.",
+     "en": "People do a lot of hiking in Austria."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k2",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Chor · zweimal pro Woche · proben",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "Im Chor wird zweimal pro Woche geprobt."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Im Chor wird zweimal pro Woche geprobt.",
+     "fa": "در گروه کر هفته‌ای دو بار تمرین می‌کنند.",
+     "en": "The choir rehearses twice a week."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k3",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in der Bibliothek · nicht · telefonieren",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "In der Bibliothek wird nicht telefoniert."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "In der Bibliothek wird nicht telefoniert.",
+     "fa": "در کتابخانه تلفنی حرف نمی‌زنند.",
+     "en": "No phone calls in the library."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k4",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in vielen Büros · per Chat · kommunizieren",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "In vielen Büros wird per Chat kommuniziert."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "In vielen Büros wird per Chat kommuniziert.",
+     "fa": "در خیلی از اداره‌ها با چت ارتباط می‌گیرند.",
+     "en": "In many offices people communicate by chat."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k5",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Stadion · laut · singen",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "Im Stadion wird laut gesungen."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Im Stadion wird laut gesungen.",
+     "fa": "در استادیوم بلند آواز می‌خوانند.",
+     "en": "There is loud singing in the stadium."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k6",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "auf dem Markt · gern · handeln",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "Auf dem Markt wird gern gehandelt."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Auf dem Markt wird gern gehandelt.",
+     "fa": "در بازار با میل چانه می‌زنند.",
+     "en": "People like to haggle at the market."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k7",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "im Wartezimmer · viel · husten",
+    "instructionDE": "Schreib einen Satz im Passiv Präsens ohne Subjekt. Die Reihenfolge bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله‌ی مجهول بدون فاعل در زمان حال بساز. ترتیب کلمه‌ها همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write a present passive sentence without a subject. Keep the order of the words. Write the whole sentence.",
+    "correctAnswer": "Im Wartezimmer wird viel gehustet."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Im Wartezimmer wird viel gehustet.",
+     "fa": "در اتاق انتظار زیاد سرفه می‌کنند.",
+     "en": "There is a lot of coughing in the waiting room."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k8",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "matching",
+   "promptDE": "Was wird wo gemacht? Ordne zu.",
+   "promptFA": "کجا چه کاری می‌کنند؟ وصل کن.",
+   "promptEN": "What is done where? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "im Kino",
+      "right": "Es wird gelacht und geweint."
+     },
+     {
+      "left": "im Fitnessstudio",
+      "right": "Es wird trainiert."
+     },
+     {
+      "left": "auf der Baustelle",
+      "right": "Es wird gebohrt."
+     },
+     {
+      "left": "an der Haltestelle",
+      "right": "Es wird gewartet."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k9",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "matching",
+   "promptDE": "Was wird wo gemacht? Ordne zu.",
+   "promptFA": "کجا چه کاری می‌کنند؟ وصل کن.",
+   "promptEN": "What is done where? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "in der Küche",
+      "right": "Es wird gekocht und gebacken."
+     },
+     {
+      "left": "auf der Piste",
+      "right": "Es wird Ski gefahren."
+     },
+     {
+      "left": "in der Fahrschule",
+      "right": "Es wird Autofahren gelernt."
+     },
+     {
+      "left": "auf der Bühne",
+      "right": "Es wird getanzt."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k10",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Räumt bitte auf!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv. Beginne mit 'Jetzt' und benutze 'aber'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول بنویس. با «Jetzt» شروع کن و «aber» را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive. Start with 'Jetzt' and use 'aber'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird aber aufgeräumt!"
+   },
+   "explanationAfterAnswerDE": "So klingt das Passiv wie ein Befehl, oft mit aber oder mal.",
+   "erklaerung": [
+    {
+     "fa": "مجهول این‌طوری مثل دستور است، اغلب با aber یا mal.",
+     "en": "Used like this the passive is an order, often with aber or mal."
+    },
+    {
+     "de": "Jetzt wird aber aufgeräumt!",
+     "fa": "حالا دیگر جمع‌وجور می‌کنیم!",
+     "en": "Right, time to tidy up!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k11",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hört bitte zu!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv. Beginne mit 'Jetzt' und benutze 'aber'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول بنویس. با «Jetzt» شروع کن و «aber» را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive. Start with 'Jetzt' and use 'aber'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird aber zugehört!"
+   },
+   "explanationAfterAnswerDE": "So klingt das Passiv wie ein Befehl, oft mit aber oder mal.",
+   "erklaerung": [
+    {
+     "fa": "مجهول این‌طوری مثل دستور است، اغلب با aber یا mal.",
+     "en": "Used like this the passive is an order, often with aber or mal."
+    },
+    {
+     "de": "Jetzt wird aber zugehört!",
+     "fa": "حالا دیگر گوش می‌دهیم!",
+     "en": "Right, listen now!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k12",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Steht bitte auf!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv. Beginne mit 'Jetzt' und benutze 'aber'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول بنویس. با «Jetzt» شروع کن و «aber» را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive. Start with 'Jetzt' and use 'aber'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird aber aufgestanden!"
+   },
+   "explanationAfterAnswerDE": "So klingt das Passiv wie ein Befehl, oft mit aber oder mal.",
+   "erklaerung": [
+    {
+     "fa": "مجهول این‌طوری مثل دستور است، اغلب با aber یا mal.",
+     "en": "Used like this the passive is an order, often with aber or mal."
+    },
+    {
+     "de": "Jetzt wird aber aufgestanden!",
+     "fa": "حالا دیگر بلند می‌شویم!",
+     "en": "Right, time to get up!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k13",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Lernt bitte!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv. Beginne mit 'Jetzt' und benutze 'aber'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول بنویس. با «Jetzt» شروع کن و «aber» را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive. Start with 'Jetzt' and use 'aber'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird aber gelernt!"
+   },
+   "explanationAfterAnswerDE": "So klingt das Passiv wie ein Befehl, oft mit aber oder mal.",
+   "erklaerung": [
+    {
+     "fa": "مجهول این‌طوری مثل دستور است، اغلب با aber یا mal.",
+     "en": "Used like this the passive is an order, often with aber or mal."
+    },
+    {
+     "de": "Jetzt wird aber gelernt!",
+     "fa": "حالا دیگر درس می‌خوانیم!",
+     "en": "Right, time to study!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k14",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zieht euch bitte an!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv mit 'sich aber'. Beginne mit 'Jetzt'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول با «sich aber» بنویس. با «Jetzt» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive with 'sich aber'. Start with 'Jetzt'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird sich aber angezogen!"
+   },
+   "explanationAfterAnswerDE": "Bei reflexiven Verben bleibt sich stehen.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های انعکاسی sich می‌ماند.",
+     "en": "With reflexive verbs sich stays."
+    },
+    {
+     "de": "Jetzt wird sich aber angezogen!",
+     "fa": "حالا دیگر لباس می‌پوشیم!",
+     "en": "Right, time to get dressed!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k15",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Beeilt euch bitte!",
+    "instructionDE": "Schreib eine strenge Aufforderung im Passiv mit 'sich aber'. Beginne mit 'Jetzt'. Schreib den ganzen Satz.",
+    "instructionFA": "یک دستور جدی به شکل مجهول با «sich aber» بنویس. با «Jetzt» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write a strict order in the passive with 'sich aber'. Start with 'Jetzt'. Write the whole sentence.",
+    "correctAnswer": "Jetzt wird sich aber beeilt!"
+   },
+   "explanationAfterAnswerDE": "Bei reflexiven Verben bleibt sich stehen.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های انعکاسی sich می‌ماند.",
+     "en": "With reflexive verbs sich stays."
+    },
+    {
+     "de": "Jetzt wird sich aber beeilt!",
+     "fa": "حالا دیگر عجله می‌کنیم!",
+     "en": "Right, hurry up now!"
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k16",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat bis Mitternacht gefeiert.",
+    "instructionDE": "Schreib den Satz im Passiv ohne Subjekt. Die Zeit bleibt gleich. Beginne mit 'Bis Mitternacht'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به‌صورت مجهول بدون فاعل بنویس. زمان همان می‌ماند. با «Bis Mitternacht» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive without a subject. Keep the tense. Start with 'Bis Mitternacht'. Write the whole sentence.",
+    "correctAnswer": "Bis Mitternacht ist gefeiert worden."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Bis Mitternacht ist gefeiert worden.",
+     "fa": "تا نیمه‌شب جشن گرفتند.",
+     "en": "The party went on until midnight."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k17",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hatte stundenlang verhandelt.",
+    "instructionDE": "Schreib den Satz im Passiv ohne Subjekt. Die Zeit bleibt gleich. Beginne mit 'Stundenlang'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به‌صورت مجهول بدون فاعل بنویس. زمان همان می‌ماند. با «Stundenlang» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive without a subject. Keep the tense. Start with 'Stundenlang'. Write the whole sentence.",
+    "correctAnswer": "Stundenlang war verhandelt worden."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Stundenlang war verhandelt worden.",
+     "fa": "ساعت‌ها مذاکره کرده بودند.",
+     "en": "There had been negotiations for hours."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k18",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man streikte am Flughafen.",
+    "instructionDE": "Schreib den Satz im Passiv ohne Subjekt. Die Zeit bleibt gleich. Beginne mit 'Am Flughafen'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به‌صورت مجهول بدون فاعل بنویس. زمان همان می‌ماند. با «Am Flughafen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive without a subject. Keep the tense. Start with 'Am Flughafen'. Write the whole sentence.",
+    "correctAnswer": "Am Flughafen wurde gestreikt."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Am Flughafen wurde gestreikt.",
+     "fa": "در فرودگاه اعتصاب کردند.",
+     "en": "There was a strike at the airport."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k19",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man darf hier parken.",
+    "instructionDE": "Schreib den Satz im Passiv ohne Subjekt. Die Zeit bleibt gleich. Beginne mit 'Hier'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به‌صورت مجهول بدون فاعل بنویس. زمان همان می‌ماند. با «Hier» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive without a subject. Keep the tense. Start with 'Hier'. Write the whole sentence.",
+    "correctAnswer": "Hier darf geparkt werden."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Hier darf geparkt werden.",
+     "fa": "اینجا می‌شود پارک کرد.",
+     "en": "Parking is allowed here."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k20",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat im Kurs viel gelacht.",
+    "instructionDE": "Schreib den Satz im Passiv ohne Subjekt. Die Zeit bleibt gleich. Beginne mit 'Im Kurs'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به‌صورت مجهول بدون فاعل بنویس. زمان همان می‌ماند. با «Im Kurs» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive without a subject. Keep the tense. Start with 'Im Kurs'. Write the whole sentence.",
+    "correctAnswer": "Im Kurs ist viel gelacht worden."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Im Kurs ist viel gelacht worden.",
+     "fa": "در کلاس زیاد خندیدند.",
+     "en": "There was a lot of laughter in class."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k21",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wurde am Abend lange geredet.",
+    "instructionDE": "Stell den Satz um, sodass es wegfällt. Beginne mit 'Am Abend'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را طوری بچین که es حذف شود. با «Am Abend» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Rearrange the sentence so that es disappears. Start with 'Am Abend'. Write the whole sentence.",
+    "correctAnswer": "Am Abend wurde lange geredet."
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Am Abend wurde lange geredet.",
+     "fa": "شب مدت زیادی حرف زدند.",
+     "en": "There was a long talk in the evening."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k22",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist gestern nicht gespielt worden.",
+    "instructionDE": "Stell den Satz um, sodass es wegfällt. Beginne mit 'Gestern'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را طوری بچین که es حذف شود. با «Gestern» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Rearrange the sentence so that es disappears. Start with 'Gestern'. Write the whole sentence.",
+    "correctAnswer": "Gestern ist nicht gespielt worden."
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Gestern ist nicht gespielt worden.",
+     "fa": "دیروز بازی نکردند.",
+     "en": "There was no game yesterday."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k23",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wird in diesem Haus viel musiziert.",
+    "instructionDE": "Stell den Satz um, sodass es wegfällt. Beginne mit 'In diesem Haus'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را طوری بچین که es حذف شود. با «In diesem Haus» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Rearrange the sentence so that es disappears. Start with 'In diesem Haus'. Write the whole sentence.",
+    "correctAnswer": "In diesem Haus wird viel musiziert."
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "In diesem Haus wird viel musiziert.",
+     "fa": "در این خانه زیاد ساز می‌زنند.",
+     "en": "A lot of music is made in this house."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k24",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wurde im Zug kaum gesprochen.",
+    "instructionDE": "Stell den Satz um, sodass es wegfällt. Beginne mit 'Im Zug'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را طوری بچین که es حذف شود. با «Im Zug» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Rearrange the sentence so that es disappears. Start with 'Im Zug'. Write the whole sentence.",
+    "correctAnswer": "Im Zug wurde kaum gesprochen."
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Im Zug wurde kaum gesprochen.",
+     "fa": "در قطار تقریباً کسی حرف نزد.",
+     "en": "There was hardly any talking on the train."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k25",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wird hier viel gelesen.",
+    "instructionDE": "Schreib den Satz im Aktiv. Beginne mit 'Man', die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را معلوم کن. با «Man» شروع کن و زمان را عوض نکن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the active. Start with 'Man' and keep the tense. Write the whole sentence.",
+    "correctAnswer": "Man liest hier viel."
+   },
+   "explanationAfterAnswerDE": "Das Passiv ohne Subjekt bedeutet dasselbe wie ein Satz mit man.",
+   "erklaerung": [
+    {
+     "fa": "مجهول بدون فاعل همان معنی جمله با man را دارد.",
+     "en": "The passive without a subject means the same as a sentence with man."
+    },
+    {
+     "de": "Man liest hier viel.",
+     "fa": "اینجا زیاد کتاب می‌خوانند.",
+     "en": "People read a lot here."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k26",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist viel geredet worden.",
+    "instructionDE": "Schreib den Satz im Aktiv. Beginne mit 'Man', die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را معلوم کن. با «Man» شروع کن و زمان را عوض نکن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the active. Start with 'Man' and keep the tense. Write the whole sentence.",
+    "correctAnswer": "Man hat viel geredet."
+   },
+   "explanationAfterAnswerDE": "Das Passiv ohne Subjekt bedeutet dasselbe wie ein Satz mit man.",
+   "erklaerung": [
+    {
+     "fa": "مجهول بدون فاعل همان معنی جمله با man را دارد.",
+     "en": "The passive without a subject means the same as a sentence with man."
+    },
+    {
+     "de": "Man hat viel geredet.",
+     "fa": "زیاد حرف زدند.",
+     "en": "There was a lot of talk."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k27",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es wurde bis zum Morgen getanzt.",
+    "instructionDE": "Schreib den Satz im Aktiv. Beginne mit 'Man', die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را معلوم کن. با «Man» شروع کن و زمان را عوض نکن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the active. Start with 'Man' and keep the tense. Write the whole sentence.",
+    "correctAnswer": "Man tanzte bis zum Morgen."
+   },
+   "explanationAfterAnswerDE": "Das Passiv ohne Subjekt bedeutet dasselbe wie ein Satz mit man.",
+   "erklaerung": [
+    {
+     "fa": "مجهول بدون فاعل همان معنی جمله با man را دارد.",
+     "en": "The passive without a subject means the same as a sentence with man."
+    },
+    {
+     "de": "Man tanzte bis zum Morgen.",
+     "fa": "تا صبح رقصیدند.",
+     "en": "People danced until morning."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k28",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es darf hier nicht gegrillt werden.",
+    "instructionDE": "Schreib den Satz im Aktiv. Beginne mit 'Man', die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را معلوم کن. با «Man» شروع کن و زمان را عوض نکن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the active. Start with 'Man' and keep the tense. Write the whole sentence.",
+    "correctAnswer": "Man darf hier nicht grillen."
+   },
+   "explanationAfterAnswerDE": "Das Passiv ohne Subjekt bedeutet dasselbe wie ein Satz mit man.",
+   "erklaerung": [
+    {
+     "fa": "مجهول بدون فاعل همان معنی جمله با man را دارد.",
+     "en": "The passive without a subject means the same as a sentence with man."
+    },
+    {
+     "de": "Man darf hier nicht grillen.",
+     "fa": "اینجا نباید کباب کرد.",
+     "en": "You are not allowed to have a barbecue here."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k29",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich glaube, dass es nebenan gefeiert wird.",
+     "Ich glaube, dass nebenan gefeiert werden.",
+     "Ich glaube, dass nebenan gefeiert wird."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Ich glaube, dass nebenan gefeiert wird.",
+     "fa": "فکر کنم در خانه‌ی بغلی جشن است.",
+     "en": "I think they are having a party next door."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k30",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wenn es geklatscht wird, geht der Vorhang auf.",
+     "Wenn geklatscht wird, geht der Vorhang auf.",
+     "Wenn geklatscht werden, geht der Vorhang auf."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Wenn geklatscht wird, geht der Vorhang auf.",
+     "fa": "وقتی دست می‌زنند، پرده باز می‌شود.",
+     "en": "When there is applause, the curtain opens."
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k31",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wird hier auch samstags gearbeitet?",
+     "Wird es hier auch samstags gearbeitet?",
+     "Werden hier auch samstags gearbeitet?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "es steht nur auf Platz 1. Steht etwas anderes dort, fällt es weg.",
+   "erklaerung": [
+    {
+     "fa": "es فقط در جای اول می‌آید؛ اگر چیز دیگری آنجا باشد، حذف می‌شود.",
+     "en": "es only fills position 1. If something else is there, it disappears."
+    },
+    {
+     "de": "Wird hier auch samstags gearbeitet?",
+     "fa": "اینجا شنبه‌ها هم کار می‌کنند؟",
+     "en": "Do people work here on Saturdays too?"
+    }
+   ]
+  },
+  {
+   "id": "ex-passiv-ohne-subjekt-k32",
+   "lessonSlug": "passiv-ohne-subjekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es wurden kaum geschlafen.",
+     "Es wurde kaum schlafen.",
+     "Es wurde kaum geschlafen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht das Verb im Singular: wird, wurde, ist … worden.",
+   "erklaerung": [
+    {
+     "fa": "بدون فاعل، فعل همیشه مفرد است: wird، wurde، ist … worden.",
+     "en": "Without a subject the verb is singular: wird, wurde, ist … worden."
+    },
+    {
+     "de": "Es wurde kaum geschlafen.",
+     "fa": "تقریباً کسی نخوابید.",
+     "en": "There was hardly any sleep."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k1",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "reparieren",
+     "besitzen",
+     "dauern"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k2",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wissen",
+     "einladen",
+     "kosten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k3",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wachsen",
+     "frieren",
+     "zerstören"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k4",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "wohnen",
+     "streichen",
+     "enthalten"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k5",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bekommen",
+     "untersuchen",
+     "schneien"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k6",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "tanzen",
+     "sterben",
+     "haben"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k7",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "passieren",
+     "arbeiten",
+     "gehören"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k8",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist ein Passiv möglich?",
+   "promptFA": "با کدام فعل می‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bleiben",
+     "diskutieren",
+     "erfahren"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Passiv gibt es nur, wenn jemand etwas tut.",
+   "erklaerung": [
+    {
+     "fa": "مجهول فقط وقتی هست که کسی کاری می‌کند.",
+     "en": "A passive exists only if somebody does something."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k9",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kochen",
+     "bekommen",
+     "waschen"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k10",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "verschwinden",
+     "verstecken",
+     "verkaufen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k11",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "kennen",
+     "nennen",
+     "grüßen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k12",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "regnen",
+     "gießen",
+     "putzen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k13",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ähneln",
+     "helfen",
+     "danken"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k14",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Mit welchem Verb ist KEIN Passiv möglich?",
+   "promptFA": "با کدام فعل نمی‌شود مجهول ساخت؟",
+   "promptEN": "Which verb can NOT form a passive?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "bauen",
+     "messen",
+     "erhalten"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k15",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Der Film gefällt den Kindern.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, niemand tut etwas",
+     "ja, jemand tut etwas"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Der Film gefällt den Kindern.",
+     "fa": "بچه‌ها از فیلم خوششان می‌آید.",
+     "en": "The children like the film."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k16",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Der Nachbar hilft uns beim Umzug.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, jemand tut etwas",
+     "nein, niemand tut etwas"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Der Nachbar hilft uns beim Umzug.",
+     "fa": "همسایه در اسباب‌کشی کمکمان می‌کند.",
+     "en": "The neighbour is helping us move."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k17",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Das Auto gehört meinem Bruder.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, jemand tut etwas",
+     "nein, niemand tut etwas"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Das Auto gehört meinem Bruder.",
+     "fa": "ماشین مال برادرم است.",
+     "en": "The car belongs to my brother."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k18",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Firma antwortet dem Kunden sofort.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, niemand tut etwas",
+     "ja, jemand tut etwas"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Die Firma antwortet dem Kunden sofort.",
+     "fa": "شرکت فوراً به مشتری جواب می‌دهد.",
+     "en": "The company answers the customer at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k19",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Die Suppe schmeckt allen Gästen.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, niemand tut etwas",
+     "ja, jemand tut etwas"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Die Suppe schmeckt allen Gästen.",
+     "fa": "سوپ به همه‌ی مهمان‌ها مزه می‌دهد.",
+     "en": "All the guests like the soup."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k20",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "„Der Arzt rät ihm zu mehr Sport.“ Ist hier ein Passiv möglich?",
+   "promptFA": "اینجا می‌شود مجهول ساخت؟",
+   "promptEN": "Is a passive possible here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, niemand tut etwas",
+     "ja, jemand tut etwas"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Der Arzt rät ihm zu mehr Sport.",
+     "fa": "دکتر به او توصیه می‌کند بیشتر ورزش کند.",
+     "en": "The doctor advises him to do more sport."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k21",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "matching",
+   "promptDE": "Warum gibt es kein Passiv? Ordne zu.",
+   "promptFA": "چرا مجهول ندارد؟ وصل کن.",
+   "promptEN": "Why is there no passive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Es schneit seit Stunden.",
+      "right": "Wetter"
+     },
+     {
+      "left": "Ich freue mich auf dich.",
+      "right": "reflexives Verb"
+     },
+     {
+      "left": "Sie hat drei Katzen.",
+      "right": "Besitz"
+     },
+     {
+      "left": "Er kann gut Spanisch.",
+      "right": "Modalverb"
+     },
+     {
+      "left": "Das Kind ist gewachsen.",
+      "right": "Veränderung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k22",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "matching",
+   "promptDE": "Warum gibt es kein Passiv? Ordne zu.",
+   "promptFA": "چرا مجهول ندارد؟ وصل کن.",
+   "promptEN": "Why is there no passive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er weiß die Antwort.",
+      "right": "Wissen"
+     },
+     {
+      "left": "Sie wohnt in Graz.",
+      "right": "Zustand"
+     },
+     {
+      "left": "Mich friert.",
+      "right": "Gefühl"
+     },
+     {
+      "left": "Gestern hat es gehagelt.",
+      "right": "Wetter"
+     },
+     {
+      "left": "Wir beeilen uns.",
+      "right": "reflexives Verb"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k23",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Jemand hat mein Rad gestohlen.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Mein Rad'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Mein Rad» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Mein Rad'. Write the whole sentence.",
+    "correctAnswer": "Mein Rad ist gestohlen worden."
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Mein Rad ist gestohlen worden.",
+     "fa": "دوچرخه‌ام را دزدیده‌اند.",
+     "en": "My bike has been stolen."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k24",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Arbeiter räumen den Schnee.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Der Schnee'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Der Schnee» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Der Schnee'. Write the whole sentence.",
+    "correctAnswer": "Der Schnee wird geräumt."
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Der Schnee wird geräumt.",
+     "fa": "برف را پارو می‌کنند.",
+     "en": "The snow is being cleared."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k25",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Viele Leute fahren im Winter Ski.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Im Winter'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Im Winter» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Im Winter'. Write the whole sentence.",
+    "correctAnswer": "Im Winter wird Ski gefahren."
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Im Winter wird Ski gefahren.",
+     "fa": "زمستان اسکی می‌کنند.",
+     "en": "People go skiing in winter."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k26",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Familie packte die Koffer.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Die Koffer'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Die Koffer» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Die Koffer'. Write the whole sentence.",
+    "correctAnswer": "Die Koffer wurden gepackt."
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Die Koffer wurden gepackt.",
+     "fa": "چمدان‌ها را بستند.",
+     "en": "The suitcases were packed."
+    }
+   ],
+   "symbole": [
+    "wurden=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k27",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ihre Freunde fragten sie nach ihm.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Sie'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Sie» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Sie'. Write the whole sentence.",
+    "correctAnswer": "Sie wurde nach ihm gefragt."
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Sie wurde nach ihm gefragt.",
+     "fa": "از او درباره‌ی آن مرد پرسیدند.",
+     "en": "She was asked about him."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k28",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle rieten ihr zur Ehrlichkeit.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Ihr'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Ihr» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Ihr'. Write the whole sentence.",
+    "correctAnswer": "Ihr wurde zur Ehrlichkeit geraten."
+   },
+   "explanationAfterAnswerDE": "Dativverben: helfen und danken sind Handlungen, gefallen und gehören nicht.",
+   "erklaerung": [
+    {
+     "fa": "در فعل‌های Dativ: helfen و danken کار است، gefallen و gehören نه.",
+     "en": "Dativ verbs: helfen and danken are actions, gefallen and gehören are not."
+    },
+    {
+     "de": "Ihr wurde zur Ehrlichkeit geraten.",
+     "fa": "به او توصیه کردند راستش را بگوید.",
+     "en": "She was advised to be honest."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k29",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Buch ist gestern von mir bekommen worden.",
+     "Ich habe das Buch gestern bekommen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    },
+    {
+     "de": "Ich habe das Buch gestern bekommen.",
+     "fa": "دیروز کتاب به دستم رسید.",
+     "en": "I got the book yesterday."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k30",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich kenne diese Straße gut.",
+     "Diese Straße wird von mir gut gekannt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    },
+    {
+     "de": "Ich kenne diese Straße gut.",
+     "fa": "این خیابان را خوب می‌شناسم.",
+     "en": "I know this street well."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k31",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es hat die ganze Nacht geregnet.",
+     "Es ist die ganze Nacht geregnet worden."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    },
+    {
+     "de": "Es hat die ganze Nacht geregnet.",
+     "fa": "تمام شب باران آمد.",
+     "en": "It rained all night."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k32",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Dieses Haus wird von fünf Familien gewohnt.",
+     "In diesem Haus wohnen fünf Familien."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Hier tut niemand etwas: Besitz, Zustand, Veränderung, Wissen, Gefühl oder Wetter.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کسی کاری نمی‌کند: داشتن، حالت، تغییر، دانستن، حس یا هوا.",
+     "en": "Nobody does anything here: possession, state, change, knowledge, feeling or weather."
+    },
+    {
+     "de": "In diesem Haus wohnen fünf Familien.",
+     "fa": "در این خانه پنج خانواده زندگی می‌کنند.",
+     "en": "Five families live in this house."
+    }
+   ]
+  },
+  {
+   "id": "ex-nicht-passivfaehige-verben-k33",
+   "lessonSlug": "nicht-passivfaehige-verben",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Plan wird noch diskutieren.",
+     "Über den Plan wird noch diskutiert.",
+     "Über den Plan werden noch diskutiert."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Jemand tut etwas, also ist ein Passiv möglich.",
+   "erklaerung": [
+    {
+     "fa": "کسی کاری می‌کند، پس مجهول ممکن است.",
+     "en": "Somebody does something, so a passive is possible."
+    },
+    {
+     "de": "Über den Plan wird noch diskutiert.",
+     "fa": "هنوز درباره‌ی برنامه بحث می‌کنند.",
+     "en": "The plan is still being discussed."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k1",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Sie arbeitet den ganzen Tag.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, es ist ein Objekt",
+     "nein, es ist ein eigener Körperteil",
+     "nein, es ist eine Zeitangabe"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der Akkusativ sagt hier nur, wie lange.",
+   "erklaerung": [
+    {
+     "fa": "اینجا Akkusativ فقط می‌گوید چه مدت.",
+     "en": "The Akkusativ only says how long here."
+    },
+    {
+     "de": "Sie arbeitet den ganzen Tag.",
+     "fa": "تمام روز کار می‌کند.",
+     "en": "She works all day."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k2",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Er isst den ganzen Kuchen.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, es ist eine Zeitangabe",
+     "ja, es ist ein Objekt",
+     "nein, es ist ein Maß"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Er isst den ganzen Kuchen.",
+     "fa": "کل کیک را می‌خورد.",
+     "en": "He is eating the whole cake."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k3",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Ich habe einen Monat gewartet.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, es ist eine Zeitangabe",
+     "ja, es ist ein Objekt",
+     "nein, es ist eine feste Wendung"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Der Akkusativ sagt hier nur, wie lange.",
+   "erklaerung": [
+    {
+     "fa": "اینجا Akkusativ فقط می‌گوید چه مدت.",
+     "en": "The Akkusativ only says how long here."
+    },
+    {
+     "de": "Ich habe einen Monat gewartet.",
+     "fa": "یک ماه صبر کردم.",
+     "en": "I waited for a month."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k4",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Die Ärztin untersucht meinen Arm.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, es ist ein eigener Körperteil",
+     "nein, es ist eine Zeitangabe",
+     "ja, es ist ein Objekt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Die Ärztin untersucht meinen Arm.",
+     "fa": "دکتر دستم را معاینه می‌کند.",
+     "en": "The doctor is examining my arm."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k5",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Er hebt den Arm.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, es ist ein Objekt",
+     "nein, es ist ein eigener Körperteil",
+     "nein, es ist ein Maß"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der eigene Körperteil wird nicht zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "عضو بدن خود شخص فاعل نمی‌شود.",
+     "en": "A part of one's own body does not become the subject."
+    },
+    {
+     "de": "Er hebt den Arm.",
+     "fa": "دستش را بالا می‌برد.",
+     "en": "He raises his arm."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k6",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Die Kiste wiegt zehn Kilo.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, es ist ein Objekt",
+     "nein, es ist eine feste Wendung",
+     "nein, es ist ein Maß"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Maß, Preis und Menge werden nicht zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اندازه، قیمت و مقدار فاعل نمی‌شود.",
+     "en": "Measure, price and quantity do not become the subject."
+    },
+    {
+     "de": "Die Kiste wiegt zehn Kilo.",
+     "fa": "این جعبه ده کیلو وزن دارد.",
+     "en": "The box weighs ten kilos."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k7",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Sie verliert die Geduld.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, es ist eine feste Wendung",
+     "ja, es ist ein Objekt",
+     "nein, es ist eine Zeitangabe"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In dieser festen Wendung hat das Verb eine übertragene Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "در این ترکیب ثابت فعل معنی غیرمستقیم دارد.",
+     "en": "In this fixed phrase the verb has a figurative meaning."
+    },
+    {
+     "de": "Sie verliert die Geduld.",
+     "fa": "صبرش تمام می‌شود.",
+     "en": "She is losing her patience."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k8",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Sie schließt das Fenster.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "nein, es ist ein Maß",
+     "nein, es ist eine feste Wendung",
+     "ja, es ist ein Objekt"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Sie schließt das Fenster.",
+     "fa": "پنجره را می‌بندد.",
+     "en": "She closes the window."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k9",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "„Er schließt müde die Augen.“ Kann der Akkusativ das Subjekt im Passiv werden?",
+   "promptFA": "این Akkusativ می‌تواند فاعل جمله‌ی مجهول شود؟",
+   "promptEN": "Can the Akkusativ become the subject of a passive sentence?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ja, es ist ein Objekt",
+     "nein, es ist eine Zeitangabe",
+     "nein, es ist ein eigener Körperteil"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Der eigene Körperteil wird nicht zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "عضو بدن خود شخص فاعل نمی‌شود.",
+     "en": "A part of one's own body does not become the subject."
+    },
+    {
+     "de": "Er schließt müde die Augen.",
+     "fa": "خسته چشم‌هایش را می‌بندد.",
+     "en": "He closes his eyes wearily."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k10",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "matching",
+   "promptDE": "Warum gibt es kein Passiv? Ordne zu.",
+   "promptFA": "چرا مجهول ندارد؟ وصل کن.",
+   "promptEN": "Why is there no passive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er runzelte die Stirn.",
+      "right": "eigener Körperteil"
+     },
+     {
+      "left": "Wir warteten eine Stunde.",
+      "right": "Zeitangabe"
+     },
+     {
+      "left": "Sie nahm Abschied von uns.",
+      "right": "feste Wendung"
+     },
+     {
+      "left": "Der Saal fasst 200 Personen.",
+      "right": "Maß und Menge"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "In dieser festen Wendung hat das Verb eine übertragene Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "در این ترکیب ثابت فعل معنی غیرمستقیم دارد.",
+     "en": "In this fixed phrase the verb has a figurative meaning."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k11",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "matching",
+   "promptDE": "Warum gibt es kein Passiv? Ordne zu.",
+   "promptFA": "چرا مجهول ندارد؟ وصل کن.",
+   "promptEN": "Why is there no passive? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Sie streckte die Beine aus.",
+      "right": "eigener Körperteil"
+     },
+     {
+      "left": "Das Heft umfasst 80 Seiten.",
+      "right": "Maß und Menge"
+     },
+     {
+      "left": "Sie blieb einen Monat.",
+      "right": "Zeitangabe"
+     },
+     {
+      "left": "Er verlor die Fassung.",
+      "right": "feste Wendung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "In dieser festen Wendung hat das Verb eine übertragene Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "در این ترکیب ثابت فعل معنی غیرمستقیم دارد.",
+     "en": "In this fixed phrase the verb has a figurative meaning."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k12",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Lehrerin liest den ganzen Roman vor.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Der ganze Roman'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Der ganze Roman» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Der ganze Roman'. Write the whole sentence.",
+    "correctAnswer": "Der ganze Roman wird vorgelesen."
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Der ganze Roman wird vorgelesen.",
+     "fa": "کل رمان را بلند می‌خوانند.",
+     "en": "The whole novel is read aloud."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k13",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Friseur wäscht ihm die Haare.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Ihm'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Ihm» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Ihm'. Write the whole sentence.",
+    "correctAnswer": "Ihm werden die Haare gewaschen."
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Ihm werden die Haare gewaschen.",
+     "fa": "موهایش را می‌شویند.",
+     "en": "His hair is being washed."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k14",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat die Sendung wiederholt.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Die Sendung'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Die Sendung» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Die Sendung'. Write the whole sentence.",
+    "correctAnswer": "Die Sendung ist wiederholt worden."
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Die Sendung ist wiederholt worden.",
+     "fa": "برنامه را دوباره پخش کردند.",
+     "en": "The programme has been repeated."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k15",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Pflegerin verband sein Bein.",
+    "instructionDE": "Schreib den Satz im Passiv, ohne von. Die Zeit bleibt gleich. Beginne mit 'Sein Bein'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن، بدون von. زمان همان می‌ماند. با «Sein Bein» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive, without von. Keep the tense. Start with 'Sein Bein'. Write the whole sentence.",
+    "correctAnswer": "Sein Bein wurde verbunden."
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Sein Bein wurde verbunden.",
+     "fa": "پایش را پانسمان کردند.",
+     "en": "His leg was bandaged."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k16",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Nase wurde von ihr gerümpft.",
+     "Sie rümpfte die Nase."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der eigene Körperteil wird nicht zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "عضو بدن خود شخص فاعل نمی‌شود.",
+     "en": "A part of one's own body does not become the subject."
+    },
+    {
+     "de": "Sie rümpfte die Nase.",
+     "fa": "بینی‌اش را چین انداخت.",
+     "en": "She wrinkled her nose."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k17",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ein ganzer Abend wurde von der Vorstellung gedauert.",
+     "Die Vorstellung dauerte einen ganzen Abend."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Maß, Preis und Menge werden nicht zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "اندازه، قیمت و مقدار فاعل نمی‌شود.",
+     "en": "Measure, price and quantity do not become the subject."
+    },
+    {
+     "de": "Die Vorstellung dauerte einen ganzen Abend.",
+     "fa": "نمایش یک شب کامل طول کشید.",
+     "en": "The performance lasted a whole evening."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k18",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Sie hat die Hoffnung nie verloren.",
+     "Die Hoffnung ist von ihr nie verloren worden."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "In dieser festen Wendung hat das Verb eine übertragene Bedeutung.",
+   "erklaerung": [
+    {
+     "fa": "در این ترکیب ثابت فعل معنی غیرمستقیم دارد.",
+     "en": "In this fixed phrase the verb has a figurative meaning."
+    },
+    {
+     "de": "Sie hat die Hoffnung nie verloren.",
+     "fa": "هیچ‌وقت امیدش را از دست نداد.",
+     "en": "She never lost hope."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k19",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Entscheidung trifft erst morgen werden.",
+     "Die Entscheidung wird erst morgen treffen.",
+     "Die Entscheidung wird erst morgen getroffen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Ein echtes Objekt wird im Passiv zum Subjekt.",
+   "erklaerung": [
+    {
+     "fa": "مفعول واقعی در مجهول فاعل می‌شود.",
+     "en": "A real object becomes the subject of the passive."
+    },
+    {
+     "de": "Die Entscheidung wird erst morgen getroffen.",
+     "fa": "تازه فردا تصمیم گرفته می‌شود.",
+     "en": "The decision will not be made until tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-ohne-passiv-k20",
+   "lessonSlug": "akkusativ-ohne-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die ganze Nacht ist von mir gelesen worden.",
+     "Ich habe die ganze Nacht gelesen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Der Akkusativ sagt hier nur, wie lange.",
+   "erklaerung": [
+    {
+     "fa": "اینجا Akkusativ فقط می‌گوید چه مدت.",
+     "en": "The Akkusativ only says how long here."
+    },
+    {
+     "de": "Ich habe die ganze Nacht gelesen.",
+     "fa": "تمام شب کتاب خواندم.",
+     "en": "I read all night."
+    }
    ]
   }
  ]

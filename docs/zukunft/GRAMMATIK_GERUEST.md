@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۴ ✅ (2027-01-01):** فصل‌های B17 تا B20 (شکل‌های دیگر با معنی مجهول، مجهول بدون فاعل، کی مجهول ممکن است، حرف‌های اضافه‌ی دوحالته) کامل شد. چهار درس تازه: `bekommen-passiv`، `akkusativ-ohne-passiv` (C1)، `laender-mit-artikel`، `praepositionen-text-grafik` (B2). `nicht-passivfaehige-verben` از نو نوشته شد (قاعده‌ی قبلی «schlafen مجهول ندارد» با «Jetzt wird geschlafen!» نمی‌خواند). ۲۳۱ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۳ ✅ (2027-01-01):** فصل‌های B13 تا B16 (مقایسه و نتیجه‌ی غیرواقعی، مجهول در همه‌ی زمان‌ها، مجهول با فعل وجهی، جایگزین‌های مجهول) کامل شد. پنج درس تازه: `passiv-alle-zeiten`، `passiversatz-adjektive`، `passiversatz-zeiten` (B2)، `passiv-zeiten-genauer`، `passiv-mit-modalverb-genauer` (C1). از `passiv-mit-modalverb` شکل‌های C1 (Plusquamperfekt، Futur I، wollen ⇒ sollen) به درس C1 رفت. ۳۳۵ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۲ ✅ (2027-01-01):** فصل‌های B9 تا B12 (Konjunktiv II: شکل‌ها، گذشته، خواهش و نصیحت و سرزنش، آرزو و شرط غیرواقعی) کامل شد. سه درس تازه: `hoeflich-bitten-raten` و `irreale-bedingung-ohne-mit` (B2)، `haette-im-nebensatz` (C1)؛ ۱۸۲ تمرین، بدون تصویر. در `angaben` و `angaben-genauer` قاعده‌ی «چند مکان» طبق متن Lukas درست شد: مکان‌های مستقل از کلی به جزئی (in Österreich, in Dornbirn, im Krankenhaus)؛ مکان‌های به‌هم‌وصل یک عبارت‌اند و از کوچک به بزرگ می‌روند (im Schwimmbad eines Hotels in Wien). **این قاعده مرجع است، نه کتاب.**
@@ -339,15 +341,15 @@
 | B14 | Passiv in allen Zeiten | B2·C1 | 42 | ✅ | ✅ | ✅ |
 | B15 | Passiv mit Modalverben in allen Zeiten | B2·C1 | 46 | ✅ | ✅ | ✅ |
 | B16 | Passiversatz | B2 | 50 | ✅ | ✅ | ✅ |
-| B17 | Weitere Formen mit passiver Bedeutung | C1 | 54 | ✅ | ✅ | [ ] |
-| B18 | Passiv ohne Subjekt | C1 | 56 | ✅ | ✅ | [ ] |
-| B19 | Wann ist ein Passiv möglich? | C1 | 58 | ✅ | ✅ | [ ] |
+| B17 | Weitere Formen mit passiver Bedeutung | C1 | 54 | ✅ | ✅ | ✅ |
+| B18 | Passiv ohne Subjekt | C1 | 56 | ✅ | ✅ | ✅ |
+| B19 | Wann ist ein Passiv möglich? | C1 | 58 | ✅ | ✅ | ✅ |
 
 #### B-4. Präpositionen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B20 | Wechselpräpositionen | B2 | 62 | ✅ | ✅ | [ ] |
+| B20 | Wechselpräpositionen | B2 | 62 | ✅ | ✅ | ✅ |
 | B21 | Häufige lokale Präpositionen | B2 | 64 | ✅ | خالی | [ ] |
 | B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | خالی | [ ] |
 | B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | خالی | [ ] |
@@ -611,10 +613,10 @@
 | B15 Passiv mit Modalverben in allen Zeiten | B2 | 46 تا 49 | `passiv-mit-modalverb` |
 | B15 Passiv mit Modalverben in allen Zeiten | C1 | 46 تا 49 | `passiv-mit-modalverb-genauer` (تازه، دور ۲۳) |
 | B16 Passiversatz | B2 | 50 تا 53 | `passiversatz` · `passiversatz-adjektive` · `passiversatz-zeiten` (هر دو تازه، دور ۲۳) |
-| B17 Weitere Formen mit passiver Bedeutung | C1 | 54 تا 55 | `reflexiv-statt-passiv` (B2 ⇐ حالا C1) · `passiversatz-genauer` |
+| B17 Weitere Formen mit passiver Bedeutung | C1 | 54 تا 55 | `reflexiv-statt-passiv` (B2 ⇐ حالا C1) · `passiversatz-genauer` · `bekommen-passiv` (تازه، دور ۲۴) |
 | B18 Passiv ohne Subjekt | C1 | 56 تا 57 | `passiv-ohne-subjekt` (B2 ⇐ حالا C1) · `akkusativ-dativ-im-passiv` (B2 ⇐ حالا C1) · `verb-praep-passiv` (B2 ⇐ حالا C1) |
-| B19 Wann ist ein Passiv möglich? | C1 | 58 تا 59 | `nicht-passivfaehige-verben` (B2 ⇐ حالا C1) |
-| B20 Wechselpräpositionen | B2 | 62 تا 63 | `wechselpraepositionen-sonderfaelle` (B1 ⇐ حالا B2) |
+| B19 Wann ist ein Passiv möglich? | C1 | 58 تا 59 | `nicht-passivfaehige-verben` (B2 ⇐ حالا C1) · `akkusativ-ohne-passiv` (تازه، دور ۲۴) |
+| B20 Wechselpräpositionen | B2 | 62 تا 63 | `wechselpraepositionen-sonderfaelle` (B1 ⇐ حالا B2) · `laender-mit-artikel` · `praepositionen-text-grafik` (هر دو تازه، دور ۲۴) |
 | B25 Kausale Präpositionen | B2 | 72 تا 73 | `praepositionen-genitiv-genauer` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
@@ -817,6 +819,10 @@
 | **B14** | 118 | 33 | 157 |
 | **B15** | 91 | 11 | 100 |
 | **B16** | 100 | 11 | 121 |
+| **B17** | 36 | 22 | 90 |
+| **B18** | 41 | 36 | 83 |
+| **B19** | 55 | 14 | 81 |
+| **B20** | 53 | 12 | 89 |
 
 ### کتاب A: شمارش از روی صفحه
 

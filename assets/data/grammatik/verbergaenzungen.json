@@ -5717,7 +5717,12 @@
     "ex-dapassiv-5",
     "ex-dapassiv-6",
     "ex-dapassiv-7",
-    "ex-dapassiv-8"
+    "ex-dapassiv-8",
+    "ex-akkusativ-dativ-im-passiv-k1",
+    "ex-akkusativ-dativ-im-passiv-k2",
+    "ex-akkusativ-dativ-im-passiv-k3",
+    "ex-akkusativ-dativ-im-passiv-k4",
+    "ex-akkusativ-dativ-im-passiv-k5"
    ]
   },
   {
@@ -12810,7 +12815,11 @@
     "ex-vppass-7",
     "ex-vppass-8",
     "ex-vppass-9",
-    "ex-vppass-10"
+    "ex-vppass-10",
+    "ex-verb-praep-passiv-k1",
+    "ex-verb-praep-passiv-k2",
+    "ex-verb-praep-passiv-k3",
+    "ex-verb-praep-passiv-k4"
    ]
   },
   {
@@ -39209,6 +39218,285 @@
      "fa": "شالم هنوز آنجاست. فردا برایم می‌فرستدش.",
      "en": "My scarf is still there. He's sending it to me tomorrow."
     }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-dativ-im-passiv-k1",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man gratulierte der Siegerin.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Der Siegerin wurde gratuliert."
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt Dativ, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "Dativ همان Dativ می‌ماند و فعل مفرد است.",
+     "en": "The Dativ stays Dativ and the verb is singular."
+    },
+    {
+     "de": "Der Siegerin wurde gratuliert.",
+     "fa": "به برنده تبریک گفتند.",
+     "en": "The winner was congratulated."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-dativ-im-passiv-k2",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat den Zeugen nicht geglaubt.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Den Zeugen ist nicht geglaubt worden."
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt Dativ, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "Dativ همان Dativ می‌ماند و فعل مفرد است.",
+     "en": "The Dativ stays Dativ and the verb is singular."
+    },
+    {
+     "de": "Den Zeugen ist nicht geglaubt worden.",
+     "fa": "حرف شاهدها را باور نکردند.",
+     "en": "The witnesses were not believed."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-dativ-im-passiv-k3",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man widerspricht dem Chef nie.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Dem Chef wird nie widersprochen."
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt Dativ, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "Dativ همان Dativ می‌ماند و فعل مفرد است.",
+     "en": "The Dativ stays Dativ and the verb is singular."
+    },
+    {
+     "de": "Dem Chef wird nie widersprochen.",
+     "fa": "هیچ‌وقت با رئیس مخالفت نمی‌کنند.",
+     "en": "Nobody ever contradicts the boss."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-dativ-im-passiv-k4",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hatte dem Patienten davon abgeraten.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Dem Patienten war davon abgeraten worden."
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt Dativ, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "Dativ همان Dativ می‌ماند و فعل مفرد است.",
+     "en": "The Dativ stays Dativ and the verb is singular."
+    },
+    {
+     "de": "Dem Patienten war davon abgeraten worden.",
+     "fa": "به بیمار گفته بودند این کار را نکند.",
+     "en": "The patient had been advised against it."
+    }
+   ],
+   "symbole": [
+    "war=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-dativ-im-passiv-k5",
+   "lessonSlug": "akkusativ-dativ-im-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man dankt allen Helfern.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Person im Dativ, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با شخص در حالت Dativ شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the person in the Dativ; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Allen Helfern wird gedankt."
+   },
+   "explanationAfterAnswerDE": "Der Dativ bleibt Dativ, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "Dativ همان Dativ می‌ماند و فعل مفرد است.",
+     "en": "The Dativ stays Dativ and the verb is singular."
+    },
+    {
+     "de": "Allen Helfern wird gedankt.",
+     "fa": "از همه‌ی کمک‌کننده‌ها تشکر می‌شود.",
+     "en": "All the helpers are thanked."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-praep-passiv-k1",
+   "lessonSlug": "verb-praep-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat an alles gedacht.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Präposition, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با حرف اضافه شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the preposition; keep the tense. Write the whole sentence.",
+    "correctAnswer": "An alles ist gedacht worden."
+   },
+   "explanationAfterAnswerDE": "Die Präposition und ihr Kasus bleiben, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه و حالتش می‌ماند و فعل مفرد است.",
+     "en": "The preposition and its case stay; the verb is singular."
+    },
+    {
+     "de": "An alles ist gedacht worden.",
+     "fa": "فکر همه‌چیز را کرده‌اند.",
+     "en": "Everything has been thought of."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-praep-passiv-k2",
+   "lessonSlug": "verb-praep-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man achtet auf Sauberkeit.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Präposition, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با حرف اضافه شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the preposition; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Auf Sauberkeit wird geachtet."
+   },
+   "explanationAfterAnswerDE": "Die Präposition und ihr Kasus bleiben, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه و حالتش می‌ماند و فعل مفرد است.",
+     "en": "The preposition and its case stay; the verb is singular."
+    },
+    {
+     "de": "Auf Sauberkeit wird geachtet.",
+     "fa": "به تمیزی توجه می‌کنند.",
+     "en": "Attention is paid to cleanliness."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-praep-passiv-k3",
+   "lessonSlug": "verb-praep-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man sorgte für die Tiere.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Präposition, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با حرف اضافه شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the preposition; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Für die Tiere wurde gesorgt."
+   },
+   "explanationAfterAnswerDE": "Die Präposition und ihr Kasus bleiben, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه و حالتش می‌ماند و فعل مفرد است.",
+     "en": "The preposition and its case stay; the verb is singular."
+    },
+    {
+     "de": "Für die Tiere wurde gesorgt.",
+     "fa": "از حیوان‌ها مراقبت کردند.",
+     "en": "The animals were cared for."
+    }
+   ],
+   "symbole": [
+    "wurde=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-verb-praep-passiv-k4",
+   "lessonSlug": "verb-praep-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man hat lange nach dem Kind gesucht.",
+    "instructionDE": "Schreib den Satz im Passiv. Beginne mit der Präposition, die Zeit bleibt gleich. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را مجهول کن. با حرف اضافه شروع کن؛ زمان همان می‌ماند. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence in the passive. Start with the preposition; keep the tense. Write the whole sentence.",
+    "correctAnswer": "Nach dem Kind ist lange gesucht worden."
+   },
+   "explanationAfterAnswerDE": "Die Präposition und ihr Kasus bleiben, das Verb steht im Singular.",
+   "erklaerung": [
+    {
+     "fa": "حرف اضافه و حالتش می‌ماند و فعل مفرد است.",
+     "en": "The preposition and its case stay; the verb is singular."
+    },
+    {
+     "de": "Nach dem Kind ist lange gesucht worden.",
+     "fa": "مدت زیادی دنبال بچه گشتند.",
+     "en": "They searched for the child for a long time."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl"
    ]
   }
  ]

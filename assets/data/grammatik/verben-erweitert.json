@@ -5521,6 +5521,64 @@
        "en": "The infinitive has no 'zu', and it is not a participle."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Ohne Subjekt: es",
+     "headingFA": "بدون فاعل: es",
+     "headingEN": "No subject: es",
+     "bodyDE": "Gibt es kein Subjekt, steht es: Hier sitzt es sich bequem. Das bedeutet: Hier kann man bequem sitzen.",
+     "teile": [
+      {
+       "fa": "گاهی چیزی برای فاعل شدن نیست، فقط جا یا وسیله مهم است. آن‌وقت es می‌آید:",
+       "en": "Sometimes there is nothing to be the subject; only the place or the means matters. Then es is used:"
+      },
+      {
+       "de": "Hier **sitzt es sich** bequem.",
+       "fa": "اینجا راحت می‌شود نشست.",
+       "en": "It is comfortable to sit here."
+      },
+      {
+       "de": "Mit dem neuen Rad **fährt es sich** leichter.",
+       "fa": "با دوچرخه‌ی نو راحت‌تر می‌شود رفت.",
+       "en": "Cycling is easier on the new bike."
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Nie mit von",
+     "headingFA": "هیچ‌وقت با von نه",
+     "headingEN": "Never with von",
+     "bodyDE": "Bei sich nennt man nie, wer etwas tut. Soll die Person im Satz stehen, braucht man Aktiv oder Passiv mit werden.",
+     "teile": [
+      {
+       "fa": "با sich هیچ‌وقت نمی‌گوییم چه کسی کار را می‌کند:",
+       "en": "With sich you never say who does it:"
+      },
+      {
+       "de": "Das Lied singt sich leicht von Kindern.",
+       "richtig": false
+      },
+      {
+       "de": "Das Lied **singt sich** leicht.",
+       "fa": "این آهنگ راحت خوانده می‌شود.",
+       "en": "The song is easy to sing."
+      },
+      {
+       "fa": "اگر شخص مهم است، جمله‌ی مجهول با werden بساز:",
+       "en": "If the person matters, use the passive with werden:"
+      },
+      {
+       "de": "Das Lied **wird** von Kindern **gesungen**.",
+       "fa": "این آهنگ را بچه‌ها می‌خوانند.",
+       "en": "The song is sung by children.",
+       "symbole": [
+        "wird=v.wl",
+        "gesungen=v.w.p2"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -5618,7 +5676,19 @@
     "ex-reflpass-5",
     "ex-reflpass-6",
     "ex-reflpass-7",
-    "ex-reflpass-8"
+    "ex-reflpass-8",
+    "ex-reflexiv-statt-passiv-k1",
+    "ex-reflexiv-statt-passiv-k2",
+    "ex-reflexiv-statt-passiv-k3",
+    "ex-reflexiv-statt-passiv-k4",
+    "ex-reflexiv-statt-passiv-k5",
+    "ex-reflexiv-statt-passiv-k6",
+    "ex-reflexiv-statt-passiv-k7",
+    "ex-reflexiv-statt-passiv-k8",
+    "ex-reflexiv-statt-passiv-k9",
+    "ex-reflexiv-statt-passiv-k10",
+    "ex-reflexiv-statt-passiv-k11",
+    "ex-reflexiv-statt-passiv-k12"
    ]
   },
   {
@@ -71795,6 +71865,346 @@
     {
      "fa": "وقتی مصدر فعل وجهی آخر جمله است، فعل صرف‌شده قبل از همه‌ی گروه می‌آید.",
      "en": "When the modal infinitive is at the end, the conjugated verb goes in front of the whole group."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k1",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hier kann man gut arbeiten.",
+    "instructionDE": "Schreib den Satz mit es + sich. Beginne mit 'Hier'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با es + sich بنویس. با «Hier» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with es + sich. Start with 'Hier'. Write the whole sentence.",
+    "correctAnswer": "Hier arbeitet es sich gut."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "Hier arbeitet es sich gut.",
+     "fa": "اینجا خوب می‌شود کار کرد.",
+     "en": "This is a good place to work."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k2",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In diesem Bett kann man herrlich schlafen.",
+    "instructionDE": "Schreib den Satz mit es + sich. Beginne mit 'In diesem Bett'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با es + sich بنویس. با «In diesem Bett» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with es + sich. Start with 'In diesem Bett'. Write the whole sentence.",
+    "correctAnswer": "In diesem Bett schläft es sich herrlich."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "In diesem Bett schläft es sich herrlich.",
+     "fa": "در این تخت عالی می‌شود خوابید.",
+     "en": "This bed is wonderful to sleep in."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k3",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mit guten Schuhen kann man leichter wandern.",
+    "instructionDE": "Schreib den Satz mit es + sich. Beginne mit 'Mit guten Schuhen'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با es + sich بنویس. با «Mit guten Schuhen» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with es + sich. Start with 'Mit guten Schuhen'. Write the whole sentence.",
+    "correctAnswer": "Mit guten Schuhen wandert es sich leichter."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "Mit guten Schuhen wandert es sich leichter.",
+     "fa": "با کفش خوب راحت‌تر می‌شود کوهپیمایی کرد.",
+     "en": "Hiking is easier in good shoes."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k4",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "In der Gruppe kann man besser lernen.",
+    "instructionDE": "Schreib den Satz mit es + sich. Beginne mit 'In der Gruppe'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با es + sich بنویس. با «In der Gruppe» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with es + sich. Start with 'In der Gruppe'. Write the whole sentence.",
+    "correctAnswer": "In der Gruppe lernt es sich besser."
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "In der Gruppe lernt es sich besser.",
+     "fa": "در گروه بهتر می‌شود یاد گرفت.",
+     "en": "It is easier to learn in a group."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k5",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das neue Modell wird gut verkauft.",
+    "instructionDE": "Schreib den Satz mit sich, ohne man und ohne werden. Beginne mit 'Das neue Modell'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با sich بنویس، بدون man و werden. با «Das neue Modell» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with sich, without man or werden. Start with 'Das neue Modell'. Write the whole sentence.",
+    "correctAnswer": "Das neue Modell verkauft sich gut."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist Subjekt, dazu sich und ein Adverb.",
+   "erklaerung": [
+    {
+     "fa": "خود چیز فاعل است، همراه sich و یک قید.",
+     "en": "The thing itself is the subject, with sich and an adverb."
+    },
+    {
+     "de": "Das neue Modell verkauft sich gut.",
+     "fa": "مدل جدید خوب فروش می‌رود.",
+     "en": "The new model sells well."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k6",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Diese Creme kann man leicht auftragen.",
+    "instructionDE": "Schreib den Satz mit sich, ohne man und ohne werden. Beginne mit 'Diese Creme'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با sich بنویس، بدون man و werden. با «Diese Creme» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with sich, without man or werden. Start with 'Diese Creme'. Write the whole sentence.",
+    "correctAnswer": "Diese Creme trägt sich leicht auf."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist Subjekt, dazu sich und ein Adverb.",
+   "erklaerung": [
+    {
+     "fa": "خود چیز فاعل است، همراه sich و یک قید.",
+     "en": "The thing itself is the subject, with sich and an adverb."
+    },
+    {
+     "de": "Diese Creme trägt sich leicht auf.",
+     "fa": "این کرم راحت مالیده می‌شود.",
+     "en": "This cream is easy to apply."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k7",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Diesen Stoff kann man gut waschen.",
+    "instructionDE": "Schreib den Satz mit sich, ohne man und ohne werden. Beginne mit 'Dieser Stoff'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با sich بنویس، بدون man و werden. با «Dieser Stoff» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with sich, without man or werden. Start with 'Dieser Stoff'. Write the whole sentence.",
+    "correctAnswer": "Dieser Stoff wäscht sich gut."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist Subjekt, dazu sich und ein Adverb.",
+   "erklaerung": [
+    {
+     "fa": "خود چیز فاعل است، همراه sich و یک قید.",
+     "en": "The thing itself is the subject, with sich and an adverb."
+    },
+    {
+     "de": "Dieser Stoff wäscht sich gut.",
+     "fa": "این پارچه خوب شسته می‌شود.",
+     "en": "This fabric washes well."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k8",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Seinen Namen kann man schwer aussprechen.",
+    "instructionDE": "Schreib den Satz mit sich, ohne man und ohne werden. Beginne mit 'Sein Name'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را با sich بنویس، بدون man و werden. با «Sein Name» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Write the sentence with sich, without man or werden. Start with 'Sein Name'. Write the whole sentence.",
+    "correctAnswer": "Sein Name spricht sich schwer aus."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist Subjekt, dazu sich und ein Adverb.",
+   "erklaerung": [
+    {
+     "fa": "خود چیز فاعل است، همراه sich و یک قید.",
+     "en": "The thing itself is the subject, with sich and an adverb."
+    },
+    {
+     "de": "Sein Name spricht sich schwer aus.",
+     "fa": "تلفظ اسمش سخت است.",
+     "en": "His name is hard to pronounce."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k9",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Lücke.",
+   "promptFA": "جای خالی را پر کن.",
+   "promptEN": "Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wie schreibt ___ dein Nachname?",
+    "correctAnswer": "sich",
+    "alternatives": [
+     "es",
+     "man"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist Subjekt, dazu sich und ein Adverb.",
+   "erklaerung": [
+    {
+     "fa": "خود چیز فاعل است، همراه sich و یک قید.",
+     "en": "The thing itself is the subject, with sich and an adverb."
+    },
+    {
+     "de": "Wie schreibt sich dein Nachname?",
+     "fa": "نام خانوادگی‌ات چطور نوشته می‌شود؟",
+     "en": "How is your surname spelt?"
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k10",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Lücke.",
+   "promptFA": "جای خالی را پر کن.",
+   "promptEN": "Fill in the gap.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf dem Land lebt ___ sich ruhiger.",
+    "correctAnswer": "es",
+    "alternatives": [
+     "man",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "Auf dem Land lebt es sich ruhiger.",
+     "fa": "در روستا آرام‌تر می‌شود زندگی کرد.",
+     "en": "Life is quieter in the country."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k11",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Roman liest sich leicht.",
+     "Der Roman liest sich leicht von Jugendlichen.",
+     "Der Roman liest leicht."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Mit sich nennt man nie die Person, die es tut.",
+   "erklaerung": [
+    {
+     "fa": "با sich هیچ‌وقت گفته نمی‌شود چه کسی کار را می‌کند.",
+     "en": "With sich you never say who does it."
+    },
+    {
+     "de": "Der Roman liest sich leicht.",
+     "fa": "این رمان راحت خوانده می‌شود.",
+     "en": "The novel is easy to read."
+    }
+   ]
+  },
+  {
+   "id": "ex-reflexiv-statt-passiv-k12",
+   "lessonSlug": "reflexiv-statt-passiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Auf diesem Stuhl sitzt es sich bequem.",
+     "Auf diesem Stuhl sitzt sich bequem.",
+     "Auf diesem Stuhl sitzt es bequem."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Ohne Subjekt steht es: Hier + Verb + es sich + Adverb.",
+   "erklaerung": [
+    {
+     "fa": "اگر فاعلی نیست، es می‌آید و بعدش sich.",
+     "en": "Without a subject you need es, followed by sich."
+    },
+    {
+     "de": "Auf diesem Stuhl sitzt es sich bequem.",
+     "fa": "روی این صندلی راحت می‌شود نشست.",
+     "en": "This chair is comfortable to sit on."
     }
    ]
   }

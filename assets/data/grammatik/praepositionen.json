@@ -5330,6 +5330,35 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Ein Wort anders, ein anderes Bild",
+     "headingFA": "یک کلمه فرق، یک تصویر دیگر",
+     "headingEN": "One word different, a different picture",
+     "bodyDE": "Bei gehen, laufen, fahren, springen, fliegen sind oft beide Kasus möglich. Der Artikel sagt, was passiert.",
+     "teile": [
+      {
+       "fa": "با gehen، fahren، springen و مانند آن هر دو حالت ممکن است. فقط آرتیکل می‌گوید چه اتفاقی می‌افتد:",
+       "en": "With gehen, fahren, springen and similar verbs both cases are possible. Only the article shows what happens:"
+      },
+      {
+       "de": "Der Radfahrer fährt **auf der** Brücke.",
+       "fa": "دوچرخه‌سوار روی پل در حرکت است.",
+       "en": "The cyclist is riding on the bridge.",
+       "symbole": [
+        "auf der Brücke=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "Der Radfahrer fährt **auf die** Brücke.",
+       "fa": "دوچرخه‌سوار تازه می‌رود روی پل.",
+       "en": "The cyclist is riding onto the bridge.",
+       "symbole": [
+        "auf die Brücke=praep_wechsel+fAan"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -5522,7 +5551,670 @@
     "ex-poswx-6",
     "ex-poswx-7",
     "ex-poswx-8",
-    "ex-poswx-9"
+    "ex-poswx-9",
+    "ex-wechselpraepositionen-sonderfaelle-k1",
+    "ex-wechselpraepositionen-sonderfaelle-k2",
+    "ex-wechselpraepositionen-sonderfaelle-k3",
+    "ex-wechselpraepositionen-sonderfaelle-k4",
+    "ex-wechselpraepositionen-sonderfaelle-k5",
+    "ex-wechselpraepositionen-sonderfaelle-k6",
+    "ex-wechselpraepositionen-sonderfaelle-k7",
+    "ex-wechselpraepositionen-sonderfaelle-k8",
+    "ex-wechselpraepositionen-sonderfaelle-k9",
+    "ex-wechselpraepositionen-sonderfaelle-k10",
+    "ex-wechselpraepositionen-sonderfaelle-k11",
+    "ex-wechselpraepositionen-sonderfaelle-k12",
+    "ex-wechselpraepositionen-sonderfaelle-k13",
+    "ex-wechselpraepositionen-sonderfaelle-k14",
+    "ex-wechselpraepositionen-sonderfaelle-k15",
+    "ex-wechselpraepositionen-sonderfaelle-k16",
+    "ex-wechselpraepositionen-sonderfaelle-k17",
+    "ex-wechselpraepositionen-sonderfaelle-k18",
+    "ex-wechselpraepositionen-sonderfaelle-k19",
+    "ex-wechselpraepositionen-sonderfaelle-k20",
+    "ex-wechselpraepositionen-sonderfaelle-k21",
+    "ex-wechselpraepositionen-sonderfaelle-k22",
+    "ex-wechselpraepositionen-sonderfaelle-k23",
+    "ex-wechselpraepositionen-sonderfaelle-k24",
+    "ex-wechselpraepositionen-sonderfaelle-k25",
+    "ex-wechselpraepositionen-sonderfaelle-k26"
+   ]
+  },
+  {
+   "id": "laender-mit-artikel",
+   "slug": "laender-mit-artikel",
+   "titleDE": "in die Türkei, im Iran, aus den USA: Länder mit Artikel",
+   "titleFA": "کشورهای با آرتیکل: in die Türkei، im Iran، aus den USA",
+   "titleEN": "Turkey, Iran, the USA: countries with an article",
+   "levels": [
+    "B2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die meisten Länder haben keinen Artikel",
+     "headingFA": "بیشتر کشورها آرتیکل ندارند",
+     "headingEN": "Most countries have no article",
+     "bodyDE": "Ohne Artikel heißt es nach auf die Frage wohin und in auf die Frage wo.",
+     "teile": [
+      {
+       "fa": "بدون آرتیکل: برای مقصد nach و برای جا in:",
+       "en": "Without an article: nach for where to, in for where:"
+      },
+      {
+       "de": "Wir fahren **nach** Italien.",
+       "fa": "به ایتالیا می‌رویم.",
+       "en": "We are going to Italy."
+      },
+      {
+       "de": "Wir sind **in** Italien.",
+       "fa": "در ایتالیا هستیم.",
+       "en": "We are in Italy."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Länder mit die",
+     "headingFA": "کشورهای با die",
+     "headingEN": "Countries with die",
+     "bodyDE": "Länder mit Artikel brauchen auch für die Richtung in, nicht nach: in die Schweiz. Auf die Frage wo steht Dativ: in der Schweiz.",
+     "teile": [
+      {
+       "fa": "این‌ها die دارند:",
+       "en": "These have die:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "die Türkei",
+         "fa": "ترکیه",
+         "en": "Turkey"
+        },
+        {
+         "de": "die Schweiz",
+         "fa": "سوئیس",
+         "en": "Switzerland"
+        },
+        {
+         "de": "die Ukraine",
+         "fa": "اوکراین",
+         "en": "Ukraine"
+        },
+        {
+         "de": "die Slowakei",
+         "fa": "اسلواکی",
+         "en": "Slovakia"
+        },
+        {
+         "de": "die Mongolei",
+         "fa": "مغولستان",
+         "en": "Mongolia"
+        },
+        {
+         "de": "die EU",
+         "fa": "اتحادیه‌ی اروپا",
+         "en": "the EU"
+        }
+       ]
+      },
+      {
+       "de": "Sie zieht **in die** Schweiz.",
+       "fa": "به سوئیس نقل مکان می‌کند.",
+       "en": "She is moving to Switzerland.",
+       "symbole": [
+        "in die Schweiz=praep_wechsel+fAan"
+       ]
+      },
+      {
+       "de": "Sie wohnt **in der** Schweiz.",
+       "fa": "در سوئیس زندگی می‌کند.",
+       "en": "She lives in Switzerland.",
+       "symbole": [
+        "in der Schweiz=praep_wechsel+fDan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Länder mit der",
+     "headingFA": "کشورهای با der",
+     "headingEN": "Countries with der",
+     "bodyDE": "Wohin: in den Iran. Wo: im Iran. Viele sagen bei diesen Ländern auch kurz nach Iran, in Iran. Beides kommt vor.",
+     "teile": [
+      {
+       "fa": "این‌ها der دارند:",
+       "en": "These have der:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "der Iran",
+         "fa": "ایران",
+         "en": "Iran"
+        },
+        {
+         "de": "der Irak",
+         "fa": "عراق",
+         "en": "Iraq"
+        },
+        {
+         "de": "der Libanon",
+         "fa": "لبنان",
+         "en": "Lebanon"
+        },
+        {
+         "de": "der Jemen",
+         "fa": "یمن",
+         "en": "Yemen"
+        },
+        {
+         "de": "der Sudan",
+         "fa": "سودان",
+         "en": "Sudan"
+        }
+       ]
+      },
+      {
+       "de": "Er fliegt **in den** Iran.",
+       "fa": "به ایران پرواز می‌کند.",
+       "en": "He is flying to Iran.",
+       "symbole": [
+        "in den Iran=praep_wechsel+mAan"
+       ]
+      },
+      {
+       "de": "Er ist gerade **im** Iran.",
+       "fa": "الان در ایران است.",
+       "en": "He is in Iran at the moment.",
+       "symbole": [
+        "ist=v.wl"
+       ]
+      },
+      {
+       "fa": "خیلی‌ها این کشورها را بدون آرتیکل هم می‌گویند:",
+       "en": "Many people also use these countries without an article:"
+      },
+      {
+       "de": "Er fliegt **nach** Iran.",
+       "fa": "به ایران پرواز می‌کند.",
+       "en": "He is flying to Iran."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Länder im Plural und Inseln",
+     "headingFA": "کشورهای جمع و جزیره‌ها",
+     "headingEN": "Plural countries and islands",
+     "bodyDE": "Plural: in die USA, in den USA. Bei Inselgruppen sagt man meistens auf: auf die Malediven, auf den Malediven.",
+     "teile": [
+      {
+       "fa": "جمع: مقصد با die و جا با den:",
+       "en": "Plural: die for where to, den for where:"
+      },
+      {
+       "de": "Wir fliegen **in die** USA.",
+       "fa": "به آمریکا پرواز می‌کنیم.",
+       "en": "We are flying to the USA."
+      },
+      {
+       "de": "Wir leben **in den** Niederlanden.",
+       "fa": "در هلند زندگی می‌کنیم.",
+       "en": "We live in the Netherlands."
+      },
+      {
+       "fa": "برای جزیره‌ها auf:",
+       "en": "With islands, auf:"
+      },
+      {
+       "de": "Sie heiraten **auf den** Malediven.",
+       "fa": "در مالدیو ازدواج می‌کنند.",
+       "en": "They are getting married in the Maldives."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Woher: aus",
+     "headingFA": "از کجا: aus",
+     "headingEN": "Where from: aus",
+     "bodyDE": "aus hat immer Dativ. Der Artikel bleibt: aus der Türkei, aus dem Iran, aus den USA.",
+     "teile": [
+      {
+       "fa": "بعد از aus همیشه Dativ:",
+       "en": "aus always takes the Dativ:"
+      },
+      {
+       "de": "Der Tee kommt **aus der** Türkei.",
+       "fa": "این چای از ترکیه می‌آید.",
+       "en": "The tea comes from Turkey.",
+       "symbole": [
+        "aus der Türkei=praep_dativ+fDan"
+       ]
+      },
+      {
+       "de": "Die Teppiche kommen **aus dem** Iran.",
+       "fa": "این فرش‌ها از ایران می‌آید.",
+       "en": "The carpets come from Iran.",
+       "symbole": [
+        "aus dem Iran=praep_dativ+mDan"
+       ]
+      },
+      {
+       "de": "Der Film kommt **aus den** USA.",
+       "fa": "این فیلم از آمریکاست.",
+       "en": "The film comes from the USA."
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Länder auf einen Blick",
+     "titleFA": "کشورها در یک نگاه",
+     "titleEN": "Countries at a glance",
+     "style": "simple",
+     "columns": [
+      "Wohin?",
+      "Wo?",
+      "Woher?"
+     ],
+     "rows": [
+      {
+       "rowLabel": "ohne Artikel",
+       "cells": [
+        "nach Italien",
+        "in Italien",
+        "aus Italien"
+       ]
+      },
+      {
+       "rowLabel": "die",
+       "cells": [
+        "in die Türkei",
+        "in der Türkei",
+        "aus der Türkei"
+       ]
+      },
+      {
+       "rowLabel": "der",
+       "cells": [
+        "in den Iran",
+        "im Iran",
+        "aus dem Iran"
+       ]
+      },
+      {
+       "rowLabel": "Plural",
+       "cells": [
+        "in die USA",
+        "in den USA",
+        "aus den USA"
+       ]
+      },
+      {
+       "rowLabel": "Inseln",
+       "cells": [
+        "auf die Malediven",
+        "auf den Malediven",
+        "von den Malediven"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Mein Kollege macht gerade Urlaub in der Türkei.",
+     "meaningFA": "همکارم الان در ترکیه در تعطیلات است.",
+     "meaningEN": "My colleague is on holiday in Turkey at the moment.",
+     "symbole": [
+      "in der Türkei=praep_wechsel+fDan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Im Frühling reisen wir in den Libanon.",
+     "meaningFA": "بهار به لبنان سفر می‌کنیم.",
+     "meaningEN": "We are travelling to Lebanon in spring.",
+     "symbole": [
+      "in den Libanon=praep_wechsel+mAan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "In den USA ist das Trinkgeld sehr wichtig.",
+     "meaningFA": "در آمریکا انعام خیلی مهم است.",
+     "meaningEN": "Tipping is very important in the USA.",
+     "symbole": [
+      "ist=v.wl"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Der Käse kommt aus der Schweiz.",
+     "meaningFA": "این پنیر از سوئیس می‌آید.",
+     "meaningEN": "The cheese comes from Switzerland.",
+     "symbole": [
+      "aus der Schweiz=praep_dativ+fDan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Auf den Philippinen spricht man viele Sprachen.",
+     "meaningFA": "در فیلیپین به زبان‌های زیادی حرف می‌زنند.",
+     "meaningEN": "Many languages are spoken in the Philippines."
+    },
+    {
+     "id": "ex-6",
+     "german": "Sie pendelt jeden Tag von Vorarlberg in die Schweiz.",
+     "meaningFA": "هر روز از Vorarlberg به سوئیس می‌رود.",
+     "meaningEN": "She commutes from Vorarlberg to Switzerland every day.",
+     "symbole": [
+      "in die Schweiz=praep_wechsel+fAan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraepositionen",
+    "wechselpraepositionen-sonderfaelle",
+    "nullartikel-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-laender-mit-artikel-k1",
+    "ex-laender-mit-artikel-k2",
+    "ex-laender-mit-artikel-k3",
+    "ex-laender-mit-artikel-k4",
+    "ex-laender-mit-artikel-k5",
+    "ex-laender-mit-artikel-k6",
+    "ex-laender-mit-artikel-k7",
+    "ex-laender-mit-artikel-k8",
+    "ex-laender-mit-artikel-k9",
+    "ex-laender-mit-artikel-k10",
+    "ex-laender-mit-artikel-k11",
+    "ex-laender-mit-artikel-k12",
+    "ex-laender-mit-artikel-k13",
+    "ex-laender-mit-artikel-k14",
+    "ex-laender-mit-artikel-k15",
+    "ex-laender-mit-artikel-k16",
+    "ex-laender-mit-artikel-k17",
+    "ex-laender-mit-artikel-k18",
+    "ex-laender-mit-artikel-k19",
+    "ex-laender-mit-artikel-k20",
+    "ex-laender-mit-artikel-k21",
+    "ex-laender-mit-artikel-k22",
+    "ex-laender-mit-artikel-k23"
+   ]
+  },
+  {
+   "id": "praepositionen-text-grafik",
+   "slug": "praepositionen-text-grafik",
+   "titleDE": "im Text, auf dem Bild, an erster Stelle: über Texte und Grafiken sprechen",
+   "titleFA": "حرف زدن درباره‌ی متن و نمودار: im Text، auf dem Bild، an erster Stelle",
+   "titleEN": "Prepositions for talking about texts and charts",
+   "levels": [
+    "B2"
+   ],
+   "category": "praepositionen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "in: im Text, in der Grafik",
+     "headingFA": "in: im Text، in der Grafik",
+     "headingEN": "in: im Text, in der Grafik",
+     "bodyDE": "in passt zu allem, was einen Inhalt hat: Text, Artikel, Absatz, Teil, Grafik, Tabelle, Diagramm.",
+     "teile": [
+      {
+       "fa": "برای هر چیزی که محتوا دارد، in با Dativ:",
+       "en": "For everything that has content, in with the Dativ:"
+      },
+      {
+       "de": "**Im** Text geht es um Haustiere.",
+       "fa": "متن درباره‌ی حیوان‌های خانگی است.",
+       "en": "The text is about pets."
+      },
+      {
+       "de": "**In der** Grafik werden zwei Länder verglichen.",
+       "fa": "در نمودار دو کشور مقایسه می‌شود.",
+       "en": "Two countries are compared in the chart.",
+       "symbole": [
+        "In der Grafik=praep_wechsel+fDan"
+       ]
+      },
+      {
+       "de": "**Im dritten Absatz** nennt der Autor Gründe.",
+       "fa": "نویسنده در پاراگراف سوم دلیل می‌آورد.",
+       "en": "In the third paragraph the author gives reasons."
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "auf: auf dem Bild, auf Seite drei",
+     "headingFA": "auf: auf dem Bild، auf Seite drei",
+     "headingEN": "auf: auf dem Bild, auf Seite drei",
+     "bodyDE": "Bei Bild, Foto und Seite steht auf. Seite mit Zahl hat keinen Artikel.",
+     "teile": [
+      {
+       "fa": "برای تصویر، عکس و صفحه auf می‌آید. «صفحه» با عدد آرتیکل ندارد:",
+       "en": "With picture, photo and page use auf. Page with a number has no article:"
+      },
+      {
+       "de": "**Auf dem** Bild sieht man einen Marktplatz.",
+       "fa": "در تصویر یک میدان بازار دیده می‌شود.",
+       "en": "The picture shows a market square.",
+       "symbole": [
+        "Auf dem Bild=praep_wechsel+nDan"
+       ]
+      },
+      {
+       "de": "Die Lösung steht **auf Seite** neunzig.",
+       "fa": "جواب در صفحه‌ی نود است.",
+       "en": "The answer is on page ninety."
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "an: an einem Beispiel, an erster Stelle",
+     "headingFA": "an: مثال، جایگاه، محور",
+     "headingEN": "an: example, ranking, axis",
+     "bodyDE": "an steht bei Beispiel, Stelle und Achse.",
+     "teile": [
+      {
+       "fa": "این سه را با an یاد بگیر:",
+       "en": "Learn these three with an:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "an einem Beispiel zeigen",
+         "fa": "با یک مثال نشان دادن",
+         "en": "to show with an example"
+        },
+        {
+         "de": "an erster Stelle",
+         "fa": "در جایگاه اول",
+         "en": "in first place"
+        },
+        {
+         "de": "an der y-Achse",
+         "fa": "روی محور y",
+         "en": "on the y-axis"
+        }
+       ]
+      },
+      {
+       "de": "**An letzter Stelle** steht das Fernsehen.",
+       "fa": "تلویزیون در جایگاه آخر است.",
+       "en": "Television is in last place."
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Den Blick lenken: Akkusativ",
+     "headingFA": "توجه را بردن: حالت Akkusativ",
+     "headingEN": "Directing attention: Akkusativ",
+     "bodyDE": "Bei einer Richtung steht Akkusativ: den Blick auf etwas lenken, auf etwas schauen, etwas in Teile einteilen. Bei liegen auf steht Dativ.",
+     "teile": [
+      {
+       "fa": "وقتی توجه به جایی می‌رود، Akkusativ:",
+       "en": "When attention moves somewhere, Akkusativ:"
+      },
+      {
+       "de": "Ich lenke den Blick **auf die** Ursachen.",
+       "fa": "توجه را به علت‌ها می‌برم.",
+       "en": "I turn to the causes.",
+       "symbole": [
+        "auf die Ursachen=praep_wechsel+pAan"
+       ]
+      },
+      {
+       "de": "Der Text lässt sich **in zwei Teile** gliedern.",
+       "fa": "متن را می‌شود به دو بخش تقسیم کرد.",
+       "en": "The text can be divided into two parts."
+      },
+      {
+       "fa": "وقتی توجه همان‌جا هست، Dativ:",
+       "en": "When the attention is already there, Dativ:"
+      },
+      {
+       "de": "Der Fokus liegt **auf den** Ursachen.",
+       "fa": "تمرکز روی علت‌هاست.",
+       "en": "The focus is on the causes.",
+       "symbole": [
+        "auf den Ursachen=praep_wechsel+pDan"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Welche Präposition?",
+     "titleFA": "کدام حرف اضافه؟",
+     "titleEN": "Which preposition?",
+     "style": "simple",
+     "columns": [
+      "Beispiele"
+     ],
+     "rows": [
+      {
+       "rowLabel": "in + Dativ",
+       "cells": [
+        "im Text, in der Tabelle, im ersten Teil"
+       ]
+      },
+      {
+       "rowLabel": "auf + Dativ",
+       "cells": [
+        "auf dem Foto, auf Seite fünf"
+       ]
+      },
+      {
+       "rowLabel": "an + Dativ",
+       "cells": [
+        "an einem Beispiel, an zweiter Stelle"
+       ]
+      },
+      {
+       "rowLabel": "auf + Akkusativ",
+       "cells": [
+        "den Blick auf etwas lenken"
+       ]
+      },
+      {
+       "rowLabel": "in + Akkusativ",
+       "cells": [
+        "in drei Teile teilen"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Im Artikel werden drei Städte vorgestellt.",
+     "meaningFA": "در مقاله سه شهر معرفی می‌شود.",
+     "meaningEN": "Three cities are presented in the article."
+    },
+    {
+     "id": "ex-2",
+     "german": "In der Tabelle fehlt das Jahr 2019.",
+     "meaningFA": "در جدول سال ۲۰۱۹ نیست.",
+     "meaningEN": "The year 2019 is missing from the table.",
+     "symbole": [
+      "In der Tabelle=praep_wechsel+fDan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Auf dem linken Foto regnet es.",
+     "meaningFA": "در عکس سمت چپ باران می‌آید.",
+     "meaningEN": "It is raining in the photo on the left."
+    },
+    {
+     "id": "ex-4",
+     "german": "An zweiter Stelle folgt das Fahrrad.",
+     "meaningFA": "بعد از آن دوچرخه در جایگاه دوم است.",
+     "meaningEN": "The bicycle follows in second place."
+    },
+    {
+     "id": "ex-5",
+     "german": "Werfen wir einen Blick auf die Zahlen.",
+     "meaningFA": "نگاهی به عددها بیندازیم.",
+     "meaningEN": "Let us take a look at the figures.",
+     "symbole": [
+      "auf die Zahlen=praep_wechsel+pAan"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Der Schwerpunkt liegt auf der Jugend.",
+     "meaningFA": "تمرکز روی جوان‌هاست.",
+     "meaningEN": "The focus is on young people.",
+     "symbole": [
+      "auf der Jugend=praep_wechsel+fDan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "wechselpraepositionen-sonderfaelle",
+    "laender-mit-artikel"
+   ],
+   "exerciseSlugs": [
+    "ex-praepositionen-text-grafik-k1",
+    "ex-praepositionen-text-grafik-k2",
+    "ex-praepositionen-text-grafik-k3",
+    "ex-praepositionen-text-grafik-k4",
+    "ex-praepositionen-text-grafik-k5",
+    "ex-praepositionen-text-grafik-k6",
+    "ex-praepositionen-text-grafik-k7",
+    "ex-praepositionen-text-grafik-k8",
+    "ex-praepositionen-text-grafik-k9",
+    "ex-praepositionen-text-grafik-k10",
+    "ex-praepositionen-text-grafik-k11",
+    "ex-praepositionen-text-grafik-k12",
+    "ex-praepositionen-text-grafik-k13",
+    "ex-praepositionen-text-grafik-k14",
+    "ex-praepositionen-text-grafik-k15",
+    "ex-praepositionen-text-grafik-k16",
+    "ex-praepositionen-text-grafik-k17",
+    "ex-praepositionen-text-grafik-k18",
+    "ex-praepositionen-text-grafik-k19",
+    "ex-praepositionen-text-grafik-k20",
+    "ex-praepositionen-text-grafik-k21",
+    "ex-praepositionen-text-grafik-k22"
    ]
   },
   {
@@ -29184,6 +29876,2130 @@
    ],
    "symbole": [
     "Innerhalb eines Jahres=praep_genitiv+nGun"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k1",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Das Kind springt auf dem Bett.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man kommt erst dorthin: wohin?",
+     "Man ist schon dort: wo?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Das Kind springt auf dem Bett.",
+     "fa": "بچه روی تخت بالا و پایین می‌پرد.",
+     "en": "The child is jumping on the bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k2",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Das Kind springt auf das Bett.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man kommt erst dorthin: wohin?",
+     "Man ist schon dort: wo?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Das Kind springt auf das Bett.",
+     "fa": "بچه می‌پرد روی تخت.",
+     "en": "The child jumps onto the bed."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k3",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Wir spazieren am See.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Wir spazieren am See.",
+     "fa": "کنار دریاچه قدم می‌زنیم.",
+     "en": "We are strolling by the lake."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k4",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Wir spazieren an den See.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Wir spazieren an den See.",
+     "fa": "قدم‌زنان به دریاچه می‌رویم.",
+     "en": "We are strolling to the lake."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k5",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Der Hubschrauber kreist über der Stadt.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Der Hubschrauber kreist über der Stadt.",
+     "fa": "هلیکوپتر بالای شهر می‌چرخد.",
+     "en": "The helicopter is circling over the city."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k6",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Der Bus fährt hinter das Hotel.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Der Bus fährt hinter das Hotel.",
+     "fa": "اتوبوس می‌رود پشت هتل.",
+     "en": "The bus drives round behind the hotel."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k7",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Der Traktor fährt auf dem Feld.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Der Traktor fährt auf dem Feld.",
+     "fa": "تراکتور در مزرعه حرکت می‌کند.",
+     "en": "The tractor is driving around in the field."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k8",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Der Traktor fährt auf das Feld.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Der Traktor fährt auf das Feld.",
+     "fa": "تراکتور وارد مزرعه می‌شود.",
+     "en": "The tractor drives onto the field."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k9",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Der Ball rollt unter den Tisch.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man kommt erst dorthin: wohin?",
+     "Man ist schon dort: wo?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Der Ball rollt unter den Tisch.",
+     "fa": "توپ می‌غلتد زیر میز.",
+     "en": "The ball rolls under the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k10",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "multipleChoice",
+   "promptDE": "„Die Katze spielt unter dem Tisch.“ Was zeigt der Satz?",
+   "promptFA": "این جمله چه می‌گوید؟",
+   "promptEN": "What does the sentence show?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Man ist schon dort: wo?",
+     "Man kommt erst dorthin: wohin?"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Die Katze spielt unter dem Tisch.",
+     "fa": "گربه زیر میز بازی می‌کند.",
+     "en": "The cat is playing under the table."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k11",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Morgen fahren wir ___ See. (an)",
+    "correctAnswer": "an den",
+    "alternatives": [
+     "am",
+     "an die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Am Morgen fahren wir an den See.",
+     "fa": "صبح می‌رویم کنار دریاچه.",
+     "en": "In the morning we drive to the lake."
+    }
+   ],
+   "symbole": [
+    "an den See=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k12",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Auto parken wir ___ Kiosk. (hinter)",
+    "correctAnswer": "hinter dem",
+    "alternatives": [
+     "hinter den",
+     "hinter das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Das Auto parken wir hinter dem Kiosk.",
+     "fa": "ماشین را پشت کیوسک پارک می‌کنیم.",
+     "en": "We park the car behind the kiosk."
+    }
+   ],
+   "symbole": [
+    "hinter dem Kiosk=praep_wechsel+mDan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k13",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich lege mein Handtuch ___ Wiese. (auf)",
+    "correctAnswer": "auf die",
+    "alternatives": [
+     "auf der",
+     "auf den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Ich lege mein Handtuch auf die Wiese.",
+     "fa": "حوله‌ام را می‌اندازم روی چمن.",
+     "en": "I put my towel on the grass."
+    }
+   ],
+   "symbole": [
+    "auf die Wiese=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k14",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Opa sitzt ___ Baum im Schatten. (unter, ein)",
+    "correctAnswer": "unter einem",
+    "alternatives": [
+     "unter einen",
+     "unter einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Opa sitzt unter einem Baum im Schatten.",
+     "fa": "پدربزرگ زیر یک درخت در سایه نشسته.",
+     "en": "Grandpa is sitting in the shade under a tree."
+    }
+   ],
+   "symbole": [
+    "unter einem Baum=praep_wechsel+mDen"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k15",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kinder rennen sofort ___ Wasser. (in)",
+    "correctAnswer": "ins",
+    "alternatives": [
+     "im",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Die Kinder rennen sofort ins Wasser.",
+     "fa": "بچه‌ها فوراً می‌دوند توی آب.",
+     "en": "The children run straight into the water."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k16",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie spielen den ganzen Vormittag ___ Wasser. (in)",
+    "correctAnswer": "im",
+    "alternatives": [
+     "ins",
+     "in der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Sie spielen den ganzen Vormittag im Wasser.",
+     "fa": "تمام قبل‌ازظهر در آب بازی می‌کنند.",
+     "en": "They play in the water all morning."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k17",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tasche steht zwischen ___ beiden Stühlen.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Die Tasche steht zwischen den beiden Stühlen.",
+     "fa": "کیف بین آن دو صندلی است.",
+     "en": "The bag is between the two chairs."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k18",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Ente schwimmt ___ Boot. (neben, ein)",
+    "correctAnswer": "neben einem",
+    "alternatives": [
+     "neben ein",
+     "neben einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Eine Ente schwimmt neben einem Boot.",
+     "fa": "یک اردک کنار قایق شنا می‌کند.",
+     "en": "A duck is swimming next to a boat."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k19",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir hängen die Handtücher ___ Leine. (über)",
+    "correctAnswer": "über die",
+    "alternatives": [
+     "über der",
+     "über dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Wir hängen die Handtücher über die Leine.",
+     "fa": "حوله‌ها را روی بند می‌اندازیم.",
+     "en": "We hang the towels over the line."
+    }
+   ],
+   "symbole": [
+    "über die Leine=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k20",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mittags gehen wir ___ Restaurant am Ufer. (in)",
+    "correctAnswer": "ins",
+    "alternatives": [
+     "im",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Mittags gehen wir ins Restaurant am Ufer.",
+     "fa": "ظهر به رستوران کنار ساحل می‌رویم.",
+     "en": "At noon we go to the restaurant on the shore."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k21",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Tür wartet schon eine lange Schlange. (vor)",
+    "correctAnswer": "Vor der",
+    "alternatives": [
+     "Vor die",
+     "Vor dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Vor der Tür wartet schon eine lange Schlange.",
+     "fa": "جلوی در صف درازی منتظر است.",
+     "en": "There is already a long queue outside the door."
+    }
+   ],
+   "symbole": [
+    "Vor der Tür=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k22",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder stellt sich ___ Theke. (an)",
+    "correctAnswer": "an die",
+    "alternatives": [
+     "an der",
+     "an das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Mein Bruder stellt sich an die Theke.",
+     "fa": "برادرم می‌رود پای پیشخوان.",
+     "en": "My brother goes and stands at the counter."
+    }
+   ],
+   "symbole": [
+    "an die Theke=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k23",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir setzen uns ___ Tisch am Fenster. (an, ein)",
+    "correctAnswer": "an einen",
+    "alternatives": [
+     "an einem",
+     "an eine"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Wir setzen uns an einen Tisch am Fenster.",
+     "fa": "می‌نشینیم سر یک میز کنار پنجره.",
+     "en": "We sit down at a table by the window."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k24",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Sonne scheint uns direkt ___ Gesicht. (in)",
+    "correctAnswer": "ins",
+    "alternatives": [
+     "im",
+     "in den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Die Sonne scheint uns direkt ins Gesicht.",
+     "fa": "آفتاب مستقیم به صورتمان می‌خورد.",
+     "en": "The sun is shining right in our faces."
+    }
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k25",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Papa hat am Abend Sonnenbrand ___ Nase. (auf)",
+    "correctAnswer": "auf der",
+    "alternatives": [
+     "auf die",
+     "auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Es passiert die ganze Zeit an diesem Ort, Frage wo: Dativ.",
+   "erklaerung": [
+    {
+     "fa": "همه‌چیز همان‌جا اتفاق می‌افتد، سؤال wo: حالت Dativ.",
+     "en": "It all happens in that place, question wo: Dativ."
+    },
+    {
+     "de": "Papa hat am Abend Sonnenbrand auf der Nase.",
+     "fa": "شب نوک بینی بابا آفتاب‌سوخته است.",
+     "en": "In the evening Dad has sunburn on his nose."
+    }
+   ],
+   "symbole": [
+    "auf der Nase=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-wechselpraepositionen-sonderfaelle-k26",
+   "lessonSlug": "wechselpraepositionen-sonderfaelle",
+   "type": "fillBlank",
+   "promptDE": "Ergänze Präposition und Artikel.",
+   "promptFA": "حرف اضافه را با آرتیکل بنویس.",
+   "promptEN": "Fill in the preposition and the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die nassen Sachen werfen wir ___ Kofferraum. (in)",
+    "correctAnswer": "in den",
+    "alternatives": [
+     "im",
+     "in das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neues Ziel, Frage wohin: Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "مقصد تازه، سؤال wohin: حالت Akkusativ.",
+     "en": "A new place, question wohin: Akkusativ."
+    },
+    {
+     "de": "Die nassen Sachen werfen wir in den Kofferraum.",
+     "fa": "وسایل خیس را می‌اندازیم توی صندوق عقب.",
+     "en": "We throw the wet things into the boot."
+    }
+   ],
+   "symbole": [
+    "in den Kofferraum=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k1",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fliegen im Mai in ___ Türkei.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Wir fliegen im Mai in die Türkei.",
+     "fa": "ماه مه به ترکیه پرواز می‌کنیم.",
+     "en": "We are flying to Turkey in May."
+    }
+   ],
+   "symbole": [
+    "in die Türkei=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k2",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Tante lebt in ___ Schweiz.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "Meine Tante lebt in der Schweiz.",
+     "fa": "خاله‌ام در سوئیس زندگی می‌کند.",
+     "en": "My aunt lives in Switzerland."
+    }
+   ],
+   "symbole": [
+    "in der Schweiz=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k3",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tulpen kommen aus ___ Niederlanden.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach aus und von steht immer Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از aus و von همیشه Dativ می‌آید.",
+     "en": "aus and von always take the Dativ."
+    },
+    {
+     "de": "Die Tulpen kommen aus den Niederlanden.",
+     "fa": "لاله‌ها از هلند می‌آیند.",
+     "en": "The tulips come from the Netherlands."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k4",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat zwei Jahre ___ Libanon gearbeitet.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "in den",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "Er hat zwei Jahre im Libanon gearbeitet.",
+     "fa": "دو سال در لبنان کار کرده.",
+     "en": "He worked in Lebanon for two years."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k5",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Ministerin reist morgen ___ Irak.",
+    "correctAnswer": "in den",
+    "alternatives": [
+     "im",
+     "nach den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Die Ministerin reist morgen in den Irak.",
+     "fa": "وزیر فردا به عراق می‌رود.",
+     "en": "The minister is travelling to Iraq tomorrow."
+    }
+   ],
+   "symbole": [
+    "in den Irak=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k6",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Viele Serien werden in ___ USA gedreht.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "Viele Serien werden in den USA gedreht.",
+     "fa": "خیلی از سریال‌ها در آمریکا ساخته می‌شود.",
+     "en": "Many series are filmed in the USA."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k7",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach dem Abitur möchte sie für ein Jahr in ___ USA gehen.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Nach dem Abitur möchte sie für ein Jahr in die USA gehen.",
+     "fa": "بعد از دیپلم می‌خواهد یک سال به آمریکا برود.",
+     "en": "After school she wants to go to the USA for a year."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k8",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug fährt durch ___ Ukraine.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach durch steht immer Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از durch همیشه Akkusativ می‌آید.",
+     "en": "durch always takes the Akkusativ."
+    },
+    {
+     "de": "Der Zug fährt durch die Ukraine.",
+     "fa": "قطار از اوکراین رد می‌شود.",
+     "en": "The train goes through Ukraine."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k9",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Mongolei kann man tagelang reiten.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "In der Mongolei kann man tagelang reiten.",
+     "fa": "در مغولستان می‌شود روزها اسب‌سواری کرد.",
+     "en": "In Mongolia you can ride for days."
+    }
+   ],
+   "symbole": [
+    "In der Mongolei=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k10",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir machen Urlaub auf ___ Malediven.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei Inseln steht meistens auf.",
+   "erklaerung": [
+    {
+     "fa": "برای جزیره‌ها بیشتر auf می‌آید.",
+     "en": "With islands you mostly use auf."
+    },
+    {
+     "de": "Wir machen Urlaub auf den Malediven.",
+     "fa": "تعطیلات را در مالدیو می‌گذرانیم.",
+     "en": "We are on holiday in the Maldives."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k11",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Paket geht in ___ Slowakei.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Das Paket geht in die Slowakei.",
+     "fa": "بسته به اسلواکی می‌رود.",
+     "en": "The parcel is going to Slovakia."
+    }
+   ],
+   "symbole": [
+    "in die Slowakei=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k12",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Isfahan liegt ___ Iran.",
+    "correctAnswer": "im",
+    "alternatives": [
+     "in den",
+     "in der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "Isfahan liegt im Iran.",
+     "fa": "اصفهان در ایران است.",
+     "en": "Isfahan is in Iran."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k13",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Eltern sind ___ Iran zurückgekehrt.",
+    "correctAnswer": "in den",
+    "alternatives": [
+     "im",
+     "in die"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Seine Eltern sind in den Iran zurückgekehrt.",
+     "fa": "پدر و مادرش به ایران برگشته‌اند.",
+     "en": "His parents have gone back to Iran."
+    }
+   ],
+   "symbole": [
+    "in den Iran=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k14",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Flug ___ Dominikanische Republik dauert zehn Stunden.",
+    "correctAnswer": "in die",
+    "alternatives": [
+     "in der",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Der Flug in die Dominikanische Republik dauert zehn Stunden.",
+     "fa": "پرواز به جمهوری دومینیکن ده ساعت طول می‌کشد.",
+     "en": "The flight to the Dominican Republic takes ten hours."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k15",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Vereinigten Arabischen Emiraten ist es im Sommer sehr heiß.",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "In den Vereinigten Arabischen Emiraten ist es im Sommer sehr heiß.",
+     "fa": "در امارات تابستان خیلی گرم است.",
+     "en": "It is very hot in the United Arab Emirates in summer."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k16",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nächstes Jahr ziehen wir ___ Österreich.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "in",
+     "in das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder ohne Artikel: nach auf die Frage wohin, in auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور بدون آرتیکل: nach برای wohin و in برای wo.",
+     "en": "Countries without an article: nach for wohin, in for wo."
+    },
+    {
+     "de": "Nächstes Jahr ziehen wir nach Österreich.",
+     "fa": "سال بعد به اتریش می‌رویم.",
+     "en": "Next year we are moving to Austria."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k17",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie arbeitet seit 2020 ___ Österreich.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "nach",
+     "im"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder ohne Artikel: nach auf die Frage wohin, in auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور بدون آرتیکل: nach برای wohin و in برای wo.",
+     "en": "Countries without an article: nach for wohin, in for wo."
+    },
+    {
+     "de": "Sie arbeitet seit 2020 in Österreich.",
+     "fa": "از ۲۰۲۰ در اتریش کار می‌کند.",
+     "en": "She has been working in Austria since 2020."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k18",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Winter fliegen viele auf ___ Philippinen.",
+    "correctAnswer": "die",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei Inseln steht meistens auf.",
+   "erklaerung": [
+    {
+     "fa": "برای جزیره‌ها بیشتر auf می‌آید.",
+     "en": "With islands you mostly use auf."
+    },
+    {
+     "de": "Im Winter fliegen viele auf die Philippinen.",
+     "fa": "زمستان خیلی‌ها به فیلیپین پرواز می‌کنند.",
+     "en": "In winter many people fly to the Philippines."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k19",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Kroatien ist 2013 ___ EU eingetreten.",
+    "correctAnswer": "in die",
+    "alternatives": [
+     "in der",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    },
+    {
+     "de": "Kroatien ist 2013 in die EU eingetreten.",
+     "fa": "کرواسی سال ۲۰۱۳ وارد اتحادیه‌ی اروپا شد.",
+     "en": "Croatia joined the EU in 2013."
+    }
+   ],
+   "symbole": [
+    "in die EU=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k20",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel.",
+   "promptFA": "آرتیکل را بنویس.",
+   "promptEN": "Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Kaffee kommt aus ___ Jemen.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach aus und von steht immer Dativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از aus و von همیشه Dativ می‌آید.",
+     "en": "aus and von always take the Dativ."
+    },
+    {
+     "de": "Der Kaffee kommt aus dem Jemen.",
+     "fa": "این قهوه از یمن می‌آید.",
+     "en": "The coffee comes from Yemen."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k21",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "matching",
+   "promptDE": "Wohin? Was passt zum Land? Ordne zu.",
+   "promptFA": "wohin؟ کدام به این کشور می‌خورد؟ وصل کن.",
+   "promptEN": "Wohin? What goes with the country? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Türkei",
+      "right": "in die"
+     },
+     {
+      "left": "der Jemen",
+      "right": "in den"
+     },
+     {
+      "left": "Portugal",
+      "right": "nach"
+     },
+     {
+      "left": "die Malediven",
+      "right": "auf die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k22",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "matching",
+   "promptDE": "Wohin? Was passt zum Land? Ordne zu.",
+   "promptFA": "wohin؟ کدام به این کشور می‌خورد؟ وصل کن.",
+   "promptEN": "Wohin? What goes with the country? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "die Schweiz",
+      "right": "in die"
+     },
+     {
+      "left": "der Sudan",
+      "right": "in den"
+     },
+     {
+      "left": "Kanada",
+      "right": "nach"
+     },
+     {
+      "left": "die Philippinen",
+      "right": "auf die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Akkusativ auf die Frage wohin.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wohin: حرف in با Akkusativ.",
+     "en": "Countries with an article: in + Akkusativ for wohin."
+    }
+   ]
+  },
+  {
+   "id": "ex-laender-mit-artikel-k23",
+   "lessonSlug": "laender-mit-artikel",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wir waren im Sommer in Türkei.",
+     "Wir waren im Sommer in der Türkei.",
+     "Wir waren im Sommer in die Türkei."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Länder mit Artikel: in + Dativ auf die Frage wo.",
+   "erklaerung": [
+    {
+     "fa": "کشور با آرتیکل، سؤال wo: حرف in با Dativ.",
+     "en": "Countries with an article: in + Dativ for wo."
+    },
+    {
+     "de": "Wir waren im Sommer in der Türkei.",
+     "fa": "تابستان در ترکیه بودیم.",
+     "en": "We were in Turkey in the summer."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k1",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Artikel geht es um gesundes Essen.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "in steht bei Text, Artikel, Absatz, Teil, Grafik und Tabelle.",
+   "erklaerung": [
+    {
+     "fa": "حرف in برای متن، مقاله، پاراگراف، بخش، نمودار و جدول.",
+     "en": "Use in with text, article, paragraph, part, chart and table."
+    },
+    {
+     "de": "Im Artikel geht es um gesundes Essen.",
+     "fa": "مقاله درباره‌ی غذای سالم است.",
+     "en": "The article is about healthy eating."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k2",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Diagramm sieht man die Zahlen für drei Jahre. (in)",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Ins",
+     "In der"
+    ]
+   },
+   "explanationAfterAnswerDE": "in steht bei Text, Artikel, Absatz, Teil, Grafik und Tabelle.",
+   "erklaerung": [
+    {
+     "fa": "حرف in برای متن، مقاله، پاراگراف، بخش، نمودار و جدول.",
+     "en": "Use in with text, article, paragraph, part, chart and table."
+    },
+    {
+     "de": "Im Diagramm sieht man die Zahlen für drei Jahre.",
+     "fa": "در نمودار عددهای سه سال دیده می‌شود.",
+     "en": "The diagram shows the figures for three years."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k3",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ersten Abschnitt stellt die Autorin ihre Frage.",
+    "correctAnswer": "Im",
+    "alternatives": [
+     "Am",
+     "Auf dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "in steht bei Text, Artikel, Absatz, Teil, Grafik und Tabelle.",
+   "erklaerung": [
+    {
+     "fa": "حرف in برای متن، مقاله، پاراگراف، بخش، نمودار و جدول.",
+     "en": "Use in with text, article, paragraph, part, chart and table."
+    },
+    {
+     "de": "Im ersten Abschnitt stellt die Autorin ihre Frage.",
+     "fa": "نویسنده در بخش اول سؤالش را مطرح می‌کند.",
+     "en": "In the first section the author asks her question."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k4",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das lässt sich gut ___ einem Beispiel zeigen.",
+    "correctAnswer": "an",
+    "alternatives": [
+     "auf",
+     "über"
+    ]
+   },
+   "explanationAfterAnswerDE": "an steht bei Beispiel, Stelle und Achse.",
+   "erklaerung": [
+    {
+     "fa": "حرف an برای مثال، جایگاه و محور.",
+     "en": "Use an with example, place in a ranking and axis."
+    },
+    {
+     "de": "Das lässt sich gut an einem Beispiel zeigen.",
+     "fa": "این را می‌شود خوب با یک مثال نشان داد.",
+     "en": "This can be shown well with an example."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k5",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Redner teilt seinen Vortrag ___ vier Teile.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "auf",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Blick auf, schauen auf und teilen in haben Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Blick auf، schauen auf و teilen in حالت Akkusativ می‌آید.",
+     "en": "Blick auf, schauen auf and teilen in take the Akkusativ."
+    },
+    {
+     "de": "Der Redner teilt seinen Vortrag in vier Teile.",
+     "fa": "سخنران ارائه‌اش را به چهار بخش تقسیم می‌کند.",
+     "en": "The speaker divides his talk into four parts."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k6",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Schwerpunkt liegt ___ der Bildung.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf steht bei Bild, Foto, Seite und bei liegen auf.",
+   "erklaerung": [
+    {
+     "fa": "حرف auf برای تصویر، عکس، صفحه و liegen auf.",
+     "en": "Use auf with picture, photo, page and liegen auf."
+    },
+    {
+     "de": "Der Schwerpunkt liegt auf der Bildung.",
+     "fa": "تمرکز روی آموزش است.",
+     "en": "The focus is on education."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k7",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich lenke den Blick nun ___ die Kosten.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "Blick auf, schauen auf und teilen in haben Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Blick auf، schauen auf و teilen in حالت Akkusativ می‌آید.",
+     "en": "Blick auf, schauen auf and teilen in take the Akkusativ."
+    },
+    {
+     "de": "Ich lenke den Blick nun auf die Kosten.",
+     "fa": "حالا توجه را به هزینه‌ها می‌برم.",
+     "en": "I now turn to the costs."
+    }
+   ],
+   "symbole": [
+    "auf die Kosten=praep_wechsel+pAan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k8",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Foto steht eine Familie vor einem Haus.",
+    "correctAnswer": "Auf",
+    "alternatives": [
+     "An",
+     "Über"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf steht bei Bild, Foto, Seite und bei liegen auf.",
+   "erklaerung": [
+    {
+     "fa": "حرف auf برای تصویر، عکس، صفحه و liegen auf.",
+     "en": "Use auf with picture, photo, page and liegen auf."
+    },
+    {
+     "de": "Auf dem Foto steht eine Familie vor einem Haus.",
+     "fa": "در عکس خانواده‌ای جلوی یک خانه ایستاده.",
+     "en": "In the photo a family is standing in front of a house."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k9",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Schauen Sie bitte ___ die zweite Tabelle.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "an",
+     "unter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Blick auf, schauen auf und teilen in haben Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Blick auf، schauen auf و teilen in حالت Akkusativ می‌آید.",
+     "en": "Blick auf, schauen auf and teilen in take the Akkusativ."
+    },
+    {
+     "de": "Schauen Sie bitte auf die zweite Tabelle.",
+     "fa": "لطفاً به جدول دوم نگاه کنید.",
+     "en": "Please look at the second table."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k10",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ erster Stelle steht das Auto.",
+    "correctAnswer": "An",
+    "alternatives": [
+     "In",
+     "Unter"
+    ]
+   },
+   "explanationAfterAnswerDE": "an steht bei Beispiel, Stelle und Achse.",
+   "erklaerung": [
+    {
+     "fa": "حرف an برای مثال، جایگاه و محور.",
+     "en": "Use an with example, place in a ranking and axis."
+    },
+    {
+     "de": "An erster Stelle steht das Auto.",
+     "fa": "ماشین در جایگاه اول است.",
+     "en": "The car is in first place."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k11",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Erklärung finden Sie ___ Seite zwölf.",
+    "correctAnswer": "auf",
+    "alternatives": [
+     "in",
+     "an"
+    ]
+   },
+   "explanationAfterAnswerDE": "auf steht bei Bild, Foto, Seite und bei liegen auf.",
+   "erklaerung": [
+    {
+     "fa": "حرف auf برای تصویر، عکس، صفحه و liegen auf.",
+     "en": "Use auf with picture, photo, page and liegen auf."
+    },
+    {
+     "de": "Die Erklärung finden Sie auf Seite zwölf.",
+     "fa": "توضیح را در صفحه‌ی دوازده پیدا می‌کنید.",
+     "en": "You will find the explanation on page twelve."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k12",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition, wenn nötig mit Artikel.",
+   "promptFA": "حرف اضافه را بنویس، اگر لازم است با آرتیکل.",
+   "promptEN": "Fill in the preposition, with the article if necessary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der x-Achse stehen die Jahre.",
+    "correctAnswer": "An",
+    "alternatives": [
+     "In",
+     "Unter"
+    ]
+   },
+   "explanationAfterAnswerDE": "an steht bei Beispiel, Stelle und Achse.",
+   "erklaerung": [
+    {
+     "fa": "حرف an برای مثال، جایگاه و محور.",
+     "en": "Use an with example, place in a ranking and axis."
+    },
+    {
+     "de": "An der x-Achse stehen die Jahre.",
+     "fa": "روی محور x سال‌ها نوشته شده.",
+     "en": "The years are shown along the x-axis."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k13",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf dem ___ Bild sieht man einen Bahnhof. (zweit-)",
+    "correctAnswer": "zweiten",
+    "alternatives": [
+     "zweite",
+     "zweites"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem, der, den im Dativ heißt die Endung -en.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ بعد از dem، der و den پایانه‌ی -en می‌آید.",
+     "en": "In the Dativ after dem, der and den the ending is -en."
+    },
+    {
+     "de": "Auf dem zweiten Bild sieht man einen Bahnhof.",
+     "fa": "در تصویر دوم یک ایستگاه قطار دیده می‌شود.",
+     "en": "The second picture shows a railway station."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k14",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das zeigt sich an ___ Beispiel: Ein Kind lernt spielend. (folgend)",
+    "correctAnswer": "folgendem",
+    "alternatives": [
+     "folgenden",
+     "folgendes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Artikel zeigt das Adjektiv selbst den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "بدون آرتیکل خود صفت حالت را نشان می‌دهد.",
+     "en": "Without an article the adjective itself shows the case."
+    },
+    {
+     "de": "Das zeigt sich an folgendem Beispiel: Ein Kind lernt spielend.",
+     "fa": "این در مثال زیر دیده می‌شود: بچه با بازی یاد می‌گیرد.",
+     "en": "This can be seen in the following example: a child learns through play."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k15",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man kann den Film in drei ___ Phasen einteilen. (lang)",
+    "correctAnswer": "lange",
+    "alternatives": [
+     "langen",
+     "langer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Artikel zeigt das Adjektiv selbst den Kasus.",
+   "erklaerung": [
+    {
+     "fa": "بدون آرتیکل خود صفت حالت را نشان می‌دهد.",
+     "en": "Without an article the adjective itself shows the case."
+    },
+    {
+     "de": "Man kann den Film in drei lange Phasen einteilen.",
+     "fa": "فیلم را می‌شود به سه مرحله‌ی طولانی تقسیم کرد.",
+     "en": "The film can be divided into three long phases."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k16",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Fokus liegt auf den ___ Folgen. (sozial)",
+    "correctAnswer": "sozialen",
+    "alternatives": [
+     "soziale",
+     "sozialer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem, der, den im Dativ heißt die Endung -en.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ بعد از dem، der و den پایانه‌ی -en می‌آید.",
+     "en": "In the Dativ after dem, der and den the ending is -en."
+    },
+    {
+     "de": "Der Fokus liegt auf den sozialen Folgen.",
+     "fa": "تمرکز روی پیامدهای اجتماعی است.",
+     "en": "The focus is on the social consequences."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k17",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich richte den Blick auf einen ___ Aspekt. (neu)",
+    "correctAnswer": "neuen",
+    "alternatives": [
+     "neuem",
+     "neuer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Blick auf, schauen auf und teilen in haben Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Blick auf، schauen auf و teilen in حالت Akkusativ می‌آید.",
+     "en": "Blick auf, schauen auf and teilen in take the Akkusativ."
+    },
+    {
+     "de": "Ich richte den Blick auf einen neuen Aspekt.",
+     "fa": "به جنبه‌ی تازه‌ای نگاه می‌کنم.",
+     "en": "I turn to a new aspect."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k18",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im ___ Teil folgen zwei Interviews. (letzt-)",
+    "correctAnswer": "letzten",
+    "alternatives": [
+     "letztem",
+     "letzte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem, der, den im Dativ heißt die Endung -en.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ بعد از dem، der و den پایانه‌ی -en می‌آید.",
+     "en": "In the Dativ after dem, der and den the ending is -en."
+    },
+    {
+     "de": "Im letzten Teil folgen zwei Interviews.",
+     "fa": "در بخش آخر دو مصاحبه می‌آید.",
+     "en": "The last part contains two interviews."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k19",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv mit der richtigen Endung.",
+   "promptFA": "صفت را با پایانه‌ی درست بنویس.",
+   "promptEN": "Fill in the adjective with the correct ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der ___ Grafik fehlen die Zahlen für 2020. (unter-)",
+    "correctAnswer": "unteren",
+    "alternatives": [
+     "untere",
+     "unterer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach dem, der, den im Dativ heißt die Endung -en.",
+   "erklaerung": [
+    {
+     "fa": "در Dativ بعد از dem، der و den پایانه‌ی -en می‌آید.",
+     "en": "In the Dativ after dem, der and den the ending is -en."
+    },
+    {
+     "de": "In der unteren Grafik fehlen die Zahlen für 2020.",
+     "fa": "در نمودار پایینی عددهای ۲۰۲۰ نیست.",
+     "en": "The figures for 2020 are missing in the lower chart."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k20",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Am Bild unterhalten sich zwei Kolleginnen.",
+     "Auf das Bild unterhalten sich zwei Kolleginnen.",
+     "Auf dem Bild unterhalten sich zwei Kolleginnen."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "auf steht bei Bild, Foto, Seite und bei liegen auf.",
+   "erklaerung": [
+    {
+     "fa": "حرف auf برای تصویر، عکس، صفحه و liegen auf.",
+     "en": "Use auf with picture, photo, page and liegen auf."
+    },
+    {
+     "de": "Auf dem Bild unterhalten sich zwei Kolleginnen.",
+     "fa": "در تصویر دو همکار با هم حرف می‌زنند.",
+     "en": "In the picture two colleagues are talking."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k21",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: In",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: In",
+   "promptEN": "Put the words in order. Start with: In",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Mieten",
+     "In",
+     "verglichen",
+     "der",
+     "werden",
+     "die",
+     "Tabelle"
+    ],
+    "correctSentence": "In der Tabelle werden die Mieten verglichen."
+   },
+   "explanationAfterAnswerDE": "in steht bei Text, Artikel, Absatz, Teil, Grafik und Tabelle.",
+   "erklaerung": [
+    {
+     "fa": "حرف in برای متن، مقاله، پاراگراف، بخش، نمودار و جدول.",
+     "en": "Use in with text, article, paragraph, part, chart and table."
+    },
+    {
+     "de": "In der Tabelle werden die Mieten verglichen.",
+     "fa": "در جدول اجاره‌ها مقایسه می‌شود.",
+     "en": "The table compares rents."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-text-grafik-k22",
+   "lessonSlug": "praepositionen-text-grafik",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Zum",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Zum",
+   "promptEN": "Put the words in order. Start with: Zum",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "wir",
+     "Schluss",
+     "Zum",
+     "einen",
+     "die",
+     "auf",
+     "werfen",
+     "Zukunft",
+     "Blick"
+    ],
+    "correctSentence": "Zum Schluss werfen wir einen Blick auf die Zukunft."
+   },
+   "explanationAfterAnswerDE": "Blick auf, schauen auf und teilen in haben Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Blick auf، schauen auf و teilen in حالت Akkusativ می‌آید.",
+     "en": "Blick auf, schauen auf and teilen in take the Akkusativ."
+    },
+    {
+     "de": "Zum Schluss werfen wir einen Blick auf die Zukunft.",
+     "fa": "در پایان نگاهی به آینده می‌اندازیم.",
+     "en": "Finally we take a look at the future."
+    }
    ]
   }
  ]
