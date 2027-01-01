@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۱۸ ✅ (2027-01-01):** فصل‌های A73 تا A76 (während/bevor/nachdem/seit، Finalsätze، zweiteilige Konnektoren، je … desto) کامل شد؛ درس تازه لازم نبود، ۱۱ بخش توضیح تازه. بدون تصویر.
+
 **مرحله‌ی ۴، دور ۱۷ ✅ (2026-12-31):** فصل‌های A69 تا A72 (Infinitiv بدون zu، جمله‌ی موصولی ۱ و ۲، wenn و als) کامل شد؛ درس تازه: `relativsaetze-nominativ` (A70، فصل خالی بود؛ دو تمرین با `key` جابه‌جا شد)، `relativpronomen-relativsaetze` از نو مرتب شد. بدون تصویر.
 
 **مرحله‌ی ۴، دور ۱۶ ✅ (2026-12-31):** فصل‌های A65 تا A68 (صفت به‌جای اسم، سؤال غیرمستقیم، Infinitiv با zu) کامل شد؛ درس تازه لازم نبود. دو درس صفت مثل کتاب جدا شد: `adjektive-als-nomen` فقط آدم‌ها، `adjektive-als-nomen-genauer` فقط چیزها (۵ تمرین با `key` جابه‌جا شد). ۱۲ بخش توضیح تازه، ۱۷۲ تمرین، بدون تصویر.
@@ -276,10 +278,10 @@
 | A70 | Relativsätze, Teil 1 | B1 | 164 | ✅ | ✅ | ✅ |
 | A71 | Relativsätze, Teil 2 (mit Präposition) | B1 | 166 | ✅ | ✅ | ✅ |
 | A72 | Temporalsätze: wenn und als | B1 | 168 | ✅ | ✅ | ✅ |
-| A73 | Temporalsätze: während, bevor, nachdem, seit | B1 | 170 | ✅ | ✅ | [ ] |
-| A74 | Finalsätze | B1 | 172 | ✅ | ✅ | [ ] |
-| A75 | Zweiteilige Konnektoren | B1 | 174 | ✅ | ✅ | [ ] |
-| A76 | Vergleichssätze (je … desto) | B1 | 176 | ✅ | ✅ | [ ] |
+| A73 | Temporalsätze: während, bevor, nachdem, seit | B1 | 170 | ✅ | ✅ | ✅ |
+| A74 | Finalsätze | B1 | 172 | ✅ | ✅ | ✅ |
+| A75 | Zweiteilige Konnektoren | B1 | 174 | ✅ | ✅ | ✅ |
+| A76 | Vergleichssätze (je … desto) | B1 | 176 | ✅ | ✅ | ✅ |
 
 #### A-12. Präpositionen 2
 
@@ -855,4 +857,8 @@
 | **A70** | 34 | 0 | 41 |
 | **A71** | 45 | 11 | 53 |
 | **A72** | 39 | 10 | 45 |
+| **A73** | 49 | 27 | 68 |
+| **A74** | 56 | 10 | 59 |
+| **A75** | 39 | 11 | 44 |
+| **A76** | 57 | 10 | 59 |
 | **صفحه‌ی دونفره ۵** (ص ۸۶ و ۸۷) و بقیه | — | — | در بخش Sprechen: `SPRECHEN.md` |

@@ -665,10 +665,6 @@
        "symbole": [
         "damit=konnektor_unterordnend"
        ]
-      },
-      {
-       "fa": "اگر فاعل یکی باشد، damit هم درست است؛ um … zu طبیعی‌تر است.",
-       "en": "With the same subject damit is also correct, but um … zu sounds more natural."
       }
      ]
     },
@@ -739,6 +735,128 @@
       },
       {
        "de": "Ich spare, um ein Auto kaufen **zu möchten**.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "So fragst du nach dem Ziel: wozu?",
+     "headingFA": "پرسیدن از هدف: wozu؟",
+     "headingEN": "Asking about the purpose: wozu?",
+     "bodyDE": "Mit wozu fragst du nach dem Ziel, mit warum nach dem Grund. Auf wozu antwortest du mit um … zu oder damit.",
+     "teile": [
+      {
+       "de": "**Wozu** brauchst du das Seil?",
+       "fa": "طناب را برای چه می‌خواهی؟",
+       "en": "What do you need the rope for?"
+      },
+      {
+       "de": "**Um** den Schrank **zu transportieren**.",
+       "fa": "برای بردن کمد.",
+       "en": "To move the wardrobe.",
+       "symbole": [
+        "Um=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "**Damit** der Schrank nicht **umfällt**.",
+       "fa": "برای اینکه کمد نیفتد.",
+       "en": "So that the wardrobe doesn't fall over.",
+       "symbole": [
+        "Damit=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Ein Subjekt: damit ist auch richtig",
+     "headingFA": "با یک فاعل هم damit درست است",
+     "headingEN": "One subject: damit is also correct",
+     "bodyDE": "Bei einem Subjekt hast du die Wahl, um … zu ist kürzer und häufiger. Bei zwei Subjekten geht nur damit. wollen und sollen fallen immer weg.",
+     "teile": [
+      {
+       "fa": "اگر فاعل یکی است، هر دو درست است، ولی um … zu کوتاه‌تر و رایج‌تر است:",
+       "en": "With one subject both are correct, but um … zu is shorter and more common:"
+      },
+      {
+       "de": "Ich stelle den Wecker, **um** nicht **zu verschlafen**.",
+       "fa": "ساعت را کوک می‌کنم که خواب نمانم.",
+       "en": "I set the alarm so as not to oversleep.",
+       "symbole": [
+        "um=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "Ich stelle den Wecker, **damit** ich nicht **verschlafe**.",
+       "fa": "ساعت را کوک می‌کنم تا خواب نمانم.",
+       "en": "I set the alarm so that I don't oversleep.",
+       "symbole": [
+        "damit=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "با دو فاعل فقط damit درست است و sollen حذف می‌شود:",
+       "en": "With two subjects only damit works, and sollen disappears:"
+      },
+      {
+       "de": "Ich stelle den Wecker. Mein Sohn **soll** nicht verschlafen.",
+       "fa": "ساعت را کوک می‌کنم. پسرم نباید خواب بماند.",
+       "en": "I set the alarm. My son shouldn't oversleep."
+      },
+      {
+       "de": "Ich stelle den Wecker, **damit** mein Sohn nicht **verschläft**.",
+       "fa": "ساعت را کوک می‌کنم که پسرم خواب نماند.",
+       "en": "I set the alarm so that my son doesn't oversleep.",
+       "symbole": [
+        "damit=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "um … zu oder nur zu?",
+     "headingFA": "با um … zu یا فقط zu؟",
+     "headingEN": "um … zu or just zu?",
+     "bodyDE": "um … zu nennt ein Ziel. Nach Ausdrücken wie Lust haben, Angst haben, vergessen, versuchen steht nur zu. Kannst du wozu? fragen, brauchst du um.",
+     "teile": [
+      {
+       "fa": "فقط اگر بشود پرسید wozu، کلمه‌ی um لازم است:",
+       "en": "You only need um if you can ask wozu:"
+      },
+      {
+       "de": "Ich gehe in die Stadt, **um** Schuhe **zu kaufen**.",
+       "fa": "می‌روم شهر که کفش بخرم.",
+       "en": "I'm going into town to buy shoes.",
+       "analyse": [
+        {
+         "de": "wozu?",
+         "fa": "هدف",
+         "en": "purpose"
+        }
+       ],
+       "symbole": [
+        "um=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "Ich habe keine Lust, Schuhe **zu kaufen**.",
+       "fa": "حوصله‌ی کفش خریدن ندارم.",
+       "en": "I don't feel like buying shoes.",
+       "analyse": [
+        {
+         "de": "Lust haben",
+         "fa": "فقط zu",
+         "en": "just zu"
+        }
+       ]
+      },
+      {
+       "de": "Ich habe keine Lust, um Schuhe zu kaufen.",
        "fa": "",
        "en": "",
        "richtig": false
@@ -829,7 +947,7 @@
      "titleEN": "Which one?",
      "style": "simple",
      "columns": [
-      "Subjekt",
+      "Subjekte",
       "Verb",
       "Beispiel"
      ],
@@ -837,25 +955,25 @@
       {
        "rowLabel": "um … zu",
        "cells": [
-        "gleich",
+        "1",
         "zu + Infinitiv",
-        "…, um Geld zu sparen."
+        "um zu sparen"
        ]
       },
       {
        "rowLabel": "damit",
        "cells": [
-        "verschieden",
+        "2 oder 1",
         "Verb am Ende",
-        "…, damit du mich verstehst."
+        "damit du sparst"
        ]
       },
       {
        "rowLabel": "weil",
        "cells": [
-        "egal",
+        "1 oder 2",
         "Verb am Ende",
-        "…, weil ich sparen möchte."
+        "weil ich spare"
        ]
       }
      ]
@@ -874,7 +992,52 @@
     "ex-final-5",
     "ex-final-6",
     "ex-final-7",
-    "ex-final-8"
+    "ex-final-8",
+    "ex-finalsaetze-k1",
+    "ex-finalsaetze-k2",
+    "ex-finalsaetze-k3",
+    "ex-finalsaetze-k4",
+    "ex-finalsaetze-k5",
+    "ex-finalsaetze-k6",
+    "ex-finalsaetze-k7",
+    "ex-finalsaetze-k8",
+    "ex-finalsaetze-k9",
+    "ex-finalsaetze-k10",
+    "ex-finalsaetze-k11",
+    "ex-finalsaetze-k12",
+    "ex-finalsaetze-k13",
+    "ex-finalsaetze-k14",
+    "ex-finalsaetze-k15",
+    "ex-finalsaetze-k16",
+    "ex-finalsaetze-k17",
+    "ex-finalsaetze-k18",
+    "ex-finalsaetze-k19",
+    "ex-finalsaetze-k20",
+    "ex-finalsaetze-k21",
+    "ex-finalsaetze-k22",
+    "ex-finalsaetze-k23",
+    "ex-finalsaetze-k24",
+    "ex-finalsaetze-k25",
+    "ex-finalsaetze-k26",
+    "ex-finalsaetze-k27",
+    "ex-finalsaetze-k28",
+    "ex-finalsaetze-k29",
+    "ex-finalsaetze-k30",
+    "ex-finalsaetze-k31",
+    "ex-finalsaetze-k32",
+    "ex-finalsaetze-k33",
+    "ex-finalsaetze-k34",
+    "ex-finalsaetze-k35",
+    "ex-finalsaetze-k36",
+    "ex-finalsaetze-k37",
+    "ex-finalsaetze-k38",
+    "ex-finalsaetze-k39",
+    "ex-finalsaetze-k40",
+    "ex-finalsaetze-k41",
+    "ex-finalsaetze-k42",
+    "ex-finalsaetze-k43",
+    "ex-finalsaetze-k44",
+    "ex-finalsaetze-k45"
    ]
   },
   {
@@ -6633,6 +6796,1441 @@
      "fa": "می‌دانی داروخانه کی باز می‌شود؟ بله، ساعت هشت.",
      "en": "Do you know when the chemist's opens? Yes, at eight."
     }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k1",
+   "lessonSlug": "finalsaetze",
+   "type": "matching",
+   "promptDE": "Wozu? Ordne zu.",
+   "promptFA": "برای چه؟ وصل کن.",
+   "promptEN": "What for? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Ich nehme einen Schirm mit,",
+      "right": "um nicht nass zu werden."
+     },
+     {
+      "left": "Er schaltet das Handy aus,",
+      "right": "damit niemand ihn stört."
+     },
+     {
+      "left": "Wir ziehen in die Stadt,",
+      "right": "um näher bei der Arbeit zu sein."
+     },
+     {
+      "left": "Sie schreibt alles groß,",
+      "right": "damit die Oma es lesen kann."
+     },
+     {
+      "left": "Ich lerne jeden Tag,",
+      "right": "um die Prüfung zu schaffen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "damit nennt das Ziel (wozu?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی damit هدف را می‌گوید (wozu?).",
+     "en": "damit gives the purpose (wozu?)."
+    }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k2",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu liest du die Zeitung? Ich möchte Deutsch üben.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Ich lese die Zeitung, um Deutsch zu üben."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Ich lese die Zeitung, um Deutsch zu üben.",
+     "fa": "روزنامه می‌خوانم تا آلمانی تمرین کنم.",
+     "en": "I read the newspaper to practise German."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k3",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu spart ihr? Wir wollen ein Haus kaufen.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Wir sparen, um ein Haus zu kaufen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Wir sparen, um ein Haus zu kaufen.",
+     "fa": "پس‌انداز می‌کنیم تا خانه بخریم.",
+     "en": "We are saving to buy a house."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k4",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu geht er zum Arzt? Er möchte sich untersuchen lassen.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Er geht zum Arzt, um sich untersuchen zu lassen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Er geht zum Arzt, um sich untersuchen zu lassen.",
+     "fa": "به دکتر می‌رود تا معاینه شود.",
+     "en": "He is going to the doctor to get examined."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k5",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu rufst du Lena an? Ich will sie einladen.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Ich rufe Lena an, um sie einzuladen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Ich rufe Lena an, um sie einzuladen.",
+     "fa": "به لنا زنگ می‌زنم تا دعوتش کنم.",
+     "en": "I'm calling Lena to invite her."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k6",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu braucht sie das Auto? Sie bringt die Kinder zur Schule.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Sie braucht das Auto, um die Kinder zur Schule zu bringen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Sie braucht das Auto, um die Kinder zur Schule zu bringen.",
+     "fa": "ماشین را لازم دارد تا بچه‌ها را به مدرسه ببرد.",
+     "en": "She needs the car to take the children to school."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k7",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu macht ihr die Musik aus? Wir wollen besser lernen können.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Wir machen die Musik aus, um besser lernen zu können."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Wir machen die Musik aus, um besser lernen zu können.",
+     "fa": "آهنگ را خاموش می‌کنیم تا بهتر بتوانیم درس بخوانیم.",
+     "en": "We are turning the music off so that we can study better."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k8",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich koche ohne Salz. Mein Vater soll gesund bleiben.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Ich koche ohne Salz, damit mein Vater gesund bleibt."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich koche ohne Salz, damit mein Vater gesund bleibt.",
+     "fa": "بدون نمک آشپزی می‌کنم تا پدرم سالم بماند.",
+     "en": "I cook without salt so that my father stays healthy."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k9",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er geht auf Zehenspitzen. Das Baby soll nicht aufwachen.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Er geht auf Zehenspitzen, damit das Baby nicht aufwacht."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Er geht auf Zehenspitzen, damit das Baby nicht aufwacht.",
+     "fa": "روی نوک پا راه می‌رود تا بچه بیدار نشود.",
+     "en": "He walks on tiptoe so that the baby doesn't wake up."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k10",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir ziehen aufs Land. Die Kinder sollen draußen spielen können.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Wir ziehen aufs Land, damit die Kinder draußen spielen können."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Wir ziehen aufs Land, damit die Kinder draußen spielen können.",
+     "fa": "به روستا می‌رویم تا بچه‌ها بتوانند بیرون بازی کنند.",
+     "en": "We are moving to the country so that the children can play outside."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k11",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt das Auto in die Werkstatt. Der Mechaniker soll die Bremsen prüfen.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Sie bringt das Auto in die Werkstatt, damit der Mechaniker die Bremsen prüft."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Sie bringt das Auto in die Werkstatt, damit der Mechaniker die Bremsen prüft.",
+     "fa": "ماشین را به تعمیرگاه می‌برد تا مکانیک ترمز را بررسی کند.",
+     "en": "She is taking the car to the garage so that the mechanic checks the brakes."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k12",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich schreibe dir die Adresse auf. Du sollst den Weg finden.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Ich schreibe dir die Adresse auf, damit du den Weg findest."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich schreibe dir die Adresse auf, damit du den Weg findest.",
+     "fa": "نشانی را برایت می‌نویسم تا راه را پیدا کنی.",
+     "en": "I'll write down the address so that you can find the way."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k13",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Lehrerin spricht lauter. Alle sollen sie hören.",
+    "instructionDE": "Verbinde die Sätze mit damit. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با damit وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with damit. Write the whole sentence.",
+    "correctAnswer": "Die Lehrerin spricht lauter, damit alle sie hören."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Die Lehrerin spricht lauter, damit alle sie hören.",
+     "fa": "معلم بلندتر حرف می‌زند تا همه صدایش را بشنوند.",
+     "en": "The teacher speaks louder so that everyone hears her."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k14",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mache einen Kurs. Ich möchte besser kochen.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Ich mache einen Kurs, um besser zu kochen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Ich mache einen Kurs, um besser zu kochen.",
+     "fa": "یک دوره می‌گذرانم تا بهتر آشپزی کنم.",
+     "en": "I'm doing a course to cook better."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k15",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich creme meine Tochter ein. Sie soll keinen Sonnenbrand bekommen.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Ich creme meine Tochter ein, damit sie keinen Sonnenbrand bekommt."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich creme meine Tochter ein, damit sie keinen Sonnenbrand bekommt.",
+     "fa": "به دخترم کرم می‌زنم تا آفتاب‌سوخته نشود.",
+     "en": "I put cream on my daughter so that she doesn't get sunburnt."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k16",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir stehen früh auf. Wir wollen den ersten Bus nehmen.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Wir stehen früh auf, um den ersten Bus zu nehmen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Wir stehen früh auf, um den ersten Bus zu nehmen.",
+     "fa": "زود بیدار می‌شویم تا سوار اولین اتوبوس شویم.",
+     "en": "We get up early to take the first bus."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k17",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er räumt den Flur auf. Niemand soll stolpern.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Er räumt den Flur auf, damit niemand stolpert."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Er räumt den Flur auf, damit niemand stolpert.",
+     "fa": "راهرو را مرتب می‌کند تا کسی زمین نخورد.",
+     "en": "He is tidying the hall so that nobody trips."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k18",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Maryam macht ein Praktikum. Sie möchte den Beruf kennenlernen.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Maryam macht ein Praktikum, um den Beruf kennenzulernen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Maryam macht ein Praktikum, um den Beruf kennenzulernen.",
+     "fa": "مریم کارآموزی می‌کند تا با آن شغل آشنا شود.",
+     "en": "Maryam is doing work experience to get to know the job."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k19",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie arbeitet sehr genau. Ihre Chefin soll zufrieden sein.",
+    "instructionDE": "Ein Subjekt: um … zu. Zwei Subjekte: damit. Verbinde. Schreib den ganzen Satz.",
+    "instructionFA": "یک فاعل: um … zu. دو فاعل: damit. جمله‌ها را وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Use um … zu for one subject and damit for two. Join the sentences. Write the whole sentence.",
+    "correctAnswer": "Sie arbeitet sehr genau, damit ihre Chefin zufrieden ist."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Sie arbeitet sehr genau, damit ihre Chefin zufrieden ist.",
+     "fa": "خیلی دقیق کار می‌کند تا رئیسش راضی باشد.",
+     "en": "She works very carefully so that her boss is happy."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k20",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich stelle das Essen warm, ___ du später noch etwas hast.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "weil",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "damit nennt das Ziel (wozu?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی damit هدف را می‌گوید (wozu?).",
+     "en": "damit gives the purpose (wozu?)."
+    },
+    {
+     "de": "Ich stelle das Essen warm, damit du später noch etwas hast.",
+     "fa": "غذا را گرم نگه می‌دارم تا بعداً هم چیزی داشته باشی.",
+     "en": "I'm keeping the food warm so that you have something later."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k21",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bin heute zu Hause, ___ mein Sohn Fieber hat.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "damit",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund (warum?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید (warum?).",
+     "en": "weil gives the reason (warum?)."
+    },
+    {
+     "de": "Ich bin heute zu Hause, weil mein Sohn Fieber hat.",
+     "fa": "امروز خانه‌ام، چون پسرم تب دارد.",
+     "en": "I'm at home today because my son has a temperature."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k22",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie lernt Spanisch, ___ ihre Schwiegereltern aus Peru kommen.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "damit",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund (warum?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید (warum?).",
+     "en": "weil gives the reason (warum?)."
+    },
+    {
+     "de": "Sie lernt Spanisch, weil ihre Schwiegereltern aus Peru kommen.",
+     "fa": "اسپانیایی یاد می‌گیرد، چون پدر و مادر شوهرش اهل پرو هستند.",
+     "en": "She is learning Spanish because her parents-in-law come from Peru."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k23",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er wiederholt den Satz, ___ ihn jeder versteht.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "weil",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "damit nennt das Ziel (wozu?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی damit هدف را می‌گوید (wozu?).",
+     "en": "damit gives the purpose (wozu?)."
+    },
+    {
+     "de": "Er wiederholt den Satz, damit ihn jeder versteht.",
+     "fa": "جمله را تکرار می‌کند تا همه بفهمند.",
+     "en": "He repeats the sentence so that everyone understands it."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k24",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich trage Handschuhe, ___ es draußen friert.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "damit",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund (warum?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید (warum?).",
+     "en": "weil gives the reason (warum?)."
+    },
+    {
+     "de": "Ich trage Handschuhe, weil es draußen friert.",
+     "fa": "دستکش می‌پوشم، چون بیرون یخبندان است.",
+     "en": "I'm wearing gloves because it is freezing outside."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k25",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich trage Handschuhe, ___ meine Hände warm bleiben.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "weil",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "damit nennt das Ziel (wozu?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی damit هدف را می‌گوید (wozu?).",
+     "en": "damit gives the purpose (wozu?)."
+    },
+    {
+     "de": "Ich trage Handschuhe, damit meine Hände warm bleiben.",
+     "fa": "دستکش می‌پوشم تا دست‌هایم گرم بماند.",
+     "en": "I'm wearing gloves so that my hands stay warm."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k26",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fahren mit dem Zug, ___ unser Auto kaputt ist.",
+    "correctAnswer": "weil",
+    "alternatives": [
+     "damit",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "weil nennt den Grund (warum?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی weil دلیل را می‌گوید (warum?).",
+     "en": "weil gives the reason (warum?)."
+    },
+    {
+     "de": "Wir fahren mit dem Zug, weil unser Auto kaputt ist.",
+     "fa": "با قطار می‌رویم، چون ماشینمان خراب است.",
+     "en": "We are going by train because our car is broken."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k27",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "damit oder weil? Ergänze.",
+   "promptFA": "کدام درست است: damit یا weil؟ کامل کن.",
+   "promptEN": "damit or weil? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mach bitte die Tür zu, ___ es nicht zieht.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "weil",
+     "um"
+    ]
+   },
+   "explanationAfterAnswerDE": "damit nennt das Ziel (wozu?).",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی damit هدف را می‌گوید (wozu?).",
+     "en": "damit gives the purpose (wozu?)."
+    },
+    {
+     "de": "Mach bitte die Tür zu, damit es nicht zieht.",
+     "fa": "لطفاً در را ببند تا باد نیاید.",
+     "en": "Please close the door so that there is no draught."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k28",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe heute keine Lust ___. (putzen)",
+    "correctAnswer": "zu putzen",
+    "alternatives": [
+     "um zu putzen",
+     "putzen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach Ausdrücken wie Lust haben, Angst haben, vergessen steht nur zu.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Lust haben، Angst haben و vergessen فقط zu می‌آید.",
+     "en": "After Lust haben, Angst haben, vergessen you only use zu."
+    },
+    {
+     "de": "Ich habe heute keine Lust zu putzen.",
+     "fa": "امروز حوصله‌ی تمیز کردن ندارم.",
+     "en": "I don't feel like cleaning today."
+    }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k29",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man braucht Zeit, ___ gut kochen zu können.",
+    "correctAnswer": "um",
+    "alternatives": [
+     "damit",
+     "weil"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Man braucht Zeit, um gut kochen zu können.",
+     "fa": "برای اینکه بتوانی خوب آشپزی کنی وقت لازم است.",
+     "en": "You need time to be able to cook well."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k30",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du vergessen, den Müll ___? (hinausbringen)",
+    "correctAnswer": "hinauszubringen",
+    "alternatives": [
+     "um hinauszubringen",
+     "hinausbringen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach Ausdrücken wie Lust haben, Angst haben, vergessen steht nur zu.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Lust haben، Angst haben و vergessen فقط zu می‌آید.",
+     "en": "After Lust haben, Angst haben, vergessen you only use zu."
+    },
+    {
+     "de": "Hast du vergessen, den Müll hinauszubringen?",
+     "fa": "یادت رفت آشغال را بیرون ببری؟",
+     "en": "Did you forget to take out the rubbish?"
+    }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k31",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er geht in die Küche, um einen Tee ___. (machen)",
+    "correctAnswer": "zu machen",
+    "alternatives": [
+     "machen",
+     "macht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Er geht in die Küche, um einen Tee zu machen.",
+     "fa": "می‌رود آشپزخانه تا چای درست کند.",
+     "en": "He goes to the kitchen to make tea."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k32",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe Angst, den Bus ___. (verpassen)",
+    "correctAnswer": "zu verpassen",
+    "alternatives": [
+     "um zu verpassen",
+     "verpassen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach Ausdrücken wie Lust haben, Angst haben, vergessen steht nur zu.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Lust haben، Angst haben و vergessen فقط zu می‌آید.",
+     "en": "After Lust haben, Angst haben, vergessen you only use zu."
+    },
+    {
+     "de": "Ich habe Angst, den Bus zu verpassen.",
+     "fa": "می‌ترسم به اتوبوس نرسم.",
+     "en": "I'm afraid of missing the bus."
+    }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k33",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich rufe dich an, ___ du nicht so lange wartest.",
+    "correctAnswer": "damit",
+    "alternatives": [
+     "um",
+     "zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich rufe dich an, damit du nicht so lange wartest.",
+     "fa": "به تو زنگ می‌زنم تا زیاد منتظر نمانی.",
+     "en": "I'll call you so that you don't wait so long."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k34",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Geld zu sparen, esse ich selten im Restaurant.",
+    "correctAnswer": "Um",
+    "alternatives": [
+     "Damit",
+     "Weil"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Um Geld zu sparen, esse ich selten im Restaurant.",
+     "fa": "برای اینکه پول کمتری خرج کنم، کم به رستوران می‌روم.",
+     "en": "To save money I rarely eat out."
+    }
+   ],
+   "symbole": [
+    "Um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k35",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ die Suppe nicht kalt wird, stelle ich sie auf den Herd.",
+    "correctAnswer": "Damit",
+    "alternatives": [
+     "Um",
+     "Zu"
+    ]
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Damit die Suppe nicht kalt wird, stelle ich sie auf den Herd.",
+     "fa": "برای اینکه سوپ سرد نشود، آن را روی اجاق می‌گذارم.",
+     "en": "So that the soup doesn't get cold, I put it on the cooker."
+    }
+   ],
+   "symbole": [
+    "Damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k36",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie setzt sich ans Fenster, um besser ___. (sehen)",
+    "correctAnswer": "zu sehen",
+    "alternatives": [
+     "sehen",
+     "sieht"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Sie setzt sich ans Fenster, um besser zu sehen.",
+     "fa": "کنار پنجره می‌نشیند تا بهتر ببیند.",
+     "en": "She sits down by the window to see better."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k37",
+   "lessonSlug": "finalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Sie",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Sie",
+   "promptEN": "Put the words in order. Start with: Sie",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Deutsch",
+     "zu",
+     "lernt",
+     "werden",
+     "Sie",
+     "um",
+     "Ärztin"
+    ],
+    "correctSentence": "Sie lernt Deutsch, um Ärztin zu werden."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Sie lernt Deutsch, um Ärztin zu werden.",
+     "fa": "آلمانی یاد می‌گیرد تا دکتر شود.",
+     "en": "She is learning German to become a doctor."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k38",
+   "lessonSlug": "finalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Er",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Er",
+   "promptEN": "Put the words in order. Start with: Er",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "um",
+     "nimmt",
+     "den",
+     "Er",
+     "Geld",
+     "Bus",
+     "zu",
+     "sparen"
+    ],
+    "correctSentence": "Er nimmt den Bus, um Geld zu sparen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Er nimmt den Bus, um Geld zu sparen.",
+     "fa": "با اتوبوس می‌رود تا پول کمتری خرج کند.",
+     "en": "He takes the bus to save money."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k39",
+   "lessonSlug": "finalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "du",
+     "hast",
+     "Angst",
+     "Ich",
+     "erkläre",
+     "damit",
+     "alles",
+     "keine"
+    ],
+    "correctSentence": "Ich erkläre alles, damit du keine Angst hast."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich erkläre alles, damit du keine Angst hast.",
+     "fa": "همه چیز را توضیح می‌دهم تا نترسی.",
+     "en": "I explain everything so that you are not afraid."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k40",
+   "lessonSlug": "finalsaetze",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "muss",
+     "warten",
+     "niemand",
+     "damit",
+     "allein",
+     "gehen",
+     "Wir"
+    ],
+    "correctSentence": "Wir warten, damit niemand allein gehen muss."
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Wir warten, damit niemand allein gehen muss.",
+     "fa": "صبر می‌کنیم تا هیچ‌کس مجبور نباشد تنها برود.",
+     "en": "We are waiting so that nobody has to go alone."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k41",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vergiss nicht, die Fenster ___. (schließen)",
+    "correctAnswer": "zu schließen",
+    "alternatives": [
+     "um zu schließen",
+     "schließen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach Ausdrücken wie Lust haben, Angst haben, vergessen steht nur zu.",
+   "erklaerung": [
+    {
+     "fa": "بعد از Lust haben، Angst haben و vergessen فقط zu می‌آید.",
+     "en": "After Lust haben, Angst haben, vergessen you only use zu."
+    },
+    {
+     "de": "Vergiss nicht, die Fenster zu schließen.",
+     "fa": "یادت نرود پنجره‌ها را ببندی.",
+     "en": "Don't forget to close the windows."
+    }
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k42",
+   "lessonSlug": "finalsaetze",
+   "type": "fillBlank",
+   "promptDE": "Was passt? Ergänze.",
+   "promptFA": "کدام می‌خورد؟ کامل کن.",
+   "promptEN": "What fits? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er holt ein Glas, um die Spinne ___. (hinaustragen)",
+    "correctAnswer": "hinauszutragen",
+    "alternatives": [
+     "hinaustragen",
+     "zu hinaustragen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Er holt ein Glas, um die Spinne hinauszutragen.",
+     "fa": "یک لیوان می‌آورد تا عنکبوت را بیرون ببرد.",
+     "en": "He gets a glass to take the spider outside."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k43",
+   "lessonSlug": "finalsaetze",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wozu stellst du den Wecker? Ich will nicht verschlafen.",
+    "instructionDE": "Antworte mit um … zu. Beginne mit dem Hauptsatz. Schreib den ganzen Satz.",
+    "instructionFA": "با um … zu جواب بده. با جمله‌ی اصلی شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Answer with um … zu. Begin with the main clause. Write the whole sentence.",
+    "correctAnswer": "Ich stelle den Wecker, um nicht zu verschlafen."
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Ich stelle den Wecker, um nicht zu verschlafen.",
+     "fa": "ساعت را کوک می‌کنم تا خواب نمانم.",
+     "en": "I set the alarm so as not to oversleep."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k44",
+   "lessonSlug": "finalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich spare, um ich ein Rad zu kaufen.",
+     "Ich spare, um ein Rad zu kaufen.",
+     "Ich spare, um ein Rad kaufen zu wollen."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Ein Subjekt: um … zu + Infinitiv, ohne Subjekt im Nebensatz.",
+   "erklaerung": [
+    {
+     "fa": "یک فاعل: um … zu با مصدر، بدون فاعل در جمله‌ی فرعی.",
+     "en": "One subject: use um … zu with an infinitive; the clause has no subject."
+    },
+    {
+     "de": "Ich spare, um ein Rad zu kaufen.",
+     "fa": "پس‌انداز می‌کنم تا دوچرخه بخرم.",
+     "en": "I'm saving to buy a bike."
+    }
+   ],
+   "symbole": [
+    "um=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-finalsaetze-k45",
+   "lessonSlug": "finalsaetze",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich helfe dir, damit du schneller fertig bist.",
+     "Ich helfe dir, um du schneller fertig bist.",
+     "Ich helfe dir, damit du bist schneller fertig."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Zwei Subjekte: damit, Verb am Ende. sollen und wollen fallen weg.",
+   "erklaerung": [
+    {
+     "fa": "دو فاعل: damit و فعل آخر. sollen و wollen حذف می‌شوند.",
+     "en": "Two subjects: damit, verb at the end. sollen and wollen disappear."
+    },
+    {
+     "de": "Ich helfe dir, damit du schneller fertig bist.",
+     "fa": "کمکت می‌کنم تا زودتر تمام کنی.",
+     "en": "I'll help you so that you finish sooner."
+    }
+   ],
+   "symbole": [
+    "damit=konnektor_unterordnend"
    ]
   }
  ]

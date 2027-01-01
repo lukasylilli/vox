@@ -540,6 +540,54 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Die lange Handlung steht bei während",
+     "headingFA": "کارِ طولانی با während می‌آید",
+     "headingEN": "The long action goes with während",
+     "bodyDE": "Mit während beginnt die Handlung, die länger dauert. Im Hauptsatz steht, was in dieser Zeit auch passiert. Das Subjekt kann gleich oder verschieden sein.",
+     "teile": [
+      {
+       "fa": "کاری که طول می‌کشد با während می‌آید. در جمله‌ی اصلی می‌گویی در همان مدت چه شد:",
+       "en": "The action that lasts longer goes with während. The main clause says what else happened in that time:"
+      },
+      {
+       "de": "**Während** ich **duschte**, hat jemand geklingelt.",
+       "fa": "وقتی داشتم دوش می‌گرفتم، کسی زنگ زد.",
+       "en": "While I was having a shower, someone rang the bell.",
+       "analyse": [
+        {
+         "de": "duschen",
+         "fa": "طولانی",
+         "en": "long"
+        }
+       ],
+       "symbole": [
+        "Während=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "فاعل دو جمله می‌تواند یکی یا دو نفر باشد:",
+       "en": "The two clauses can have the same subject or two different ones:"
+      },
+      {
+       "de": "**Während** er **bügelt**, sieht er fern.",
+       "fa": "موقع اتو کردن تلویزیون می‌بیند.",
+       "en": "He watches TV while he is ironing.",
+       "symbole": [
+        "Während=konnektor_unterordnend"
+       ]
+      },
+      {
+       "de": "**Während** er **bügelt**, kocht sie.",
+       "fa": "او اتو می‌کند و هم‌زمان زنش آشپزی می‌کند.",
+       "en": "While he is ironing, she is cooking.",
+       "symbole": [
+        "Während=konnektor_unterordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -619,22 +667,22 @@
       {
        "rowLabel": "während",
        "cells": [
-        "Nebensatz, Verb am Ende",
+        "Verb am Ende",
         "während ich koche"
        ]
       },
       {
        "rowLabel": "während",
        "cells": [
-        "Nomen im Genitiv",
+        "Genitiv",
         "während des Essens"
        ]
       },
       {
        "rowLabel": "währenddessen",
        "cells": [
-        "Verb auf Position 2",
-        "Währenddessen deckt er den Tisch."
+        "sofort das Verb",
+        "… liest er"
        ]
       }
      ]
@@ -652,7 +700,17 @@
     "ex-waehrend-5",
     "ex-waehrend-6",
     "ex-waehrend-7",
-    "ex-waehrend-8"
+    "ex-waehrend-8",
+    "ex-waehrend-temporal-k1",
+    "ex-waehrend-temporal-k2",
+    "ex-waehrend-temporal-k3",
+    "ex-waehrend-temporal-k4",
+    "ex-waehrend-temporal-k5",
+    "ex-waehrend-temporal-k6",
+    "ex-waehrend-temporal-k7",
+    "ex-waehrend-temporal-k8",
+    "ex-waehrend-temporal-k9",
+    "ex-waehrend-temporal-k10"
    ]
   },
   {
@@ -849,6 +907,102 @@
        "en": "zuvor means the same as vorher and is mostly written."
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Zwei Handlungen, zwei Möglichkeiten",
+     "headingFA": "دو کار پشت هم، دو جور گفتن",
+     "headingEN": "Two actions, two ways to say it",
+     "bodyDE": "Erst dusche ich, dann frühstücke ich. Bei bevor steht die zweite Handlung, bei nachdem die erste.",
+     "teile": [
+      {
+       "fa": "اول دوش، بعد صبحانه. با bevor کارِ دوم می‌آید:",
+       "en": "First the shower, then breakfast. bevor takes the second action:"
+      },
+      {
+       "de": "**Bevor** ich **frühstücke**, dusche ich.",
+       "fa": "قبل از اینکه صبحانه بخورم، دوش می‌گیرم.",
+       "en": "Before I have breakfast, I have a shower.",
+       "analyse": [
+        {
+         "de": "frühstücken",
+         "fa": "کار دوم",
+         "en": "second action"
+        }
+       ],
+       "symbole": [
+        "Bevor=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "با nachdem کارِ اول می‌آید، یک زمان عقب‌تر:",
+       "en": "nachdem takes the first action, one step back in time:"
+      },
+      {
+       "de": "**Nachdem** ich **geduscht habe**, frühstücke ich.",
+       "fa": "بعد از اینکه دوش گرفتم، صبحانه می‌خورم.",
+       "en": "After I have had a shower, I have breakfast.",
+       "analyse": [
+        {
+         "de": "duschen",
+         "fa": "کار اول",
+         "en": "first action"
+        }
+       ],
+       "symbole": [
+        "Nachdem=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "در حرف زدن از گذشته، جمله‌ی اصلی اغلب Perfekt است:",
+       "en": "When talking about the past, the main clause is often in the Perfekt:"
+      },
+      {
+       "de": "Nachdem ich **geduscht hatte**, **habe** ich **gefrühstückt**.",
+       "fa": "بعد از اینکه دوش گرفته بودم، صبحانه خوردم.",
+       "en": "After I had had a shower, I had breakfast.",
+       "symbole": [
+        "Nachdem=konnektor_unterordnend"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Vier Wörter für die Zeit",
+     "headingFA": "چهار کلمه برای زمان",
+     "headingEN": "Four words for time",
+     "bodyDE": "bevor: Das andere war vorher. nachdem: Das andere kommt danach. während: beides gleichzeitig. seitdem: Anfang früher, es dauert noch an. Immer steht das Verb am Ende.",
+     "teile": [
+      {
+       "fa": "در هر چهار تا فعل آخر جمله‌ی فرعی می‌آید:",
+       "en": "With all four the verb goes to the end of the clause:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "bevor",
+         "fa": "قبل از اینکه",
+         "en": "before"
+        },
+        {
+         "de": "nachdem",
+         "fa": "بعد از اینکه",
+         "en": "after"
+        },
+        {
+         "de": "während",
+         "fa": "در حالی که، هم‌زمان",
+         "en": "while"
+        },
+        {
+         "de": "seit, seitdem",
+         "fa": "از وقتی که، تا امروز",
+         "en": "since, until today"
+        }
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -972,7 +1126,28 @@
     "ex-bevornach-5",
     "ex-bevornach-6",
     "ex-bevornach-7",
-    "ex-bevornach-8"
+    "ex-bevornach-8",
+    "ex-bevor-nachdem-k1",
+    "ex-bevor-nachdem-k2",
+    "ex-bevor-nachdem-k3",
+    "ex-bevor-nachdem-k4",
+    "ex-bevor-nachdem-k5",
+    "ex-bevor-nachdem-k6",
+    "ex-bevor-nachdem-k7",
+    "ex-bevor-nachdem-k8",
+    "ex-bevor-nachdem-k9",
+    "ex-bevor-nachdem-k10",
+    "ex-bevor-nachdem-k11",
+    "ex-bevor-nachdem-k12",
+    "ex-bevor-nachdem-k13",
+    "ex-bevor-nachdem-k14",
+    "ex-bevor-nachdem-k15",
+    "ex-bevor-nachdem-k16",
+    "ex-bevor-nachdem-k17",
+    "ex-bevor-nachdem-k18",
+    "ex-bevor-nachdem-k19",
+    "ex-bevor-nachdem-k20",
+    "ex-bevor-nachdem-k21"
    ]
   },
   {
@@ -1121,6 +1296,39 @@
        "bild": "zeit_seit"
       }
      ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Was hat sich verändert?",
+     "headingFA": "چه چیزی عوض شده؟",
+     "headingEN": "What has changed?",
+     "bodyDE": "Mit seitdem erzählst du oft von einer Veränderung: Bei seitdem steht der Anfang, im Hauptsatz das neue Leben. Ist das Ergebnis schon fertig, steht dort das Perfekt.",
+     "teile": [
+      {
+       "fa": "با seitdem از تغییر می‌گویی. شروع با seitdem می‌آید و وضع تازه در جمله‌ی اصلی:",
+       "en": "You often use seitdem to talk about a change. The start goes with seitdem, the new situation is in the main clause:"
+      },
+      {
+       "de": "**Seitdem** sie Yoga **macht**, schläft sie besser.",
+       "fa": "از وقتی یوگا کار می‌کند بهتر می‌خوابد.",
+       "en": "She has been sleeping better since she started yoga.",
+       "symbole": [
+        "Seitdem=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "اگر نتیجه دیگر به دست آمده، در جمله‌ی اصلی Perfekt می‌آید:",
+       "en": "If the result is already there, the main clause is in the Perfekt:"
+      },
+      {
+       "de": "Er **hat** viele Leute **kennengelernt**, **seit** er hier arbeitet.",
+       "fa": "از وقتی اینجا کار می‌کند با آدم‌های زیادی آشنا شده است.",
+       "en": "He has met lots of people since he has been working here.",
+       "symbole": [
+        "seit=konnektor_unterordnend"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -1244,7 +1452,17 @@
     "ex-seitsobald-5",
     "ex-seitsobald-6",
     "ex-seitsobald-7",
-    "ex-seitsobald-8"
+    "ex-seitsobald-8",
+    "ex-seitdem-sobald-k1",
+    "ex-seitdem-sobald-k2",
+    "ex-seitdem-sobald-k3",
+    "ex-seitdem-sobald-k4",
+    "ex-seitdem-sobald-k5",
+    "ex-seitdem-sobald-k6",
+    "ex-seitdem-sobald-k7",
+    "ex-seitdem-sobald-k8",
+    "ex-seitdem-sobald-k9",
+    "ex-seitdem-sobald-k10"
    ]
   },
   {
@@ -3719,6 +3937,1292 @@
    ],
    "symbole": [
     "Wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k1",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Papa kocht. Die Kinder decken den Tisch.",
+    "instructionDE": "Verbinde mit während. Beginne mit: Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während وصل کن. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während Papa kocht, decken die Kinder den Tisch."
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während Papa kocht, decken die Kinder den Tisch.",
+     "fa": "وقتی بابا آشپزی می‌کند، بچه‌ها میز را می‌چینند.",
+     "en": "While Dad is cooking, the children are laying the table."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k2",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Oma schläft. Die Enkel spielen leise.",
+    "instructionDE": "Verbinde mit während. Beginne mit: Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während وصل کن. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während die Oma schläft, spielen die Enkel leise."
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während die Oma schläft, spielen die Enkel leise.",
+     "fa": "وقتی مادربزرگ خواب است، نوه‌ها آرام بازی می‌کنند.",
+     "en": "While grandma is sleeping, the grandchildren are playing quietly."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k3",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie fährt Auto. Ihr Mann liest die Karte.",
+    "instructionDE": "Verbinde mit während. Beginne mit: Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während وصل کن. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während sie Auto fährt, liest ihr Mann die Karte."
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während sie Auto fährt, liest ihr Mann die Karte.",
+     "fa": "او رانندگی می‌کند و هم‌زمان شوهرش نقشه را می‌خواند.",
+     "en": "While she is driving, her husband is reading the map."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k4",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zahnarzt arbeitet. Im Hintergrund läuft Musik.",
+    "instructionDE": "Verbinde mit während. Beginne mit: Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während وصل کن. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während der Zahnarzt arbeitet, läuft im Hintergrund Musik."
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während der Zahnarzt arbeitet, läuft im Hintergrund Musik.",
+     "fa": "وقتی دندان‌پزشک کار می‌کند، آهنگ پخش می‌شود.",
+     "en": "While the dentist is working, music is playing in the background."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k5",
+   "lessonSlug": "waehrend-temporal",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe geduscht. Der Postbote hat geklingelt.",
+    "instructionDE": "Verbinde mit während. Beginne mit: Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während وصل کن. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während ich geduscht habe, hat der Postbote geklingelt."
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während ich geduscht habe, hat der Postbote geklingelt.",
+     "fa": "وقتی داشتم دوش می‌گرفتم، پستچی زنگ زد.",
+     "en": "While I was having a shower, the postman rang the bell."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k6",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "bevor, nachdem, während oder seitdem? Ergänze.",
+   "promptFA": "کدام درست است: bevor، nachdem، während یا seitdem؟ کامل کن.",
+   "promptEN": "bevor, nachdem, während or seitdem? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich in Dornbirn wohne, gehe ich oft wandern.",
+    "correctAnswer": "Seitdem",
+    "alternatives": [
+     "Bevor",
+     "Nachdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "seitdem: Es hat früher angefangen und dauert noch an.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: قبلاً شروع شده و هنوز ادامه دارد.",
+     "en": "seitdem: it started earlier and is still going on."
+    },
+    {
+     "de": "Seitdem ich in Dornbirn wohne, gehe ich oft wandern.",
+     "fa": "از وقتی در دورنبیرن زندگی می‌کنم، زیاد می‌روم کوه‌پیمایی.",
+     "en": "Since I have lived in Dornbirn, I often go hiking."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k7",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "bevor, nachdem, während oder seitdem? Ergänze.",
+   "promptFA": "کدام درست است: bevor، nachdem، während یا seitdem؟ کامل کن.",
+   "promptEN": "bevor, nachdem, während or seitdem? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich losfahre, schaue ich immer auf die Karte.",
+    "correctAnswer": "Bevor",
+    "alternatives": [
+     "Seitdem",
+     "Nachdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "bevor: Die Handlung im Hauptsatz kommt zuerst.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor: کارِ جمله‌ی اصلی اول است.",
+     "en": "bevor: the action in the main clause comes first."
+    },
+    {
+     "de": "Bevor ich losfahre, schaue ich immer auf die Karte.",
+     "fa": "قبل از اینکه راه بیفتم، همیشه به نقشه نگاه می‌کنم.",
+     "en": "Before I set off, I always look at the map."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k8",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "bevor, nachdem, während oder seitdem? Ergänze.",
+   "promptFA": "کدام درست است: bevor، nachdem، während یا seitdem؟ کامل کن.",
+   "promptEN": "bevor, nachdem, während or seitdem? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich im Zug sitze, lese ich die Nachrichten.",
+    "correctAnswer": "Während",
+    "alternatives": [
+     "Nachdem",
+     "Bevor"
+    ]
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Während ich im Zug sitze, lese ich die Nachrichten.",
+     "fa": "وقتی در قطار نشسته‌ام، خبرها را می‌خوانم.",
+     "en": "While I am sitting on the train, I read the news."
+    }
+   ],
+   "symbole": [
+    "Während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k9",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "bevor, nachdem, während oder seitdem? Ergänze.",
+   "promptFA": "کدام درست است: bevor، nachdem، während یا seitdem؟ کامل کن.",
+   "promptEN": "bevor, nachdem, während or seitdem? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ ich am Ziel angekommen bin, trinke ich einen Kaffee.",
+    "correctAnswer": "Nachdem",
+    "alternatives": [
+     "Während",
+     "Bevor"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Die Handlung im Nebensatz ist schon fertig.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی nachdem: کارِ جمله‌ی فرعی تمام شده است.",
+     "en": "nachdem: the action in the clause is already finished."
+    },
+    {
+     "de": "Nachdem ich am Ziel angekommen bin, trinke ich einen Kaffee.",
+     "fa": "بعد از اینکه به مقصد رسیدم، یک قهوه می‌خورم.",
+     "en": "After I have arrived, I have a coffee."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-waehrend-temporal-k10",
+   "lessonSlug": "waehrend-temporal",
+   "type": "fillBlank",
+   "promptDE": "bevor, nachdem, während oder seitdem? Ergänze.",
+   "promptFA": "کدام درست است: bevor، nachdem، während یا seitdem؟ کامل کن.",
+   "promptEN": "bevor, nachdem, während or seitdem? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich esse ein Brot, ___ ich den Weg suche.",
+    "correctAnswer": "während",
+    "alternatives": [
+     "nachdem",
+     "seitdem"
+    ]
+   },
+   "explanationAfterAnswerDE": "während: zwei Handlungen zur gleichen Zeit, Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während: دو کار هم‌زمان، فعل آخر.",
+     "en": "während: two actions at the same time, verb at the end."
+    },
+    {
+     "de": "Ich esse ein Brot, während ich den Weg suche.",
+     "fa": "در حالی که دنبال راه می‌گردم، یک ساندویچ می‌خورم.",
+     "en": "I eat a sandwich while I am looking for the way."
+    }
+   ],
+   "symbole": [
+    "während=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k1",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Ich ziehe die Jacke an. 2. Ich gehe hinaus.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor ich hinausgehe, ziehe ich die Jacke an."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor ich hinausgehe, ziehe ich die Jacke an.",
+     "fa": "قبل از اینکه بیرون بروم، کاپشن می‌پوشم.",
+     "en": "Before I go outside, I put on my jacket."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k2",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Sie macht das Licht aus. 2. Sie schläft ein.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor sie einschläft, macht sie das Licht aus."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor sie einschläft, macht sie das Licht aus.",
+     "fa": "قبل از اینکه خوابش ببرد، چراغ را خاموش می‌کند.",
+     "en": "Before she falls asleep, she turns off the light."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k3",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Wir buchen ein Hotel. 2. Wir fahren in den Urlaub.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor wir in den Urlaub fahren, buchen wir ein Hotel."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor wir in den Urlaub fahren, buchen wir ein Hotel.",
+     "fa": "قبل از اینکه به تعطیلات برویم، هتل رزرو می‌کنیم.",
+     "en": "Before we go on holiday, we book a hotel."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k4",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Er holt Geld. 2. Er geht auf den Markt.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor er auf den Markt geht, holt er Geld."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor er auf den Markt geht, holt er Geld.",
+     "fa": "قبل از اینکه به بازار برود، پول می‌گیرد.",
+     "en": "Before he goes to the market, he gets some money."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k5",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Die Pflegerin wäscht sich die Hände. 2. Sie geht ins Zimmer.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor die Pflegerin ins Zimmer geht, wäscht sie sich die Hände."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor die Pflegerin ins Zimmer geht, wäscht sie sich die Hände.",
+     "fa": "پرستار قبل از اینکه وارد اتاق شود، دست‌هایش را می‌شوید.",
+     "en": "Before the nurse goes into the room, she washes her hands."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k6",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Ich lese den Vertrag. 2. Ich unterschreibe ihn.",
+    "instructionDE": "Verbinde mit bevor. Beginne mit: Bevor. Schreib den ganzen Satz.",
+    "instructionFA": "با bevor وصل کن. با Bevor شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with bevor. Begin with Bevor. Write the whole sentence.",
+    "correctAnswer": "Bevor ich den Vertrag unterschreibe, lese ich ihn."
+   },
+   "explanationAfterAnswerDE": "bevor steht bei der zweiten Handlung, das Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bevor با کارِ دوم می‌آید و فعل آخر است.",
+     "en": "bevor goes with the second action, the verb is at the end."
+    },
+    {
+     "de": "Bevor ich den Vertrag unterschreibe, lese ich ihn.",
+     "fa": "قبل از اینکه قرارداد را امضا کنم، آن را می‌خوانم.",
+     "en": "Before I sign the contract, I read it."
+    }
+   ],
+   "symbole": [
+    "Bevor=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k7",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Ich kaufe ein Ticket. 2. Ich gehe ins Museum.",
+    "instructionDE": "Verbinde mit nachdem. Beginne mit: Nachdem. Schreib den ganzen Satz.",
+    "instructionFA": "با nachdem وصل کن. با Nachdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with nachdem. Begin with Nachdem. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich ein Ticket gekauft habe, gehe ich ins Museum."
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem ich ein Ticket gekauft habe, gehe ich ins Museum.",
+     "fa": "بعد از اینکه بلیت خریدم، به موزه می‌روم.",
+     "en": "After I have bought a ticket, I go to the museum."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k8",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Er läuft fünf Kilometer. 2. Er trinkt viel Wasser.",
+    "instructionDE": "Verbinde mit nachdem. Beginne mit: Nachdem. Schreib den ganzen Satz.",
+    "instructionFA": "با nachdem وصل کن. با Nachdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with nachdem. Begin with Nachdem. Write the whole sentence.",
+    "correctAnswer": "Nachdem er fünf Kilometer gelaufen ist, trinkt er viel Wasser."
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem er fünf Kilometer gelaufen ist, trinkt er viel Wasser.",
+     "fa": "بعد از اینکه پنج کیلومتر دوید، زیاد آب می‌خورد.",
+     "en": "After he has run five kilometres, he drinks a lot of water."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k9",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Wir stehen auf. 2. Wir machen das Fenster auf.",
+    "instructionDE": "Verbinde mit nachdem. Beginne mit: Nachdem. Schreib den ganzen Satz.",
+    "instructionFA": "با nachdem وصل کن. با Nachdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with nachdem. Begin with Nachdem. Write the whole sentence.",
+    "correctAnswer": "Nachdem wir aufgestanden sind, machen wir das Fenster auf."
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem wir aufgestanden sind, machen wir das Fenster auf.",
+     "fa": "بعد از اینکه بیدار شدیم، پنجره را باز می‌کنیم.",
+     "en": "After we have got up, we open the window."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k10",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Sie arbeitet die ganze Nacht. 2. Sie schläft bis Mittag.",
+    "instructionDE": "Verbinde mit nachdem. Beginne mit: Nachdem. Schreib den ganzen Satz.",
+    "instructionFA": "با nachdem وصل کن. با Nachdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with nachdem. Begin with Nachdem. Write the whole sentence.",
+    "correctAnswer": "Nachdem sie die ganze Nacht gearbeitet hat, schläft sie bis Mittag."
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem sie die ganze Nacht gearbeitet hat, schläft sie bis Mittag.",
+     "fa": "بعد از اینکه تمام شب کار کرد، تا ظهر می‌خوابد.",
+     "en": "After she has worked all night, she sleeps until noon."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k11",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "1. Du isst vier Stück Torte. 2. Du hast Bauchweh.",
+    "instructionDE": "Verbinde mit nachdem. Beginne mit: Nachdem. Schreib den ganzen Satz.",
+    "instructionFA": "با nachdem وصل کن. با Nachdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with nachdem. Begin with Nachdem. Write the whole sentence.",
+    "correctAnswer": "Nachdem du vier Stück Torte gegessen hast, hast du Bauchweh."
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem du vier Stück Torte gegessen hast, hast du Bauchweh.",
+     "fa": "بعد از اینکه چهار تکه کیک خوردی، دلت درد می‌گیرد.",
+     "en": "After you have eaten four pieces of cake, you have a stomach ache."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k12",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nachdem ich ein Ticket gekauft habe, gehe ich ins Museum.",
+    "instructionDE": "Setz den Satz in die Vergangenheit: Plusquamperfekt und Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به گذشته ببر: Plusquamperfekt و Perfekt. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past: Plusquamperfekt and Perfekt. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich ein Ticket gekauft hatte, bin ich ins Museum gegangen."
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem ich ein Ticket gekauft hatte, bin ich ins Museum gegangen.",
+     "fa": "بعد از اینکه بلیت خریده بودم، به موزه رفتم.",
+     "en": "After I had bought a ticket, I went to the museum."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k13",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nachdem er fünf Kilometer gelaufen ist, trinkt er viel Wasser.",
+    "instructionDE": "Setz den Satz in die Vergangenheit: Plusquamperfekt und Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به گذشته ببر: Plusquamperfekt و Perfekt. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past: Plusquamperfekt and Perfekt. Write the whole sentence.",
+    "correctAnswer": "Nachdem er fünf Kilometer gelaufen war, hat er viel Wasser getrunken."
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem er fünf Kilometer gelaufen war, hat er viel Wasser getrunken.",
+     "fa": "بعد از اینکه پنج کیلومتر دویده بود، زیاد آب خورد.",
+     "en": "After he had run five kilometres, he drank a lot of water."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k14",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nachdem wir aufgestanden sind, machen wir das Fenster auf.",
+    "instructionDE": "Setz den Satz in die Vergangenheit: Plusquamperfekt und Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به گذشته ببر: Plusquamperfekt و Perfekt. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past: Plusquamperfekt and Perfekt. Write the whole sentence.",
+    "correctAnswer": "Nachdem wir aufgestanden waren, haben wir das Fenster aufgemacht."
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem wir aufgestanden waren, haben wir das Fenster aufgemacht.",
+     "fa": "بعد از اینکه بیدار شده بودیم، پنجره را باز کردیم.",
+     "en": "After we had got up, we opened the window."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k15",
+   "lessonSlug": "bevor-nachdem",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Nachdem sie die ganze Nacht gearbeitet hat, schläft sie bis Mittag.",
+    "instructionDE": "Setz den Satz in die Vergangenheit: Plusquamperfekt und Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به گذشته ببر: Plusquamperfekt و Perfekt. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past: Plusquamperfekt and Perfekt. Write the whole sentence.",
+    "correctAnswer": "Nachdem sie die ganze Nacht gearbeitet hatte, hat sie bis Mittag geschlafen."
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem sie die ganze Nacht gearbeitet hatte, hat sie bis Mittag geschlafen.",
+     "fa": "بعد از اینکه تمام شب کار کرده بود، تا ظهر خوابید.",
+     "en": "After she had worked all night, she slept until noon."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k16",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem der Film ___, war es im Saal ganz still. (anfangen)",
+    "correctAnswer": "angefangen hatte",
+    "alternatives": [
+     "anfängt",
+     "angefangen hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem der Film angefangen hatte, war es im Saal ganz still.",
+     "fa": "بعد از اینکه فیلم شروع شده بود، سالن کاملاً ساکت شد.",
+     "en": "After the film had started, it was very quiet in the cinema."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k17",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er liest immer noch ein bisschen, nachdem er ins Bett ___. (gehen)",
+    "correctAnswer": "gegangen ist",
+    "alternatives": [
+     "geht",
+     "gegangen war"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Er liest immer noch ein bisschen, nachdem er ins Bett gegangen ist.",
+     "fa": "همیشه بعد از اینکه به تخت رفت، کمی کتاب می‌خواند.",
+     "en": "He always reads for a bit after he has gone to bed."
+    }
+   ],
+   "symbole": [
+    "nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k18",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie hat uns angerufen, nachdem sie den Brief ___. (bekommen)",
+    "correctAnswer": "bekommen hatte",
+    "alternatives": [
+     "bekommt",
+     "bekommen wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Sie hat uns angerufen, nachdem sie den Brief bekommen hatte.",
+     "fa": "بعد از اینکه نامه را گرفته بود، به ما زنگ زد.",
+     "en": "She called us after she had received the letter."
+    }
+   ],
+   "symbole": [
+    "nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k19",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem alle ausgestiegen sind, ___ der Bus leer. (sein)",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "war",
+     "wäre"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem alle ausgestiegen sind, ist der Bus leer.",
+     "fa": "بعد از اینکه همه پیاده شدند، اتوبوس خالی است.",
+     "en": "After everyone has got off, the bus is empty."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k20",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem das Kind seine Suppe ___, durfte es spielen. (essen)",
+    "correctAnswer": "gegessen hatte",
+    "alternatives": [
+     "isst",
+     "gegessen hat"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Plusquamperfekt im Nebensatz, Perfekt oder Präteritum im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Plusquamperfekt می‌آید، در جمله‌ی اصلی Perfekt یا Präteritum.",
+     "en": "nachdem: Plusquamperfekt in the clause, Perfekt or Präteritum in the main clause."
+    },
+    {
+     "de": "Nachdem das Kind seine Suppe gegessen hatte, durfte es spielen.",
+     "fa": "بعد از اینکه بچه سوپش را خورده بود، اجازه داشت بازی کند.",
+     "en": "After the child had eaten its soup, it was allowed to play."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-bevor-nachdem-k21",
+   "lessonSlug": "bevor-nachdem",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb in der richtigen Zeit.",
+   "promptFA": "فعل را در زمان درست بنویس.",
+   "promptEN": "Fill in the verb in the right tense.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem ich alles ___, mache ich Pause. (erledigen)",
+    "correctAnswer": "erledigt habe",
+    "alternatives": [
+     "erledige",
+     "erledigt hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "nachdem: Perfekt im Nebensatz, Präsens im Hauptsatz.",
+   "erklaerung": [
+    {
+     "fa": "بعد از nachdem زمان Perfekt می‌آید، در جمله‌ی اصلی Präsens.",
+     "en": "nachdem: Perfekt in the clause, Präsens in the main clause."
+    },
+    {
+     "de": "Nachdem ich alles erledigt habe, mache ich Pause.",
+     "fa": "بعد از اینکه همه‌ی کارها را انجام دادم، استراحت می‌کنم.",
+     "en": "After I have done everything, I take a break."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k1",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie fährt mit dem Rad zur Arbeit. Sie ist fitter.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem sie mit dem Rad zur Arbeit fährt, ist sie fitter."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem sie mit dem Rad zur Arbeit fährt, ist sie fitter.",
+     "fa": "از وقتی با دوچرخه سر کار می‌رود، سرحال‌تر است.",
+     "en": "She has been fitter since she started cycling to work."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k2",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er trinkt keinen Kaffee mehr. Er schläft besser.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem er keinen Kaffee mehr trinkt, schläft er besser."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem er keinen Kaffee mehr trinkt, schläft er besser.",
+     "fa": "از وقتی دیگر قهوه نمی‌خورد، بهتر می‌خوابد.",
+     "en": "He has been sleeping better since he stopped drinking coffee."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k3",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben einen Hund. Wir gehen jeden Tag spazieren.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem wir einen Hund haben, gehen wir jeden Tag spazieren."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem wir einen Hund haben, gehen wir jeden Tag spazieren.",
+     "fa": "از وقتی سگ داریم، هر روز می‌رویم پیاده‌روی.",
+     "en": "Since we got a dog, we have been going for a walk every day."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k4",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe einen Kurs gemacht. Ich verstehe mehr.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem ich einen Kurs gemacht habe, verstehe ich mehr."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem ich einen Kurs gemacht habe, verstehe ich mehr.",
+     "fa": "از وقتی یک دوره گذراندم، بیشتر می‌فهمم.",
+     "en": "I have understood more since I did a course."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k5",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist Mutter geworden. Sie hat weniger Zeit.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem sie Mutter geworden ist, hat sie weniger Zeit."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem sie Mutter geworden ist, hat sie weniger Zeit.",
+     "fa": "از وقتی مادر شده، وقت کمتری دارد.",
+     "en": "She has had less time since she became a mother."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k6",
+   "lessonSlug": "seitdem-sobald",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die neue Straße ist fertig. Es ist hier viel ruhiger.",
+    "instructionDE": "Verbinde mit seitdem. Beginne mit: Seitdem. Schreib den ganzen Satz.",
+    "instructionFA": "با seitdem وصل کن. با Seitdem شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with seitdem. Begin with Seitdem. Write the whole sentence.",
+    "correctAnswer": "Seitdem die neue Straße fertig ist, ist es hier viel ruhiger."
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem die neue Straße fertig ist, ist es hier viel ruhiger.",
+     "fa": "از وقتی خیابان تازه آماده شده، اینجا خیلی آرام‌تر است.",
+     "en": "It has been much quieter here since the new road was finished."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k7",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "seitdem oder sobald? Ergänze.",
+   "promptFA": "کدام درست است: seitdem یا sobald؟ کامل کن.",
+   "promptEN": "seitdem or sobald? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ es den Aufzug gibt, nimmt niemand mehr die Treppe.",
+    "correctAnswer": "Seitdem",
+    "alternatives": [
+     "Sobald",
+     "Bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Seitdem es den Aufzug gibt, nimmt niemand mehr die Treppe.",
+     "fa": "از وقتی آسانسور هست، دیگر کسی از پله نمی‌رود.",
+     "en": "Since there has been a lift, nobody takes the stairs any more."
+    }
+   ],
+   "symbole": [
+    "Seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k8",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "seitdem oder sobald? Ergänze.",
+   "promptFA": "کدام درست است: seitdem یا sobald؟ کامل کن.",
+   "promptEN": "seitdem or sobald? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ die Sonne untergeht, wird es hier kühl.",
+    "correctAnswer": "Sobald",
+    "alternatives": [
+     "Seitdem",
+     "Bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "sobald: sofort danach",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sobald: فوراً بعد از آن.",
+     "en": "sobald: right after that."
+    },
+    {
+     "de": "Sobald die Sonne untergeht, wird es hier kühl.",
+     "fa": "به‌محض اینکه خورشید غروب می‌کند، اینجا خنک می‌شود.",
+     "en": "As soon as the sun goes down, it gets cool here."
+    }
+   ],
+   "symbole": [
+    "Sobald=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k9",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "seitdem oder sobald? Ergänze.",
+   "promptFA": "کدام درست است: seitdem یا sobald؟ کامل کن.",
+   "promptEN": "seitdem or sobald? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe viel gelernt, ___ ich auf dieser Station arbeite.",
+    "correctAnswer": "seitdem",
+    "alternatives": [
+     "sobald",
+     "bis"
+    ]
+   },
+   "explanationAfterAnswerDE": "seitdem: Anfang früher, es dauert noch an. Verb am Ende.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی seitdem: شروع در گذشته، هنوز ادامه دارد. فعل آخر.",
+     "en": "seitdem: it started earlier and is still going on. Verb at the end."
+    },
+    {
+     "de": "Ich habe viel gelernt, seitdem ich auf dieser Station arbeite.",
+     "fa": "از وقتی در این بخش کار می‌کنم، خیلی چیز یاد گرفته‌ام.",
+     "en": "I have learned a lot since I have been working on this ward."
+    }
+   ],
+   "symbole": [
+    "seitdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-seitdem-sobald-k10",
+   "lessonSlug": "seitdem-sobald",
+   "type": "fillBlank",
+   "promptDE": "seitdem oder sobald? Ergänze.",
+   "promptFA": "کدام درست است: seitdem یا sobald؟ کامل کن.",
+   "promptEN": "seitdem or sobald? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fangen an, ___ alle da sind.",
+    "correctAnswer": "sobald",
+    "alternatives": [
+     "seitdem",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "sobald: sofort danach",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی sobald: فوراً بعد از آن.",
+     "en": "sobald: right after that."
+    },
+    {
+     "de": "Wir fangen an, sobald alle da sind.",
+     "fa": "به‌محض اینکه همه بیایند، شروع می‌کنیم.",
+     "en": "We'll start as soon as everyone is here."
+    }
+   ],
+   "symbole": [
+    "sobald=konnektor_unterordnend"
    ]
   }
  ]

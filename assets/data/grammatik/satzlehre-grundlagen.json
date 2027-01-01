@@ -3778,6 +3778,20 @@
        "bild": "beides_nicht"
       },
       {
+       "de": "Er hat **weder** ein Auto **noch** ein Fahrrad.",
+       "fa": "نه ماشین دارد نه دوچرخه.",
+       "en": "He has neither a car nor a bike.",
+       "symbole": [
+        "weder … noch=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "de": "Er hat weder kein Auto noch kein Fahrrad.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
        "fa": "اگر بعد از noch جمله‌ی کامل بیاید، فعل بلافاصله بعدش است.",
        "en": "If a full clause follows noch, the verb comes directly after it."
       },
@@ -3886,6 +3900,88 @@
        "en": "Sometimes it rains, sometimes the sun shines.",
        "symbole": [
         "Mal … mal=konnektor_zweiteilig"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Direkt vor die zwei Teile",
+     "headingFA": "درست قبل از دو بخش",
+     "headingEN": "Right before the two parts",
+     "bodyDE": "Die zwei Wörter stehen direkt vor den Teilen, die du verbindest. Beide Teile haben die gleiche Form: zweimal mit Präposition, zweimal Adjektiv, zweimal Infinitiv.",
+     "teile": [
+      {
+       "fa": "هر کلمه درست قبل از بخش خودش می‌آید. دو بخش باید یک شکل داشته باشند:",
+       "en": "Each word stands right before its part. The two parts must have the same form:"
+      },
+      {
+       "de": "Ich fahre **entweder** mit dem Rad **oder** mit dem Bus.",
+       "fa": "یا با دوچرخه می‌روم یا با اتوبوس.",
+       "en": "I go either by bike or by bus.",
+       "symbole": [
+        "entweder … oder=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "de": "Die Wohnung ist **sowohl** hell **als auch** ruhig.",
+       "fa": "خانه هم روشن است هم آرام.",
+       "en": "The flat is both bright and quiet.",
+       "symbole": [
+        "sowohl … als auch=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "de": "Heute will ich **weder** kochen **noch** putzen.",
+       "fa": "امروز نه می‌خواهم آشپزی کنم نه تمیزکاری.",
+       "en": "Today I want neither to cook nor to clean.",
+       "symbole": [
+        "weder … noch=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "fa": "با فاعل هم می‌شود. بعد از sowohl … als auch فعل معمولاً جمع است:",
+       "en": "It works with subjects too. After sowohl … als auch the verb is usually plural:"
+      },
+      {
+       "de": "**Sowohl** Ali **als auch** Sara **kommen** morgen.",
+       "fa": "فردا هم علی می‌آید هم سارا.",
+       "en": "Both Ali and Sara are coming tomorrow.",
+       "symbole": [
+        "Sowohl … als auch=konnektor_zweiteilig"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "So wählst du aus",
+     "headingFA": "چطور انتخاب کنم؟",
+     "headingEN": "How to choose",
+     "bodyDE": "Beides ja: sowohl … als auch. Beides ja, das zweite überrascht oder ist wichtiger: nicht nur … sondern auch. Beides nein: weder … noch. Nur eins: entweder … oder.",
+     "teile": [
+      {
+       "analyse": [
+        {
+         "de": "sowohl … als auch",
+         "fa": "هر دو بله",
+         "en": "both, yes"
+        },
+        {
+         "de": "nicht nur … sondern auch",
+         "fa": "هر دو بله، دومی مهم‌تر",
+         "en": "both, the second one matters more"
+        },
+        {
+         "de": "weder … noch",
+         "fa": "هر دو نه",
+         "en": "both, no"
+        },
+        {
+         "de": "entweder … oder",
+         "fa": "فقط یکی",
+         "en": "only one"
+        }
        ]
       }
      ]
@@ -4017,7 +4113,37 @@
     "ex-zweit-5",
     "ex-zweit-6",
     "ex-zweit-7",
-    "ex-zweit-8"
+    "ex-zweit-8",
+    "ex-zweiteilige-konnektoren-k1",
+    "ex-zweiteilige-konnektoren-k2",
+    "ex-zweiteilige-konnektoren-k3",
+    "ex-zweiteilige-konnektoren-k4",
+    "ex-zweiteilige-konnektoren-k5",
+    "ex-zweiteilige-konnektoren-k6",
+    "ex-zweiteilige-konnektoren-k7",
+    "ex-zweiteilige-konnektoren-k8",
+    "ex-zweiteilige-konnektoren-k9",
+    "ex-zweiteilige-konnektoren-k10",
+    "ex-zweiteilige-konnektoren-k11",
+    "ex-zweiteilige-konnektoren-k12",
+    "ex-zweiteilige-konnektoren-k13",
+    "ex-zweiteilige-konnektoren-k14",
+    "ex-zweiteilige-konnektoren-k15",
+    "ex-zweiteilige-konnektoren-k16",
+    "ex-zweiteilige-konnektoren-k17",
+    "ex-zweiteilige-konnektoren-k18",
+    "ex-zweiteilige-konnektoren-k19",
+    "ex-zweiteilige-konnektoren-k20",
+    "ex-zweiteilige-konnektoren-k21",
+    "ex-zweiteilige-konnektoren-k22",
+    "ex-zweiteilige-konnektoren-k23",
+    "ex-zweiteilige-konnektoren-k24",
+    "ex-zweiteilige-konnektoren-k25",
+    "ex-zweiteilige-konnektoren-k26",
+    "ex-zweiteilige-konnektoren-k27",
+    "ex-zweiteilige-konnektoren-k28",
+    "ex-zweiteilige-konnektoren-k29",
+    "ex-zweiteilige-konnektoren-k30"
    ]
   },
   {
@@ -4199,6 +4325,73 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Aus wenn wird je … desto",
+     "headingFA": "از wenn به je … desto",
+     "headingEN": "From wenn to je … desto",
+     "bodyDE": "Du kannst viele wenn-Sätze mit je … desto sagen. Mach beide Adjektive zum Komparativ und stell sie nach vorne. Der Satz mit je kommt zuerst.",
+     "teile": [
+      {
+       "fa": "هر دو صفت را برتر کن و به اول بیاور. جمله‌ی je اول می‌آید:",
+       "en": "Turn both adjectives into comparatives and move them to the front. The clause with je comes first:"
+      },
+      {
+       "de": "Wenn der Kaffee **stark** ist, bin ich **wach**.",
+       "fa": "وقتی قهوه پررنگ است، بیدارم.",
+       "en": "When the coffee is strong, I am awake."
+      },
+      {
+       "de": "**Je stärker** der Kaffee ist, **desto wacher** bin ich.",
+       "fa": "هر چه قهوه پررنگ‌تر باشد، بیدارترم.",
+       "en": "The stronger the coffee is, the more awake I am.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "fa": "اگر صفت نیست، mehr یا weniger می‌آید:",
+       "en": "If there is no adjective, use mehr or weniger:"
+      },
+      {
+       "de": "**Je mehr** ich trainiere, **desto weniger** Schmerzen habe ich.",
+       "fa": "هر چه بیشتر تمرین می‌کنم، دردم کمتر است.",
+       "en": "The more I train, the less pain I have.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Vor einem Nomen mit Endung",
+     "headingFA": "قبل از اسم با پسوند",
+     "headingEN": "With an ending before a noun",
+     "bodyDE": "Steht der Komparativ vor einem Nomen, braucht er eine Endung: desto größere Fenster. mehr und weniger bekommen nie eine Endung.",
+     "teile": [
+      {
+       "fa": "اگر بلافاصله اسم بیاید، صفت پسوند می‌گیرد. فقط mehr و weniger هیچ‌وقت پسوند ندارند:",
+       "en": "If a noun follows directly, the adjective needs an ending. Only mehr and weniger never take one:"
+      },
+      {
+       "de": "Je kälter es ist, **desto dickere** Socken trage ich.",
+       "fa": "هر چه سردتر باشد، جوراب کلفت‌تری می‌پوشم.",
+       "en": "The colder it is, the thicker the socks I wear.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
+      },
+      {
+       "de": "Je älter er wird, **desto mehr** Bücher hat er.",
+       "fa": "هر چه سنش بالاتر می‌رود، کتاب‌های بیشتری دارد.",
+       "en": "The older he gets, the more books he has.",
+       "symbole": [
+        "Je … desto=konnektor_zweiteilig"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -4304,7 +4497,51 @@
     "ex-jedest-5",
     "ex-jedest-6",
     "ex-jedest-7",
-    "ex-jedest-8"
+    "ex-jedest-8",
+    "ex-je-desto-k1",
+    "ex-je-desto-k2",
+    "ex-je-desto-k3",
+    "ex-je-desto-k4",
+    "ex-je-desto-k5",
+    "ex-je-desto-k6",
+    "ex-je-desto-k7",
+    "ex-je-desto-k8",
+    "ex-je-desto-k9",
+    "ex-je-desto-k10",
+    "ex-je-desto-k11",
+    "ex-je-desto-k12",
+    "ex-je-desto-k13",
+    "ex-je-desto-k14",
+    "ex-je-desto-k15",
+    "ex-je-desto-k16",
+    "ex-je-desto-k17",
+    "ex-je-desto-k18",
+    "ex-je-desto-k19",
+    "ex-je-desto-k20",
+    "ex-je-desto-k21",
+    "ex-je-desto-k22",
+    "ex-je-desto-k23",
+    "ex-je-desto-k24",
+    "ex-je-desto-k25",
+    "ex-je-desto-k26",
+    "ex-je-desto-k27",
+    "ex-je-desto-k28",
+    "ex-je-desto-k29",
+    "ex-je-desto-k30",
+    "ex-je-desto-k31",
+    "ex-je-desto-k32",
+    "ex-je-desto-k33",
+    "ex-je-desto-k34",
+    "ex-je-desto-k35",
+    "ex-je-desto-k36",
+    "ex-je-desto-k37",
+    "ex-je-desto-k38",
+    "ex-je-desto-k39",
+    "ex-je-desto-k40",
+    "ex-je-desto-k41",
+    "ex-je-desto-k42",
+    "ex-je-desto-k43",
+    "ex-je-desto-k44"
    ]
   },
   {
@@ -12053,6 +12290,2351 @@
    ],
    "symbole": [
     "wenn=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k1",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "matching",
+   "promptDE": "Wie geht der Satz weiter? Ordne zu.",
+   "promptFA": "ادامه‌ی جمله کدام است؟ وصل کن.",
+   "promptEN": "How does the sentence go on? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Am Samstag kann man sowohl schwimmen",
+      "right": "als auch Tennis spielen."
+     },
+     {
+      "left": "Im Kurs lernt man nicht nur Grammatik,",
+      "right": "sondern auch viele Redewendungen."
+     },
+     {
+      "left": "Ich habe weder Hunger",
+      "right": "noch Durst."
+     },
+     {
+      "left": "Du kannst entweder hier warten",
+      "right": "oder später wiederkommen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Der erste Teil zeigt, welcher zweite Teil kommt.",
+   "erklaerung": [
+    {
+     "fa": "بخش اول نشان می‌دهد بخش دوم کدام است.",
+     "en": "The first part shows which second part follows."
+    }
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k2",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Altstadt gibt es ___ Cafés als auch kleine Läden.",
+    "correctAnswer": "sowohl",
+    "alternatives": [
+     "weder",
+     "entweder"
+    ]
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "In der Altstadt gibt es sowohl Cafés als auch kleine Läden.",
+     "fa": "در شهر قدیمی هم کافه هست هم مغازه‌های کوچک.",
+     "en": "In the old town there are both cafés and little shops."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k3",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben ___ im Zentrum noch am Stadtrand eine Wohnung gefunden.",
+    "correctAnswer": "weder",
+    "alternatives": [
+     "sowohl",
+     "entweder"
+    ]
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Wir haben weder im Zentrum noch am Stadtrand eine Wohnung gefunden.",
+     "fa": "نه در مرکز شهر خانه پیدا کردیم نه در حومه.",
+     "en": "We found a flat neither in the centre nor on the outskirts."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k4",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Miete ist nicht nur hoch, ___ auch ohne Heizung.",
+    "correctAnswer": "sondern",
+    "alternatives": [
+     "aber",
+     "als"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht nur …, sondern auch: beides, das zweite ist betont.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب nicht nur …, sondern auch: هر دو، دومی مهم‌تر.",
+     "en": "nicht nur …, sondern auch: both, the second part is stressed."
+    },
+    {
+     "de": "Die Miete ist nicht nur hoch, sondern auch ohne Heizung.",
+     "fa": "اجاره نه‌تنها بالاست، بلکه بدون هزینه‌ی گرمایش هم هست.",
+     "en": "The rent is not only high, it also does not include heating."
+    }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k5",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir ziehen ___ im Mai oder erst im Herbst um.",
+    "correctAnswer": "entweder",
+    "alternatives": [
+     "weder",
+     "sowohl"
+    ]
+   },
+   "explanationAfterAnswerDE": "entweder … oder: nur eins von beiden.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب entweder … oder: فقط یکی از دو تا.",
+     "en": "entweder … oder: only one of the two."
+    },
+    {
+     "de": "Wir ziehen entweder im Mai oder erst im Herbst um.",
+     "fa": "یا ماه مه اسباب‌کشی می‌کنیم یا تازه پاییز.",
+     "en": "We are moving either in May or not until autumn."
+    }
+   ],
+   "symbole": [
+    "entweder … oder=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k6",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Zimmer hat weder einen Balkon ___ ein Fenster.",
+    "correctAnswer": "noch",
+    "alternatives": [
+     "oder",
+     "als auch"
+    ]
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Das Zimmer hat weder einen Balkon noch ein Fenster.",
+     "fa": "اتاق نه بالکن دارد نه پنجره.",
+     "en": "The room has neither a balcony nor a window."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k7",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Küche ist sowohl groß ___ modern.",
+    "correctAnswer": "als auch",
+    "alternatives": [
+     "noch",
+     "sondern auch"
+    ]
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Die Küche ist sowohl groß als auch modern.",
+     "fa": "آشپزخانه هم بزرگ است هم مدرن.",
+     "en": "The kitchen is both big and modern."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k8",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie spielt Klavier und Geige.",
+    "instructionDE": "Sag es mit sowohl … als auch. Schreib den ganzen Satz.",
+    "instructionFA": "با sowohl … als auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with sowohl … als auch. Write the whole sentence.",
+    "correctAnswer": "Sie spielt sowohl Klavier als auch Geige."
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Sie spielt sowohl Klavier als auch Geige.",
+     "fa": "هم پیانو می‌زند هم ویولن.",
+     "en": "She plays both the piano and the violin."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k9",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Urlaub war schön und erholsam.",
+    "instructionDE": "Sag es mit sowohl … als auch. Schreib den ganzen Satz.",
+    "instructionFA": "با sowohl … als auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with sowohl … als auch. Write the whole sentence.",
+    "correctAnswer": "Der Urlaub war sowohl schön als auch erholsam."
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Der Urlaub war sowohl schön als auch erholsam.",
+     "fa": "تعطیلات هم قشنگ بود هم آرامش‌بخش.",
+     "en": "The holiday was both lovely and relaxing."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k10",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir fahren nach Graz und nach Linz.",
+    "instructionDE": "Sag es mit sowohl … als auch. Schreib den ganzen Satz.",
+    "instructionFA": "با sowohl … als auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with sowohl … als auch. Write the whole sentence.",
+    "correctAnswer": "Wir fahren sowohl nach Graz als auch nach Linz."
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Wir fahren sowohl nach Graz als auch nach Linz.",
+     "fa": "هم به گراتس می‌رویم هم به لینتس.",
+     "en": "We are going to both Graz and Linz."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k11",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Arzt ist freundlich und sehr geduldig.",
+    "instructionDE": "Sag es mit nicht nur … sondern auch. Schreib den ganzen Satz.",
+    "instructionFA": "با nicht nur … sondern auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with nicht nur … sondern auch. Write the whole sentence.",
+    "correctAnswer": "Der Arzt ist nicht nur freundlich, sondern auch sehr geduldig."
+   },
+   "explanationAfterAnswerDE": "nicht nur …, sondern auch: beides, das zweite ist betont.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب nicht nur …, sondern auch: هر دو، دومی مهم‌تر.",
+     "en": "nicht nur …, sondern auch: both, the second part is stressed."
+    },
+    {
+     "de": "Der Arzt ist nicht nur freundlich, sondern auch sehr geduldig.",
+     "fa": "دکتر نه‌تنها مهربان است، بلکه خیلی هم صبور است.",
+     "en": "The doctor is not only friendly but also very patient."
+    }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k12",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat eine Tochter und drei Söhne.",
+    "instructionDE": "Sag es mit nicht nur … sondern auch. Schreib den ganzen Satz.",
+    "instructionFA": "با nicht nur … sondern auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with nicht nur … sondern auch. Write the whole sentence.",
+    "correctAnswer": "Sie hat nicht nur eine Tochter, sondern auch drei Söhne."
+   },
+   "explanationAfterAnswerDE": "nicht nur …, sondern auch: beides, das zweite ist betont.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب nicht nur …, sondern auch: هر دو، دومی مهم‌تر.",
+     "en": "nicht nur …, sondern auch: both, the second part is stressed."
+    },
+    {
+     "de": "Sie hat nicht nur eine Tochter, sondern auch drei Söhne.",
+     "fa": "نه‌تنها یک دختر، بلکه سه پسر هم دارد.",
+     "en": "She has not only a daughter but also three sons."
+    }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k13",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kann kochen und backen.",
+    "instructionDE": "Sag es mit nicht nur … sondern auch. Schreib den ganzen Satz.",
+    "instructionFA": "با nicht nur … sondern auch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with nicht nur … sondern auch. Write the whole sentence.",
+    "correctAnswer": "Er kann nicht nur kochen, sondern auch backen."
+   },
+   "explanationAfterAnswerDE": "nicht nur …, sondern auch: beides, das zweite ist betont.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب nicht nur …, sondern auch: هر دو، دومی مهم‌تر.",
+     "en": "nicht nur …, sondern auch: both, the second part is stressed."
+    },
+    {
+     "de": "Er kann nicht nur kochen, sondern auch backen.",
+     "fa": "نه‌تنها آشپزی بلد است، بلکه شیرینی‌پزی هم می‌داند.",
+     "en": "He can not only cook but also bake."
+    }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k14",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich möchte Ärztin oder Lehrerin werden.",
+    "instructionDE": "Sag es mit entweder … oder. Schreib den ganzen Satz.",
+    "instructionFA": "با entweder … oder بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with entweder … oder. Write the whole sentence.",
+    "correctAnswer": "Ich möchte entweder Ärztin oder Lehrerin werden."
+   },
+   "explanationAfterAnswerDE": "entweder … oder: nur eins von beiden.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب entweder … oder: فقط یکی از دو تا.",
+     "en": "entweder … oder: only one of the two."
+    },
+    {
+     "de": "Ich möchte entweder Ärztin oder Lehrerin werden.",
+     "fa": "می‌خواهم یا دکتر شوم یا معلم.",
+     "en": "I would like to become either a doctor or a teacher."
+    }
+   ],
+   "symbole": [
+    "entweder … oder=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k15",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir essen heute Pizza oder Nudeln.",
+    "instructionDE": "Sag es mit entweder … oder. Schreib den ganzen Satz.",
+    "instructionFA": "با entweder … oder بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with entweder … oder. Write the whole sentence.",
+    "correctAnswer": "Wir essen heute entweder Pizza oder Nudeln."
+   },
+   "explanationAfterAnswerDE": "entweder … oder: nur eins von beiden.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب entweder … oder: فقط یکی از دو تا.",
+     "en": "entweder … oder: only one of the two."
+    },
+    {
+     "de": "Wir essen heute entweder Pizza oder Nudeln.",
+     "fa": "امروز یا پیتزا می‌خوریم یا پاستا.",
+     "en": "Today we are having either pizza or pasta."
+    }
+   ],
+   "symbole": [
+    "entweder … oder=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k16",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kommt mit dem Zug oder mit dem Auto.",
+    "instructionDE": "Sag es mit entweder … oder. Schreib den ganzen Satz.",
+    "instructionFA": "با entweder … oder بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with entweder … oder. Write the whole sentence.",
+    "correctAnswer": "Er kommt entweder mit dem Zug oder mit dem Auto."
+   },
+   "explanationAfterAnswerDE": "entweder … oder: nur eins von beiden.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب entweder … oder: فقط یکی از دو تا.",
+     "en": "entweder … oder: only one of the two."
+    },
+    {
+     "de": "Er kommt entweder mit dem Zug oder mit dem Auto.",
+     "fa": "یا با قطار می‌آید یا با ماشین.",
+     "en": "He is coming either by train or by car."
+    }
+   ],
+   "symbole": [
+    "entweder … oder=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k17",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mein Opa hat kein Handy und keinen Computer.",
+    "instructionDE": "Sag es mit weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با weder … noch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weder … noch. Write the whole sentence.",
+    "correctAnswer": "Mein Opa hat weder ein Handy noch einen Computer."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Mein Opa hat weder ein Handy noch einen Computer.",
+     "fa": "پدربزرگم نه موبایل دارد نه کامپیوتر.",
+     "en": "My grandpa has neither a mobile phone nor a computer."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k18",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie isst kein Fleisch und keinen Fisch.",
+    "instructionDE": "Sag es mit weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با weder … noch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weder … noch. Write the whole sentence.",
+    "correctAnswer": "Sie isst weder Fleisch noch Fisch."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Sie isst weder Fleisch noch Fisch.",
+     "fa": "نه گوشت می‌خورد نه ماهی.",
+     "en": "She eats neither meat nor fish."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k19",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Film war nicht lustig und nicht spannend.",
+    "instructionDE": "Sag es mit weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با weder … noch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weder … noch. Write the whole sentence.",
+    "correctAnswer": "Der Film war weder lustig noch spannend."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Der Film war weder lustig noch spannend.",
+     "fa": "فیلم نه خنده‌دار بود نه هیجان‌انگیز.",
+     "en": "The film was neither funny nor exciting."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k20",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kann nicht singen und nicht tanzen.",
+    "instructionDE": "Sag es mit weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با weder … noch بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with weder … noch. Write the whole sentence.",
+    "correctAnswer": "Ich kann weder singen noch tanzen."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Ich kann weder singen noch tanzen.",
+     "fa": "نه آواز خواندن بلدم نه رقصیدن.",
+     "en": "I can neither sing nor dance."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k21",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme die Wohnung. Sie ist hell und ruhig.",
+    "instructionDE": "Verbinde mit denn. Nimm sowohl … als auch oder weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با denn وصل کن و sowohl … als auch یا weder … noch را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Join with denn. Use sowohl … als auch or weder … noch. Write the whole sentence.",
+    "correctAnswer": "Ich nehme die Wohnung, denn sie ist sowohl hell als auch ruhig."
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Ich nehme die Wohnung, denn sie ist sowohl hell als auch ruhig.",
+     "fa": "خانه را می‌گیرم، چون هم روشن است هم آرام.",
+     "en": "I'll take the flat because it is both bright and quiet."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k22",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme die Wohnung nicht. Sie ist nicht hell und nicht ruhig.",
+    "instructionDE": "Verbinde mit denn. Nimm sowohl … als auch oder weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با denn وصل کن و sowohl … als auch یا weder … noch را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Join with denn. Use sowohl … als auch or weder … noch. Write the whole sentence.",
+    "correctAnswer": "Ich nehme die Wohnung nicht, denn sie ist weder hell noch ruhig."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Ich nehme die Wohnung nicht, denn sie ist weder hell noch ruhig.",
+     "fa": "خانه را نمی‌گیرم، چون نه روشن است نه آرام.",
+     "en": "I won't take the flat because it is neither bright nor quiet."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k23",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kaufe die Jacke. Sie ist warm und billig.",
+    "instructionDE": "Verbinde mit denn. Nimm sowohl … als auch oder weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با denn وصل کن و sowohl … als auch یا weder … noch را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Join with denn. Use sowohl … als auch or weder … noch. Write the whole sentence.",
+    "correctAnswer": "Ich kaufe die Jacke, denn sie ist sowohl warm als auch billig."
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Ich kaufe die Jacke, denn sie ist sowohl warm als auch billig.",
+     "fa": "کاپشن را می‌خرم، چون هم گرم است هم ارزان.",
+     "en": "I'll buy the jacket because it is both warm and cheap."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k24",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lese das Buch nicht weiter. Es ist nicht lustig und nicht interessant.",
+    "instructionDE": "Verbinde mit denn. Nimm sowohl … als auch oder weder … noch. Schreib den ganzen Satz.",
+    "instructionFA": "با denn وصل کن و sowohl … als auch یا weder … noch را به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Join with denn. Use sowohl … als auch or weder … noch. Write the whole sentence.",
+    "correctAnswer": "Ich lese das Buch nicht weiter, denn es ist weder lustig noch interessant."
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Ich lese das Buch nicht weiter, denn es ist weder lustig noch interessant.",
+     "fa": "کتاب را ادامه نمی‌دهم، چون نه خنده‌دار است نه جالب.",
+     "en": "I won't go on reading the book because it is neither funny nor interesting."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k25",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In unserem Dorf gibt es leider ___ einen Bäcker noch ein Gasthaus.",
+    "correctAnswer": "weder",
+    "alternatives": [
+     "entweder",
+     "sowohl"
+    ]
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "In unserem Dorf gibt es leider weder einen Bäcker noch ein Gasthaus.",
+     "fa": "متأسفانه در روستای ما نه نانوایی هست نه رستوران.",
+     "en": "Unfortunately there is neither a baker nor an inn in our village."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k26",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir müssen entweder selbst backen ___ in die Stadt fahren.",
+    "correctAnswer": "oder",
+    "alternatives": [
+     "noch",
+     "als auch"
+    ]
+   },
+   "explanationAfterAnswerDE": "entweder … oder: nur eins von beiden.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب entweder … oder: فقط یکی از دو تا.",
+     "en": "entweder … oder: only one of the two."
+    },
+    {
+     "de": "Wir müssen entweder selbst backen oder in die Stadt fahren.",
+     "fa": "یا باید خودمان نان بپزیم یا به شهر برویم.",
+     "en": "We either have to bake ourselves or go into town."
+    }
+   ],
+   "symbole": [
+    "entweder … oder=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k27",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Markt dort hat nicht ___ frisches Obst, sondern auch Käse.",
+    "correctAnswer": "nur",
+    "alternatives": [
+     "weder",
+     "sowohl"
+    ]
+   },
+   "explanationAfterAnswerDE": "nicht nur …, sondern auch: beides, das zweite ist betont.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب nicht nur …, sondern auch: هر دو، دومی مهم‌تر.",
+     "en": "nicht nur …, sondern auch: both, the second part is stressed."
+    },
+    {
+     "de": "Der Markt dort hat nicht nur frisches Obst, sondern auch Käse.",
+     "fa": "بازار آنجا نه‌تنها میوه‌ی تازه، بلکه پنیر هم دارد.",
+     "en": "The market there has not only fresh fruit but also cheese."
+    }
+   ],
+   "symbole": [
+    "nicht nur … sondern auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k28",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Verkäufer sind ___ nett als auch schnell.",
+    "correctAnswer": "sowohl",
+    "alternatives": [
+     "nicht nur",
+     "weder"
+    ]
+   },
+   "explanationAfterAnswerDE": "sowohl … als auch: beides, ohne Komma.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب sowohl … als auch: هر دو، بدون ویرگول.",
+     "en": "sowohl … als auch: both, no comma."
+    },
+    {
+     "de": "Die Verkäufer sind sowohl nett als auch schnell.",
+     "fa": "فروشنده‌ها هم خوش‌رفتارند هم سریع.",
+     "en": "The sellers are both nice and quick."
+    }
+   ],
+   "symbole": [
+    "sowohl … als auch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k29",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den fehlenden Teil.",
+   "promptFA": "بخش گم‌شده را کامل کن.",
+   "promptEN": "Fill in the missing part.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag ist dort weder der Markt ___ das Café offen.",
+    "correctAnswer": "noch",
+    "alternatives": [
+     "oder",
+     "sondern"
+    ]
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Am Sonntag ist dort weder der Markt noch das Café offen.",
+     "fa": "یکشنبه نه بازار آنجا باز است نه کافه.",
+     "en": "On Sundays neither the market nor the café there is open."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-zweiteilige-konnektoren-k30",
+   "lessonSlug": "zweiteilige-konnektoren",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er hat weder keine Zeit noch keine Lust.",
+     "Er hat weder Zeit noch Lust.",
+     "Er hat weder Zeit oder Lust."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "weder … noch: beides nicht, ohne kein und nicht.",
+   "erklaerung": [
+    {
+     "fa": "ترکیب weder … noch: هیچ‌کدام، بدون kein و nicht.",
+     "en": "weder … noch: neither of them, without kein or nicht."
+    },
+    {
+     "de": "Er hat weder Zeit noch Lust.",
+     "fa": "نه وقت دارد نه حوصله.",
+     "en": "He has neither time nor inclination."
+    }
+   ],
+   "symbole": [
+    "weder … noch=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k1",
+   "lessonSlug": "je-desto",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Je schneller du redest,",
+      "right": "desto weniger verstehe ich."
+     },
+     {
+      "left": "Je mehr Hunger ich habe,",
+      "right": "desto größer ist meine Portion."
+     },
+     {
+      "left": "Je kleiner die Wohnung ist,",
+      "right": "desto schneller ist sie geputzt."
+     },
+     {
+      "left": "Je mehr Gäste kommen,",
+      "right": "desto mehr Stühle brauchen wir."
+     },
+     {
+      "left": "Je später ich ins Bett gehe,",
+      "right": "desto müder bin ich am Morgen."
+     },
+     {
+      "left": "Je teurer das Benzin wird,",
+      "right": "desto öfter nehme ich das Rad."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    }
+   ]
+  },
+  {
+   "id": "ex-je-desto-k2",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ ich frühstücke, desto wohler fühle ich mich. (gut)",
+    "correctAnswer": "besser",
+    "alternatives": [
+     "gut",
+     "guter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je besser ich frühstücke, desto wohler fühle ich mich.",
+     "fa": "هر چه بهتر صبحانه بخورم، حالم بهتر است.",
+     "en": "The better my breakfast is, the better I feel."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k3",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je länger der Spaziergang ist, desto ___ schlafe ich. (tief)",
+    "correctAnswer": "tiefer",
+    "alternatives": [
+     "tief",
+     "am tiefsten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je länger der Spaziergang ist, desto tiefer schlafe ich.",
+     "fa": "هر چه پیاده‌روی طولانی‌تر باشد، عمیق‌تر می‌خوابم.",
+     "en": "The longer the walk is, the more deeply I sleep."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k4",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ das Wasser ist, desto lieber gehe ich schwimmen. (warm)",
+    "correctAnswer": "wärmer",
+    "alternatives": [
+     "warm",
+     "warmer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je wärmer das Wasser ist, desto lieber gehe ich schwimmen.",
+     "fa": "هر چه آب گرم‌تر باشد، شنا را بیشتر دوست دارم.",
+     "en": "The warmer the water is, the more I like swimming."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k5",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je öfter man übt, desto ___ wird es. (leicht)",
+    "correctAnswer": "leichter",
+    "alternatives": [
+     "leicht",
+     "leichte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je öfter man übt, desto leichter wird es.",
+     "fa": "هر چه بیشتر تمرین کنی، آسان‌تر می‌شود.",
+     "en": "The more often you practise, the easier it gets."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k6",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je schärfer das Essen ist, umso ___ trinke ich. (viel)",
+    "correctAnswer": "mehr",
+    "alternatives": [
+     "viel",
+     "vieler"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je schärfer das Essen ist, umso mehr trinke ich.",
+     "fa": "هر چه غذا تندتر باشد، بیشتر می‌نوشم.",
+     "en": "The spicier the food is, the more I drink."
+    }
+   ],
+   "symbole": [
+    "Je … umso=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k7",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ der Berg ist, umso länger dauert der Weg. (hoch)",
+    "correctAnswer": "höher",
+    "alternatives": [
+     "hoch",
+     "hocher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je höher der Berg ist, umso länger dauert der Weg.",
+     "fa": "هر چه کوه بلندتر باشد، راه طولانی‌تر است.",
+     "en": "The higher the mountain is, the longer the way takes."
+    }
+   ],
+   "symbole": [
+    "Je … umso=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k8",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je älter ich werde, desto ___ höre ich ruhige Musik. (gern)",
+    "correctAnswer": "lieber",
+    "alternatives": [
+     "gern",
+     "gerner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je älter ich werde, desto lieber höre ich ruhige Musik.",
+     "fa": "هر چه سنم بالاتر می‌رود، آهنگ آرام را بیشتر دوست دارم.",
+     "en": "The older I get, the more I like quiet music."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k9",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ der Koffer ist, desto langsamer gehe ich. (schwer)",
+    "correctAnswer": "schwerer",
+    "alternatives": [
+     "schwer",
+     "schwere"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je schwerer der Koffer ist, desto langsamer gehe ich.",
+     "fa": "هر چه چمدان سنگین‌تر باشد، آهسته‌تر راه می‌روم.",
+     "en": "The heavier the suitcase is, the more slowly I walk."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k10",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ du wohnst, desto öfter sehen wir uns. (nah)",
+    "correctAnswer": "näher",
+    "alternatives": [
+     "nah",
+     "naher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je näher du wohnst, desto öfter sehen wir uns.",
+     "fa": "هر چه نزدیک‌تر زندگی کنی، بیشتر همدیگر را می‌بینیم.",
+     "en": "The closer you live, the more often we see each other."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k11",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je weniger ich esse, desto ___ werde ich. (schwach)",
+    "correctAnswer": "schwächer",
+    "alternatives": [
+     "schwach",
+     "schwache"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je weniger ich esse, desto schwächer werde ich.",
+     "fa": "هر چه کمتر غذا بخورم، ضعیف‌تر می‌شوم.",
+     "en": "The less I eat, the weaker I get."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k12",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er schläft wenig. Er ist müde.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je weniger er schläft, desto müder ist er."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je weniger er schläft, desto müder ist er.",
+     "fa": "هر چه کمتر بخوابد، خسته‌تر است.",
+     "en": "The less he sleeps, the more tired he is."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k13",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es gibt viele Autos. Die Luft ist schlecht.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je mehr Autos es gibt, desto schlechter ist die Luft."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je mehr Autos es gibt, desto schlechter ist die Luft.",
+     "fa": "هر چه ماشین بیشتر باشد، هوا بدتر است.",
+     "en": "The more cars there are, the worse the air is."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k14",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie lernt fleißig. Ihre Noten werden gut.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je fleißiger sie lernt, desto besser werden ihre Noten."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je fleißiger sie lernt, desto besser werden ihre Noten.",
+     "fa": "هر چه کوشاتر درس بخواند، نمره‌هایش بهتر می‌شود.",
+     "en": "The harder she studies, the better her marks get."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k15",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich trinke viel Kaffee. Ich werde nervös.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je mehr Kaffee ich trinke, desto nervöser werde ich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je mehr Kaffee ich trinke, desto nervöser werde ich.",
+     "fa": "هر چه بیشتر قهوه بخورم، عصبی‌تر می‌شوم.",
+     "en": "The more coffee I drink, the more nervous I get."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k16",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir steigen hoch. Das Atmen wird schwer.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je höher wir steigen, desto schwerer wird das Atmen."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je höher wir steigen, desto schwerer wird das Atmen.",
+     "fa": "هر چه بالاتر برویم، نفس کشیدن سخت‌تر می‌شود.",
+     "en": "The higher we climb, the harder breathing gets."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k17",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man ist alt. Man hat viel Erfahrung.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je älter man ist, desto mehr Erfahrung hat man."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je älter man ist, desto mehr Erfahrung hat man.",
+     "fa": "هر چه سن بیشتر باشد، تجربه بیشتر است.",
+     "en": "The older you are, the more experience you have."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k18",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kollegen sind nett. Ich arbeite gern.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je netter die Kollegen sind, desto lieber arbeite ich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je netter die Kollegen sind, desto lieber arbeite ich.",
+     "fa": "هر چه همکارها مهربان‌تر باشند، کار را بیشتر دوست دارم.",
+     "en": "The nicer the colleagues are, the more I like working."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k19",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er wartet lange. Er wird unruhig.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je länger er wartet, desto unruhiger wird er."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je länger er wartet, desto unruhiger wird er.",
+     "fa": "هر چه بیشتر منتظر بماند، بی‌قرارتر می‌شود.",
+     "en": "The longer he waits, the more restless he gets."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k20",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie treffen sich oft. Sie verstehen sich gut.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je öfter sie sich treffen, desto besser verstehen sie sich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je öfter sie sich treffen, desto besser verstehen sie sich.",
+     "fa": "هر چه بیشتر همدیگر را ببینند، بهتر با هم کنار می‌آیند.",
+     "en": "The more often they meet, the better they get on."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k21",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind ist klein. Es braucht viel Schlaf.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je kleiner das Kind ist, desto mehr Schlaf braucht es."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je kleiner das Kind ist, desto mehr Schlaf braucht es.",
+     "fa": "هر چه بچه کوچک‌تر باشد، بیشتر به خواب نیاز دارد.",
+     "en": "The younger the child is, the more sleep it needs."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k22",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ein Zimmer ist hell. Es wirkt groß.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je heller ein Zimmer ist, desto größer wirkt es."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je heller ein Zimmer ist, desto größer wirkt es.",
+     "fa": "هر چه اتاق روشن‌تر باشد، بزرگ‌تر به نظر می‌رسد.",
+     "en": "The brighter a room is, the bigger it looks."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k23",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du fragst viel. Du lernst schnell.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je mehr du fragst, desto schneller lernst du."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je mehr du fragst, desto schneller lernst du.",
+     "fa": "هر چه بیشتر بپرسی، زودتر یاد می‌گیری.",
+     "en": "The more you ask, the faster you learn."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k24",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin lange in Österreich. Ich verstehe den Dialekt gut.",
+    "instructionDE": "Verbinde die Sätze mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "دو جمله را با je … desto وصل کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je länger ich in Österreich bin, desto besser verstehe ich den Dialekt."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je länger ich in Österreich bin, desto besser verstehe ich den Dialekt.",
+     "fa": "هر چه بیشتر در اتریش باشم، لهجه را بهتر می‌فهمم.",
+     "en": "The longer I am in Austria, the better I understand the dialect."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k25",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn der Patient ruhig ist, geht die Untersuchung schnell.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je ruhiger der Patient ist, desto schneller geht die Untersuchung."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je ruhiger der Patient ist, desto schneller geht die Untersuchung.",
+     "fa": "هر چه بیمار آرام‌تر باشد، معاینه سریع‌تر پیش می‌رود.",
+     "en": "The calmer the patient is, the faster the examination goes."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k26",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je ___ das Brot ist, desto besser schmeckt es. (frisch)",
+    "correctAnswer": "frischer",
+    "alternatives": [
+     "frisch",
+     "frische"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je frischer das Brot ist, desto besser schmeckt es.",
+     "fa": "هر چه نان تازه‌تر باشد، خوشمزه‌تر است.",
+     "en": "The fresher the bread is, the better it tastes."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k27",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je kürzer die Pause ist, desto ___ wird die Arbeit. (anstrengend)",
+    "correctAnswer": "anstrengender",
+    "alternatives": [
+     "anstrengend",
+     "anstrengende"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je kürzer die Pause ist, desto anstrengender wird die Arbeit.",
+     "fa": "هر چه استراحت کوتاه‌تر باشد، کار خسته‌کننده‌تر می‌شود.",
+     "en": "The shorter the break is, the more tiring the work gets."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k28",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn es kalt ist, heize ich viel.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je kälter es ist, desto mehr heize ich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je kälter es ist, desto mehr heize ich.",
+     "fa": "هر چه سردتر باشد، بخاری را بیشتر روشن می‌کنم.",
+     "en": "The colder it is, the more I heat."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k29",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn das Wetter schlecht ist, kommen wenig Leute.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je schlechter das Wetter ist, desto weniger Leute kommen."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je schlechter das Wetter ist, desto weniger Leute kommen.",
+     "fa": "هر چه هوا بدتر باشد، آدم کمتری می‌آید.",
+     "en": "The worse the weather is, the fewer people come."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k30",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn die Tage lang sind, bleiben wir lange draußen.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je länger die Tage sind, desto länger bleiben wir draußen."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je länger die Tage sind, desto länger bleiben wir draußen.",
+     "fa": "هر چه روزها بلندتر باشد، بیشتر بیرون می‌مانیم.",
+     "en": "The longer the days are, the longer we stay outside."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k31",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn der Nebel dicht ist, fahre ich langsam.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je dichter der Nebel ist, desto langsamer fahre ich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je dichter der Nebel ist, desto langsamer fahre ich.",
+     "fa": "هر چه مه غلیظ‌تر باشد، آهسته‌تر می‌رانم.",
+     "en": "The thicker the fog is, the more slowly I drive."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k32",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn es dunkel wird, sieht man viele Sterne.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je dunkler es wird, desto mehr Sterne sieht man."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je dunkler es wird, desto mehr Sterne sieht man.",
+     "fa": "هر چه تاریک‌تر شود، ستاره‌های بیشتری دیده می‌شود.",
+     "en": "The darker it gets, the more stars you can see."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k33",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn der Wind stark ist, sind die Wellen hoch.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je stärker der Wind ist, desto höher sind die Wellen."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je stärker der Wind ist, desto höher sind die Wellen.",
+     "fa": "هر چه باد شدیدتر باشد، موج‌ها بلندترند.",
+     "en": "The stronger the wind is, the higher the waves are."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k34",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn es heiß ist, esse ich viel Eis.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je heißer es ist, desto mehr Eis esse ich."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je heißer es ist, desto mehr Eis esse ich.",
+     "fa": "هر چه گرم‌تر باشد، بیشتر بستنی می‌خورم.",
+     "en": "The hotter it is, the more ice cream I eat."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k35",
+   "lessonSlug": "je-desto",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn die Sonne stark scheint, schmilzt der Schnee schnell.",
+    "instructionDE": "Sag es mit je … desto. Schreib den ganzen Satz.",
+    "instructionFA": "با je … desto بگو. کل جمله را بنویس.",
+    "instructionEN": "Say it with je … desto. Write the whole sentence.",
+    "correctAnswer": "Je stärker die Sonne scheint, desto schneller schmilzt der Schnee."
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je stärker die Sonne scheint, desto schneller schmilzt der Schnee.",
+     "fa": "هر چه آفتاب شدیدتر باشد، برف زودتر آب می‌شود.",
+     "en": "The more strongly the sun shines, the faster the snow melts."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k36",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je größer die Familie ist, desto ___ Töpfe braucht man. (groß)",
+    "correctAnswer": "größere",
+    "alternatives": [
+     "größer",
+     "große"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Nomen bekommt der Komparativ eine Endung, mehr und weniger nicht.",
+   "erklaerung": [
+    {
+     "fa": "صفت برتر قبل از اسم پسوند می‌گیرد، mehr و weniger نه.",
+     "en": "Before a noun the comparative takes an ending, mehr and weniger do not."
+    },
+    {
+     "de": "Je größer die Familie ist, desto größere Töpfe braucht man.",
+     "fa": "هر چه خانواده بزرگ‌تر باشد، قابلمه‌های بزرگ‌تری لازم است.",
+     "en": "The bigger the family is, the bigger the pots you need."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k37",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je länger ich lerne, desto ___ Fehler mache ich. (wenig)",
+    "correctAnswer": "weniger",
+    "alternatives": [
+     "wenigere",
+     "wenig"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Nomen bekommt der Komparativ eine Endung, mehr und weniger nicht.",
+   "erklaerung": [
+    {
+     "fa": "صفت برتر قبل از اسم پسوند می‌گیرد، mehr و weniger نه.",
+     "en": "Before a noun the comparative takes an ending, mehr and weniger do not."
+    },
+    {
+     "de": "Je länger ich lerne, desto weniger Fehler mache ich.",
+     "fa": "هر چه بیشتر درس بخوانم، کمتر غلط دارم.",
+     "en": "The longer I study, the fewer mistakes I make."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k38",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Komparativ.",
+   "promptFA": "صفت برتر را کامل کن.",
+   "promptEN": "Fill in the comparative.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je reicher er wird, desto ___ Autos fährt er. (teuer)",
+    "correctAnswer": "teurere",
+    "alternatives": [
+     "teurer",
+     "teure"
+    ]
+   },
+   "explanationAfterAnswerDE": "Vor einem Nomen bekommt der Komparativ eine Endung, mehr und weniger nicht.",
+   "erklaerung": [
+    {
+     "fa": "صفت برتر قبل از اسم پسوند می‌گیرد، mehr و weniger نه.",
+     "en": "Before a noun the comparative takes an ending, mehr and weniger do not."
+    },
+    {
+     "de": "Je reicher er wird, desto teurere Autos fährt er.",
+     "fa": "هر چه پولدارتر می‌شود، ماشین‌های گران‌تری سوار می‌شود.",
+     "en": "The richer he gets, the more expensive the cars he drives."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k39",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Was steht hier? Achte auf das Verb und das Subjekt.",
+   "promptFA": "اینجا چه می‌آید؟ به جای فعل و فاعل دقت کن.",
+   "promptEN": "What goes here? Look at the verb and the subject.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je lauter die Musik ist, desto schlechter ___.",
+    "correctAnswer": "höre ich dich",
+    "alternatives": [
+     "ich höre dich",
+     "ich dich höre"
+    ]
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je lauter die Musik ist, desto schlechter höre ich dich.",
+     "fa": "هر چه صدای آهنگ بلندتر باشد، صدایت را بدتر می‌شنوم.",
+     "en": "The louder the music is, the worse I can hear you."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k40",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Was steht hier? Achte auf das Verb und das Subjekt.",
+   "promptFA": "اینجا چه می‌آید؟ به جای فعل و فاعل دقت کن.",
+   "promptEN": "What goes here? Look at the verb and the subject.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je länger ___, desto teurer wird es.",
+    "correctAnswer": "wir parken",
+    "alternatives": [
+     "parken wir",
+     "parkt wir"
+    ]
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je länger wir parken, desto teurer wird es.",
+     "fa": "هر چه بیشتر پارک کنیم، گران‌تر می‌شود.",
+     "en": "The longer we park, the more expensive it gets."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k41",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Was steht hier? Achte auf das Verb und das Subjekt.",
+   "promptFA": "اینجا چه می‌آید؟ به جای فعل و فاعل دقت کن.",
+   "promptEN": "What goes here? Look at the verb and the subject.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je mehr Sprachen du kannst, umso leichter ___.",
+    "correctAnswer": "findest du Arbeit",
+    "alternatives": [
+     "du findest Arbeit",
+     "du Arbeit findest"
+    ]
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je mehr Sprachen du kannst, umso leichter findest du Arbeit.",
+     "fa": "هر چه زبان بیشتری بلد باشی، راحت‌تر کار پیدا می‌کنی.",
+     "en": "The more languages you know, the more easily you find work."
+    }
+   ],
+   "symbole": [
+    "Je … umso=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k42",
+   "lessonSlug": "je-desto",
+   "type": "fillBlank",
+   "promptDE": "Was steht hier? Achte auf das Verb und das Subjekt.",
+   "promptFA": "اینجا چه می‌آید؟ به جای فعل و فاعل دقت کن.",
+   "promptEN": "What goes here? Look at the verb and the subject.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Je besser ___, desto mehr mag ich sie.",
+    "correctAnswer": "ich sie kenne",
+    "alternatives": [
+     "ich kenne sie",
+     "kenne ich sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je besser ich sie kenne, desto mehr mag ich sie.",
+     "fa": "هر چه بهتر می‌شناسمش، بیشتر دوستش دارم.",
+     "en": "The better I know her, the more I like her."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k43",
+   "lessonSlug": "je-desto",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Je früher wir gehen, desto früher sind wir da.",
+     "Je früher gehen wir, desto früher sind wir da.",
+     "Je früher wir gehen, desto früher wir sind da."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "je: Verb am Ende. desto + Komparativ: danach sofort das Verb.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی je: فعل آخر. بعد از desto و صفت برتر فوراً فعل.",
+     "en": "je: verb at the end. desto plus comparative: then the verb at once."
+    },
+    {
+     "de": "Je früher wir gehen, desto früher sind wir da.",
+     "fa": "هر چه زودتر برویم، زودتر می‌رسیم.",
+     "en": "The earlier we leave, the earlier we get there."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
+   ]
+  },
+  {
+   "id": "ex-je-desto-k44",
+   "lessonSlug": "je-desto",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Je größer der Hund ist, desto mehr frisst er.",
+     "Je groß der Hund ist, desto viel frisst er.",
+     "Je größer der Hund ist, desto am meisten frisst er."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Nach je und desto steht immer ein Komparativ.",
+   "erklaerung": [
+    {
+     "fa": "بعد از je و desto همیشه صفت برتر می‌آید.",
+     "en": "je and desto are always followed by a comparative."
+    },
+    {
+     "de": "Je größer der Hund ist, desto mehr frisst er.",
+     "fa": "هر چه سگ بزرگ‌تر باشد، بیشتر می‌خورد.",
+     "en": "The bigger the dog is, the more it eats."
+    }
+   ],
+   "symbole": [
+    "Je … desto=konnektor_zweiteilig"
    ]
   }
  ]
