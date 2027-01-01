@@ -126,6 +126,55 @@
      ]
     },
     {
+     "id": "block-4",
+     "headingDE": "Ein Signal wandert",
+     "headingFA": "یک نشانه جابه‌جا می‌شود",
+     "headingEN": "One signal moves",
+     "bodyDE": "Das Signal (-r, -s, -e, -m) steht genau einmal: am Artikel oder am Adjektiv. kein und mein funktionieren wie ein.",
+     "teile": [
+      {
+       "fa": "همان اسم با سه شروع. نشانه‌ی r فقط یک بار می‌آید؛ اگر آرتیکل آن را ندارد، صفت می‌گیرد:",
+       "en": "The same noun with three beginnings. The signal r appears only once; if the article does not have it, the adjective takes it:"
+      },
+      {
+       "de": "De**r** junge Arzt hat heute Dienst.",
+       "fa": "پزشک جوان امروز شیفت دارد.",
+       "en": "The young doctor is on duty today.",
+       "symbole": [
+        "Der junge Arzt=mNaen"
+       ]
+      },
+      {
+       "de": "Ein junge**r** Arzt hat heute Dienst.",
+       "fa": "یک پزشک جوان امروز شیفت دارد.",
+       "en": "A young doctor is on duty today.",
+       "symbole": [
+        "Ein junger Arzt=mNuen"
+       ]
+      },
+      {
+       "de": "Junge**r** Arzt sucht Wohnung.",
+       "fa": "پزشک جوان دنبال خانه می‌گردد.",
+       "en": "Young doctor looking for a flat.",
+       "symbole": [
+        "Junger Arzt=mNen"
+       ]
+      },
+      {
+       "fa": "بعد از kein و mein همان پایانه‌های بعد از ein می‌آید؛ در جمع همیشه -en:",
+       "en": "After kein and mein the endings are the same as after ein; in the plural always -en:"
+      },
+      {
+       "de": "Mein**e** neu**en** Kollegen sind nett.",
+       "fa": "همکارهای جدیدم مهربان‌اند.",
+       "en": "My new colleagues are nice.",
+       "symbole": [
+        "Meine neuen Kollegen=pNuen"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-3",
      "headingDE": "Dativ und Genitiv: fast immer -en",
      "headingFA": "Dativ و Genitiv: تقریباً همیشه -en",
@@ -166,6 +215,89 @@
        "fa": "",
        "en": "",
        "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Achtung: Genitiv ohne Artikel",
+     "headingFA": "حواست باشد: Genitiv بدون آرتیکل",
+     "headingEN": "Careful: Genitiv without an article",
+     "bodyDE": "Ohne Artikel trägt das Adjektiv sonst das Signal. Im Genitiv maskulin und neutral zeigt schon das Nomen den Kasus (-s), darum steht -en. Feminin und Plural: -er.",
+     "teile": [
+      {
+       "fa": "در مذکر و خنثی خود اسم با -s نشان می‌دهد که Genitiv است، پس صفت فقط -en می‌گیرد:",
+       "en": "In the masculine and neuter the noun already shows the Genitiv with its -s, so the adjective just takes -en:"
+      },
+      {
+       "de": "Wegen dicht**en** Nebels fährt die Fähre nicht.",
+       "fa": "به خاطر مه غلیظ کشتی نمی‌رود.",
+       "en": "The ferry is not running because of thick fog.",
+       "symbole": [
+        "dichten Nebels=mGen"
+       ]
+      },
+      {
+       "de": "Wegen dichtes Nebels fährt die Fähre nicht.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "در مؤنث و جمع اسم چیزی نشان نمی‌دهد، پس صفت -er می‌گیرد:",
+       "en": "In the feminine and plural the noun shows nothing, so the adjective takes -er:"
+      },
+      {
+       "de": "Trotz groß**er** Kälte warten alle draußen.",
+       "fa": "با وجود سرمای شدید همه بیرون منتظرند.",
+       "en": "Everyone is waiting outside despite the bitter cold.",
+       "symbole": [
+        "großer Kälte=fGen"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Ohne Artikel: das Adjektiv verrät das Genus",
+     "headingFA": "بدون آرتیکل: صفت جنس اسم را لو می‌دهد",
+     "headingEN": "Without an article the adjective gives the gender away",
+     "bodyDE": "In Anzeigen und auf Speisekarten fehlt der Artikel. Man erkennt das Genus am Adjektiv: -er (Nominativ) oder -en (Akkusativ) = der, -es = das, -e = die.",
+     "teile": [
+      {
+       "fa": "در آگهی و منوی غذا آرتیکل نمی‌نویسند. از پایانه‌ی صفت می‌فهمی اسم چه جنسی دارد:",
+       "en": "Adverts and menus leave out the article. The ending on the adjective tells you the gender:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "frischer Lachs",
+         "fa": "-er، پس der Lachs",
+         "en": "-er, so it is der Lachs"
+        },
+        {
+         "de": "hausgemachtes Gulasch",
+         "fa": "-es، پس das Gulasch",
+         "en": "-es, so it is das Gulasch"
+        },
+        {
+         "de": "warme Apfeltorte",
+         "fa": "-e، پس die Apfeltorte",
+         "en": "-e, so it is die Apfeltorte"
+        }
+       ]
+      },
+      {
+       "fa": "بعد از «دنبال … می‌گردم» حالت Akkusativ است و مذکر -en می‌گیرد:",
+       "en": "After suche the case is Akkusativ, and the masculine takes -en:"
+      },
+      {
+       "de": "Suche billig**en** Schreibtisch.",
+       "fa": "دنبال میز تحریر ارزان می‌گردم.",
+       "en": "Looking for a cheap desk.",
+       "symbole": [
+        "billigen Schreibtisch=mAen"
+       ]
       }
      ]
     }
@@ -420,7 +552,68 @@
     "ex-adjdekl-5",
     "ex-adjdekl-6",
     "ex-adjdekl-7",
-    "ex-adjdekl-8"
+    "ex-adjdekl-8",
+    "ex-adjektivdeklination-k1",
+    "ex-adjektivdeklination-k2",
+    "ex-adjektivdeklination-k3",
+    "ex-adjektivdeklination-k4",
+    "ex-adjektivdeklination-k5",
+    "ex-adjektivdeklination-k6",
+    "ex-adjektivdeklination-k7",
+    "ex-adjektivdeklination-k8",
+    "ex-adjektivdeklination-k9",
+    "ex-adjektivdeklination-k10",
+    "ex-adjektivdeklination-k11",
+    "ex-adjektivdeklination-k12",
+    "ex-adjektivdeklination-k13",
+    "ex-adjektivdeklination-k14",
+    "ex-adjektivdeklination-k15",
+    "ex-adjektivdeklination-k16",
+    "ex-adjektivdeklination-k17",
+    "ex-adjektivdeklination-k18",
+    "ex-adjektivdeklination-k19",
+    "ex-adjektivdeklination-k20",
+    "ex-adjektivdeklination-k21",
+    "ex-adjektivdeklination-k22",
+    "ex-adjektivdeklination-k23",
+    "ex-adjektivdeklination-k24",
+    "ex-adjektivdeklination-k25",
+    "ex-adjektivdeklination-k26",
+    "ex-adjektivdeklination-k27",
+    "ex-adjektivdeklination-k28",
+    "ex-adjektivdeklination-k29",
+    "ex-adjektivdeklination-k30",
+    "ex-adjektivdeklination-k31",
+    "ex-adjektivdeklination-k32",
+    "ex-adjektivdeklination-k33",
+    "ex-adjektivdeklination-k34",
+    "ex-adjektivdeklination-k35",
+    "ex-adjektivdeklination-k36",
+    "ex-adjektivdeklination-k37",
+    "ex-adjektivdeklination-k38",
+    "ex-adjektivdeklination-k39",
+    "ex-adjektivdeklination-k40",
+    "ex-adjektivdeklination-k41",
+    "ex-adjektivdeklination-k42",
+    "ex-adjektivdeklination-k43",
+    "ex-adjektivdeklination-k44",
+    "ex-adjektivdeklination-k45",
+    "ex-adjektivdeklination-k46",
+    "ex-adjektivdeklination-k47",
+    "ex-adjektivdeklination-k48",
+    "ex-adjektivdeklination-k49",
+    "ex-adjektivdeklination-k50",
+    "ex-adjektivdeklination-k51",
+    "ex-adjektivdeklination-k52",
+    "ex-adjektivdeklination-k53",
+    "ex-adjektivdeklination-k54",
+    "ex-adjektivdeklination-k55",
+    "ex-adjektivdeklination-k56",
+    "ex-adjektivdeklination-k57",
+    "ex-adjektivdeklination-k58",
+    "ex-adjektivdeklination-k59",
+    "ex-adjektivdeklination-k60",
+    "ex-adjektivdeklination-k61"
    ]
   },
   {
@@ -2303,6 +2496,13 @@
         "am meisten",
         "die meisten Leute"
        ]
+      },
+      {
+       "rowLabel": "teuer",
+       "cells": [
+        "am teuersten",
+        "das teuerste Hotel"
+       ]
       }
      ]
     }
@@ -2743,6 +2943,127 @@
      ]
     },
     {
+     "id": "block-4",
+     "headingDE": "Partizip I: aktiv und gerade jetzt",
+     "headingFA": "Partizip I: خودش، همین حالا",
+     "headingEN": "Partizip I: active and right now",
+     "bodyDE": "Infinitiv + d + Adjektivendung. Trennbare Verben bleiben zusammen, sich steht vor dem Partizip.",
+     "teile": [
+      {
+       "fa": "اسم خودش کار را می‌کند و کار هنوز تمام نشده است. پایانه مثل هر صفت دیگری:",
+       "en": "The noun does the action itself and it is not finished yet. The ending is the same as for any adjective:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ein weinender Junge",
+         "fa": "پسری که گریه می‌کند",
+         "en": "a boy who is crying"
+        },
+        {
+         "de": "ein kochendes Ei",
+         "fa": "تخم‌مرغی که دارد می‌پزد",
+         "en": "an egg that is boiling"
+        },
+        {
+         "de": "eine lächelnde Ärztin",
+         "fa": "پزشکی که لبخند می‌زند",
+         "en": "a doctor who is smiling"
+        },
+        {
+         "de": "streitende Nachbarn",
+         "fa": "همسایه‌هایی که دعوا می‌کنند",
+         "en": "neighbours who are arguing"
+        }
+       ]
+      },
+      {
+       "fa": "فعل جداشدنی یک‌تکه می‌ماند:",
+       "en": "A separable verb stays in one piece:"
+      },
+      {
+       "de": "Bitte Vorsicht bei **ankommenden** Zügen!",
+       "fa": "لطفاً مواظب قطارهایی باشید که می‌رسند!",
+       "en": "Please take care when trains are arriving!",
+       "symbole": [
+        "ankommenden Zügen=pDxn"
+       ]
+      },
+      {
+       "fa": "در فعل انعکاسی sich قبل از Partizip می‌آید:",
+       "en": "With a reflexive verb sich comes before the participle:"
+      },
+      {
+       "de": "Er springt noch durch die **sich schließende** Tür.",
+       "fa": "هنوز از دری که دارد بسته می‌شود رد می‌شود.",
+       "en": "He just jumps through the closing door."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nur vor dem Nomen",
+     "headingFA": "فقط قبل از اسم",
+     "headingEN": "Only before a noun",
+     "bodyDE": "Das Partizip I steht vor einem Nomen, nicht allein nach sein. Ausnahmen sind Partizipien, die echte Adjektive geworden sind: spannend, anstrengend, dringend, entspannend.",
+     "teile": [
+      {
+       "fa": "این شکل فعل «در حال انجام بودن» انگلیسی نیست. بعد از sein نمی‌آید؛ به‌جایش فعل ساده بگو:",
+       "en": "This is not the English continuous form. It does not stand after sein; use the plain verb instead:"
+      },
+      {
+       "de": "Mein Sohn **lernt** gerade.",
+       "fa": "پسرم الان دارد درس می‌خواند.",
+       "en": "My son is studying right now.",
+       "symbole": [
+        "Mein Sohn=mNun"
+       ]
+      },
+      {
+       "de": "Mein Sohn ist gerade lernend.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      },
+      {
+       "fa": "چند Partizip صفت واقعی شده‌اند و تنها هم می‌آیند:",
+       "en": "A few participles have become real adjectives and can stand alone:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "spannend",
+         "fa": "هیجان‌انگیز",
+         "en": "exciting"
+        },
+        {
+         "de": "anstrengend",
+         "fa": "خسته‌کننده، سخت",
+         "en": "tiring, hard"
+        },
+        {
+         "de": "dringend",
+         "fa": "فوری",
+         "en": "urgent"
+        },
+        {
+         "de": "entspannend",
+         "fa": "آرامش‌بخش",
+         "en": "relaxing"
+        }
+       ]
+      },
+      {
+       "de": "Die Nachtschicht war **anstrengend**.",
+       "fa": "شیفت شب خسته‌کننده بود.",
+       "en": "The night shift was tiring.",
+       "symbole": [
+        "anstrengend=adjektiv_grundform"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-3",
      "headingDE": "Statt eines Relativsatzes",
      "headingFA": "به‌جای جمله‌ی موصولی",
@@ -2898,7 +3219,49 @@
     "ex-partizipien-als-adjektive-5",
     "ex-partizipien-als-adjektive-6",
     "ex-partizipien-als-adjektive-7",
-    "ex-partizipien-als-adjektive-8"
+    "ex-partizipien-als-adjektive-8",
+    "ex-partizipien-als-adjektive-k1",
+    "ex-partizipien-als-adjektive-k2",
+    "ex-partizipien-als-adjektive-k3",
+    "ex-partizipien-als-adjektive-k4",
+    "ex-partizipien-als-adjektive-k5",
+    "ex-partizipien-als-adjektive-k6",
+    "ex-partizipien-als-adjektive-k7",
+    "ex-partizipien-als-adjektive-k8",
+    "ex-partizipien-als-adjektive-k9",
+    "ex-partizipien-als-adjektive-k10",
+    "ex-partizipien-als-adjektive-k11",
+    "ex-partizipien-als-adjektive-k12",
+    "ex-partizipien-als-adjektive-k13",
+    "ex-partizipien-als-adjektive-k14",
+    "ex-partizipien-als-adjektive-k15",
+    "ex-partizipien-als-adjektive-k16",
+    "ex-partizipien-als-adjektive-k17",
+    "ex-partizipien-als-adjektive-k18",
+    "ex-partizipien-als-adjektive-k19",
+    "ex-partizipien-als-adjektive-k20",
+    "ex-partizipien-als-adjektive-k21",
+    "ex-partizipien-als-adjektive-k22",
+    "ex-partizipien-als-adjektive-k23",
+    "ex-partizipien-als-adjektive-k24",
+    "ex-partizipien-als-adjektive-k25",
+    "ex-partizipien-als-adjektive-k26",
+    "ex-partizipien-als-adjektive-k27",
+    "ex-partizipien-als-adjektive-k28",
+    "ex-partizipien-als-adjektive-k29",
+    "ex-partizipien-als-adjektive-k30",
+    "ex-partizipien-als-adjektive-k31",
+    "ex-partizipien-als-adjektive-k32",
+    "ex-partizipien-als-adjektive-k33",
+    "ex-partizipien-als-adjektive-k34",
+    "ex-partizipien-als-adjektive-k35",
+    "ex-partizipien-als-adjektive-k36",
+    "ex-partizipien-als-adjektive-k37",
+    "ex-partizipien-als-adjektive-k38",
+    "ex-partizipien-als-adjektive-k39",
+    "ex-partizipien-als-adjektive-k40",
+    "ex-partizipien-als-adjektive-k41",
+    "ex-partizipien-als-adjektive-k42"
    ]
   },
   {
@@ -13701,6 +14064,3345 @@
      "fa": "هیچ‌کدامشان را بیشتر از بقیه دوست ندارم.",
      "en": "I don't like any one of them more than the others."
     }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k1",
+   "lessonSlug": "adjektivdeklination",
+   "type": "matching",
+   "promptDE": "Welche Endung bekommt das Adjektiv? Ordne zu.",
+   "promptFA": "صفت چه پایانه‌ای می‌گیرد؟ وصل کن.",
+   "promptEN": "Which ending does the adjective take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "der grün… Salat",
+      "right": "-e"
+     },
+     {
+      "left": "ein grün… Salat",
+      "right": "-er"
+     },
+     {
+      "left": "grün… Salat",
+      "right": "-er"
+     },
+     {
+      "left": "das warm… Brot",
+      "right": "-e"
+     },
+     {
+      "left": "ein warm… Brot",
+      "right": "-es"
+     },
+     {
+      "left": "warm… Brot",
+      "right": "-es"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k2",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ (scharf) Suppe ist nichts für Kinder.",
+    "correctAnswer": "scharfe",
+    "alternatives": [
+     "scharfen",
+     "scharfer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Die scharfe Suppe ist nichts für Kinder.",
+     "fa": "این سوپ تند برای بچه‌ها نیست.",
+     "en": "The spicy soup is not for children."
+    }
+   ],
+   "symbole": [
+    "Die scharfe Suppe=fNaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k3",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist aber eine ___ (scharf) Suppe!",
+    "correctAnswer": "scharfe",
+    "alternatives": [
+     "scharfen",
+     "scharfer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Das ist aber eine scharfe Suppe!",
+     "fa": "عجب سوپ تندی!",
+     "en": "That really is a spicy soup!"
+    }
+   ],
+   "symbole": [
+    "eine scharfe Suppe=fNuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k4",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (heiß) Suppe tut bei einer Erkältung gut.",
+    "correctAnswer": "Heiße",
+    "alternatives": [
+     "Heißen",
+     "Heißer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Heiße Suppe tut bei einer Erkältung gut.",
+     "fa": "سوپ داغ برای سرماخوردگی خوب است.",
+     "en": "Hot soup is good for a cold."
+    }
+   ],
+   "symbole": [
+    "Heiße Suppe=fNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k5",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein ___ (stark) Kaffee macht mich wach.",
+    "correctAnswer": "starker",
+    "alternatives": [
+     "starke",
+     "starken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Ein starker Kaffee macht mich wach.",
+     "fa": "یک قهوه‌ی غلیظ سرحالم می‌کند.",
+     "en": "A strong coffee wakes me up."
+    }
+   ],
+   "symbole": [
+    "Ein starker Kaffee=mNuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k6",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ (reif) Äpfel liegen schon im Gras.",
+    "correctAnswer": "reifen",
+    "alternatives": [
+     "reife",
+     "reifer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Die reifen Äpfel liegen schon im Gras.",
+     "fa": "سیب‌های رسیده روی چمن افتاده‌اند.",
+     "en": "The ripe apples are already lying in the grass."
+    }
+   ],
+   "symbole": [
+    "Die reifen Äpfel=pNaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k7",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (reif) Äpfel schmecken süß.",
+    "correctAnswer": "Reife",
+    "alternatives": [
+     "Reifen",
+     "Reifer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Reife Äpfel schmecken süß.",
+     "fa": "سیب رسیده شیرین است.",
+     "en": "Ripe apples taste sweet."
+    }
+   ],
+   "symbole": [
+    "Reife Äpfel=pNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k8",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hier hängen keine ___ (reif) Äpfel mehr.",
+    "correctAnswer": "reifen",
+    "alternatives": [
+     "reife",
+     "reifer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Hier hängen keine reifen Äpfel mehr.",
+     "fa": "اینجا دیگر سیب رسیده‌ای به درخت نیست.",
+     "en": "There are no more ripe apples hanging here."
+    }
+   ],
+   "symbole": [
+    "keine reifen Äpfel=pNuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k9",
+   "lessonSlug": "adjektivdeklination",
+   "type": "matching",
+   "promptDE": "Welche Endung bekommt das Adjektiv? Ordne zu.",
+   "promptFA": "صفت چه پایانه‌ای می‌گیرد؟ وصل کن.",
+   "promptEN": "Which ending does the adjective take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "den schwarz… Tee",
+      "right": "-en"
+     },
+     {
+      "left": "einen schwarz… Tee",
+      "right": "-en"
+     },
+     {
+      "left": "schwarz… Tee",
+      "right": "-en"
+     },
+     {
+      "left": "das still… Wasser",
+      "right": "-e"
+     },
+     {
+      "left": "ein still… Wasser",
+      "right": "-es"
+     },
+     {
+      "left": "still… Wasser",
+      "right": "-es"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k10",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich nehme die ___ (klein) Portion.",
+    "correctAnswer": "kleine",
+    "alternatives": [
+     "kleinen",
+     "kleiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Ich nehme die kleine Portion.",
+     "fa": "من پرس کوچک را برمی‌دارم.",
+     "en": "I'll have the small portion."
+    }
+   ],
+   "symbole": [
+    "die kleine Portion=fAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k11",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Möchtest du eine ___ (klein) Portion?",
+    "correctAnswer": "kleine",
+    "alternatives": [
+     "kleinen",
+     "kleiner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Möchtest du eine kleine Portion?",
+     "fa": "یک پرس کوچک می‌خواهی؟",
+     "en": "Would you like a small portion?"
+    }
+   ],
+   "symbole": [
+    "eine kleine Portion=fAuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k12",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie trinkt nur ___ (fettarm) Milch.",
+    "correctAnswer": "fettarme",
+    "alternatives": [
+     "fettarmen",
+     "fettarmer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Sie trinkt nur fettarme Milch.",
+     "fa": "او فقط شیر کم‌چرب می‌خورد.",
+     "en": "She only drinks low-fat milk."
+    }
+   ],
+   "symbole": [
+    "fettarme Milch=fAen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k13",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Siehst du den ___ (hell) Stern dort oben?",
+    "correctAnswer": "hellen",
+    "alternatives": [
+     "helle",
+     "heller"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Siehst du den hellen Stern dort oben?",
+     "fa": "آن ستاره‌ی روشن را آن بالا می‌بینی؟",
+     "en": "Can you see the bright star up there?"
+    }
+   ],
+   "symbole": [
+    "den hellen Stern=mAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k14",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Stell bitte die ___ (leer) Flaschen vor die Tür!",
+    "correctAnswer": "leeren",
+    "alternatives": [
+     "leere",
+     "leerer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Stell bitte die leeren Flaschen vor die Tür!",
+     "fa": "لطفاً بطری‌های خالی را بگذار جلوی در!",
+     "en": "Please put the empty bottles outside the door!"
+    }
+   ],
+   "symbole": [
+    "die leeren Flaschen=pAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k15",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Opa sammelt ___ (alt) Flaschen.",
+    "correctAnswer": "alte",
+    "alternatives": [
+     "alten",
+     "alter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Mein Opa sammelt alte Flaschen.",
+     "fa": "پدربزرگم بطری‌های قدیمی جمع می‌کند.",
+     "en": "My grandpa collects old bottles."
+    }
+   ],
+   "symbole": [
+    "alte Flaschen=pAen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k16",
+   "lessonSlug": "adjektivdeklination",
+   "type": "matching",
+   "promptDE": "Welche Endung bekommt das Adjektiv? Ordne zu.",
+   "promptFA": "صفت چه پایانه‌ای می‌گیرد؟ وصل کن.",
+   "promptEN": "Which ending does the adjective take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "mit dem weich… Stoff",
+      "right": "-en"
+     },
+     {
+      "left": "mit einem weich… Stoff",
+      "right": "-en"
+     },
+     {
+      "left": "mit weich… Stoff",
+      "right": "-em"
+     },
+     {
+      "left": "mit der dick… Wolle",
+      "right": "-en"
+     },
+     {
+      "left": "mit einer dick… Decke",
+      "right": "-en"
+     },
+     {
+      "left": "mit dick… Wolle",
+      "right": "-er"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k17",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Haus mit dem ___ (rot) Dach gehört uns.",
+    "correctAnswer": "roten",
+    "alternatives": [
+     "rotem",
+     "rote"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Das Haus mit dem roten Dach gehört uns.",
+     "fa": "خانه‌ای که سقف قرمز دارد مال ماست.",
+     "en": "The house with the red roof is ours."
+    }
+   ],
+   "symbole": [
+    "dem roten Dach=nDaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k18",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er kam mit einem ___ (groß) Paket nach Hause.",
+    "correctAnswer": "großen",
+    "alternatives": [
+     "großem",
+     "großes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Er kam mit einem großen Paket nach Hause.",
+     "fa": "با یک بسته‌ی بزرگ به خانه آمد.",
+     "en": "He came home with a big parcel."
+    }
+   ],
+   "symbole": [
+    "einem großen Paket=nDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k19",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wasch das bitte nur mit ___ (kalt) Wasser!",
+    "correctAnswer": "kaltem",
+    "alternatives": [
+     "kalten",
+     "kaltes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Wasch das bitte nur mit kaltem Wasser!",
+     "fa": "این را لطفاً فقط با آب سرد بشور!",
+     "en": "Please wash this in cold water only!"
+    }
+   ],
+   "symbole": [
+    "kaltem Wasser=nDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k20",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ (stark) Hitze bleibe ich drinnen.",
+    "correctAnswer": "starker",
+    "alternatives": [
+     "starken",
+     "starke"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Bei starker Hitze bleibe ich drinnen.",
+     "fa": "در گرمای شدید توی خانه می‌مانم.",
+     "en": "I stay indoors in extreme heat."
+    }
+   ],
+   "symbole": [
+    "starker Hitze=fDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k21",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie geht mit ___ (nass) Haaren aus dem Haus.",
+    "correctAnswer": "nassen",
+    "alternatives": [
+     "nasse",
+     "nasser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Sie geht mit nassen Haaren aus dem Haus.",
+     "fa": "با موهای خیس از خانه بیرون می‌رود.",
+     "en": "She leaves the house with wet hair."
+    }
+   ],
+   "symbole": [
+    "nassen Haaren=pDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k22",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei den ___ (neu) Nachbarn brennt noch Licht.",
+    "correctAnswer": "neuen",
+    "alternatives": [
+     "neue",
+     "neuer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Bei den neuen Nachbarn brennt noch Licht.",
+     "fa": "چراغ خانه‌ی همسایه‌های جدید هنوز روشن است.",
+     "en": "The new neighbours' light is still on."
+    }
+   ],
+   "symbole": [
+    "den neuen Nachbarn=pDaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k23",
+   "lessonSlug": "adjektivdeklination",
+   "type": "matching",
+   "promptDE": "Welche Endung bekommt das Adjektiv? Ordne zu.",
+   "promptFA": "صفت چه پایانه‌ای می‌گیرد؟ وصل کن.",
+   "promptEN": "Which ending does the adjective take? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "wegen des dicht… Nebels",
+      "right": "-en"
+     },
+     {
+      "left": "wegen dicht… Nebels",
+      "right": "-en"
+     },
+     {
+      "left": "trotz der groß… Kälte",
+      "right": "-en"
+     },
+     {
+      "left": "trotz groß… Kälte",
+      "right": "-er"
+     },
+     {
+      "left": "wegen der steigend… Preise",
+      "right": "-en"
+     },
+     {
+      "left": "wegen steigend… Preise",
+      "right": "-er"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k24",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz des ___ (laut) Weckers hat er weitergeschlafen.",
+    "correctAnswer": "lauten",
+    "alternatives": [
+     "lautes",
+     "lauter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Trotz des lauten Weckers hat er weitergeschlafen.",
+     "fa": "با وجود صدای بلند ساعت به خوابش ادامه داد.",
+     "en": "He went on sleeping despite the loud alarm clock."
+    }
+   ],
+   "symbole": [
+    "des lauten Weckers=mGaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k25",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen eines ___ (technisch) Fehlers hält der Zug.",
+    "correctAnswer": "technischen",
+    "alternatives": [
+     "technisches",
+     "technischer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Wegen eines technischen Fehlers hält der Zug.",
+     "fa": "به خاطر یک نقص فنی قطار ایستاده است.",
+     "en": "The train has stopped because of a technical fault."
+    }
+   ],
+   "symbole": [
+    "eines technischen Fehlers=mGuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k26",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz ___ (schlecht) Wetters sind alle gekommen.",
+    "correctAnswer": "schlechten",
+    "alternatives": [
+     "schlechtes",
+     "schlechter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Trotz schlechten Wetters sind alle gekommen.",
+     "fa": "با وجود هوای بد همه آمده‌اند.",
+     "en": "Everyone came despite the bad weather."
+    }
+   ],
+   "symbole": [
+    "schlechten Wetters=nGen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k27",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen ___ (dringend) Arbeiten bleibt das Bad geschlossen.",
+    "correctAnswer": "dringender",
+    "alternatives": [
+     "dringenden",
+     "dringende"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Wegen dringender Arbeiten bleibt das Bad geschlossen.",
+     "fa": "به خاطر کارهای فوری، استخر بسته می‌ماند.",
+     "en": "The pool will stay closed because of urgent work."
+    }
+   ],
+   "symbole": [
+    "dringender Arbeiten=pGen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k28",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz ___ (groß) Mühe hat es nicht geklappt.",
+    "correctAnswer": "großer",
+    "alternatives": [
+     "großen",
+     "große"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Trotz großer Mühe hat es nicht geklappt.",
+     "fa": "با وجود تلاش زیاد نشد.",
+     "en": "It didn't work out despite a great deal of effort."
+    }
+   ],
+   "symbole": [
+    "großer Mühe=fGen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k29",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ist die Meinung der ___ (jung) Leute.",
+    "correctAnswer": "jungen",
+    "alternatives": [
+     "junge",
+     "junger"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Das ist die Meinung der jungen Leute.",
+     "fa": "این نظر جوان‌هاست.",
+     "en": "That is the opinion of the young people."
+    }
+   ],
+   "symbole": [
+    "der jungen Leute=pGaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k30",
+   "lessonSlug": "adjektivdeklination",
+   "type": "matching",
+   "promptDE": "der, die oder das? Die Endung am Adjektiv verrät es. Ordne zu.",
+   "promptFA": "آرتیکل اسم چیست: der، die یا das؟ پایانه‌ی صفت آن را لو می‌دهد. وصل کن.",
+   "promptEN": "der, die or das? The ending on the adjective tells you. Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Suche kleinen Kühlschrank.",
+      "right": "der"
+     },
+     {
+      "left": "Verkaufe altes Klavier.",
+      "right": "das"
+     },
+     {
+      "left": "Vermiete helle Wohnung.",
+      "right": "die"
+     },
+     {
+      "left": "Trinke gern kalten Apfelsaft.",
+      "right": "der"
+     },
+     {
+      "left": "Heute gibt es selbst gemachtes Eis.",
+      "right": "das"
+     },
+     {
+      "left": "Knusprige Ente für zwei Personen.",
+      "right": "die"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne Artikel trägt das Adjektiv das Signal von der, die, das: -er oder -en, -e, -es.",
+   "erklaerung": [
+    {
+     "fa": "بدون آرتیکل، صفت نشانه‌ی der، die و das را می‌گیرد: -er یا -en، -e، -es.",
+     "en": "Without an article the adjective carries the signal of der, die and das: -er or -en, -e, -es."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k31",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (ungewöhnlich) Einsatz für die Feuerwehr!",
+    "correctAnswer": "Ungewöhnlicher",
+    "alternatives": [
+     "Ungewöhnliche",
+     "Ungewöhnlichen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Ungewöhnlicher Einsatz für die Feuerwehr!",
+     "fa": "مأموریتی عجیب برای آتش‌نشانی!",
+     "en": "Unusual call-out for the fire brigade!"
+    }
+   ],
+   "symbole": [
+    "Ungewöhnlicher Einsatz=mNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k32",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zwei ___ (aufgeregt) Nachbarinnen riefen am Abend an.",
+    "correctAnswer": "aufgeregte",
+    "alternatives": [
+     "aufgeregten",
+     "aufgeregter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Zwei aufgeregte Nachbarinnen riefen am Abend an.",
+     "fa": "شب دو زن همسایه با نگرانی زنگ زدند.",
+     "en": "Two agitated neighbours called in the evening."
+    }
+   ],
+   "symbole": [
+    "aufgeregte Nachbarinnen=pNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k33",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aus einer ___ (still) Wohnung kamen plötzlich Hilferufe.",
+    "correctAnswer": "stillen",
+    "alternatives": [
+     "stille",
+     "stiller"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Aus einer stillen Wohnung kamen plötzlich Hilferufe.",
+     "fa": "از یک آپارتمان ساکت ناگهان فریاد کمک آمد.",
+     "en": "Suddenly cries for help came from a quiet flat."
+    }
+   ],
+   "symbole": [
+    "einer stillen Wohnung=fDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k34",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Männer kletterten mit einer ___ (lang) Leiter auf den Balkon.",
+    "correctAnswer": "langen",
+    "alternatives": [
+     "lange",
+     "langer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Die Männer kletterten mit einer langen Leiter auf den Balkon.",
+     "fa": "مردها با نردبانی بلند به بالکن رفتند.",
+     "en": "The men climbed onto the balcony with a long ladder."
+    }
+   ],
+   "symbole": [
+    "einer langen Leiter=fDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k35",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Im Wohnzimmer saß aber nur ein ___ (bunt) Papagei.",
+    "correctAnswer": "bunter",
+    "alternatives": [
+     "bunte",
+     "bunten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Im Wohnzimmer saß aber nur ein bunter Papagei.",
+     "fa": "اما در اتاق نشیمن فقط یک طوطی رنگارنگ نشسته بود.",
+     "en": "But in the living room there was only a colourful parrot."
+    }
+   ],
+   "symbole": [
+    "ein bunter Papagei=mNuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k36",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das ___ (klug) Tier hatte die Rufe im Fernsehen gelernt.",
+    "correctAnswer": "kluge",
+    "alternatives": [
+     "kluges",
+     "klugen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Das kluge Tier hatte die Rufe im Fernsehen gelernt.",
+     "fa": "این حیوان باهوش فریادها را از تلویزیون یاد گرفته بود.",
+     "en": "The clever animal had learned the cries from television."
+    }
+   ],
+   "symbole": [
+    "Das kluge Tier=nNaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k37",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ (müde) Feuerwehrleute mussten herzlich lachen.",
+    "correctAnswer": "müden",
+    "alternatives": [
+     "müder",
+     "müdes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Die müden Feuerwehrleute mussten herzlich lachen.",
+     "fa": "آتش‌نشان‌های خسته از ته دل خندیدند.",
+     "en": "The tired firefighters couldn't help laughing heartily."
+    }
+   ],
+   "symbole": [
+    "Die müden Feuerwehrleute=pNaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k38",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Besitzer bedankte sich mit ___ (frisch) Kuchen.",
+    "correctAnswer": "frischem",
+    "alternatives": [
+     "frischen",
+     "frischer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Der Besitzer bedankte sich mit frischem Kuchen.",
+     "fa": "صاحبش با کیک تازه تشکر کرد.",
+     "en": "The owner thanked them with fresh cake."
+    }
+   ],
+   "symbole": [
+    "frischem Kuchen=mDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k39",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jetzt kennt die ganze Straße den ___ (frech) Vogel.",
+    "correctAnswer": "frechen",
+    "alternatives": [
+     "freche",
+     "frecher"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Jetzt kennt die ganze Straße den frechen Vogel.",
+     "fa": "حالا همه‌ی خیابان این پرنده‌ی شیطان را می‌شناسند.",
+     "en": "Now the whole street knows the cheeky bird."
+    }
+   ],
+   "symbole": [
+    "den frechen Vogel=mAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k40",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am ___ (letzt) Wochenende waren wir in Salzburg.",
+    "correctAnswer": "letzten",
+    "alternatives": [
+     "letztem",
+     "letzte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Am letzten Wochenende waren wir in Salzburg.",
+     "fa": "آخر هفته‌ی گذشته در زالتسبورگ بودیم.",
+     "en": "We were in Salzburg last weekend."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k41",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Salzburg ist wirklich eine ___ (schön) Stadt.",
+    "correctAnswer": "schöne",
+    "alternatives": [
+     "schönen",
+     "schöner"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Salzburg ist wirklich eine schöne Stadt.",
+     "fa": "زالتسبورگ واقعاً شهر زیبایی است.",
+     "en": "Salzburg really is a beautiful city."
+    }
+   ],
+   "symbole": [
+    "eine schöne Stadt=fNuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k42",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir hatten ein ___ (klein) Zimmer unter dem Dach.",
+    "correctAnswer": "kleines",
+    "alternatives": [
+     "kleine",
+     "kleinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Wir hatten ein kleines Zimmer unter dem Dach.",
+     "fa": "اتاق کوچکی زیر سقف داشتیم.",
+     "en": "We had a small room under the roof."
+    }
+   ],
+   "symbole": [
+    "ein kleines Zimmer=nAuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k43",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Den ___ (ganz) Samstag sind wir durch die Stadt gelaufen.",
+    "correctAnswer": "ganzen",
+    "alternatives": [
+     "ganze",
+     "ganzer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Den ganzen Samstag sind wir durch die Stadt gelaufen.",
+     "fa": "تمام شنبه در شهر راه رفتیم.",
+     "en": "We walked around the city all Saturday."
+    }
+   ],
+   "symbole": [
+    "Den ganzen Samstag=mAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k44",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Mann wollte unbedingt die ___ (alt) Festung sehen.",
+    "correctAnswer": "alte",
+    "alternatives": [
+     "alten",
+     "alter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Mein Mann wollte unbedingt die alte Festung sehen.",
+     "fa": "شوهرم حتماً می‌خواست قلعه‌ی قدیمی را ببیند.",
+     "en": "My husband really wanted to see the old fortress."
+    }
+   ],
+   "symbole": [
+    "die alte Festung=fAaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k45",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe mir ___ (bequem) Schuhe gekauft.",
+    "correctAnswer": "bequeme",
+    "alternatives": [
+     "bequemen",
+     "bequemer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Ich habe mir bequeme Schuhe gekauft.",
+     "fa": "برای خودم کفش راحت خریدم.",
+     "en": "I bought myself comfortable shoes."
+    }
+   ],
+   "symbole": [
+    "bequeme Schuhe=pAen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k46",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mittags haben wir in einem ___ (gemütlich) Gasthaus gegessen.",
+    "correctAnswer": "gemütlichen",
+    "alternatives": [
+     "gemütlichem",
+     "gemütliches"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Mittags haben wir in einem gemütlichen Gasthaus gegessen.",
+     "fa": "ظهر در یک مهمان‌خانه‌ی دنج غذا خوردیم.",
+     "en": "At midday we ate in a cosy inn."
+    }
+   ],
+   "symbole": [
+    "einem gemütlichen Gasthaus=nDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k47",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dort gab es ___ (gebraten) Fisch mit Salat.",
+    "correctAnswer": "gebratenen",
+    "alternatives": [
+     "gebratener",
+     "gebratenem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Dort gab es gebratenen Fisch mit Salat.",
+     "fa": "آنجا ماهی سرخ‌شده با سالاد داشتند.",
+     "en": "They had fried fish with salad there."
+    }
+   ],
+   "symbole": [
+    "gebratenen Fisch=mAyn"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k48",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen der ___ (viel) Touristen mussten wir lange warten.",
+    "correctAnswer": "vielen",
+    "alternatives": [
+     "viele",
+     "vieler"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Wegen der vielen Touristen mussten wir lange warten.",
+     "fa": "به خاطر گردشگرهای زیاد مجبور شدیم مدت زیادی صبر کنیم.",
+     "en": "We had to wait a long time because of the many tourists."
+    }
+   ],
+   "symbole": [
+    "der vielen Touristen=pGaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k49",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend haben wir ___ (klassisch) Musik gehört.",
+    "correctAnswer": "klassische",
+    "alternatives": [
+     "klassischen",
+     "klassischer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Am Abend haben wir klassische Musik gehört.",
+     "fa": "شب موسیقی کلاسیک گوش دادیم.",
+     "en": "In the evening we listened to classical music."
+    }
+   ],
+   "symbole": [
+    "klassische Musik=fAen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k50",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Konzert war in einer ___ (barock) Kirche.",
+    "correctAnswer": "barocken",
+    "alternatives": [
+     "barocke",
+     "barocker"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Das Konzert war in einer barocken Kirche.",
+     "fa": "کنسرت در یک کلیسای باروک بود.",
+     "en": "The concert was in a baroque church."
+    }
+   ],
+   "symbole": [
+    "einer barocken Kirche=fDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k51",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Sonntag hat uns ___ (stark) Regen überrascht.",
+    "correctAnswer": "starker",
+    "alternatives": [
+     "starke",
+     "starken"
+    ]
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Am Sonntag hat uns starker Regen überrascht.",
+     "fa": "یکشنبه باران شدیدی غافلگیرمان کرد.",
+     "en": "On Sunday heavy rain surprised us."
+    }
+   ],
+   "symbole": [
+    "starker Regen=mNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k52",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz des ___ (nass) Wetters war die Stimmung gut.",
+    "correctAnswer": "nassen",
+    "alternatives": [
+     "nasses",
+     "nasse"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Trotz des nassen Wetters war die Stimmung gut.",
+     "fa": "با وجود هوای بارانی حالمان خوب بود.",
+     "en": "The mood was good despite the wet weather."
+    }
+   ],
+   "symbole": [
+    "des nassen Wetters=nGaen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k53",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit ___ (schwer) Beinen sind wir zum Bahnhof gegangen.",
+    "correctAnswer": "schweren",
+    "alternatives": [
+     "schwere",
+     "schwerer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Mit schweren Beinen sind wir zum Bahnhof gegangen.",
+     "fa": "با پاهای خسته به ایستگاه رفتیم.",
+     "en": "We walked to the station with heavy legs."
+    }
+   ],
+   "symbole": [
+    "schweren Beinen=pDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k54",
+   "lessonSlug": "adjektivdeklination",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Adjektiv in der richtigen Form.",
+   "promptFA": "صفت را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the adjective in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nächstes Jahr fahren wir mit unseren ___ (gut) Freunden wieder hin.",
+    "correctAnswer": "guten",
+    "alternatives": [
+     "gute",
+     "guter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Nächstes Jahr fahren wir mit unseren guten Freunden wieder hin.",
+     "fa": "سال آینده با دوستان خوبمان دوباره به آنجا می‌رویم.",
+     "en": "Next year we are going there again with our good friends."
+    }
+   ],
+   "symbole": [
+    "unseren guten Freunden=pDuen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k55",
+   "lessonSlug": "adjektivdeklination",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Unser Zimmer war sehr ruhiges.",
+     "Unser Zimmer war sehr ruhige.",
+     "Unser Zimmer war sehr ruhig."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Nach sein steht das Adjektiv ohne Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از sein صفت پایانه ندارد.",
+     "en": "After sein the adjective has no ending."
+    },
+    {
+     "de": "Unser Zimmer war sehr ruhig.",
+     "fa": "اتاقمان خیلی ساکت بود.",
+     "en": "Our room was very quiet."
+    }
+   ],
+   "symbole": [
+    "Unser Zimmer=nNun"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k56",
+   "lessonSlug": "adjektivdeklination",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Am Ende waren alle zufriedene.",
+     "Am Ende waren alle zufriedenen.",
+     "Am Ende waren alle zufrieden."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Nach sein steht das Adjektiv ohne Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از sein صفت پایانه ندارد.",
+     "en": "After sein the adjective has no ending."
+    },
+    {
+     "de": "Am Ende waren alle zufrieden.",
+     "fa": "آخرش همه راضی بودند.",
+     "en": "In the end everyone was satisfied."
+    }
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k57",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich kaufe das frische Brot.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Ich kaufe frisches Brot."
+   },
+   "explanationAfterAnswerDE": "Akkusativ: maskulin immer -en. Feminin und neutral wie im Nominativ.",
+   "erklaerung": [
+    {
+     "fa": "Akkusativ: مذکر همیشه -en؛ مؤنث و خنثی مثل Nominativ.",
+     "en": "Akkusativ: masculine is always -en; feminine and neuter are the same as in the Nominativ."
+    },
+    {
+     "de": "Ich kaufe frisches Brot.",
+     "fa": "نان تازه می‌خرم.",
+     "en": "I'm buying fresh bread."
+    }
+   ],
+   "symbole": [
+    "frisches Brot=nAen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k58",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der österreichische Käse ist beliebt.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Österreichischer Käse ist beliebt."
+   },
+   "explanationAfterAnswerDE": "Nominativ: Zeigt der Artikel das Genus, reicht -e. Nach ein und ohne Artikel zeigt es das Adjektiv: -er, -es, -e.",
+   "erklaerung": [
+    {
+     "fa": "Nominativ: اگر آرتیکل جنس را نشان بدهد، -e کافی است. بعد از ein و بدون آرتیکل خود صفت نشان می‌دهد: -er، -es، -e.",
+     "en": "Nominativ: if the article shows the gender, -e is enough. After ein and without an article the adjective shows it: -er, -es, -e."
+    },
+    {
+     "de": "Österreichischer Käse ist beliebt.",
+     "fa": "پنیر اتریشی پرطرفدار است.",
+     "en": "Austrian cheese is popular."
+    }
+   ],
+   "symbole": [
+    "Österreichischer Käse=mNen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k59",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er kocht mit der frischen Milch.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Er kocht mit frischer Milch."
+   },
+   "explanationAfterAnswerDE": "Dativ: nach jedem Artikel -en. Ohne Artikel -em, -er, im Plural -en.",
+   "erklaerung": [
+    {
+     "fa": "Dativ: بعد از هر آرتیکل -en. بدون آرتیکل -em، -er و در جمع -en.",
+     "en": "Dativ: -en after any article. Without an article -em, -er and -en in the plural."
+    },
+    {
+     "de": "Er kocht mit frischer Milch.",
+     "fa": "او با شیر تازه آشپزی می‌کند.",
+     "en": "He cooks with fresh milk."
+    }
+   ],
+   "symbole": [
+    "frischer Milch=fDen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k60",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wegen des starken Verkehrs kommen wir später.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Wegen starken Verkehrs kommen wir später."
+   },
+   "explanationAfterAnswerDE": "Genitiv: nach jedem Artikel -en. Ohne Artikel maskulin und neutral auch -en, feminin und Plural -er.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv: بعد از هر آرتیکل -en. بدون آرتیکل، مذکر و خنثی باز هم -en، مؤنث و جمع -er.",
+     "en": "Genitiv: -en after any article. Without an article masculine and neuter also take -en, feminine and plural take -er."
+    },
+    {
+     "de": "Wegen starken Verkehrs kommen wir später.",
+     "fa": "به خاطر ترافیک سنگین دیرتر می‌رسیم.",
+     "en": "We'll be later because of heavy traffic."
+    }
+   ],
+   "symbole": [
+    "starken Verkehrs=mGen"
+   ]
+  },
+  {
+   "id": "ex-adjektivdeklination-k61",
+   "lessonSlug": "adjektivdeklination",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mag die spannenden Filme.",
+    "instructionDE": "Lass den Artikel weg. Schreib den ganzen Satz.",
+    "instructionFA": "آرتیکل را حذف کن. کل جمله را بنویس.",
+    "instructionEN": "Leave out the article. Write the whole sentence.",
+    "correctAnswer": "Ich mag spannende Filme."
+   },
+   "explanationAfterAnswerDE": "Plural: nach die, keine, meine immer -en. Ohne Artikel, auch nach einer Zahl, im Nominativ und Akkusativ -e.",
+   "erklaerung": [
+    {
+     "fa": "جمع: بعد از die، keine و meine همیشه -en. بدون آرتیکل، حتی بعد از عدد، در Nominativ و Akkusativ: -e.",
+     "en": "Plural: always -en after die, keine and meine. Without an article, also after a number, -e in the Nominativ and Akkusativ."
+    },
+    {
+     "de": "Ich mag spannende Filme.",
+     "fa": "فیلم‌های هیجان‌انگیز را دوست دارم.",
+     "en": "I like exciting films."
+    }
+   ],
+   "symbole": [
+    "spannende Filme=pAen"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k1",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Stern, der leuchtet, ist ein ___ Stern.",
+    "correctAnswer": "leuchtender",
+    "alternatives": [
+     "leuchtendes",
+     "geleuchteter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Ein Stern, der leuchtet, ist ein leuchtender Stern.",
+     "fa": "ستاره‌ای که می‌درخشد، ستاره‌ی درخشان است.",
+     "en": "A star that shines is a shining star."
+    }
+   ],
+   "symbole": [
+    "ein leuchtender Stern=mNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k2",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Vulkan, der raucht, ist ein ___ Vulkan.",
+    "correctAnswer": "rauchender",
+    "alternatives": [
+     "rauchendes",
+     "gerauchter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Ein Vulkan, der raucht, ist ein rauchender Vulkan.",
+     "fa": "آتشفشانی که دود می‌کند، آتشفشان دودکننده است.",
+     "en": "A volcano that smokes is a smoking volcano."
+    }
+   ],
+   "symbole": [
+    "ein rauchender Vulkan=mNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k3",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Gäste, die abreisen, sind die ___ Gäste.",
+    "correctAnswer": "abreisenden",
+    "alternatives": [
+     "abreisende",
+     "abgereisten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbare Verben bleiben zusammen: abfahren, abfahrend.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی یک‌تکه می‌ماند: abfahren و abfahrend.",
+     "en": "Separable verbs stay in one piece: abfahren and abfahrend."
+    },
+    {
+     "de": "Die Gäste, die abreisen, sind die abreisenden Gäste.",
+     "fa": "مهمان‌هایی که می‌روند، مهمان‌های در حال رفتن‌اند.",
+     "en": "The guests who are leaving are the departing guests."
+    }
+   ],
+   "symbole": [
+    "die abreisenden Gäste=pNaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k4",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Stadt, die wächst, ist eine ___ Stadt.",
+    "correctAnswer": "wachsende",
+    "alternatives": [
+     "wachsenden",
+     "gewachsene"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Eine Stadt, die wächst, ist eine wachsende Stadt.",
+     "fa": "شهری که رشد می‌کند، شهر در حال رشد است.",
+     "en": "A city that grows is a growing city."
+    }
+   ],
+   "symbole": [
+    "eine wachsende Stadt=fNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k5",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Schnee, der schmilzt, ist ___ Schnee.",
+    "correctAnswer": "schmelzender",
+    "alternatives": [
+     "schmelzende",
+     "geschmolzener"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Schnee, der schmilzt, ist schmelzender Schnee.",
+     "fa": "برفی که آب می‌شود، برف در حال آب شدن است.",
+     "en": "Snow that melts is melting snow."
+    }
+   ],
+   "symbole": [
+    "schmelzender Schnee=mNxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k6",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Telefon, das klingelt, ist ein ___ Telefon.",
+    "correctAnswer": "klingelndes",
+    "alternatives": [
+     "klingelnder",
+     "geklingeltes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Ein Telefon, das klingelt, ist ein klingelndes Telefon.",
+     "fa": "تلفنی که زنگ می‌زند، تلفن در حال زنگ است.",
+     "en": "A phone that rings is a ringing phone."
+    }
+   ],
+   "symbole": [
+    "ein klingelndes Telefon=nNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k7",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Zug, der einfährt, ist der ___ Zug.",
+    "correctAnswer": "einfahrende",
+    "alternatives": [
+     "einfahrender",
+     "eingefahrene"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbare Verben bleiben zusammen: abfahren, abfahrend.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی یک‌تکه می‌ماند: abfahren و abfahrend.",
+     "en": "Separable verbs stay in one piece: abfahren and abfahrend."
+    },
+    {
+     "de": "Der Zug, der einfährt, ist der einfahrende Zug.",
+     "fa": "قطاری که وارد ایستگاه می‌شود، قطار ورودی است.",
+     "en": "The train that is coming in is the incoming train."
+    }
+   ],
+   "symbole": [
+    "der einfahrende Zug=mNaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k8",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seiten, die fehlen, sind ___ Seiten.",
+    "correctAnswer": "fehlende",
+    "alternatives": [
+     "fehlenden",
+     "gefehlte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Seiten, die fehlen, sind fehlende Seiten.",
+     "fa": "صفحه‌هایی که نیستند، صفحه‌های گم‌شده‌اند.",
+     "en": "Pages that are missing are missing pages."
+    }
+   ],
+   "symbole": [
+    "fehlende Seiten=pNxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k9",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Baum, der blüht, ist ein ___ Baum.",
+    "correctAnswer": "blühender",
+    "alternatives": [
+     "blühendes",
+     "geblühter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Ein Baum, der blüht, ist ein blühender Baum.",
+     "fa": "درختی که شکوفه می‌دهد، درخت پرشکوفه است.",
+     "en": "A tree that is in blossom is a blossoming tree."
+    }
+   ],
+   "symbole": [
+    "ein blühender Baum=mNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k10",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Viele allein ___ (erziehen) Eltern brauchen mehr Zeit.",
+    "correctAnswer": "erziehende",
+    "alternatives": [
+     "erziehenden",
+     "erzogene"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Viele allein erziehende Eltern brauchen mehr Zeit.",
+     "fa": "خیلی از پدر یا مادرهای تنها به وقت بیشتری نیاز دارند.",
+     "en": "Many single parents need more time."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k11",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Achte auf Sinn und Endung.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ به معنی و پایانه نگاه کن.",
+   "promptEN": "What goes together? Look at the meaning and the ending.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ein bellender",
+      "right": "Hund"
+     },
+     {
+      "left": "eine schnurrende",
+      "right": "Katze"
+     },
+     {
+      "left": "ein landendes",
+      "right": "Flugzeug"
+     },
+     {
+      "left": "blühende",
+      "right": "Rosen"
+     },
+     {
+      "left": "ein gackerndes",
+      "right": "Huhn"
+     },
+     {
+      "left": "eine tickende",
+      "right": "Uhr"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k12",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Baby schreit.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist ein schreiendes Baby."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist ein schreiendes Baby.",
+     "fa": "این یک بچه‌ی گریان است.",
+     "en": "That is a screaming baby."
+    }
+   ],
+   "symbole": [
+    "ein schreiendes Baby=nNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k13",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Mann gähnt.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist ein gähnender Mann."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist ein gähnender Mann.",
+     "fa": "این مردی است که خمیازه می‌کشد.",
+     "en": "That is a yawning man."
+    }
+   ],
+   "symbole": [
+    "ein gähnender Mann=mNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k14",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Mädchen tanzt.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist ein tanzendes Mädchen."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist ein tanzendes Mädchen.",
+     "fa": "این دختری است که می‌رقصد.",
+     "en": "That is a dancing girl."
+    }
+   ],
+   "symbole": [
+    "ein tanzendes Mädchen=nNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k15",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Tür quietscht.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist eine quietschende Tür."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist eine quietschende Tür.",
+     "fa": "این دری است که جیرجیر می‌کند.",
+     "en": "That is a squeaking door."
+    }
+   ],
+   "symbole": [
+    "eine quietschende Tür=fNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k16",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Schiff sinkt.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist ein sinkendes Schiff."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist ein sinkendes Schiff.",
+     "fa": "این کشتی در حال غرق شدن است.",
+     "en": "That is a sinking ship."
+    }
+   ],
+   "symbole": [
+    "ein sinkendes Schiff=nNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k17",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kerze tropft.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist eine tropfende Kerze."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist eine tropfende Kerze.",
+     "fa": "این شمعی است که چکه می‌کند.",
+     "en": "That is a dripping candle."
+    }
+   ],
+   "symbole": [
+    "eine tropfende Kerze=fNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k18",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Motor qualmt.",
+    "instructionDE": "Sag es mit Partizip I. Beginne mit: Das ist. Schreib den ganzen Satz.",
+    "instructionFA": "با Partizip I بگو. با Das ist شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with the Partizip I. Begin with: Das ist. Write the whole sentence.",
+    "correctAnswer": "Das ist ein qualmender Motor."
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Das ist ein qualmender Motor.",
+     "fa": "این موتوری است که دود می‌کند.",
+     "en": "That is a smoking engine."
+    }
+   ],
+   "symbole": [
+    "ein qualmender Motor=mNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k19",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Mädchen, das singt, ist meine Cousine.",
+    "instructionDE": "Ersetze den Relativsatz durch Partizip I. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی موصولی Partizip I بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with the Partizip I. Write the whole sentence.",
+    "correctAnswer": "Das singende Mädchen ist meine Cousine."
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Das singende Mädchen ist meine Cousine.",
+     "fa": "دختری که می‌خواند دخترخاله‌ی من است.",
+     "en": "The girl who is singing is my cousin."
+    }
+   ],
+   "symbole": [
+    "Das singende Mädchen=nNaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k20",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Bus, der wartet, ist leer.",
+    "instructionDE": "Ersetze den Relativsatz durch Partizip I. Schreib den ganzen Satz.",
+    "instructionFA": "به‌جای جمله‌ی موصولی Partizip I بیاور. کل جمله را بنویس.",
+    "instructionEN": "Replace the relative clause with the Partizip I. Write the whole sentence.",
+    "correctAnswer": "Der wartende Bus ist leer."
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Der wartende Bus ist leer.",
+     "fa": "اتوبوسی که منتظر است خالی است.",
+     "en": "The waiting bus is empty."
+    }
+   ],
+   "symbole": [
+    "Der wartende Bus=mNaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k21",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bei ___ (strahlen) Sonnenschein wanderten wir los.",
+    "correctAnswer": "strahlendem",
+    "alternatives": [
+     "strahlenden",
+     "strahlender"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Bei strahlendem Sonnenschein wanderten wir los.",
+     "fa": "زیر آفتاب درخشان به راه افتادیم.",
+     "en": "We set off walking in bright sunshine."
+    }
+   ],
+   "symbole": [
+    "strahlendem Sonnenschein=mDxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k22",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach einem ___ (anstrengen) Aufstieg waren wir oben.",
+    "correctAnswer": "anstrengenden",
+    "alternatives": [
+     "anstrengendem",
+     "anstrengender"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Nach einem anstrengenden Aufstieg waren wir oben.",
+     "fa": "بعد از یک صعود خسته‌کننده بالا رسیدیم.",
+     "en": "After a strenuous climb we were at the top."
+    }
+   ],
+   "symbole": [
+    "einem anstrengenden Aufstieg=mDuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k23",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Weg standen ___ (duften) Blumen.",
+    "correctAnswer": "duftende",
+    "alternatives": [
+     "duftenden",
+     "duftender"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Am Weg standen duftende Blumen.",
+     "fa": "کنار راه گل‌های خوشبو بود.",
+     "en": "There were fragrant flowers along the path."
+    }
+   ],
+   "symbole": [
+    "duftende Blumen=pNxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k24",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Plötzlich hörten wir ___ (grollen) Donner.",
+    "correctAnswer": "grollenden",
+    "alternatives": [
+     "grollender",
+     "grollende"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Plötzlich hörten wir grollenden Donner.",
+     "fa": "ناگهان صدای غرش رعد را شنیدیم.",
+     "en": "Suddenly we heard rumbling thunder."
+    }
+   ],
+   "symbole": [
+    "grollenden Donner=mAxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k25",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Hütte saßen schon viele ___ (frieren) Wanderer.",
+    "correctAnswer": "frierende",
+    "alternatives": [
+     "frierenden",
+     "gefrorene"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "In der Hütte saßen schon viele frierende Wanderer.",
+     "fa": "در کلبه کوهنوردهای زیادی که سردشان بود نشسته بودند.",
+     "en": "Many shivering hikers were already sitting in the hut."
+    }
+   ],
+   "symbole": [
+    "frierende Wanderer=pNxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k26",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Wirt brachte uns ___ (dampfen) Suppe.",
+    "correctAnswer": "dampfende",
+    "alternatives": [
+     "dampfenden",
+     "dampfender"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Der Wirt brachte uns dampfende Suppe.",
+     "fa": "صاحب کلبه برایمان سوپی آورد که از آن بخار بلند می‌شد.",
+     "en": "The landlord brought us steaming soup."
+    }
+   ],
+   "symbole": [
+    "dampfende Suppe=fAxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k27",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann liefen wir zu der sich langsam ___ (schließen) Tür der Seilbahn.",
+    "correctAnswer": "schließenden",
+    "alternatives": [
+     "schließende",
+     "geschlossenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Partizip I = Infinitiv + d + Adjektivendung: lachen, lachend, ein lachendes Kind.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I یعنی مصدر + d + پایانه‌ی صفت.",
+     "en": "Partizip I is the infinitive + d + an adjective ending."
+    },
+    {
+     "de": "Dann liefen wir zu der sich langsam schließenden Tür der Seilbahn.",
+     "fa": "بعد به طرف در تله‌کابین که کم‌کم بسته می‌شد دویدیم.",
+     "en": "Then we ran to the slowly closing door of the cable car."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k28",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Leider konnten wir der ___ (abfahren) Gondel nur noch winken.",
+    "correctAnswer": "abfahrenden",
+    "alternatives": [
+     "abfahrende",
+     "abgefahrenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Trennbare Verben bleiben zusammen: abfahren, abfahrend.",
+   "erklaerung": [
+    {
+     "fa": "فعل جداشدنی یک‌تکه می‌ماند: abfahren و abfahrend.",
+     "en": "Separable verbs stay in one piece: abfahren and abfahrend."
+    },
+    {
+     "de": "Leider konnten wir der abfahrenden Gondel nur noch winken.",
+     "fa": "متأسفانه فقط توانستیم برای کابینی که می‌رفت دست تکان بدهیم.",
+     "en": "Unfortunately we could only wave to the departing gondola."
+    }
+   ],
+   "symbole": [
+    "der abfahrenden Gondel=fDaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k29",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es war trotzdem ein ___ (spannen) Tag.",
+    "correctAnswer": "spannender",
+    "alternatives": [
+     "spannende",
+     "spannendes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Einige Partizipien sind normale Adjektive geworden: spannend, anstrengend, dringend. Sie dürfen nach sein stehen.",
+   "erklaerung": [
+    {
+     "fa": "بعضی از Partizipها صفت معمولی شده‌اند، مثل spannend، anstrengend و dringend، و بعد از sein هم می‌آیند.",
+     "en": "Some participles have become normal adjectives, like spannend, anstrengend and dringend. They can also stand after sein."
+    },
+    {
+     "de": "Es war trotzdem ein spannender Tag.",
+     "fa": "با این حال روز هیجان‌انگیزی بود.",
+     "en": "It was an exciting day all the same."
+    }
+   ],
+   "symbole": [
+    "ein spannender Tag=mNuen"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k30",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich höre ___ (kreischen) Möwen.",
+    "correctAnswer": "kreischende",
+    "alternatives": [
+     "kreischenden",
+     "gekreischte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Ich höre kreischende Möwen.",
+     "fa": "صدای مرغ‌های دریایی را می‌شنوم که جیغ می‌کشند.",
+     "en": "I can hear screeching gulls."
+    }
+   ],
+   "symbole": [
+    "kreischende Möwen=pAxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k31",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Überall liegen ___ (schlafen) Leute.",
+    "correctAnswer": "schlafende",
+    "alternatives": [
+     "schlafenden",
+     "geschlafene"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Überall liegen schlafende Leute.",
+     "fa": "همه‌جا آدم‌هایی خوابیده‌اند.",
+     "en": "There are sleeping people lying everywhere."
+    }
+   ],
+   "symbole": [
+    "schlafende Leute=pNxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k32",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein ___ (spielen) Kind baut eine Burg.",
+    "correctAnswer": "spielendes",
+    "alternatives": [
+     "spielender",
+     "gespieltes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Ein spielendes Kind baut eine Burg.",
+     "fa": "بچه‌ای که بازی می‌کند یک قلعه می‌سازد.",
+     "en": "A playing child is building a castle."
+    }
+   ],
+   "symbole": [
+    "Ein spielendes Kind=nNuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k33",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Eimer steht neben seiner ___ (lesen) Mutter.",
+    "correctAnswer": "lesenden",
+    "alternatives": [
+     "lesende",
+     "gelesenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Der Eimer steht neben seiner lesenden Mutter.",
+     "fa": "سطل کنار مادرش است که کتاب می‌خواند.",
+     "en": "The bucket is next to his mother, who is reading."
+    }
+   ],
+   "symbole": [
+    "seiner lesenden Mutter=fDuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k34",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Mann läuft mit einem ___ (bellen) Hund vorbei.",
+    "correctAnswer": "bellenden",
+    "alternatives": [
+     "bellendem",
+     "gebellten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Ein Mann läuft mit einem bellenden Hund vorbei.",
+     "fa": "مردی با سگی که پارس می‌کند رد می‌شود.",
+     "en": "A man runs past with a barking dog."
+    }
+   ],
+   "symbole": [
+    "einem bellenden Hund=mDuxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k35",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit der ___ (steigen) Flut kommt das Wasser immer näher.",
+    "correctAnswer": "steigenden",
+    "alternatives": [
+     "steigende",
+     "gestiegenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Mit der steigenden Flut kommt das Wasser immer näher.",
+     "fa": "با بالا آمدن مد، آب نزدیک‌تر می‌شود.",
+     "en": "With the rising tide the water is coming closer and closer."
+    }
+   ],
+   "symbole": [
+    "der steigenden Flut=fDaxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k36",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Partizip I mit der richtigen Endung.",
+   "promptFA": "Partizip I را با پایانه‌ی درست در جای خالی بگذار.",
+   "promptEN": "Fill in the Partizip I with the right ending.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aus einem langsam ___ (fahren) Eiswagen kommt Musik.",
+    "correctAnswer": "fahrenden",
+    "alternatives": [
+     "fahrendem",
+     "gefahrenen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Aus einem langsam fahrenden Eiswagen kommt Musik.",
+     "fa": "از یک ماشین بستنی‌فروشی که آهسته می‌رود موسیقی می‌آید.",
+     "en": "Music is coming from a slowly moving ice cream van."
+    }
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k37",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "multipleChoice",
+   "promptDE": "„Ich sehe badende Kinder und kreischende Möwen.“ Wo bin ich?",
+   "promptFA": "من کجا هستم؟",
+   "promptEN": "Where am I?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "am Strand",
+     "im Stau",
+     "im Theater"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Nomen tut es selbst, und zwar gerade jetzt.",
+   "erklaerung": [
+    {
+     "fa": "خود اسم این کار را می‌کند، همین حالا.",
+     "en": "The noun itself is doing it, right at that moment."
+    },
+    {
+     "de": "Ich sehe badende Kinder und kreischende Möwen.",
+     "fa": "بچه‌هایی را می‌بینم که در آب‌اند و مرغ‌های دریایی که جیغ می‌کشند.",
+     "en": "I can see children in the water and screeching gulls."
+    }
+   ],
+   "symbole": [
+    "badende Kinder=pAxn"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k38",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Das Kind schläft gerade.",
+     "Das Kind ist gerade schlafend.",
+     "Das Kind ist gerade schlafende."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Das Partizip I steht vor dem Nomen. Nach sein benutzt man das normale Verb.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I قبل از اسم می‌آید؛ به‌جای آن بعد از فاعل، خود فعل صرف می‌شود.",
+     "en": "Partizip I stands before the noun. Otherwise you simply use the verb."
+    },
+    {
+     "de": "Das Kind schläft gerade.",
+     "fa": "بچه الان خوابیده است.",
+     "en": "The child is sleeping right now."
+    }
+   ],
+   "symbole": [
+    "Das Kind=nNan"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k39",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Frau dort ist jeden Tag joggend.",
+     "Die Frau dort ist jeden Tag joggende.",
+     "Die Frau dort joggt jeden Tag."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Das Partizip I steht vor dem Nomen. Nach sein benutzt man das normale Verb.",
+   "erklaerung": [
+    {
+     "fa": "Partizip I قبل از اسم می‌آید؛ به‌جای آن بعد از فاعل، خود فعل صرف می‌شود.",
+     "en": "Partizip I stands before the noun. Otherwise you simply use the verb."
+    },
+    {
+     "de": "Die Frau dort joggt jeden Tag.",
+     "fa": "آن خانم هر روز می‌دود.",
+     "en": "The woman over there jogs every day."
+    }
+   ],
+   "symbole": [
+    "Die Frau=fNan"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k40",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Der Brief an das Amt ist dringende.",
+     "Der Brief an das Amt ist dringend.",
+     "Der Brief an das Amt ist dringender."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Einige Partizipien sind normale Adjektive geworden: spannend, anstrengend, dringend. Sie dürfen nach sein stehen.",
+   "erklaerung": [
+    {
+     "fa": "بعضی از Partizipها صفت معمولی شده‌اند، مثل spannend، anstrengend و dringend، و بعد از sein هم می‌آیند.",
+     "en": "Some participles have become normal adjectives, like spannend, anstrengend and dringend. They can also stand after sein."
+    },
+    {
+     "de": "Der Brief an das Amt ist dringend.",
+     "fa": "نامه به اداره فوری است.",
+     "en": "The letter to the office is urgent."
+    }
+   ],
+   "symbole": [
+    "Der Brief=mNan"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k41",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort kann hier nach sein stehen? Ergänze.",
+   "promptFA": "کدام کلمه می‌تواند اینجا بعد از sein بیاید؟ کامل کن.",
+   "promptEN": "Which word can stand after sein here? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Krimi war bis zum Schluss ___.",
+    "correctAnswer": "spannend",
+    "alternatives": [
+     "lesend",
+     "liegend"
+    ]
+   },
+   "explanationAfterAnswerDE": "Einige Partizipien sind normale Adjektive geworden: spannend, anstrengend, dringend. Sie dürfen nach sein stehen.",
+   "erklaerung": [
+    {
+     "fa": "بعضی از Partizipها صفت معمولی شده‌اند، مثل spannend، anstrengend و dringend، و بعد از sein هم می‌آیند.",
+     "en": "Some participles have become normal adjectives, like spannend, anstrengend and dringend. They can also stand after sein."
+    },
+    {
+     "de": "Der Krimi war bis zum Schluss spannend.",
+     "fa": "این داستان جنایی تا آخر هیجان‌انگیز بود.",
+     "en": "The crime story was exciting right to the end."
+    }
+   ],
+   "symbole": [
+    "spannend=adjektiv_grundform"
+   ]
+  },
+  {
+   "id": "ex-partizipien-als-adjektive-k42",
+   "lessonSlug": "partizipien-als-adjektive",
+   "type": "fillBlank",
+   "promptDE": "Welches Wort kann hier nach sein stehen? Ergänze.",
+   "promptFA": "کدام کلمه می‌تواند اینجا بعد از sein بیاید؟ کامل کن.",
+   "promptEN": "Which word can stand after sein here? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Umzug war für alle sehr ___.",
+    "correctAnswer": "anstrengend",
+    "alternatives": [
+     "tragend",
+     "fahrend"
+    ]
+   },
+   "explanationAfterAnswerDE": "Einige Partizipien sind normale Adjektive geworden: spannend, anstrengend, dringend. Sie dürfen nach sein stehen.",
+   "erklaerung": [
+    {
+     "fa": "بعضی از Partizipها صفت معمولی شده‌اند، مثل spannend، anstrengend و dringend، و بعد از sein هم می‌آیند.",
+     "en": "Some participles have become normal adjectives, like spannend, anstrengend and dringend. They can also stand after sein."
+    },
+    {
+     "de": "Der Umzug war für alle sehr anstrengend.",
+     "fa": "اسباب‌کشی برای همه خیلی خسته‌کننده بود.",
+     "en": "The move was very tiring for everyone."
+    }
+   ],
+   "symbole": [
+    "anstrengend=adjektiv_grundform"
    ]
   }
  ]

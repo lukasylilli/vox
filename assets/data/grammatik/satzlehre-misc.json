@@ -1350,7 +1350,7 @@
      "headingDE": "kein bekommt Endungen wie ein",
      "headingFA": "kein مثل ein پایان می‌گیرد",
      "headingEN": "kein takes endings like ein",
-     "bodyDE": "Nominativ: kein Mann, keine Frau, kein Kind, keine Kinder. Akkusativ: nur maskulin anders – keinen Mann. «Kein» steht direkt vor dem Nomen.",
+     "bodyDE": "Nominativ: kein Mann, keine Frau, kein Kind, keine Kinder. Akkusativ: nur maskulin anders – keinen Mann. «Kein» steht vor dem Nomen. Steht ein Adjektiv dabei, kommt «kein» vor das Adjektiv: kein dickes Buch.",
      "teile": [
       {
        "fa": "در Akkusativ فقط der عوض می‌شود:",
@@ -1370,6 +1370,18 @@
        "de": "Er hat **kein** Geld.",
        "fa": "او پول ندارد.",
        "en": "He has no money."
+      },
+      {
+       "fa": "اگر صفت هم باشد، kein قبل از صفت می‌آید:",
+       "en": "If there is an adjective, kein stands before it:"
+      },
+      {
+       "de": "Das ist **kein** gutes Foto.",
+       "fa": "این عکس خوبی نیست.",
+       "en": "That is not a good photo.",
+       "symbole": [
+        "kein gutes Foto=nNuen"
+       ]
       },
       {
        "de": "Ich habe nicht Hunger.",
@@ -1595,7 +1607,7 @@
      "headingDE": "niemand, nichts, nie, nirgendwo",
      "headingFA": "هیچ‌کس، هیچ‌چیز، هیچ‌وقت، هیچ‌جا",
      "headingEN": "nobody, nothing, never, nowhere",
-     "bodyDE": "niemand ist das Gegenteil von jemand, nichts von etwas, nie von immer oder oft, nirgendwo von irgendwo. In einem Satz steht nur eine Verneinung.",
+     "bodyDE": "niemand ist das Gegenteil von jemand, nichts von etwas und alles, nie von immer oder oft, nirgendwo von irgendwo. In einem Satz steht nur eine Verneinung.",
      "teile": [
       {
        "fa": "در فارسی «هیچ‌کس نیامد» دو منفی دارد، در آلمانی فقط یکی:",
@@ -1615,6 +1627,29 @@
        "de": "Er hat **nie** Zeit.",
        "fa": "او هیچ‌وقت وقت ندارد.",
        "en": "He never has time."
+      },
+      {
+       "fa": "جفت‌های مخالف:",
+       "en": "The opposites:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "alle, jemand · niemand",
+         "fa": "همه، کسی · هیچ‌کس",
+         "en": "everyone, someone · no one"
+        },
+        {
+         "de": "alles, etwas · nichts",
+         "fa": "همه‌چیز، چیزی · هیچ‌چیز",
+         "en": "everything, something · nothing"
+        },
+        {
+         "de": "immer, oft · nie",
+         "fa": "همیشه، اغلب · هیچ‌وقت",
+         "en": "always, often · never"
+        }
+       ]
       },
       {
        "de": "Niemand ist nicht gekommen.",

@@ -3154,15 +3154,117 @@
      ]
     },
     {
+     "id": "block-4",
+     "headingDE": "wegen oder trotz: Grund oder Gegensatz?",
+     "headingFA": "wegen یا trotz: دلیل یا تضاد؟",
+     "headingEN": "wegen or trotz: reason or contrast?",
+     "bodyDE": "wegen + Nomen sagt dasselbe wie weil + Satz. trotz + Nomen sagt dasselbe wie obwohl + Satz. während + Nomen: zwei Dinge laufen zur gleichen Zeit.",
+     "teile": [
+      {
+       "fa": "یک موقعیت، دو نتیجه. wegen دلیل را می‌گوید، همان چیزی که با weil می‌گویی:",
+       "en": "One situation, two results. wegen gives the reason, just as weil does:"
+      },
+      {
+       "de": "**Wegen des Staus** kommt er zu spät.",
+       "fa": "به خاطر ترافیک دیر می‌رسد.",
+       "en": "He is late because of the traffic jam.",
+       "symbole": [
+        "Wegen des Staus=praep_genitiv+mGan"
+       ]
+      },
+      {
+       "de": "Er kommt zu spät, **weil** Stau ist.",
+       "fa": "دیر می‌رسد، چون ترافیک است.",
+       "en": "He is late because there is a traffic jam.",
+       "symbole": [
+        "weil=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "کلمه‌ی trotz نتیجه‌ای خلاف انتظار می‌آورد، مثل obwohl:",
+       "en": "trotz introduces a result you would not expect, just like obwohl:"
+      },
+      {
+       "de": "**Trotz des Staus** kommt sie pünktlich.",
+       "fa": "با وجود ترافیک سر وقت می‌رسد.",
+       "en": "She arrives on time despite the traffic jam.",
+       "symbole": [
+        "Trotz des Staus=praep_genitiv+mGan"
+       ]
+      },
+      {
+       "de": "Sie kommt pünktlich, **obwohl** Stau ist.",
+       "fa": "با اینکه ترافیک است، سر وقت می‌رسد.",
+       "en": "She arrives on time although there is a traffic jam.",
+       "symbole": [
+        "obwohl=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "بعد از حرف اضافه فقط اسم می‌آید، بدون فعل. بعد از weil و obwohl یک جمله با فعل می‌آید.",
+       "en": "A preposition is followed by a noun only. weil and obwohl are followed by a clause with a verb."
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "innerhalb und außerhalb: Ort und Zeit",
+     "headingFA": "innerhalb و außerhalb: مکان و زمان",
+     "headingEN": "innerhalb and außerhalb: place and time",
+     "bodyDE": "Beide haben zwei Bedeutungen: Ort (in einem Bereich oder nicht) und Zeit (in einem Zeitraum oder nicht). Das Nomen dahinter zeigt, was gemeint ist.",
+     "teile": [
+      {
+       "fa": "هر دو کلمه هم برای مکان‌اند و هم برای زمان. اسم بعدی نشان می‌دهد کدام منظور است. مکان:",
+       "en": "Both words work for place and for time. The noun after them shows which one is meant. Place:"
+      },
+      {
+       "de": "**Innerhalb der Klinik** trägt sie eine weiße Hose.",
+       "fa": "داخل بیمارستان شلوار سفید می‌پوشد.",
+       "en": "Inside the clinic she wears white trousers.",
+       "symbole": [
+        "Innerhalb der Klinik=praep_genitiv+fGan"
+       ]
+      },
+      {
+       "de": "**Außerhalb der Klinik** trägt sie am liebsten Jeans.",
+       "fa": "بیرون از بیمارستان بیشتر از همه جین می‌پوشد.",
+       "en": "Outside the clinic she likes wearing jeans best.",
+       "symbole": [
+        "Außerhalb der Klinik=praep_genitiv+fGan"
+       ]
+      },
+      {
+       "fa": "زمان:",
+       "en": "Time:"
+      },
+      {
+       "de": "**Innerhalb eines Jahres** hat er zweimal den Job gewechselt.",
+       "fa": "ظرف یک سال دو بار کارش را عوض کرد.",
+       "en": "He changed jobs twice within a year.",
+       "symbole": [
+        "Innerhalb eines Jahres=praep_genitiv+nGun"
+       ]
+      },
+      {
+       "de": "**Außerhalb der Besuchszeiten** kommt niemand auf die Station.",
+       "fa": "بیرون از ساعت ملاقات هیچ‌کس وارد بخش نمی‌شود.",
+       "en": "Nobody gets onto the ward outside visiting hours.",
+       "symbole": [
+        "Außerhalb der Besuchszeiten=praep_genitiv+pGan"
+       ]
+      }
+     ]
+    },
+    {
      "id": "block-3",
      "headingDE": "Im Gespräch und mit Pronomen",
      "headingFA": "در گفت‌وگو و با ضمیر",
      "headingEN": "In conversation and with pronouns",
-     "bodyDE": "Nach wegen hört man im Gespräch oft den Dativ. In der Prüfung schreibt man besser den Genitiv. Mit Pronomen heißt es meinetwegen, deinetwegen.",
+     "bodyDE": "Nach wegen, trotz und während hört man im Gespräch oft den Dativ. In der Prüfung schreibt man besser den Genitiv. Mit Pronomen heißt es meinetwegen, deinetwegen.",
      "teile": [
       {
-       "fa": "در گفت‌وگو:",
-       "en": "In conversation:"
+       "fa": "بعد از wegen، trotz و während در گفت‌وگو خیلی وقت‌ها Dativ می‌شنوی. در نوشته و امتحان Genitiv بنویس:",
+       "en": "In conversation you often hear the Dativ after wegen, trotz and während. In writing and in exams use the Genitiv:"
       },
       {
        "de": "**Wegen dem Regen** bleiben wir hier.",
@@ -3258,6 +3360,61 @@
    ],
    "tables": [
     {
+     "id": "table-2",
+     "titleDE": "Was sagt die Präposition?",
+     "titleFA": "حرف اضافه چه می‌گوید؟",
+     "titleEN": "What does the preposition say?",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "ähnlich wie"
+     ],
+     "rows": [
+      {
+       "rowLabel": "während",
+       "cells": [
+        "Zeit, gleichzeitig",
+        "während + Satz"
+       ]
+      },
+      {
+       "rowLabel": "wegen",
+       "cells": [
+        "Grund",
+        "weil"
+       ]
+      },
+      {
+       "rowLabel": "trotz",
+       "cells": [
+        "Gegensatz",
+        "obwohl"
+       ]
+      },
+      {
+       "rowLabel": "statt",
+       "cells": [
+        "Ersatz",
+        "nicht … sondern"
+       ]
+      },
+      {
+       "rowLabel": "innerhalb",
+       "cells": [
+        "Ort oder Zeit",
+        "in"
+       ]
+      },
+      {
+       "rowLabel": "außerhalb",
+       "cells": [
+        "Ort oder Zeit",
+        "nicht in"
+       ]
+      }
+     ]
+    },
+    {
      "id": "table-1",
      "titleDE": "wegen mit allen Artikeln",
      "titleFA": "wegen با همه‌ی آرتیکل‌ها",
@@ -3311,7 +3468,63 @@
     "ex-praepositionen-genitiv-5",
     "ex-praepositionen-genitiv-6",
     "ex-praepositionen-genitiv-7",
-    "ex-praepositionen-genitiv-8"
+    "ex-praepositionen-genitiv-8",
+    "ex-praepositionen-genitiv-k1",
+    "ex-praepositionen-genitiv-k2",
+    "ex-praepositionen-genitiv-k3",
+    "ex-praepositionen-genitiv-k4",
+    "ex-praepositionen-genitiv-k5",
+    "ex-praepositionen-genitiv-k6",
+    "ex-praepositionen-genitiv-k7",
+    "ex-praepositionen-genitiv-k8",
+    "ex-praepositionen-genitiv-k9",
+    "ex-praepositionen-genitiv-k10",
+    "ex-praepositionen-genitiv-k11",
+    "ex-praepositionen-genitiv-k12",
+    "ex-praepositionen-genitiv-k13",
+    "ex-praepositionen-genitiv-k14",
+    "ex-praepositionen-genitiv-k15",
+    "ex-praepositionen-genitiv-k16",
+    "ex-praepositionen-genitiv-k17",
+    "ex-praepositionen-genitiv-k18",
+    "ex-praepositionen-genitiv-k19",
+    "ex-praepositionen-genitiv-k20",
+    "ex-praepositionen-genitiv-k21",
+    "ex-praepositionen-genitiv-k22",
+    "ex-praepositionen-genitiv-k23",
+    "ex-praepositionen-genitiv-k24",
+    "ex-praepositionen-genitiv-k25",
+    "ex-praepositionen-genitiv-k26",
+    "ex-praepositionen-genitiv-k27",
+    "ex-praepositionen-genitiv-k28",
+    "ex-praepositionen-genitiv-k29",
+    "ex-praepositionen-genitiv-k30",
+    "ex-praepositionen-genitiv-k31",
+    "ex-praepositionen-genitiv-k32",
+    "ex-praepositionen-genitiv-k33",
+    "ex-praepositionen-genitiv-k34",
+    "ex-praepositionen-genitiv-k35",
+    "ex-praepositionen-genitiv-k36",
+    "ex-praepositionen-genitiv-k37",
+    "ex-praepositionen-genitiv-k38",
+    "ex-praepositionen-genitiv-k39",
+    "ex-praepositionen-genitiv-k40",
+    "ex-praepositionen-genitiv-k41",
+    "ex-praepositionen-genitiv-k42",
+    "ex-praepositionen-genitiv-k43",
+    "ex-praepositionen-genitiv-k44",
+    "ex-praepositionen-genitiv-k45",
+    "ex-praepositionen-genitiv-k46",
+    "ex-praepositionen-genitiv-k47",
+    "ex-praepositionen-genitiv-k48",
+    "ex-praepositionen-genitiv-k49",
+    "ex-praepositionen-genitiv-k50",
+    "ex-praepositionen-genitiv-k51",
+    "ex-praepositionen-genitiv-k52",
+    "ex-praepositionen-genitiv-k53",
+    "ex-praepositionen-genitiv-k54",
+    "ex-praepositionen-genitiv-k55",
+    "ex-praepositionen-genitiv-k56"
    ]
   },
   {
@@ -4431,6 +4644,47 @@
    "parentSlug": null,
    "explanationBlocks": [
     {
+     "id": "block-4",
+     "headingDE": "vor und nach: früher oder später",
+     "headingFA": "vor و nach: زودتر یا دیرتر",
+     "headingEN": "vor and nach: earlier or later",
+     "bodyDE": "vor + Dativ: früher als die Uhrzeit oder das Ereignis. nach + Dativ: später. Fünf vor zwölf bedeutet auch: Es ist höchste Zeit.",
+     "teile": [
+      {
+       "fa": "برای ساعت و برای هر اتفاقی؛ vor یعنی قبل و nach یعنی بعد، هر دو با Dativ:",
+       "en": "For the clock and for any event: vor means before, nach means after, both with the Dativ:"
+      },
+      {
+       "de": "Es ist zehn **vor** neun.",
+       "fa": "ده دقیقه به نه است.",
+       "en": "It is ten to nine."
+      },
+      {
+       "de": "Es ist zehn **nach** neun.",
+       "fa": "نه و ده دقیقه است.",
+       "en": "It is ten past nine."
+      },
+      {
+       "de": "**Vor dem** Training trinke ich Wasser, **nach dem** Training dusche ich.",
+       "fa": "قبل از تمرین آب می‌خورم، بعد از تمرین دوش می‌گیرم.",
+       "en": "I drink water before training and have a shower after training.",
+       "symbole": [
+        "Vor dem Training=praep_wechsel+nDan",
+        "nach dem Training=praep_dativ+nDan"
+       ]
+      },
+      {
+       "fa": "یک اصطلاح معروف: «پنج دقیقه به دوازده» یعنی کار خیلی فوری است، و «پنج دقیقه بعد از دوازده» یعنی دیگر دیر شده:",
+       "en": "A common expression: five to twelve means something is very urgent, five past twelve means it is already too late:"
+      },
+      {
+       "de": "Wir müssen sofort etwas tun, es ist **fünf vor zwölf**.",
+       "fa": "باید فوراً کاری بکنیم، وقت خیلی تنگ است.",
+       "en": "We have to do something at once; time is running out."
+      }
+     ]
+    },
+    {
      "id": "block-1",
      "headingDE": "Dauer und Grenze einer Zeit",
      "headingFA": "مدت و مرز زمان",
@@ -4519,6 +4773,126 @@
        "fa": "",
        "en": "",
        "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "vor einem Jahr oder seit einem Jahr?",
+     "headingFA": "vor یا seit؟",
+     "headingEN": "vor or seit?",
+     "bodyDE": "vor + Dativ nennt einen Zeitpunkt, der vorbei ist, oft mit Perfekt oder Präteritum. seit + Dativ nennt eine Dauer bis jetzt, meistens mit Präsens.",
+     "teile": [
+      {
+       "fa": "یک لحظه‌ی تمام‌شده: vor، فعل در گذشته. مدتی که هنوز ادامه دارد: seit، فعل در زمان حال:",
+       "en": "A finished moment: vor, with the verb in the past. A period still going on: seit, with the verb in the present:"
+      },
+      {
+       "de": "**Vor einem Jahr** habe ich den Hund bekommen.",
+       "fa": "یک سال پیش این سگ را گرفتم.",
+       "en": "I got the dog a year ago.",
+       "symbole": [
+        "Vor einem Jahr=praep_wechsel+nDun"
+       ]
+      },
+      {
+       "de": "**Seit einem Jahr** habe ich einen Hund.",
+       "fa": "یک سال است که سگ دارم.",
+       "en": "I have had a dog for a year.",
+       "symbole": [
+        "Seit einem Jahr=praep_dativ+nDun"
+       ]
+      },
+      {
+       "de": "Seit einem Jahr habe ich den Hund bekommen.",
+       "fa": "",
+       "en": "",
+       "richtig": false
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "bei oder während?",
+     "headingFA": "bei یا während؟",
+     "headingEN": "bei or während?",
+     "bodyDE": "bei + Dativ sagt: wenn das passiert. Mit einem Verb als Nomen heißt es beim. während + Genitiv betont die ganze Dauer: Zwei Dinge laufen parallel. Beim Sprechen hört man nach während auch den Dativ.",
+     "teile": [
+      {
+       "fa": "کلمه‌ی bei یعنی «وقتی که»، بیشتر با فعلی که اسم شده:",
+       "en": "bei means when, mostly with a verb used as a noun:"
+      },
+      {
+       "de": "**Beim Aufräumen** finde ich immer alte Fotos.",
+       "fa": "موقع مرتب کردن همیشه عکس‌های قدیمی پیدا می‌کنم.",
+       "en": "I always find old photos when tidying up.",
+       "analyse": [
+        {
+         "de": "beim",
+         "fa": "bei + dem",
+         "en": "bei + dem"
+        }
+       ],
+       "symbole": [
+        "Beim Aufräumen=praep_artikel_dativ:n+nDv"
+       ]
+      },
+      {
+       "fa": "همان معنی با جمله‌ی wenn:",
+       "en": "The same with a wenn clause:"
+      },
+      {
+       "de": "**Wenn** ich aufräume, finde ich immer alte Fotos.",
+       "fa": "وقتی مرتب می‌کنم، همیشه عکس‌های قدیمی پیدا می‌کنم.",
+       "en": "When I tidy up I always find old photos.",
+       "symbole": [
+        "Wenn=konnektor_unterordnend"
+       ]
+      },
+      {
+       "fa": "کلمه‌ی während یعنی در تمام آن مدت، دو کار کنار هم:",
+       "en": "während means for that whole time, with two things side by side:"
+      },
+      {
+       "de": "**Während des Aufräumens** läuft das Radio.",
+       "fa": "در تمام مدت مرتب کردن رادیو روشن است.",
+       "en": "The radio is on the whole time while tidying up.",
+       "symbole": [
+        "Während des Aufräumens=praep_genitiv+nGav"
+       ]
+      },
+      {
+       "fa": "در گفت‌وگو بعد از während گاهی Dativ می‌شنوی؛ در نوشته و امتحان Genitiv بنویس.",
+       "en": "In conversation you sometimes hear the Dativ after während; in writing and in exams use the Genitiv."
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Ein Zeitraum: innerhalb und außerhalb",
+     "headingFA": "یک بازه‌ی زمانی: innerhalb و außerhalb",
+     "headingEN": "A period of time: innerhalb and außerhalb",
+     "bodyDE": "innerhalb + Genitiv: in diesem Zeitraum. außerhalb + Genitiv: davor oder danach. Typische Nomen: die Öffnungszeiten, die Sprechstunde, die Woche, das Jahr.",
+     "teile": [
+      {
+       "fa": "ساعت کاری، هفته یا سال یک بازه است. داخل آن innerhalb و قبل یا بعد از آن außerhalb، هر دو با Genitiv:",
+       "en": "Opening hours, a week or a year are periods. innerhalb is inside them, außerhalb before or after them, both with the Genitiv:"
+      },
+      {
+       "de": "**Innerhalb der Öffnungszeiten** brauchen Sie keinen Termin.",
+       "fa": "در ساعت کاری نیازی به وقت قبلی ندارید.",
+       "en": "You do not need an appointment during opening hours.",
+       "symbole": [
+        "Innerhalb der Öffnungszeiten=praep_genitiv+pGan"
+       ]
+      },
+      {
+       "de": "**Außerhalb der Öffnungszeiten** schreiben Sie uns bitte eine Mail.",
+       "fa": "بیرون از ساعت کاری لطفاً برای ما ایمیل بنویسید.",
+       "en": "Outside opening hours please send us an email.",
+       "symbole": [
+        "Außerhalb der Öffnungszeiten=praep_genitiv+pGan"
+       ]
       }
      ]
     },
@@ -4654,6 +5028,20 @@
        ]
       },
       {
+       "rowLabel": "seit",
+       "cells": [
+        "Dativ",
+        "seit einem Jahr"
+       ]
+      },
+      {
+       "rowLabel": "bei",
+       "cells": [
+        "Dativ",
+        "beim Essen"
+       ]
+      },
+      {
        "rowLabel": "während",
        "cells": [
         "Genitiv",
@@ -4685,7 +5073,8 @@
     }
    ],
    "relatedSlugs": [
-    "lokale-temporale-praepositionen"
+    "lokale-temporale-praepositionen",
+    "praepositionen-genitiv"
    ],
    "exerciseSlugs": [
     "ex-ort-zeit-genauer-1",
@@ -4695,7 +5084,50 @@
     "ex-ort-zeit-genauer-5",
     "ex-ort-zeit-genauer-6",
     "ex-ort-zeit-genauer-7",
-    "ex-ort-zeit-genauer-8"
+    "ex-ort-zeit-genauer-8",
+    "ex-ort-zeit-genauer-k1",
+    "ex-ort-zeit-genauer-k2",
+    "ex-ort-zeit-genauer-k3",
+    "ex-ort-zeit-genauer-k4",
+    "ex-ort-zeit-genauer-k5",
+    "ex-ort-zeit-genauer-k6",
+    "ex-ort-zeit-genauer-k7",
+    "ex-ort-zeit-genauer-k8",
+    "ex-ort-zeit-genauer-k9",
+    "ex-ort-zeit-genauer-k10",
+    "ex-ort-zeit-genauer-k11",
+    "ex-ort-zeit-genauer-k12",
+    "ex-ort-zeit-genauer-k13",
+    "ex-ort-zeit-genauer-k14",
+    "ex-ort-zeit-genauer-k15",
+    "ex-ort-zeit-genauer-k16",
+    "ex-ort-zeit-genauer-k17",
+    "ex-ort-zeit-genauer-k18",
+    "ex-ort-zeit-genauer-k19",
+    "ex-ort-zeit-genauer-k20",
+    "ex-ort-zeit-genauer-k21",
+    "ex-ort-zeit-genauer-k22",
+    "ex-ort-zeit-genauer-k23",
+    "ex-ort-zeit-genauer-k24",
+    "ex-ort-zeit-genauer-k25",
+    "ex-ort-zeit-genauer-k26",
+    "ex-ort-zeit-genauer-k27",
+    "ex-ort-zeit-genauer-k28",
+    "ex-ort-zeit-genauer-k29",
+    "ex-ort-zeit-genauer-k30",
+    "ex-ort-zeit-genauer-k31",
+    "ex-ort-zeit-genauer-k32",
+    "ex-ort-zeit-genauer-k33",
+    "ex-ort-zeit-genauer-k34",
+    "ex-ort-zeit-genauer-k35",
+    "ex-ort-zeit-genauer-k36",
+    "ex-ort-zeit-genauer-k37",
+    "ex-ort-zeit-genauer-k38",
+    "ex-ort-zeit-genauer-k39",
+    "ex-ort-zeit-genauer-k40",
+    "ex-ort-zeit-genauer-k41",
+    "ex-ort-zeit-genauer-k42",
+    "ex-ort-zeit-genauer-k43"
    ]
   },
   {
@@ -25615,6 +26047,3143 @@
      "fa": "می‌رویم خانه.",
      "en": "We're going home."
     }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k1",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Während der Operation",
+      "right": "schläft der Patient."
+     },
+     {
+      "left": "Während des Starts",
+      "right": "müssen alle im Flugzeug sitzen bleiben."
+     },
+     {
+      "left": "Während des Films",
+      "right": "knistert jemand mit der Popcorntüte."
+     },
+     {
+      "left": "Während der Regenzeit",
+      "right": "steht der Fluss sehr hoch."
+     },
+     {
+      "left": "Während des Zähneputzens",
+      "right": "kann man schlecht sprechen."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k2",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Wegen des Nebels",
+      "right": "sieht man das andere Ufer nicht."
+     },
+     {
+      "left": "Wegen der Grippe",
+      "right": "liegt sie seit Tagen im Bett."
+     },
+     {
+      "left": "Wegen ihres Babys",
+      "right": "schlafen die Eltern nur wenig."
+     },
+     {
+      "left": "Wegen des Streiks",
+      "right": "fährt heute keine U-Bahn."
+     },
+     {
+      "left": "Wegen der guten Note",
+      "right": "ist er richtig stolz."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k3",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "matching",
+   "promptDE": "Was passt zusammen? Ordne zu.",
+   "promptFA": "کدام‌ها به هم می‌خورند؟ وصل کن.",
+   "promptEN": "What goes together? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Trotz des Weckers",
+      "right": "habe ich verschlafen."
+     },
+     {
+      "left": "Trotz der Diät",
+      "right": "wiegt er mehr als vorher."
+     },
+     {
+      "left": "Trotz des Regenschirms",
+      "right": "bin ich ganz nass geworden."
+     },
+     {
+      "left": "Trotz der roten Ampel",
+      "right": "ist das Auto weitergefahren."
+     },
+     {
+      "left": "Trotz seiner Flugangst",
+      "right": "fliegt er jedes Jahr nach Kanada."
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    }
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k4",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir kommen wegen ___ (der Stau) zu spät.",
+    "correctAnswer": "des Staus",
+    "alternatives": [
+     "des Stau",
+     "der Staus"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Wir kommen wegen des Staus zu spät.",
+     "fa": "به خاطر ترافیک دیر می‌رسیم.",
+     "en": "We'll be late because of the traffic jam."
+    }
+   ],
+   "symbole": [
+    "wegen des Staus=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k5",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Außerhalb ___ (das Dorf) gibt es nur Felder.",
+    "correctAnswer": "des Dorfes",
+    "alternatives": [
+     "der Dorf",
+     "des Dorf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Außerhalb des Dorfes gibt es nur Felder.",
+     "fa": "بیرون روستا فقط مزرعه هست.",
+     "en": "Outside the village there are only fields."
+    }
+   ],
+   "symbole": [
+    "Außerhalb des Dorfes=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k6",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Während ___ (die Pause) gehe ich kurz raus.",
+    "correctAnswer": "der Pause",
+    "alternatives": [
+     "des Pause",
+     "die Pausen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Während der Pause gehe ich kurz raus.",
+     "fa": "موقع استراحت کمی می‌روم بیرون.",
+     "en": "During the break I go outside for a moment."
+    }
+   ],
+   "symbole": [
+    "Während der Pause=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k7",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Innerhalb ___ (eine Stunde) war die Pizza da.",
+    "correctAnswer": "einer Stunde",
+    "alternatives": [
+     "eines Stunde",
+     "eines Stundes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Innerhalb einer Stunde war die Pizza da.",
+     "fa": "ظرف یک ساعت پیتزا رسید.",
+     "en": "The pizza was there within an hour."
+    }
+   ],
+   "symbole": [
+    "Innerhalb einer Stunde=praep_genitiv+fGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k8",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz ___ (mein Husten) gehe ich zur Arbeit.",
+    "correctAnswer": "meines Hustens",
+    "alternatives": [
+     "meiner Hustens",
+     "meines Husten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Trotz meines Hustens gehe ich zur Arbeit.",
+     "fa": "با وجود سرفه‌ام سر کار می‌روم.",
+     "en": "I'm going to work in spite of my cough."
+    }
+   ],
+   "symbole": [
+    "Trotz meines Hustens=praep_genitiv+mGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k9",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen ___ (seine Tochter) hat er mit dem Rauchen aufgehört.",
+    "correctAnswer": "seiner Tochter",
+    "alternatives": [
+     "seines Tochter",
+     "seiner Tochters"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Wegen seiner Tochter hat er mit dem Rauchen aufgehört.",
+     "fa": "به خاطر دخترش سیگار را ترک کرد.",
+     "en": "He gave up smoking because of his daughter."
+    }
+   ],
+   "symbole": [
+    "Wegen seiner Tochter=praep_genitiv+fGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k10",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Während ___ (das Gespräch) klingelte es an der Tür.",
+    "correctAnswer": "des Gesprächs",
+    "alternatives": [
+     "der Gespräch",
+     "des Gespräch"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Während des Gesprächs klingelte es an der Tür.",
+     "fa": "وسط گفت‌وگو زنگ در را زدند.",
+     "en": "The doorbell rang during the conversation."
+    }
+   ],
+   "symbole": [
+    "Während des Gesprächs=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k11",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Innerhalb ___ (das Gebäude) sind Hunde verboten.",
+    "correctAnswer": "des Gebäudes",
+    "alternatives": [
+     "der Gebäudes",
+     "des Gebäude"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Innerhalb des Gebäudes sind Hunde verboten.",
+     "fa": "داخل ساختمان آوردن سگ ممنوع است.",
+     "en": "Dogs are not allowed inside the building."
+    }
+   ],
+   "symbole": [
+    "Innerhalb des Gebäudes=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k12",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Außerhalb ___ (die Saison) sind die Hotels halb leer.",
+    "correctAnswer": "der Saison",
+    "alternatives": [
+     "des Saison",
+     "der Saisons"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Außerhalb der Saison sind die Hotels halb leer.",
+     "fa": "خارج از فصل سفر، هتل‌ها نیمه‌خالی‌اند.",
+     "en": "Outside the season the hotels are half empty."
+    }
+   ],
+   "symbole": [
+    "Außerhalb der Saison=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k13",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze den Artikel und das Nomen im Genitiv.",
+   "promptFA": "آرتیکل و اسم را در Genitiv در جای خالی بگذار.",
+   "promptEN": "Fill in the article and the noun in the Genitiv.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz ___ (die Warnungen) ging er ins Wasser.",
+    "correctAnswer": "der Warnungen",
+    "alternatives": [
+     "des Warnungen",
+     "des Warnungens"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Trotz der Warnungen ging er ins Wasser.",
+     "fa": "با وجود هشدارها توی آب رفت.",
+     "en": "He went into the water despite the warnings."
+    }
+   ],
+   "symbole": [
+    "Trotz der Warnungen=praep_genitiv+pGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k14",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich mag meinen Job ___ der schlechten Bezahlung.",
+    "correctAnswer": "trotz",
+    "alternatives": [
+     "wegen",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Ich mag meinen Job trotz der schlechten Bezahlung.",
+     "fa": "با وجود حقوق کم، کارم را دوست دارم.",
+     "en": "I like my job despite the poor pay."
+    }
+   ],
+   "symbole": [
+    "trotz=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k15",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der Bauarbeiten vor dem Haus kann ich kaum schlafen.",
+    "correctAnswer": "Wegen",
+    "alternatives": [
+     "Trotz",
+     "Statt"
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Wegen der Bauarbeiten vor dem Haus kann ich kaum schlafen.",
+     "fa": "به خاطر ساخت‌وساز جلوی خانه به‌سختی می‌خوابم.",
+     "en": "I can hardly sleep because of the building work in front of the house."
+    }
+   ],
+   "symbole": [
+    "Wegen=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k16",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ des Konzerts darf man nicht fotografieren.",
+    "correctAnswer": "Während",
+    "alternatives": [
+     "Trotz",
+     "Statt"
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    },
+    {
+     "de": "Während des Konzerts darf man nicht fotografieren.",
+     "fa": "موقع کنسرت نباید عکس گرفت.",
+     "en": "You must not take photos during the concert."
+    }
+   ],
+   "symbole": [
+    "Während=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k17",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Viele Familien verlassen die Innenstadt ___ der hohen Mieten.",
+    "correctAnswer": "wegen",
+    "alternatives": [
+     "trotz",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Viele Familien verlassen die Innenstadt wegen der hohen Mieten.",
+     "fa": "خیلی از خانواده‌ها به خاطر اجاره‌های بالا از مرکز شهر می‌روند.",
+     "en": "Many families are leaving the city centre because of the high rents."
+    }
+   ],
+   "symbole": [
+    "wegen=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k18",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist ___ ihrer neuen Stelle nach Graz gezogen.",
+    "correctAnswer": "wegen",
+    "alternatives": [
+     "trotz",
+     "statt"
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Sie ist wegen ihrer neuen Stelle nach Graz gezogen.",
+     "fa": "او به خاطر کار تازه‌اش به گراتس رفته است.",
+     "en": "She moved to Graz because of her new job."
+    }
+   ],
+   "symbole": [
+    "wegen=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k19",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir hatten ___ des schlechten Wetters einen schönen Tag.",
+    "correctAnswer": "trotz",
+    "alternatives": [
+     "wegen",
+     "statt"
+    ]
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Wir hatten trotz des schlechten Wetters einen schönen Tag.",
+     "fa": "با وجود هوای بد، روز خوبی داشتیم.",
+     "en": "We had a lovely day despite the bad weather."
+    }
+   ],
+   "symbole": [
+    "trotz=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k20",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat ___ der ganzen Sitzung kein Wort gesagt.",
+    "correctAnswer": "während",
+    "alternatives": [
+     "trotz",
+     "statt"
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    },
+    {
+     "de": "Er hat während der ganzen Sitzung kein Wort gesagt.",
+     "fa": "در تمام جلسه یک کلمه هم حرف نزد.",
+     "en": "He didn't say a word during the whole meeting."
+    }
+   ],
+   "symbole": [
+    "während=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k21",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Welche Präposition passt zum Sinn? Ergänze.",
+   "promptFA": "کدام حرف اضافه به معنی جمله می‌خورد؟ کامل کن.",
+   "promptEN": "Which preposition fits the meaning? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Museum bleibt heute ___ eines Wasserschadens geschlossen.",
+    "correctAnswer": "wegen",
+    "alternatives": [
+     "trotz",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Das Museum bleibt heute wegen eines Wasserschadens geschlossen.",
+     "fa": "موزه امروز به خاطر خسارت آب بسته است.",
+     "en": "The museum is closed today because of water damage."
+    }
+   ],
+   "symbole": [
+    "wegen=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k22",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "wegen · das Glatteis · alle Autos fahren langsam",
+    "instructionDE": "Bilde einen Satz und beginne mit der Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز و با حرف اضافه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence and begin with the preposition. Write the whole sentence.",
+    "correctAnswer": "Wegen des Glatteises fahren alle Autos langsam."
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Wegen des Glatteises fahren alle Autos langsam.",
+     "fa": "به خاطر یخ‌زدگی، همه‌ی ماشین‌ها آهسته می‌روند.",
+     "en": "All the cars are driving slowly because of the black ice."
+    }
+   ],
+   "symbole": [
+    "Wegen des Glatteises=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k23",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "während · das Kochen · ich höre Radio",
+    "instructionDE": "Bilde einen Satz und beginne mit der Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز و با حرف اضافه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence and begin with the preposition. Write the whole sentence.",
+    "correctAnswer": "Während des Kochens höre ich Radio."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    },
+    {
+     "de": "Während des Kochens höre ich Radio.",
+     "fa": "موقع آشپزی رادیو گوش می‌دهم.",
+     "en": "I listen to the radio while cooking."
+    }
+   ],
+   "symbole": [
+    "Während des Kochens=praep_genitiv+nGav"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k24",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "trotz · ihr Fieber · sie kommt zur Arbeit",
+    "instructionDE": "Bilde einen Satz und beginne mit der Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز و با حرف اضافه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence and begin with the preposition. Write the whole sentence.",
+    "correctAnswer": "Trotz ihres Fiebers kommt sie zur Arbeit."
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz ihres Fiebers kommt sie zur Arbeit.",
+     "fa": "با وجود تبش سر کار می‌آید.",
+     "en": "She comes to work despite her fever."
+    }
+   ],
+   "symbole": [
+    "Trotz ihres Fiebers=praep_genitiv+nGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k25",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "innerhalb · die Altstadt · man darf nur zu Fuß gehen",
+    "instructionDE": "Bilde einen Satz und beginne mit der Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز و با حرف اضافه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence and begin with the preposition. Write the whole sentence.",
+    "correctAnswer": "Innerhalb der Altstadt darf man nur zu Fuß gehen."
+   },
+   "explanationAfterAnswerDE": "innerhalb + Genitiv: im Bereich oder in der Zeit, nicht darüber hinaus.",
+   "erklaerung": [
+    {
+     "fa": "بعد از innerhalb حالت Genitiv می‌آید: داخل یک محدوده یا یک زمان.",
+     "en": "innerhalb takes the Genitiv: inside an area or within a period of time."
+    },
+    {
+     "de": "Innerhalb der Altstadt darf man nur zu Fuß gehen.",
+     "fa": "داخل بافت قدیمی شهر فقط می‌شود پیاده رفت.",
+     "en": "Inside the old town you may only go on foot."
+    }
+   ],
+   "symbole": [
+    "Innerhalb der Altstadt=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k26",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "außerhalb · die Sprechstunde · der Arzt ist nicht erreichbar",
+    "instructionDE": "Bilde einen Satz und beginne mit der Präposition. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله بساز و با حرف اضافه شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence and begin with the preposition. Write the whole sentence.",
+    "correctAnswer": "Außerhalb der Sprechstunde ist der Arzt nicht erreichbar."
+   },
+   "explanationAfterAnswerDE": "außerhalb + Genitiv: nicht in diesem Bereich oder nicht in dieser Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از außerhalb حالت Genitiv می‌آید: بیرون از یک محدوده یا یک زمان.",
+     "en": "außerhalb takes the Genitiv: outside an area or outside a period of time."
+    },
+    {
+     "de": "Außerhalb der Sprechstunde ist der Arzt nicht erreichbar.",
+     "fa": "بیرون از ساعت مطب نمی‌شود با پزشک تماس گرفت.",
+     "en": "The doctor cannot be reached outside surgery hours."
+    }
+   ],
+   "symbole": [
+    "Außerhalb der Sprechstunde=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k27",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Weil es neblig ist, landet das Flugzeug in Linz. (der Nebel)",
+    "instructionDE": "Sag es mit wegen und dem Nomen. Beginne mit Wegen. Schreib den ganzen Satz.",
+    "instructionFA": "با wegen و اسم داخل پرانتز بگو. با Wegen شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with wegen and the noun. Begin with Wegen. Write the whole sentence.",
+    "correctAnswer": "Wegen des Nebels landet das Flugzeug in Linz."
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Wegen des Nebels landet das Flugzeug in Linz.",
+     "fa": "به خاطر مه، هواپیما در لینتس فرود می‌آید.",
+     "en": "Because of the fog the plane is landing in Linz."
+    }
+   ],
+   "symbole": [
+    "Wegen des Nebels=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k28",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Weil es einen Unfall gab, ist die Straße gesperrt. (ein Unfall)",
+    "instructionDE": "Sag es mit wegen und dem Nomen. Beginne mit Wegen. Schreib den ganzen Satz.",
+    "instructionFA": "با wegen و اسم داخل پرانتز بگو. با Wegen شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with wegen and the noun. Begin with Wegen. Write the whole sentence.",
+    "correctAnswer": "Wegen eines Unfalls ist die Straße gesperrt."
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Wegen eines Unfalls ist die Straße gesperrt.",
+     "fa": "به خاطر یک تصادف، خیابان بسته است.",
+     "en": "The road is closed because of an accident."
+    }
+   ],
+   "symbole": [
+    "Wegen eines Unfalls=praep_genitiv+mGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k29",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Obwohl die Nachbarn Lärm machen, schläft das Baby. (der Lärm)",
+    "instructionDE": "Sag es mit trotz und dem Nomen. Beginne mit Trotz. Schreib den ganzen Satz.",
+    "instructionFA": "با trotz و اسم داخل پرانتز بگو. با Trotz شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with trotz and the noun. Begin with Trotz. Write the whole sentence.",
+    "correctAnswer": "Trotz des Lärms schläft das Baby."
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz des Lärms schläft das Baby.",
+     "fa": "با وجود سروصدا بچه خوابیده است.",
+     "en": "The baby is sleeping despite the noise."
+    }
+   ],
+   "symbole": [
+    "Trotz des Lärms=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k30",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Obwohl er eine Verletzung hat, spielt er weiter. (die Verletzung)",
+    "instructionDE": "Sag es mit trotz und dem Nomen. Beginne mit Trotz. Schreib den ganzen Satz.",
+    "instructionFA": "با trotz و اسم داخل پرانتز بگو. با Trotz شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with trotz and the noun. Begin with Trotz. Write the whole sentence.",
+    "correctAnswer": "Trotz der Verletzung spielt er weiter."
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz der Verletzung spielt er weiter.",
+     "fa": "با وجود مصدومیت به بازی ادامه می‌دهد.",
+     "en": "He keeps playing despite the injury."
+    }
+   ],
+   "symbole": [
+    "Trotz der Verletzung=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k31",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (die Hitze) trägt er eine dicke Jacke.",
+    "correctAnswer": "Trotz der Hitze",
+    "alternatives": [
+     "Wegen der Hitze",
+     "Trotz des Hitze"
+    ]
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz der Hitze trägt er eine dicke Jacke.",
+     "fa": "با وجود گرما کاپشن کلفت پوشیده است.",
+     "en": "He is wearing a thick jacket despite the heat."
+    }
+   ],
+   "symbole": [
+    "Trotz der Hitze=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k32",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (die Hitze) bleiben heute alle im Schatten.",
+    "correctAnswer": "Wegen der Hitze",
+    "alternatives": [
+     "Trotz der Hitze",
+     "Wegen des Hitze"
+    ]
+   },
+   "explanationAfterAnswerDE": "wegen + Genitiv nennt den Grund, wie weil.",
+   "erklaerung": [
+    {
+     "fa": "بعد از wegen حالت Genitiv می‌آید و دلیل را می‌گوید، مثل weil.",
+     "en": "wegen takes the Genitiv and gives the reason, like weil."
+    },
+    {
+     "de": "Wegen der Hitze bleiben heute alle im Schatten.",
+     "fa": "به خاطر گرما امروز همه توی سایه می‌مانند.",
+     "en": "Everyone is staying in the shade today because of the heat."
+    }
+   ],
+   "symbole": [
+    "Wegen der Hitze=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k33",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Ticket gilt nur ___ (das Stadtgebiet).",
+    "correctAnswer": "innerhalb des Stadtgebiets",
+    "alternatives": [
+     "während des Stadtgebiets",
+     "innerhalb der Stadtgebiet"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb + Genitiv: im Bereich oder in der Zeit, nicht darüber hinaus.",
+   "erklaerung": [
+    {
+     "fa": "بعد از innerhalb حالت Genitiv می‌آید: داخل یک محدوده یا یک زمان.",
+     "en": "innerhalb takes the Genitiv: inside an area or within a period of time."
+    },
+    {
+     "de": "Das Ticket gilt nur innerhalb des Stadtgebiets.",
+     "fa": "این بلیت فقط داخل محدوده‌ی شهر معتبر است.",
+     "en": "The ticket is only valid within the city area."
+    }
+   ],
+   "symbole": [
+    "innerhalb des Stadtgebiets=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k34",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (die Landung) müssen Sie angeschnallt bleiben.",
+    "correctAnswer": "Während der Landung",
+    "alternatives": [
+     "Trotz der Landung",
+     "Während des Landung"
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    },
+    {
+     "de": "Während der Landung müssen Sie angeschnallt bleiben.",
+     "fa": "موقع فرود باید کمربندتان بسته بماند.",
+     "en": "You must keep your seat belt fastened during landing."
+    }
+   ],
+   "symbole": [
+    "Während der Landung=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k35",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (der Erfolg) ist sie bescheiden geblieben.",
+    "correctAnswer": "Trotz des Erfolgs",
+    "alternatives": [
+     "Außerhalb des Erfolgs",
+     "Trotz der Erfolg"
+    ]
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz des Erfolgs ist sie bescheiden geblieben.",
+     "fa": "با وجود موفقیت، فروتن مانده است.",
+     "en": "She has stayed modest despite her success."
+    }
+   ],
+   "symbole": [
+    "Trotz des Erfolgs=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k36",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (die Bürozeiten) meldet sich nur der Anrufbeantworter.",
+    "correctAnswer": "Außerhalb der Bürozeiten",
+    "alternatives": [
+     "Innerhalb der Bürozeiten",
+     "Außerhalb des Bürozeiten"
+    ]
+   },
+   "explanationAfterAnswerDE": "außerhalb + Genitiv: nicht in diesem Bereich oder nicht in dieser Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از außerhalb حالت Genitiv می‌آید: بیرون از یک محدوده یا یک زمان.",
+     "en": "außerhalb takes the Genitiv: outside an area or outside a period of time."
+    },
+    {
+     "de": "Außerhalb der Bürozeiten meldet sich nur der Anrufbeantworter.",
+     "fa": "بیرون از ساعت اداری فقط پیام‌گیر جواب می‌دهد.",
+     "en": "Outside office hours you only get the answering machine."
+    }
+   ],
+   "symbole": [
+    "Außerhalb der Bürozeiten=praep_genitiv+pGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k37",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Präposition und das Nomen in der richtigen Form.",
+   "promptFA": "حرف اضافه و اسم را با شکل درست در جای خالی بگذار.",
+   "promptEN": "Fill in the preposition and the noun in the right form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ (der Vortrag) hat niemand gehustet.",
+    "correctAnswer": "Während des Vortrags",
+    "alternatives": [
+     "Statt des Vortrags",
+     "Während der Vortrag"
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: zwei Dinge passieren zur gleichen Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از während حالت Genitiv می‌آید: دو کار هم‌زمان‌اند.",
+     "en": "während takes the Genitiv: two things happen at the same time."
+    },
+    {
+     "de": "Während des Vortrags hat niemand gehustet.",
+     "fa": "در طول سخنرانی هیچ‌کس سرفه نکرد.",
+     "en": "Nobody coughed during the talk."
+    }
+   ],
+   "symbole": [
+    "Während des Vortrags=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k38",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In ___ Küche (die Küche) stehen noch überall Kartons.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "des",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "In der Küche stehen noch überall Kartons.",
+     "fa": "در آشپزخانه هنوز همه‌جا کارتن است.",
+     "en": "There are still boxes all over the kitchen."
+    }
+   ],
+   "symbole": [
+    "In der Küche=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k39",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf ___ Boden (der Boden) liegt eine Matratze.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "des",
+     "die"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Auf dem Boden liegt eine Matratze.",
+     "fa": "روی زمین یک تشک هست.",
+     "en": "There is a mattress on the floor."
+    }
+   ],
+   "symbole": [
+    "Auf dem Boden=praep_wechsel+mDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k40",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wegen ___ Umzugs (der Umzug) habe ich drei Tage frei.",
+    "correctAnswer": "des",
+    "alternatives": [
+     "der",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Wegen des Umzugs habe ich drei Tage frei.",
+     "fa": "به خاطر اسباب‌کشی سه روز مرخصی دارم.",
+     "en": "I have three days off because of the move."
+    }
+   ],
+   "symbole": [
+    "Wegen des Umzugs=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k41",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich wohne jetzt mit ___ Freundin (eine Freundin) zusammen.",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eines",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Ich wohne jetzt mit einer Freundin zusammen.",
+     "fa": "حالا با یکی از دوستانم هم‌خانه‌ام.",
+     "en": "I now share a flat with a friend."
+    }
+   ],
+   "symbole": [
+    "mit einer Freundin=praep_dativ+fDun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k42",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Außerhalb ___ Wohnung (die Wohnung) darf ich nichts abstellen.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "des",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Außerhalb der Wohnung darf ich nichts abstellen.",
+     "fa": "بیرون از خانه اجازه ندارم چیزی بگذارم.",
+     "en": "I'm not allowed to leave anything outside the flat."
+    }
+   ],
+   "symbole": [
+    "Außerhalb der Wohnung=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k43",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor ___ Haus (das Haus) steht der Umzugswagen.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "des",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Vor dem Haus steht der Umzugswagen.",
+     "fa": "جلوی خانه کامیون اسباب‌کشی ایستاده است.",
+     "en": "The removal van is in front of the house."
+    }
+   ],
+   "symbole": [
+    "Vor dem Haus=praep_wechsel+nDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k44",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Während ___ Arbeit (die Arbeit) hören wir laut Musik.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "des",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Während der Arbeit hören wir laut Musik.",
+     "fa": "موقع کار با صدای بلند موسیقی گوش می‌دهیم.",
+     "en": "We listen to loud music while we work."
+    }
+   ],
+   "symbole": [
+    "Während der Arbeit=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k45",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach ___ Essen (das Essen) machen wir weiter.",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "des",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Nach dem Essen machen wir weiter.",
+     "fa": "بعد از غذا ادامه می‌دهیم.",
+     "en": "We'll carry on after the meal."
+    }
+   ],
+   "symbole": [
+    "Nach dem Essen=praep_dativ+nDav"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k46",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotz ___ Treppen (die Treppen) sind alle gut gelaunt.",
+    "correctAnswer": "der",
+    "alternatives": [
+     "des",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Trotz der Treppen sind alle gut gelaunt.",
+     "fa": "با وجود پله‌ها همه سرحال‌اند.",
+     "en": "Everyone is in a good mood despite the stairs."
+    }
+   ],
+   "symbole": [
+    "Trotz der Treppen=praep_genitiv+pGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k47",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Genitiv oder Dativ? Ergänze den Artikel.",
+   "promptFA": "اینجا Genitiv می‌آید یا Dativ؟ آرتیکل را کامل کن.",
+   "promptEN": "Genitiv or Dativ? Fill in the article.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Innerhalb ___ Tages (ein Tag) war alles fertig.",
+    "correctAnswer": "eines",
+    "alternatives": [
+     "einem",
+     "einer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Innerhalb eines Tages war alles fertig.",
+     "fa": "ظرف یک روز همه‌چیز آماده شد.",
+     "en": "Everything was finished within a day."
+    }
+   ],
+   "symbole": [
+    "Innerhalb eines Tages=praep_genitiv+mGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k48",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Wegen des Geburtstags gibt es heute Kuchen.",
+     "Wegen des Geburtstag gibt es heute Kuchen.",
+     "Wegen der Geburtstags gibt es heute Kuchen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Wegen des Geburtstags gibt es heute Kuchen.",
+     "fa": "به خاطر تولد، امروز کیک داریم.",
+     "en": "There is cake today because of the birthday."
+    }
+   ],
+   "symbole": [
+    "Wegen des Geburtstags=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k49",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Über dem Sofa hängt ein altes Bild.",
+     "Über dem Sofas hängt ein altes Bild.",
+     "Über des Sofas hängt ein altes Bild."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Über dem Sofa hängt ein altes Bild.",
+     "fa": "بالای مبل یک تابلوی قدیمی آویزان است.",
+     "en": "An old picture hangs above the sofa."
+    }
+   ],
+   "symbole": [
+    "Über dem Sofa=praep_wechsel+nDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k50",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Außerhalb dem Zimmers ist es kalt.",
+     "Außerhalb des Zimmers ist es kalt.",
+     "Außerhalb des Zimmer ist es kalt."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Genitiv maskulin und neutral: des oder eines, das Nomen mit -s oder -es.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مذکر و خنثی: des یا eines، و اسم با -s یا -es.",
+     "en": "Genitiv, masculine and neuter: des or eines, and the noun with -s or -es."
+    },
+    {
+     "de": "Außerhalb des Zimmers ist es kalt.",
+     "fa": "بیرون اتاق سرد است.",
+     "en": "It is cold outside the room."
+    }
+   ],
+   "symbole": [
+    "Außerhalb des Zimmers=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k51",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Vor des Theaters warten viele Leute.",
+     "Vor dem Theater warten viele Leute.",
+     "Vor dem Theaters warten viele Leute."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "in, auf, über und vor auf die Frage wo, dazu mit und nach: Dativ. Das Nomen bekommt im Singular keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بعد از in، auf، über و vor با سؤال wo، و همیشه بعد از mit و nach، حالت Dativ می‌آید؛ اسم مفرد پایانه نمی‌گیرد.",
+     "en": "in, auf, über and vor with the question wo, and always mit and nach, take the Dativ. The singular noun has no ending."
+    },
+    {
+     "de": "Vor dem Theater warten viele Leute.",
+     "fa": "جلوی تئاتر آدم‌های زیادی منتظرند.",
+     "en": "Many people are waiting in front of the theatre."
+    }
+   ],
+   "symbole": [
+    "Vor dem Theater=praep_wechsel+nDan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k52",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Trotz der Müdigkeit arbeitet sie weiter.",
+     "Trotz des Müdigkeit arbeitet sie weiter.",
+     "Trotz der Müdigkeits arbeitet sie weiter."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Genitiv feminin und Plural: der oder einer, das Nomen bleibt gleich.",
+   "erklaerung": [
+    {
+     "fa": "Genitiv برای مؤنث و جمع: der یا einer، و خود اسم عوض نمی‌شود.",
+     "en": "Genitiv, feminine and plural: der or einer, and the noun stays the same."
+    },
+    {
+     "de": "Trotz der Müdigkeit arbeitet sie weiter.",
+     "fa": "با وجود خستگی به کار ادامه می‌دهد.",
+     "en": "She keeps working despite being tired."
+    }
+   ],
+   "symbole": [
+    "Trotz der Müdigkeit=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k53",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "„Innerhalb eines Monats hat er Schwimmen gelernt.“ Was sagt die Präposition hier?",
+   "promptFA": "حرف اضافه اینجا چه چیزی را می‌گوید؟",
+   "promptEN": "What does the preposition express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zeit",
+     "Ort",
+     "Grund"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "innerhalb + Genitiv: im Bereich oder in der Zeit, nicht darüber hinaus.",
+   "erklaerung": [
+    {
+     "fa": "بعد از innerhalb حالت Genitiv می‌آید: داخل یک محدوده یا یک زمان.",
+     "en": "innerhalb takes the Genitiv: inside an area or within a period of time."
+    },
+    {
+     "de": "Innerhalb eines Monats hat er Schwimmen gelernt.",
+     "fa": "ظرف یک ماه شنا یاد گرفت.",
+     "en": "He learned to swim within a month."
+    }
+   ],
+   "symbole": [
+    "Innerhalb eines Monats=praep_genitiv+mGun"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k54",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "„Innerhalb des Parks ist Radfahren verboten.“ Was sagt die Präposition hier?",
+   "promptFA": "حرف اضافه اینجا چه چیزی را می‌گوید؟",
+   "promptEN": "What does the preposition express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zeit",
+     "Ort",
+     "Grund"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "innerhalb + Genitiv: im Bereich oder in der Zeit, nicht darüber hinaus.",
+   "erklaerung": [
+    {
+     "fa": "بعد از innerhalb حالت Genitiv می‌آید: داخل یک محدوده یا یک زمان.",
+     "en": "innerhalb takes the Genitiv: inside an area or within a period of time."
+    },
+    {
+     "de": "Innerhalb des Parks ist Radfahren verboten.",
+     "fa": "داخل پارک دوچرخه‌سواری ممنوع است.",
+     "en": "Cycling is forbidden inside the park."
+    }
+   ],
+   "symbole": [
+    "Innerhalb des Parks=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k55",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "„Außerhalb des Hauses raucht er manchmal.“ Was sagt die Präposition hier?",
+   "promptFA": "حرف اضافه اینجا چه چیزی را می‌گوید؟",
+   "promptEN": "What does the preposition express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Zeit",
+     "Ort",
+     "Gegensatz"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "außerhalb + Genitiv: nicht in diesem Bereich oder nicht in dieser Zeit.",
+   "erklaerung": [
+    {
+     "fa": "بعد از außerhalb حالت Genitiv می‌آید: بیرون از یک محدوده یا یک زمان.",
+     "en": "außerhalb takes the Genitiv: outside an area or outside a period of time."
+    },
+    {
+     "de": "Außerhalb des Hauses raucht er manchmal.",
+     "fa": "بیرون از خانه گاهی سیگار می‌کشد.",
+     "en": "He sometimes smokes outside the house."
+    }
+   ],
+   "symbole": [
+    "Außerhalb des Hauses=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-praepositionen-genitiv-k56",
+   "lessonSlug": "praepositionen-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "„Trotz der Schmerzen lächelt sie.“ Was sagt die Präposition hier?",
+   "promptFA": "حرف اضافه اینجا چه چیزی را می‌گوید؟",
+   "promptEN": "What does the preposition express here?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gegensatz",
+     "Grund",
+     "Zeit"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "trotz + Genitiv: Es ist anders, als man erwartet, wie bei obwohl.",
+   "erklaerung": [
+    {
+     "fa": "بعد از trotz حالت Genitiv می‌آید: نتیجه خلاف انتظار است، مثل obwohl.",
+     "en": "trotz takes the Genitiv: the result is not what you expect, like obwohl."
+    },
+    {
+     "de": "Trotz der Schmerzen lächelt sie.",
+     "fa": "با وجود درد لبخند می‌زند.",
+     "en": "She smiles in spite of the pain."
+    }
+   ],
+   "symbole": [
+    "Trotz der Schmerzen=praep_genitiv+pGan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k1",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder nach? Ergänze.",
+   "promptFA": "کدام درست است: vor یا nach؟ کامل کن.",
+   "promptEN": "vor or nach? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der Operation durfte ich nichts essen, der Magen musste leer sein.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Nach",
+     "Seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Vor der Operation durfte ich nichts essen, der Magen musste leer sein.",
+     "fa": "قبل از عمل اجازه نداشتم چیزی بخورم، معده باید خالی می‌بود.",
+     "en": "Before the operation I wasn't allowed to eat anything; my stomach had to be empty."
+    }
+   ],
+   "symbole": [
+    "Vor der Operation=praep_wechsel+fDan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k2",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder nach? Ergänze.",
+   "promptFA": "کدام درست است: vor یا nach؟ کامل کن.",
+   "promptEN": "vor or nach? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der Operation bin ich langsam wieder aufgewacht.",
+    "correctAnswer": "Nach",
+    "alternatives": [
+     "Vor",
+     "Seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Nach der Operation bin ich langsam wieder aufgewacht.",
+     "fa": "بعد از عمل کم‌کم به هوش آمدم.",
+     "en": "After the operation I slowly woke up again."
+    }
+   ],
+   "symbole": [
+    "Nach der Operation=praep_dativ+fDan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k3",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder nach? Ergänze.",
+   "promptFA": "کدام درست است: vor یا nach؟ کامل کن.",
+   "promptEN": "vor or nach? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "8:15 Uhr bedeutet: Es ist Viertel ___ acht.",
+    "correctAnswer": "nach",
+    "alternatives": [
+     "vor",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "8:15 Uhr bedeutet: Es ist Viertel nach acht.",
+     "fa": "ساعت ۸:۱۵ یعنی یک ربع از هشت گذشته است.",
+     "en": "8:15 means it is a quarter past eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k4",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder nach? Ergänze.",
+   "promptFA": "کدام درست است: vor یا nach؟ کامل کن.",
+   "promptEN": "vor or nach? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Film beginnt um acht. Es ist erst zehn ___ acht.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "nach",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Der Film beginnt um acht. Es ist erst zehn vor acht.",
+     "fa": "فیلم ساعت هشت شروع می‌شود. تازه ده دقیقه به هشت است.",
+     "en": "The film starts at eight. It is only ten to eight."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k5",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder nach? Ergänze.",
+   "promptFA": "کدام درست است: vor یا nach؟ کامل کن.",
+   "promptEN": "vor or nach? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ dem Kochen wasche ich das Gemüse.",
+    "correctAnswer": "Vor",
+    "alternatives": [
+     "Nach",
+     "Seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Vor dem Kochen wasche ich das Gemüse.",
+     "fa": "قبل از پختن، سبزی‌ها را می‌شویم.",
+     "en": "I wash the vegetables before cooking."
+    }
+   ],
+   "symbole": [
+    "Vor dem Kochen=praep_wechsel+nDav"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k6",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Für den alten Wald ist es fünf vor zwölf.“ Was bedeutet das?",
+   "promptFA": "یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist sehr dringend.",
+     "Es ist schon zu spät.",
+     "Wir haben viel Zeit."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Für den alten Wald ist es fünf vor zwölf.",
+     "fa": "برای این جنگل قدیمی وقت خیلی تنگ است.",
+     "en": "Time is almost running out for the old forest."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k7",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Für eine Entschuldigung ist es fünf nach zwölf.“ Was bedeutet das?",
+   "promptFA": "یعنی چه؟",
+   "promptEN": "What does this mean?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Es ist bald so weit.",
+     "Es ist Mittag.",
+     "Es ist schon zu spät."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "vor = früher als, nach = später als. Beide mit Dativ.",
+   "erklaerung": [
+    {
+     "fa": "vor یعنی زودتر از آن و nach یعنی دیرتر از آن؛ هر دو با Dativ.",
+     "en": "vor means earlier than, nach means later than. Both take the Dativ."
+    },
+    {
+     "de": "Für eine Entschuldigung ist es fünf nach zwölf.",
+     "fa": "برای عذرخواهی دیگر دیر شده است.",
+     "en": "It is too late for an apology."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k8",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Paket ist schon ___ drei Tagen angekommen.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "in",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Das Paket ist schon vor drei Tagen angekommen.",
+     "fa": "بسته سه روز پیش رسیده است.",
+     "en": "The parcel arrived three days ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k9",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Schwester heiratet ___ zwei Wochen, ich brauche noch ein Kleid.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "vor",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Meine Schwester heiratet in zwei Wochen, ich brauche noch ein Kleid.",
+     "fa": "خواهرم دو هفته‌ی دیگر عروسی می‌کند و من هنوز لباس ندارم.",
+     "en": "My sister is getting married in two weeks and I still need a dress."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k10",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bus ist ___ einer Minute weggefahren.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "in",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Der Bus ist vor einer Minute weggefahren.",
+     "fa": "اتوبوس یک دقیقه پیش رفت.",
+     "en": "The bus left a minute ago."
+    }
+   ],
+   "symbole": [
+    "vor einer Minute=praep_wechsel+fDun"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k11",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der nächste Bus kommt erst ___ einer Viertelstunde.",
+    "correctAnswer": "in",
+    "alternatives": [
+     "vor",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Der nächste Bus kommt erst in einer Viertelstunde.",
+     "fa": "اتوبوس بعدی تازه یک ربع دیگر می‌آید.",
+     "en": "The next bus won't come for another quarter of an hour."
+    }
+   ],
+   "symbole": [
+    "in einer Viertelstunde=praep_wechsel+fDun"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k12",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beeil dich, das Geschäft schließt ___ fünf Minuten!",
+    "correctAnswer": "in",
+    "alternatives": [
+     "vor",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Beeil dich, das Geschäft schließt in fünf Minuten!",
+     "fa": "عجله کن، مغازه پنج دقیقه‌ی دیگر می‌بندد!",
+     "en": "Hurry up, the shop closes in five minutes!"
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k13",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder in? Ergänze.",
+   "promptFA": "کدام درست است: vor یا in؟ کامل کن.",
+   "promptEN": "vor or in? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir haben ___ einem Jahr ein Haus gekauft.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "in",
+     "seit"
+    ]
+   },
+   "explanationAfterAnswerDE": "Von jetzt aus: vor + Dativ für die Vergangenheit, in + Dativ für die Zukunft.",
+   "erklaerung": [
+    {
+     "fa": "از همین حالا: vor با Dativ برای گذشته و in با Dativ برای آینده.",
+     "en": "Counting from now: vor with the Dativ for the past, in with the Dativ for the future."
+    },
+    {
+     "de": "Wir haben vor einem Jahr ein Haus gekauft.",
+     "fa": "یک سال پیش خانه خریدیم.",
+     "en": "We bought a house a year ago."
+    }
+   ],
+   "symbole": [
+    "vor einem Jahr=praep_wechsel+nDun"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k14",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er hat ___ zwei Jahren mit dem Rauchen aufgehört.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "seit",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Er hat vor zwei Jahren mit dem Rauchen aufgehört.",
+     "fa": "او دو سال پیش سیگار را ترک کرد.",
+     "en": "He stopped smoking two years ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k15",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er raucht ___ zwei Jahren nicht mehr.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "vor",
+     "nach"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Er raucht seit zwei Jahren nicht mehr.",
+     "fa": "دو سال است که دیگر سیگار نمی‌کشد.",
+     "en": "He hasn't smoked for two years."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k16",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ einer Stunde eine Tablette genommen.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "seit",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Ich habe vor einer Stunde eine Tablette genommen.",
+     "fa": "یک ساعت پیش یک قرص خوردم.",
+     "en": "I took a tablet an hour ago."
+    }
+   ],
+   "symbole": [
+    "vor einer Stunde=praep_wechsel+fDun"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k17",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Kopf tut schon ___ dem Frühstück weh.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "in",
+     "während"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Mein Kopf tut schon seit dem Frühstück weh.",
+     "fa": "از صبحانه تا حالا سرم درد می‌کند.",
+     "en": "My head has been hurting since breakfast."
+    }
+   ],
+   "symbole": [
+    "seit dem Frühstück=praep_dativ+nDan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k18",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ist ___ einem halben Jahr nach Wien gezogen.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "seit",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Sie ist vor einem halben Jahr nach Wien gezogen.",
+     "fa": "او شش ماه پیش به وین رفت.",
+     "en": "She moved to Vienna six months ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k19",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie wohnt schon ___ einem halben Jahr dort.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "vor",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Sie wohnt schon seit einem halben Jahr dort.",
+     "fa": "شش ماه است که آنجا زندگی می‌کند.",
+     "en": "She has been living there for six months."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k20",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diese Firma gibt es schon ___ hundert Jahren.",
+    "correctAnswer": "seit",
+    "alternatives": [
+     "vor",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Diese Firma gibt es schon seit hundert Jahren.",
+     "fa": "این شرکت صد سال است که وجود دارد.",
+     "en": "This company has existed for a hundred years."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k21",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "vor oder seit? Ergänze.",
+   "promptFA": "کدام درست است: vor یا seit؟ کامل کن.",
+   "promptEN": "vor or seit? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Telefon wurde ___ mehr als hundert Jahren erfunden.",
+    "correctAnswer": "vor",
+    "alternatives": [
+     "seit",
+     "in"
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Das Telefon wurde vor mehr als hundert Jahren erfunden.",
+     "fa": "تلفن بیشتر از صد سال پیش اختراع شد.",
+     "en": "The telephone was invented more than a hundred years ago."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k22",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn ich dusche, singe ich laut. (das Duschen)",
+    "instructionDE": "Sag es mit beim. Beginne mit Beim. Schreib den ganzen Satz.",
+    "instructionFA": "با beim بگو. با Beim شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with beim. Begin with Beim. Write the whole sentence.",
+    "correctAnswer": "Beim Duschen singe ich laut."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Beim Duschen singe ich laut.",
+     "fa": "زیر دوش بلند آواز می‌خوانم.",
+     "en": "I sing loudly in the shower."
+    }
+   ],
+   "symbole": [
+    "Beim Duschen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k23",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn es stürmt, bleiben die Fenster zu. (Sturm)",
+    "instructionDE": "Sag es mit bei und dem Nomen. Beginne mit Bei. Schreib den ganzen Satz.",
+    "instructionFA": "با bei و اسم بگو. با Bei شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with bei and the noun. Begin with Bei. Write the whole sentence.",
+    "correctAnswer": "Bei Sturm bleiben die Fenster zu."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Bei Sturm bleiben die Fenster zu.",
+     "fa": "موقع طوفان پنجره‌ها بسته می‌مانند.",
+     "en": "The windows stay closed in a storm."
+    }
+   ],
+   "symbole": [
+    "Bei Sturm=praep_dativ+mDn"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k24",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn ich putze, trage ich Handschuhe. (das Putzen)",
+    "instructionDE": "Sag es mit beim. Beginne mit Beim. Schreib den ganzen Satz.",
+    "instructionFA": "با beim بگو. با Beim شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with beim. Begin with Beim. Write the whole sentence.",
+    "correctAnswer": "Beim Putzen trage ich Handschuhe."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Beim Putzen trage ich Handschuhe.",
+     "fa": "موقع نظافت دستکش می‌پوشم.",
+     "en": "I wear gloves when cleaning."
+    }
+   ],
+   "symbole": [
+    "Beim Putzen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k25",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn er liest, schläft er oft ein. (das Lesen)",
+    "instructionDE": "Sag es mit beim. Beginne mit Beim. Schreib den ganzen Satz.",
+    "instructionFA": "با beim بگو. با Beim شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with beim. Begin with Beim. Write the whole sentence.",
+    "correctAnswer": "Beim Lesen schläft er oft ein."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Beim Lesen schläft er oft ein.",
+     "fa": "موقع خواندن خیلی وقت‌ها خوابش می‌برد.",
+     "en": "He often falls asleep while reading."
+    }
+   ],
+   "symbole": [
+    "Beim Lesen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k26",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn wir Karten spielen, streiten wir immer. (das Kartenspielen)",
+    "instructionDE": "Sag es mit beim. Beginne mit Beim. Schreib den ganzen Satz.",
+    "instructionFA": "با beim بگو. با Beim شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with beim. Begin with Beim. Write the whole sentence.",
+    "correctAnswer": "Beim Kartenspielen streiten wir immer."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Beim Kartenspielen streiten wir immer.",
+     "fa": "موقع ورق‌بازی همیشه دعوایمان می‌شود.",
+     "en": "We always argue when playing cards."
+    }
+   ],
+   "symbole": [
+    "Beim Kartenspielen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k27",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wenn sie eine Prüfung hat, ist sie ganz ruhig. (die Prüfung)",
+    "instructionDE": "Sag es mit bei und dem Nomen mit Artikel. Beginne mit Bei. Schreib den ganzen Satz.",
+    "instructionFA": "با bei و اسم با آرتیکل بگو. با Bei شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say it with bei and the noun with its article. Begin with Bei. Write the whole sentence.",
+    "correctAnswer": "Bei der Prüfung ist sie ganz ruhig."
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Bei der Prüfung ist sie ganz ruhig.",
+     "fa": "موقع امتحان کاملاً آرام است.",
+     "en": "She is quite calm in the exam."
+    }
+   ],
+   "symbole": [
+    "Bei der Prüfung=praep_dativ+fDan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k28",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich mache eine Ausbildung. Ich wohne bei meinen Eltern. (die Ausbildung)",
+    "instructionDE": "Mach einen Satz mit während. Beginne mit Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während یک جمله بساز. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während der Ausbildung wohne ich bei meinen Eltern."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während der Ausbildung wohne ich bei meinen Eltern.",
+     "fa": "در دوره‌ی آموزش پیش پدر و مادرم زندگی می‌کنم.",
+     "en": "I'm living with my parents during my training."
+    }
+   ],
+   "symbole": [
+    "Während der Ausbildung=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k29",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Training läuft. Die Eltern warten draußen. (das Training)",
+    "instructionDE": "Mach einen Satz mit während. Beginne mit Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während یک جمله بساز. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während des Trainings warten die Eltern draußen."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während des Trainings warten die Eltern draußen.",
+     "fa": "در طول تمرین پدر و مادرها بیرون منتظرند.",
+     "en": "The parents wait outside during training."
+    }
+   ],
+   "symbole": [
+    "Während des Trainings=praep_genitiv+nGan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k30",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie fährt mit dem Zug. Sie liest die Zeitung. (die Fahrt)",
+    "instructionDE": "Mach einen Satz mit während. Beginne mit Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während یک جمله بساز. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während der Fahrt liest sie die Zeitung."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während der Fahrt liest sie die Zeitung.",
+     "fa": "در راه روزنامه می‌خواند.",
+     "en": "She reads the newspaper during the journey."
+    }
+   ],
+   "symbole": [
+    "Während der Fahrt=praep_genitiv+fGan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k31",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bügelt. Er telefoniert. (das Bügeln)",
+    "instructionDE": "Mach einen Satz mit während. Beginne mit Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während یک جمله بساز. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während des Bügelns telefoniert er."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während des Bügelns telefoniert er.",
+     "fa": "هنگام اتو کردن تلفنی حرف می‌زند.",
+     "en": "He talks on the phone while ironing."
+    }
+   ],
+   "symbole": [
+    "Während des Bügelns=praep_genitiv+nGav"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k32",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist Winter. Der Bär schläft. (der Winter)",
+    "instructionDE": "Mach einen Satz mit während. Beginne mit Während. Schreib den ganzen Satz.",
+    "instructionFA": "با während یک جمله بساز. با Während شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make one sentence with während. Begin with Während. Write the whole sentence.",
+    "correctAnswer": "Während des Winters schläft der Bär."
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während des Winters schläft der Bär.",
+     "fa": "خرس در طول زمستان می‌خوابد.",
+     "en": "The bear sleeps during the winter."
+    }
+   ],
+   "symbole": [
+    "Während des Winters=praep_genitiv+mGan"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k33",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "bei, beim oder während? Ergänze.",
+   "promptFA": "کدام درست است: bei، beim یا während؟ کامل کن.",
+   "promptEN": "bei, beim or während? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Essen spricht man nicht mit vollem Mund.",
+    "correctAnswer": "Beim",
+    "alternatives": [
+     "Während",
+     "Bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Beim Essen spricht man nicht mit vollem Mund.",
+     "fa": "موقع غذا با دهان پر حرف نمی‌زنند.",
+     "en": "You don't talk with your mouth full when eating."
+    }
+   ],
+   "symbole": [
+    "Beim Essen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k34",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "bei, beim oder während? Ergänze.",
+   "promptFA": "کدام درست است: bei، beim یا während؟ کامل کن.",
+   "promptEN": "bei, beim or während? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ des Essens klingelte dreimal das Telefon.",
+    "correctAnswer": "Während",
+    "alternatives": [
+     "Beim",
+     "Bei"
+    ]
+   },
+   "explanationAfterAnswerDE": "während + Genitiv: Die zwei Dinge laufen parallel, die ganze Zeit.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی während با Genitiv: دو کار در تمام آن مدت کنار هم پیش می‌روند.",
+     "en": "während with the Genitiv: the two things run in parallel for the whole time."
+    },
+    {
+     "de": "Während des Essens klingelte dreimal das Telefon.",
+     "fa": "وسط غذا تلفن سه بار زنگ زد.",
+     "en": "The phone rang three times during the meal."
+    }
+   ],
+   "symbole": [
+    "Während des Essens=praep_genitiv+nGav"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k35",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "bei, beim oder während? Ergänze.",
+   "promptFA": "کدام درست است: bei، beim یا während؟ کامل کن.",
+   "promptEN": "bei, beim or während? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Regen findet das Fest im Saal statt.",
+    "correctAnswer": "Bei",
+    "alternatives": [
+     "Während",
+     "Beim"
+    ]
+   },
+   "explanationAfterAnswerDE": "bei + Dativ = wenn. Mit einem Verb als Nomen: beim.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی bei با Dativ یعنی «وقتی که»؛ با فعلی که اسم شده: beim.",
+     "en": "bei with the Dativ means when. With a verb used as a noun it is beim."
+    },
+    {
+     "de": "Bei Regen findet das Fest im Saal statt.",
+     "fa": "اگر باران بیاید، جشن در سالن برگزار می‌شود.",
+     "en": "If it rains, the party will be held in the hall."
+    }
+   ],
+   "symbole": [
+    "Bei Regen=praep_dativ+mDn"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k36",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "innerhalb oder außerhalb? Ergänze.",
+   "promptFA": "کدام درست است: innerhalb یا außerhalb؟ کامل کن.",
+   "promptEN": "innerhalb or außerhalb? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Rufen Sie ___ der Bürozeiten an, dann ist immer jemand da.",
+    "correctAnswer": "innerhalb",
+    "alternatives": [
+     "außerhalb",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Rufen Sie innerhalb der Bürozeiten an, dann ist immer jemand da.",
+     "fa": "در ساعت اداری تماس بگیرید، آن وقت همیشه کسی هست.",
+     "en": "Call during office hours; there is always someone there then."
+    }
+   ],
+   "symbole": [
+    "innerhalb=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k37",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "innerhalb oder außerhalb? Ergänze.",
+   "promptFA": "کدام درست است: innerhalb یا außerhalb؟ کامل کن.",
+   "promptEN": "innerhalb or außerhalb? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachts und am Wochenende, also ___ der Öffnungszeiten, hilft der Notdienst.",
+    "correctAnswer": "außerhalb",
+    "alternatives": [
+     "innerhalb",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Nachts und am Wochenende, also außerhalb der Öffnungszeiten, hilft der Notdienst.",
+     "fa": "شب‌ها و آخر هفته، یعنی بیرون از ساعت کاری، کشیک کمک می‌کند.",
+     "en": "At night and at weekends, that is outside opening hours, the emergency service helps."
+    }
+   ],
+   "symbole": [
+    "außerhalb=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k38",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "innerhalb oder außerhalb? Ergänze.",
+   "promptFA": "کدام درست است: innerhalb یا außerhalb؟ کامل کن.",
+   "promptEN": "innerhalb or außerhalb? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie können die Schuhe ___ eines Monats umtauschen, danach nicht mehr.",
+    "correctAnswer": "innerhalb",
+    "alternatives": [
+     "außerhalb",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Sie können die Schuhe innerhalb eines Monats umtauschen, danach nicht mehr.",
+     "fa": "کفش‌ها را تا یک ماه می‌توانید عوض کنید، بعد از آن نه.",
+     "en": "You can exchange the shoes within a month, but not after that."
+    }
+   ],
+   "symbole": [
+    "innerhalb=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k39",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "innerhalb oder außerhalb? Ergänze.",
+   "promptFA": "کدام درست است: innerhalb یا außerhalb؟ کامل کن.",
+   "promptEN": "innerhalb or außerhalb? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Feuerwehr war ___ weniger Minuten am Unfallort.",
+    "correctAnswer": "innerhalb",
+    "alternatives": [
+     "außerhalb",
+     "gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Die Feuerwehr war innerhalb weniger Minuten am Unfallort.",
+     "fa": "آتش‌نشانی ظرف چند دقیقه به محل حادثه رسید.",
+     "en": "The fire brigade was at the scene within a few minutes."
+    }
+   ],
+   "symbole": [
+    "innerhalb=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k40",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "fillBlank",
+   "promptDE": "innerhalb oder außerhalb? Ergänze.",
+   "promptFA": "کدام درست است: innerhalb یا außerhalb؟ کامل کن.",
+   "promptEN": "innerhalb or außerhalb? Fill in.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ der Badesaison ist das Freibad geschlossen.",
+    "correctAnswer": "Außerhalb",
+    "alternatives": [
+     "Innerhalb",
+     "Gegen"
+    ]
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Außerhalb der Badesaison ist das Freibad geschlossen.",
+     "fa": "بیرون از فصل شنا، استخر روباز بسته است.",
+     "en": "The outdoor pool is closed outside the swimming season."
+    }
+   ],
+   "symbole": [
+    "Außerhalb=praep_genitiv"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k41",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "matching",
+   "promptDE": "Was bedeutet dasselbe? Heute ist der Startpunkt. Ordne zu.",
+   "promptFA": "کدام‌ها یک معنی دارند؟ از امروز حساب کن و وصل کن.",
+   "promptEN": "What means the same? Count from today and match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "vor zwei Tagen",
+      "right": "vorgestern"
+     },
+     {
+      "left": "in zwei Tagen",
+      "right": "übermorgen"
+     },
+     {
+      "left": "seit vorgestern",
+      "right": "schon zwei Tage lang"
+     },
+     {
+      "left": "innerhalb von zwei Tagen",
+      "right": "spätestens übermorgen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    }
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k42",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Seit einem Monat lerne ich Gitarre.",
+     "Seit einen Monat lerne ich Gitarre.",
+     "Seit eines Monats lerne ich Gitarre."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "vor nennt einen Zeitpunkt, der vorbei ist. seit nennt eine Dauer bis jetzt.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی vor یک لحظه‌ی گذشته را می‌گوید و seit مدتی را که تا حالا ادامه دارد.",
+     "en": "vor names a finished point in the past. seit names a period that lasts until now."
+    },
+    {
+     "de": "Seit einem Monat lerne ich Gitarre.",
+     "fa": "یک ماه است که گیتار یاد می‌گیرم.",
+     "en": "I've been learning the guitar for a month."
+    }
+   ],
+   "symbole": [
+    "Seit einem Monat=praep_dativ+mDun"
+   ]
+  },
+  {
+   "id": "ex-ort-zeit-genauer-k43",
+   "lessonSlug": "ort-zeit-genauer",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Innerhalb eines Jahres hat er Deutsch gelernt.",
+     "Innerhalb ein Jahr hat er Deutsch gelernt.",
+     "Innerhalb einer Jahres hat er Deutsch gelernt."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "innerhalb = in dieser Zeit, außerhalb = vor oder nach dieser Zeit. Beide mit Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "کلمه‌ی innerhalb یعنی داخل این زمان و außerhalb یعنی قبل یا بعد از آن؛ هر دو با Genitiv.",
+     "en": "innerhalb means in this period, außerhalb means before or after it. Both take the Genitiv."
+    },
+    {
+     "de": "Innerhalb eines Jahres hat er Deutsch gelernt.",
+     "fa": "ظرف یک سال آلمانی یاد گرفت.",
+     "en": "He learned German within a year."
+    }
+   ],
+   "symbole": [
+    "Innerhalb eines Jahres=praep_genitiv+nGun"
    ]
   }
  ]
