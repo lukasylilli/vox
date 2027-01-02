@@ -95,6 +95,8 @@
 
 ## ۸. الان کجاییم
 
+**مرحله‌ی ۴، دور ۲۵ ✅ (2027-01-02):** فصل‌های B21 تا B24 (حرف‌های اضافه‌ی مکان و زمان) که خالی بودند ساخته شد. نه درس تازه، همه B2: `wo-wohin-woher`، `in-der-sonne-auf-dem-amt` (B21)؛ `oberhalb-jenseits-inmitten`، `durch-gegen-um-von-aus`، `entlang-gegenueber-bis-zu` (B22)؛ `wann-am-im-um-auf-bei`، `vor-nach-in-seit` (B23)؛ `ab-von-an-bis-zum`، `innerhalb-ueber-lang-als-mit` (B24). ۲۷۹ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۴ ✅ (2027-01-01):** فصل‌های B17 تا B20 (شکل‌های دیگر با معنی مجهول، مجهول بدون فاعل، کی مجهول ممکن است، حرف‌های اضافه‌ی دوحالته) کامل شد. چهار درس تازه: `bekommen-passiv`، `akkusativ-ohne-passiv` (C1)، `laender-mit-artikel`، `praepositionen-text-grafik` (B2). `nicht-passivfaehige-verben` از نو نوشته شد (قاعده‌ی قبلی «schlafen مجهول ندارد» با «Jetzt wird geschlafen!» نمی‌خواند). ۲۳۱ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۳ ✅ (2027-01-01):** فصل‌های B13 تا B16 (مقایسه و نتیجه‌ی غیرواقعی، مجهول در همه‌ی زمان‌ها، مجهول با فعل وجهی، جایگزین‌های مجهول) کامل شد. پنج درس تازه: `passiv-alle-zeiten`، `passiversatz-adjektive`، `passiversatz-zeiten` (B2)، `passiv-zeiten-genauer`، `passiv-mit-modalverb-genauer` (C1). از `passiv-mit-modalverb` شکل‌های C1 (Plusquamperfekt، Futur I، wollen ⇒ sollen) به درس C1 رفت. ۳۳۵ تمرین، بدون تصویر.
@@ -350,10 +352,10 @@
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
 | B20 | Wechselpräpositionen | B2 | 62 | ✅ | ✅ | ✅ |
-| B21 | Häufige lokale Präpositionen | B2 | 64 | ✅ | خالی | [ ] |
-| B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | خالی | [ ] |
-| B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | خالی | [ ] |
-| B24 | Weitere temporale Präpositionen | B2 | 70 | ✅ | خالی | [ ] |
+| B21 | Häufige lokale Präpositionen | B2 | 64 | ✅ | ✅ | ✅ |
+| B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | ✅ | ✅ |
+| B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | ✅ | ✅ |
+| B24 | Weitere temporale Präpositionen | B2 | 70 | ✅ | ✅ | ✅ |
 | B25 | Kausale Präpositionen | B2 | 72 | ✅ | ✅ | [ ] |
 | B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | خالی | [ ] |
 | B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | خالی | [ ] |
@@ -617,6 +619,10 @@
 | B18 Passiv ohne Subjekt | C1 | 56 تا 57 | `passiv-ohne-subjekt` (B2 ⇐ حالا C1) · `akkusativ-dativ-im-passiv` (B2 ⇐ حالا C1) · `verb-praep-passiv` (B2 ⇐ حالا C1) |
 | B19 Wann ist ein Passiv möglich? | C1 | 58 تا 59 | `nicht-passivfaehige-verben` (B2 ⇐ حالا C1) · `akkusativ-ohne-passiv` (تازه، دور ۲۴) |
 | B20 Wechselpräpositionen | B2 | 62 تا 63 | `wechselpraepositionen-sonderfaelle` (B1 ⇐ حالا B2) · `laender-mit-artikel` · `praepositionen-text-grafik` (هر دو تازه، دور ۲۴) |
+| B21 Häufige lokale Präpositionen | B2 | 64 تا 65 | `wo-wohin-woher` · `in-der-sonne-auf-dem-amt` (هر دو تازه، دور ۲۵) |
+| B22 Weitere lokale Präpositionen | B2 | 66 تا 67 | `oberhalb-jenseits-inmitten` · `durch-gegen-um-von-aus` · `entlang-gegenueber-bis-zu` (هر سه تازه، دور ۲۵) |
+| B23 Wichtige temporale Präpositionen | B2 | 68 تا 69 | `wann-am-im-um-auf-bei` · `vor-nach-in-seit` (هر دو تازه، دور ۲۵) |
+| B24 Weitere temporale Präpositionen | B2 | 70 تا 71 | `ab-von-an-bis-zum` · `innerhalb-ueber-lang-als-mit` (هر دو تازه، دور ۲۵) |
 | B25 Kausale Präpositionen | B2 | 72 تا 73 | `praepositionen-genitiv-genauer` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
@@ -823,6 +829,10 @@
 | **B18** | 41 | 36 | 83 |
 | **B19** | 55 | 14 | 81 |
 | **B20** | 53 | 12 | 89 |
+| **B21** | 83 | 0 | 91 |
+| **B22** | 39 | 0 | 83 |
+| **B23** | 69 | 0 | 74 |
+| **B24** | 58 | 0 | 67 |
 
 ### کتاب A: شمارش از روی صفحه
 
