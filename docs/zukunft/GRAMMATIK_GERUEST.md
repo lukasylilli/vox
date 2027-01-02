@@ -99,6 +99,8 @@
 
 **مرحله‌ی ۴، دور ۲۶ ✅ (2027-01-02):** فصل‌های B25 تا B28 (حرف اضافه‌ی دلیل، نقل منبع، جای حرف اضافه، حرف اضافه‌ی رسمی). نه درس تازه: `aus-vor-wegen`، `infolge-angesichts-dank-mangels` (B25)؛ `laut-zufolge-nach-gemaess`، `hinsichtlich-bezueglich-entsprechend` (B26)؛ `praeposition-hinter-dem-nomen`، `zweiteilige-praepositionen`، `um-willen-halber-ungeachtet` (B27)؛ `zuliebe-zugunsten-mittels-zwecks`، `entgegen-ungeachtet-seitens-anstelle` (B28). B27 در کتاب B2·C1 است: درس اول و دوم B2، سومی (um … willen) C1. ۲۰۷ تمرین، بدون تصویر؛ هشت درس در دک Konnektoren.
 
+**مرحله‌ی ۴، دور ۲۸ ✅ (2027-01-02):** فصل‌های B33 تا B36 (فعل، اسم و صفت با حرف اضافه، ساخت زمان‌های گذشته). شش درس تازه، همه B2: `darauf-worauf-genauer` (B33)؛ `akkusativ-praep-bedeutung` · `an-akkusativ-oder-dativ` (B34)؛ `dativ-praep-bedeutung` (B35)؛ `haben-oder-sein-genauer` · `praeteritum-drei-typen` (B36). `verb-praep-bedeutung` ۱۰ تمرین و `wortfamilie-praep-gleich` ۳ تمرین وصل‌کردنی (۱۲ جفت) تازه گرفت. ۲۰۸ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۷ ✅ (2027-01-02):** فصل‌های B29 تا B32 (معنی‌های حرف‌های اضافه، فعل‌ها با Nominativ، Akkusativ، Dativ و Genitiv). هفت درس تازه: `in-an-auf-viele-bedeutungen` · `ueber-unter-vor-viele-bedeutungen` (B29)؛ `um-bei-von-nach-viele-bedeutungen` · `aus-mit-zu-viele-bedeutungen` (B30)؛ `verb-verlangt-kasus` (B31، B2)؛ `verben-mit-genitiv`، `akkusativ-und-genitiv` (B32)؛ همه جز B31 سطح C1. `zwei-akkusative` (C1) یک بخش تازه گرفت: abfragen، angehen، fragen. **فرق با کتاب:** anhören در فهرست Doppelakkusativ کتاب است، ولی به معنی «از صدای کسی فهمیدن» Dativ + Akkusativ دارد (jemandem etwas anhören)؛ در اپ همین آمده. ۲۸۸ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۴ ✅ (2027-01-01):** فصل‌های B17 تا B20 (شکل‌های دیگر با معنی مجهول، مجهول بدون فاعل، کی مجهول ممکن است، حرف‌های اضافه‌ی دوحالته) کامل شد. چهار درس تازه: `bekommen-passiv`، `akkusativ-ohne-passiv` (C1)، `laender-mit-artikel`، `praepositionen-text-grafik` (B2). `nicht-passivfaehige-verben` از نو نوشته شد (قاعده‌ی قبلی «schlafen مجهول ندارد» با «Jetzt wird geschlafen!» نمی‌خواند). ۲۳۱ تمرین، بدون تصویر.
@@ -373,15 +375,15 @@
 |---|---|---|---|---|---|---|
 | B31 | Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | 86 | ✅ | ✅ | ✅ |
 | B32 | Verben mit Genitiv | C1 | 88 | ✅ | ✅ | ✅ |
-| B33 | Verben, Nomen, Adjektive mit Präposition | B2 | 90 | ✅ | ✅ | [ ] |
-| B34 | Feste Präpositionen mit Akkusativ | B2 | 92 | ✅ | ✅ | [ ] |
-| B35 | Feste Präpositionen mit Dativ | B2 | 96 | ✅ | ✅ | [ ] |
+| B33 | Verben, Nomen, Adjektive mit Präposition | B2 | 90 | ✅ | ✅ | ✅ |
+| B34 | Feste Präpositionen mit Akkusativ | B2 | 92 | ✅ | ✅ | ✅ |
+| B35 | Feste Präpositionen mit Dativ | B2 | 96 | ✅ | ✅ | ✅ |
 
 #### B-6. Bildung der Zeiten
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B36 | Vergangenheitszeiten: Bildung | B2 | 98 | ✅ | ✅ | [ ] |
+| B36 | Vergangenheitszeiten: Bildung | B2 | 98 | ✅ | ✅ | ✅ |
 | B37 | Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | 100 | ✅ | ✅ | [ ] |
 | B38 | Vergangenheitszeiten: Gebrauch | B2 | 102 | ✅ | ✅ | [ ] |
 | B39 | Futur: Vermutung und Zukunft | B2·C1 | 104 | ✅ | ✅ | [ ] |
@@ -637,10 +639,10 @@
 | B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verb-verlangt-kasus` (تازه، دور ۲۷) · `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
 | B32 Verben mit Genitiv | C1 | 88 تا 89 | `reflexiv-gehoben` · `verben-mit-genitiv` · `akkusativ-und-genitiv` (دو تای آخر تازه، دور ۲۷) |
-| B33 Verben, Nomen, Adjektive mit Präposition | B2 | 90 تا 91 | `adjektiv-praep-erste` (A2 ⇐ حالا B2) · `nomen-praep-erste` (A2 ⇐ حالا B2) · `adjektiv-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-dass` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-fehler` (B1 ⇐ حالا B2) · `adjektiv-praep-stellung` · `nomen-praep-objekt` · `verb-praep-gehoben` (C1 ⇐ حالا B2) · `nomen-adjektiv-praep-gehoben` (C1 ⇐ حالا B2) |
-| B34 Feste Präpositionen mit Akkusativ | B2 | 92 تا 95 | `verb-praep-gruppen-akkusativ` (B1 ⇐ حالا B2) · `verb-praep-bedeutung` · `wortfamilie-praep-gleich` (B1 ⇐ حالا B2) · `wortfamilie-praep-anders` (B1 ⇐ حالا B2) |
-| B35 Feste Präpositionen mit Dativ | B2 | 96 تا 97 | `verb-praep-gruppen-dativ` (B1 ⇐ حالا B2) |
-| B36 Vergangenheitszeiten: Bildung | B2 | 98 تا 99 | `perfekt-haben-und-sein` · `stark-oder-schwach` · `plusquamperfekt-genauer` |
+| B33 Verben, Nomen, Adjektive mit Präposition | B2 | 90 تا 91 | `adjektiv-praep-erste` (A2 ⇐ حالا B2) · `nomen-praep-erste` (A2 ⇐ حالا B2) · `adjektiv-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-dass` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-fehler` (B1 ⇐ حالا B2) · `adjektiv-praep-stellung` · `nomen-praep-objekt` · `verb-praep-gehoben` (C1 ⇐ حالا B2) · `nomen-adjektiv-praep-gehoben` (C1 ⇐ حالا B2) · `darauf-worauf-genauer` (تازه، دور ۲۸) |
+| B34 Feste Präpositionen mit Akkusativ | B2 | 92 تا 95 | `verb-praep-gruppen-akkusativ` (B1 ⇐ حالا B2) · `verb-praep-bedeutung` · `wortfamilie-praep-gleich` (B1 ⇐ حالا B2) · `wortfamilie-praep-anders` (B1 ⇐ حالا B2) · `akkusativ-praep-bedeutung` · `an-akkusativ-oder-dativ` (تازه، دور ۲۸) |
+| B35 Feste Präpositionen mit Dativ | B2 | 96 تا 97 | `verb-praep-gruppen-dativ` (B1 ⇐ حالا B2) · `dativ-praep-bedeutung` (تازه، دور ۲۸) |
+| B36 Vergangenheitszeiten: Bildung | B2 | 98 تا 99 | `perfekt-haben-und-sein` · `stark-oder-schwach` · `plusquamperfekt-genauer` · `haben-oder-sein-genauer` · `praeteritum-drei-typen` (تازه، دور ۲۸) |
 | B37 Perfekt mit Modalverben, sehen, hören, lassen | B2 | 100 تا 101 | `modalverben-vertiefung` (B1 ⇐ حالا B2) |
 | B37 Perfekt mit Modalverben, sehen, hören, lassen | C1 | 100 تا 101 | `modalverben-verbalkomplex` (C2 ⇐ حالا C1) |
 | B38 Vergangenheitszeiten: Gebrauch | B2 | 102 تا 103 | `tempusformen-ueberblick` (B1 ⇐ حالا B2) |
@@ -851,6 +853,10 @@
 | **B30** | 47 | 0 | 89 |
 | **B31** | 114 | 47 | 149 |
 | **B32** | 76 | 12 | 97 |
+| **B33** | 38 | 140 | 179 |
+| **B34** | 145 | 59 | 185 |
+| **B35** | 59 | 15 | 69 |
+| **B36** | 88 | 35 | 131 |
 
 ### کتاب A: شمارش از روی صفحه
 

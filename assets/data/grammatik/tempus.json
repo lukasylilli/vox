@@ -4074,6 +4074,801 @@
     "ex-futur-2-genauer-7",
     "ex-futur-2-genauer-8"
    ]
+  },
+  {
+   "id": "haben-oder-sein-genauer",
+   "slug": "haben-oder-sein-genauer",
+   "titleDE": "Ich habe mich verlaufen und bin zu spät gekommen: haben oder sein?",
+   "titleFA": "کی haben و کی sein؟ قاعده‌ی کامل",
+   "titleEN": "haben or sein? The complete rule",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "sein: von einem Ort zum anderen",
+     "headingFA": "sein: از جایی به جای دیگر",
+     "headingEN": "sein: from one place to another",
+     "bodyDE": "Verben ohne Akkusativobjekt mit Ortswechsel: kommen, gehen, reisen, springen, fallen, einsteigen, umziehen.",
+     "teile": [
+      {
+       "fa": "حرکت از جایی به جای دیگر، بدون مفعول:",
+       "en": "Movement from one place to another, without an object:"
+      },
+      {
+       "de": "Die Katze **ist** vom Dach **gesprungen**.",
+       "fa": "گربه از سقف پرید.",
+       "en": "The cat jumped off the roof.",
+       "symbole": [
+        "ist=v.wl",
+        "gesprungen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "sein: von einem Zustand zum anderen",
+     "headingFA": "sein: از حالتی به حالت دیگر",
+     "headingEN": "sein: from one state to another",
+     "bodyDE": "aufwachen, einschlafen, wachsen, sterben, werden, platzen, schmelzen.",
+     "teile": [
+      {
+       "fa": "چیزی عوض می‌شود:",
+       "en": "Something changes:"
+      },
+      {
+       "de": "Der Schnee **ist** über Nacht **geschmolzen**.",
+       "fa": "برف شبانه آب شد.",
+       "en": "The snow melted overnight.",
+       "symbole": [
+        "ist=v.wl",
+        "geschmolzen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "sein: Ereignisse, sein und bleiben",
+     "headingFA": "sein: اتفاق‌ها، sein و bleiben",
+     "headingEN": "sein: events, sein and bleiben",
+     "bodyDE": "passieren, geschehen, vorkommen, gelingen, misslingen, scheitern. Dazu sein und bleiben, obwohl sich nichts ändert.",
+     "teile": [
+      {
+       "fa": "اتفاق‌ها، و دو فعل استثنا:",
+       "en": "Events, and two exceptions:"
+      },
+      {
+       "de": "Das Experiment **ist gescheitert**.",
+       "fa": "آزمایش شکست خورد.",
+       "en": "The experiment failed.",
+       "symbole": [
+        "ist=v.wl",
+        "gescheitert=v.k.p2"
+       ]
+      },
+      {
+       "de": "Wir **sind** zu Hause **geblieben**.",
+       "fa": "خانه ماندیم.",
+       "en": "We stayed at home.",
+       "symbole": [
+        "sind=v.wl",
+        "geblieben=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "haben: der Rest, und immer mit sich",
+     "headingFA": "haben: بقیه، و همیشه با sich",
+     "headingEN": "haben: the rest, and always with sich",
+     "bodyDE": "Die meisten Verben haben haben. Reflexive Verben haben immer haben, auch bei Bewegung: sich verlaufen, sich verfahren.",
+     "teile": [
+      {
+       "fa": "فعل با sich همیشه haben می‌گیرد، حتی اگر حرکت باشد:",
+       "en": "Verbs with sich always take haben, even for movement:"
+      },
+      {
+       "de": "Wir **haben uns** im Wald **verlaufen**.",
+       "fa": "در جنگل گم شدیم.",
+       "en": "We got lost in the forest.",
+       "symbole": [
+        "haben=v.wl",
+        "verlaufen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Mit Akkusativobjekt immer haben",
+     "headingFA": "با مفعول Akkusativ همیشه haben",
+     "headingEN": "With an Akkusativ object always haben",
+     "bodyDE": "Dasselbe Verb kann beides haben. Entscheidend ist das Objekt: ohne sein, mit haben.",
+     "teile": [
+      {
+       "fa": "یک فعل می‌تواند هر دو را بگیرد؛ مفعول تعیین می‌کند:",
+       "en": "One verb can take both; the object decides:"
+      },
+      {
+       "de": "Der Ast **ist abgebrochen**.",
+       "fa": "شاخه شکست.",
+       "en": "The branch broke off.",
+       "symbole": [
+        "Der Ast=mNan",
+        "ist=v.wl",
+        "abgebrochen=v.w.p2"
+       ]
+      },
+      {
+       "de": "Der Sturm **hat den Ast** abgebrochen.",
+       "fa": "طوفان شاخه را شکست.",
+       "en": "The storm broke off the branch.",
+       "symbole": [
+        "den Ast=mAan",
+        "hat=v.wl",
+        "abgebrochen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "be- macht ein Objekt",
+     "headingFA": "پیشوند be- مفعول می‌سازد",
+     "headingEN": "be- creates an object",
+     "bodyDE": "eintreten und steigen haben sein. betreten und besteigen haben ein Akkusativobjekt und deshalb haben.",
+     "teile": [
+      {
+       "fa": "با be- فعل مفعول می‌گیرد و haben می‌خواهد:",
+       "en": "With be- the verb takes an object and needs haben:"
+      },
+      {
+       "de": "Er **ist** ins Zimmer **getreten**.",
+       "fa": "وارد اتاق شد.",
+       "en": "He stepped into the room.",
+       "symbole": [
+        "ins Zimmer=praep_artikel_akkusativ:n+nAn",
+        "ist=v.wl"
+       ]
+      },
+      {
+       "de": "Er **hat** das Zimmer **betreten**.",
+       "fa": "وارد اتاق شد.",
+       "en": "He entered the room.",
+       "symbole": [
+        "das Zimmer=nAan",
+        "hat=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Rad fahren, Auto fahren: trotzdem sein",
+     "headingFA": "Rad fahren و Auto fahren: باز هم sein",
+     "headingEN": "Rad fahren, Auto fahren: still sein",
+     "bodyDE": "Rad und Auto sind hier kein Objekt. Sie gehören zum Verb und stehen ohne Artikel.",
+     "teile": [
+      {
+       "fa": "اینجا Rad مفعول نیست، جزئی از فعل است و آرتیکل ندارد:",
+       "en": "Here Rad is not an object; it is part of the verb and has no article:"
+      },
+      {
+       "de": "Ich **bin** gestern Rad **gefahren**.",
+       "fa": "دیروز دوچرخه‌سواری کردم.",
+       "en": "I went cycling yesterday.",
+       "symbole": [
+        "bin=v.wl",
+        "gefahren=v.w.p2"
+       ]
+      },
+      {
+       "de": "Ich **habe das Rad** in den Keller **gefahren**.",
+       "fa": "دوچرخه را به زیرزمین بردم.",
+       "en": "I rode the bike into the basement.",
+       "symbole": [
+        "das Rad=nAan",
+        "habe=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-8",
+     "headingDE": "Plusquamperfekt: dieselbe Wahl",
+     "headingFA": "Plusquamperfekt: همان انتخاب",
+     "headingEN": "Plusquamperfekt: the same choice",
+     "bodyDE": "Nur das Hilfsverb ändert sich: ist ⇒ war, hat ⇒ hatte. Das Partizip steht wie immer am Ende.",
+     "teile": [
+      {
+       "fa": "همان فعل کمکی، فقط در Präteritum:",
+       "en": "The same auxiliary, only in the simple past:"
+      },
+      {
+       "de": "Als wir ankamen, **war** der Zug schon **abgefahren**.",
+       "fa": "وقتی رسیدیم قطار رفته بود.",
+       "en": "When we arrived the train had already left.",
+       "symbole": [
+        "der Zug=mNan",
+        "abgefahren=v.w.p2"
+       ]
+      },
+      {
+       "de": "Sie **hatte** ihren Pass **vergessen**.",
+       "fa": "پاسپورتش را جا گذاشته بود.",
+       "en": "She had forgotten her passport.",
+       "symbole": [
+        "ihren Pass=mAun",
+        "vergessen=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "haben oder sein?",
+     "titleFA": "haben یا sein؟",
+     "titleEN": "haben or sein?",
+     "style": "simple",
+     "columns": [
+      "Frage",
+      "Hilfsverb",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Gibt es ein Akkusativobjekt?",
+       "cells": [
+        "haben",
+        "Sie hat den Berg bestiegen."
+       ]
+      },
+      {
+       "rowLabel": "Steht sich dabei?",
+       "cells": [
+        "haben",
+        "Er hat sich verfahren."
+       ]
+      },
+      {
+       "rowLabel": "Ortswechsel ohne Objekt?",
+       "cells": [
+        "sein",
+        "Sie ist eingestiegen."
+       ]
+      },
+      {
+       "rowLabel": "Neuer Zustand ohne Objekt?",
+       "cells": [
+        "sein",
+        "Er ist eingeschlafen."
+       ]
+      },
+      {
+       "rowLabel": "Ereignis?",
+       "cells": [
+        "sein",
+        "Es ist passiert."
+       ]
+      },
+      {
+       "rowLabel": "sein oder bleiben?",
+       "cells": [
+        "sein",
+        "Ich bin geblieben."
+       ]
+      },
+      {
+       "rowLabel": "Alles andere",
+       "cells": [
+        "haben",
+        "Wir haben gewartet."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Plötzlich ist der Luftballon geplatzt.",
+     "meaningFA": "یکدفعه بادکنک ترکید.",
+     "meaningEN": "Suddenly the balloon burst.",
+     "symbole": [
+      "ist=v.wl",
+      "geplatzt=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir haben uns auf dem Weg hierher verfahren.",
+     "meaningFA": "در راه اینجا مسیر را اشتباه رفتیم.",
+     "meaningEN": "We got lost on the way here.",
+     "symbole": [
+      "haben=v.wl",
+      "verfahren=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Mein Großvater ist mit neunzig gestorben.",
+     "meaningFA": "پدربزرگم در نودسالگی مرد.",
+     "meaningEN": "My grandfather died at ninety.",
+     "symbole": [
+      "Mein Großvater=mNun",
+      "gestorben=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Noch nie hat jemand diesen Raum betreten.",
+     "meaningFA": "هنوز هیچ‌کس وارد این اتاق نشده.",
+     "meaningEN": "Nobody has ever entered this room.",
+     "symbole": [
+      "diesen Raum=mAqn",
+      "betreten=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Der Kuchen ist dir wirklich gelungen.",
+     "meaningFA": "کیکت واقعاً خوب شده.",
+     "meaningEN": "Your cake has turned out really well.",
+     "symbole": [
+      "Der Kuchen=mNan",
+      "gelungen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Ich war kaum eingeschlafen, da klingelte es.",
+     "meaningFA": "تازه خوابم برده بود که زنگ زدند.",
+     "meaningEN": "I had hardly fallen asleep when the doorbell rang.",
+     "symbole": [
+      "eingeschlafen=v.w.p2"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt-haben-oder-sein",
+    "perfekt-haben-und-sein",
+    "plusquamperfekt-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-haben-oder-sein-genauer-k1",
+    "ex-haben-oder-sein-genauer-k2",
+    "ex-haben-oder-sein-genauer-k3",
+    "ex-haben-oder-sein-genauer-k4",
+    "ex-haben-oder-sein-genauer-k5",
+    "ex-haben-oder-sein-genauer-k6",
+    "ex-haben-oder-sein-genauer-k7",
+    "ex-haben-oder-sein-genauer-k8",
+    "ex-haben-oder-sein-genauer-k9",
+    "ex-haben-oder-sein-genauer-k10",
+    "ex-haben-oder-sein-genauer-k11",
+    "ex-haben-oder-sein-genauer-k12",
+    "ex-haben-oder-sein-genauer-k13",
+    "ex-haben-oder-sein-genauer-k14",
+    "ex-haben-oder-sein-genauer-k15",
+    "ex-haben-oder-sein-genauer-k16",
+    "ex-haben-oder-sein-genauer-k17",
+    "ex-haben-oder-sein-genauer-k18",
+    "ex-haben-oder-sein-genauer-k19",
+    "ex-haben-oder-sein-genauer-k20",
+    "ex-haben-oder-sein-genauer-k21",
+    "ex-haben-oder-sein-genauer-k22",
+    "ex-haben-oder-sein-genauer-k23",
+    "ex-haben-oder-sein-genauer-k24",
+    "ex-haben-oder-sein-genauer-k25",
+    "ex-haben-oder-sein-genauer-k26",
+    "ex-haben-oder-sein-genauer-k27",
+    "ex-haben-oder-sein-genauer-k28",
+    "ex-haben-oder-sein-genauer-k29",
+    "ex-haben-oder-sein-genauer-k30",
+    "ex-haben-oder-sein-genauer-k31",
+    "ex-haben-oder-sein-genauer-k32",
+    "ex-haben-oder-sein-genauer-k33",
+    "ex-haben-oder-sein-genauer-k34"
+   ]
+  },
+  {
+   "id": "praeteritum-drei-typen",
+   "slug": "praeteritum-drei-typen",
+   "titleDE": "lachte, schwieg, brachte: drei Wege ins Präteritum",
+   "titleFA": "سه راه ساختن Präteritum: باقاعده، بی‌قاعده، ترکیبی",
+   "titleEN": "Three ways to form the Präteritum: regular, irregular, mixed",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Regelmäßig: Stamm + te",
+     "headingFA": "باقاعده: ریشه و te",
+     "headingEN": "Regular: stem + te",
+     "bodyDE": "lachen – lachte. Nach d und t steht ein e: redete, wartete. Auch nach schwierigen Gruppen: öffnete, atmete.",
+     "teile": [
+      {
+       "fa": "بعد از ریشه te می‌آید؛ بعد از d و t یک e هم اضافه می‌شود:",
+       "en": "te follows the stem; after d and t an extra e is added:"
+      },
+      {
+       "de": "Alle **lachten**, nur Jana **wartete** ab.",
+       "fa": "همه خندیدند، فقط یانا صبر کرد.",
+       "en": "Everyone laughed; only Jana waited.",
+       "symbole": [
+        "lachten=v.k.pt"
+       ]
+      },
+      {
+       "de": "Er **öffnete** langsam die Tür.",
+       "fa": "آهسته در را باز کرد.",
+       "en": "He slowly opened the door.",
+       "symbole": [
+        "öffnete=v.k.pt",
+        "die Tür=fAan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Unregelmäßig: neuer Stamm, kleine Endung",
+     "headingFA": "بی‌قاعده: ریشه‌ی تازه، پسوند کوتاه",
+     "headingEN": "Irregular: new stem, short ending",
+     "bodyDE": "schweigen – schwieg. ich und er haben keine Endung. Oft wechselt nur der Vokal.",
+     "teile": [
+      {
+       "fa": "در ich و er هیچ پسوندی نیست:",
+       "en": "There is no ending for ich and er:"
+      },
+      {
+       "de": "Er **schwieg** lange, dann **rief** er: „Halt!“",
+       "fa": "مدتی ساکت بود، بعد داد زد: «ایست!»",
+       "en": "He was silent for a long time, then he shouted: \"Stop!\"",
+       "symbole": [
+        "schwieg=v.w.pt",
+        "rief=v.w.pt"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich schwieg, er schwieg",
+         "fa": "بدون پسوند",
+         "en": "no ending"
+        },
+        {
+         "de": "du schwiegst",
+         "fa": "با st",
+         "en": "with st"
+        },
+        {
+         "de": "wir schwiegen, sie schwiegen",
+         "fa": "با en",
+         "en": "with en"
+        },
+        {
+         "de": "ihr schwiegt",
+         "fa": "با t",
+         "en": "with t"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Auch Konsonanten wechseln",
+     "headingFA": "گاهی حرف بی‌صدا هم عوض می‌شود",
+     "headingEN": "Consonants can change too",
+     "bodyDE": "gehen – ging, stehen – stand, ziehen – zog, schneiden – schnitt, leiden – litt, sitzen – saß.",
+     "teile": [
+      {
+       "fa": "این‌ها را با هر سه شکل یاد بگیر:",
+       "en": "Learn these with all three forms:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ziehen · zog · gezogen",
+         "fa": "کشیدن",
+         "en": "to pull"
+        },
+        {
+         "de": "schneiden · schnitt · geschnitten",
+         "fa": "بریدن",
+         "en": "to cut"
+        },
+        {
+         "de": "leiden · litt · gelitten",
+         "fa": "رنج کشیدن",
+         "en": "to suffer"
+        },
+        {
+         "de": "stehen · stand · gestanden",
+         "fa": "ایستادن",
+         "en": "to stand"
+        }
+       ]
+      },
+      {
+       "de": "Die Köchin **schnitt** das Brot.",
+       "fa": "آشپز نان را برید.",
+       "en": "The cook cut the bread.",
+       "symbole": [
+        "schnitt=v.w.pt",
+        "Die Köchin=fNan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "du nach s und ß",
+     "headingFA": "شکل du بعد از s و ß",
+     "headingEN": "du after s and ß",
+     "bodyDE": "Endet der Stamm auf s oder ß, gibt es zwei Formen: du last oder du lasest, du aßt oder du aßest. Beide sind selten, beim Sprechen nimmt man das Perfekt.",
+     "teile": [
+      {
+       "fa": "دو شکل درست است، ولی هر دو کم‌اند؛ در گفتار Perfekt می‌آید:",
+       "en": "Both forms are correct but rare; in speech people use the perfect:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "du last · du lasest",
+         "fa": "خواندی",
+         "en": "you read"
+        },
+        {
+         "de": "du aßt · du aßest",
+         "fa": "خوردی",
+         "en": "you ate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Gemischt: neuer Vokal und te",
+     "headingFA": "ترکیبی: مصوت تازه و te",
+     "headingEN": "Mixed: new vowel and te",
+     "bodyDE": "bringen – brachte, denken – dachte, wissen – wusste, kennen – kannte, nennen – nannte, rennen – rannte, brennen – brannte. Dazu die Modalverben: konnte, musste.",
+     "teile": [
+      {
+       "fa": "ریشه عوض می‌شود، ولی پسوند مثل باقاعده‌هاست:",
+       "en": "The stem changes, but the ending is the regular one:"
+      },
+      {
+       "de": "Das Haus **brannte**, und alle **rannten** hinaus.",
+       "fa": "خانه آتش گرفت و همه بیرون دویدند.",
+       "en": "The house was on fire and everyone ran out.",
+       "symbole": [
+        "Das Haus=nNan",
+        "brannte=v.h.pt",
+        "rannten=v.h.pt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Trennbar, untrennbar und mit sich",
+     "headingFA": "جداشدنی، جدانشدنی و با sich",
+     "headingEN": "Separable, inseparable and with sich",
+     "bodyDE": "Die Form kommt vom einfachen Verb: treten – trat, auftreten – trat auf, betreten – betrat. sich steht direkt nach dem Verb.",
+     "teile": [
+      {
+       "fa": "شکل از فعل ساده می‌آید، پیشوند آخر جمله می‌رود:",
+       "en": "The form comes from the simple verb; the prefix goes to the end:"
+      },
+      {
+       "de": "Die Sängerin **trat** um acht **auf**.",
+       "fa": "خواننده ساعت هشت روی صحنه رفت.",
+       "en": "The singer came on at eight.",
+       "symbole": [
+        "Die Sängerin=fNan",
+        "trat … auf=v.w.t"
+       ]
+      },
+      {
+       "de": "Er **entschuldigte sich** sofort.",
+       "fa": "فوراً عذرخواهی کرد.",
+       "en": "He apologised at once."
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Alle Zeiten der Vergangenheit, er-Form",
+     "titleFA": "همه‌ی زمان‌های گذشته، شکل er",
+     "titleEN": "All past tenses, er form",
+     "style": "simple",
+     "columns": [
+      "Infinitiv",
+      "Präteritum",
+      "Perfekt",
+      "Plusquamperfekt"
+     ],
+     "rows": [
+      {
+       "rowLabel": "lachen",
+       "cells": [
+        "lachte",
+        "hat gelacht",
+        "hatte gelacht"
+       ]
+      },
+      {
+       "rowLabel": "warten",
+       "cells": [
+        "wartete",
+        "hat gewartet",
+        "hatte gewartet"
+       ]
+      },
+      {
+       "rowLabel": "schweigen",
+       "cells": [
+        "schwieg",
+        "hat geschwiegen",
+        "hatte geschwiegen"
+       ]
+      },
+      {
+       "rowLabel": "laufen",
+       "cells": [
+        "lief",
+        "ist gelaufen",
+        "war gelaufen"
+       ]
+      },
+      {
+       "rowLabel": "abfahren",
+       "cells": [
+        "fuhr ab",
+        "ist abgefahren",
+        "war abgefahren"
+       ]
+      },
+      {
+       "rowLabel": "bringen",
+       "cells": [
+        "brachte",
+        "hat gebracht",
+        "hatte gebracht"
+       ]
+      },
+      {
+       "rowLabel": "sein",
+       "cells": [
+        "war",
+        "ist gewesen",
+        "war gewesen"
+       ]
+      },
+      {
+       "rowLabel": "haben",
+       "cells": [
+        "hatte",
+        "hat gehabt",
+        "hatte gehabt"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Regen hörte auf, und die Vögel sangen wieder.",
+     "meaningFA": "باران بند آمد و پرنده‌ها دوباره خواندند.",
+     "meaningEN": "The rain stopped and the birds sang again.",
+     "symbole": [
+      "Der Regen=mNan",
+      "sangen=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Niemand kannte den Mann im grauen Mantel.",
+     "meaningFA": "هیچ‌کس مرد پالتوخاکستری را نمی‌شناخت.",
+     "meaningEN": "Nobody knew the man in the grey coat.",
+     "symbole": [
+      "kannte=v.h.pt",
+      "den Mann=mAan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Sie atmete tief ein und sprang ins Wasser.",
+     "meaningFA": "نفس عمیقی کشید و توی آب پرید.",
+     "meaningEN": "She took a deep breath and jumped into the water.",
+     "symbole": [
+      "sprang=v.w.pt",
+      "ins Wasser=praep_artikel_akkusativ:n+nAn"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Kinder zogen ihre Stiefel aus.",
+     "meaningFA": "بچه‌ها چکمه‌هایشان را درآوردند.",
+     "meaningEN": "The children took off their boots.",
+     "symbole": [
+      "Die Kinder=pNan",
+      "ihre Stiefel=pAun"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Er nannte seinen Namen nicht.",
+     "meaningFA": "اسمش را نگفت.",
+     "meaningEN": "He did not give his name.",
+     "symbole": [
+      "nannte=v.h.pt",
+      "seinen Namen=mAun"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Damals litten viele Menschen unter der Kälte.",
+     "meaningFA": "آن زمان خیلی‌ها از سرما رنج می‌کشیدند.",
+     "meaningEN": "At that time many people suffered from the cold.",
+     "symbole": [
+      "litten=v.w.pt"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "praeteritum",
+    "praeteritum-unregelmaessig",
+    "stark-oder-schwach"
+   ],
+   "exerciseSlugs": [
+    "ex-praeteritum-drei-typen-k1",
+    "ex-praeteritum-drei-typen-k2",
+    "ex-praeteritum-drei-typen-k3",
+    "ex-praeteritum-drei-typen-k4",
+    "ex-praeteritum-drei-typen-k5",
+    "ex-praeteritum-drei-typen-k6",
+    "ex-praeteritum-drei-typen-k7",
+    "ex-praeteritum-drei-typen-k8",
+    "ex-praeteritum-drei-typen-k9",
+    "ex-praeteritum-drei-typen-k10",
+    "ex-praeteritum-drei-typen-k11",
+    "ex-praeteritum-drei-typen-k12",
+    "ex-praeteritum-drei-typen-k13",
+    "ex-praeteritum-drei-typen-k14",
+    "ex-praeteritum-drei-typen-k15",
+    "ex-praeteritum-drei-typen-k16",
+    "ex-praeteritum-drei-typen-k17",
+    "ex-praeteritum-drei-typen-k18",
+    "ex-praeteritum-drei-typen-k19",
+    "ex-praeteritum-drei-typen-k20",
+    "ex-praeteritum-drei-typen-k21",
+    "ex-praeteritum-drei-typen-k22",
+    "ex-praeteritum-drei-typen-k23",
+    "ex-praeteritum-drei-typen-k24",
+    "ex-praeteritum-drei-typen-k25",
+    "ex-praeteritum-drei-typen-k26",
+    "ex-praeteritum-drei-typen-k27",
+    "ex-praeteritum-drei-typen-k28",
+    "ex-praeteritum-drei-typen-k29"
+   ]
   }
  ],
  "exercises": [
@@ -14487,6 +15282,2077 @@
    ],
    "symbole": [
     "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k1",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "einschlafen",
+      "right": "sein"
+     },
+     {
+      "left": "schlafen",
+      "right": "haben"
+     },
+     {
+      "left": "aufstehen",
+      "right": "sein"
+     },
+     {
+      "left": "stehen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k2",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sich verfahren",
+      "right": "haben"
+     },
+     {
+      "left": "abfahren",
+      "right": "sein"
+     },
+     {
+      "left": "sich umziehen",
+      "right": "haben"
+     },
+     {
+      "left": "nach Köln umziehen",
+      "right": "sein"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k3",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "eintreten",
+      "right": "sein"
+     },
+     {
+      "left": "betreten",
+      "right": "haben"
+     },
+     {
+      "left": "einen Turm besteigen",
+      "right": "haben"
+     },
+     {
+      "left": "in den Bus einsteigen",
+      "right": "sein"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k4",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "begegnen",
+      "right": "sein"
+     },
+     {
+      "left": "treffen",
+      "right": "haben"
+     },
+     {
+      "left": "gelingen",
+      "right": "sein"
+     },
+     {
+      "left": "schaffen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k5",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bleiben",
+      "right": "sein"
+     },
+     {
+      "left": "wohnen",
+      "right": "haben"
+     },
+     {
+      "left": "wachsen",
+      "right": "sein"
+     },
+     {
+      "left": "pflanzen",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k6",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "matching",
+   "promptDE": "Perfekt mit haben oder sein? Ordne zu.",
+   "promptFA": "Perfekt با haben یا sein؟ وصل کن.",
+   "promptEN": "Perfect with haben or sein? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "passieren",
+      "right": "sein"
+     },
+     {
+      "left": "dauern",
+      "right": "haben"
+     },
+     {
+      "left": "ins Zimmer treten",
+      "right": "sein"
+     },
+     {
+      "left": "einen Ball treten",
+      "right": "haben"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel, neuer Zustand, Ereignis: sein. Objekt, sich und der Rest: haben.",
+   "erklaerung": [
+    {
+     "fa": "حرکت، حالت تازه، اتفاق: sein؛ مفعول، sich و بقیه: haben.",
+     "en": "Movement, new state, event: sein; object, sich and the rest: haben."
+    }
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k7",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unser Nachtwächter ___ zwanzig Jahre lang im selben Museum gewesen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein und bleiben haben immer sein.",
+   "erklaerung": [
+    {
+     "fa": "sein و bleiben همیشه sein می‌گیرند.",
+     "en": "sein and bleiben always take sein."
+    },
+    {
+     "de": "Unser Nachtwächter ist zwanzig Jahre lang im selben Museum gewesen.",
+     "fa": "نگهبان شب ما بیست سال در همان موزه بوده.",
+     "en": "Our night watchman was at the same museum for twenty years."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "Unser Nachtwächter=mNun"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k8",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ dort jede Nacht gearbeitet.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben haben haben.",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها haben می‌گیرند.",
+     "en": "Most verbs take haben."
+    },
+    {
+     "de": "Er hat dort jede Nacht gearbeitet.",
+     "fa": "هر شب آنجا کار کرده.",
+     "en": "He worked there every night."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gearbeitet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k9",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In all den Jahren ___ nie etwas passiert.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "In all den Jahren ist nie etwas passiert.",
+     "fa": "در تمام این سال‌ها هیچ‌وقت اتفاقی نیفتاد.",
+     "en": "In all those years nothing ever happened."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "passiert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k10",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Doch eines Nachts ___ er auf seinem Stuhl eingeschlafen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Doch eines Nachts ist er auf seinem Stuhl eingeschlafen.",
+     "fa": "ولی یک شب روی صندلی خوابش برد.",
+     "en": "But one night he fell asleep on his chair."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "eingeschlafen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k11",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da ___ ein Waschbär durch das Fenster geklettert.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Da ist ein Waschbär durch das Fenster geklettert.",
+     "fa": "آن وقت یک راکون از پنجره بالا آمد تو.",
+     "en": "Then a raccoon climbed in through the window."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geklettert=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k12",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Tier ___ zuerst die Äpfel des Wächters gefressen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Das Tier hat zuerst die Äpfel des Wächters gefressen.",
+     "fa": "حیوان اول سیب‌های نگهبان را خورد.",
+     "en": "First the animal ate the watchman’s apples."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gefressen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k13",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Danach ___ es auf ein Denkmal gesprungen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Danach ist es auf ein Denkmal gesprungen.",
+     "fa": "بعد روی یک مجسمه پرید.",
+     "en": "Then it jumped onto a statue."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gesprungen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k14",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dabei ___ es eine Vase umgeworfen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Dabei hat es eine Vase umgeworfen.",
+     "fa": "همان موقع یک گلدان را انداخت.",
+     "en": "In doing so it knocked over a vase."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "eine Vase=fAun"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k15",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Vase ___ in hundert Stücke zersprungen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Die Vase ist in hundert Stücke zersprungen.",
+     "fa": "گلدان صد تکه شد.",
+     "en": "The vase shattered into a hundred pieces."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "Die Vase=fNan"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k16",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Von dem Lärm ___ der Wächter aufgewacht.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Von dem Lärm ist der Wächter aufgewacht.",
+     "fa": "نگهبان از سروصدا بیدار شد.",
+     "en": "The noise woke the watchman up."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "aufgewacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k17",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ sich furchtbar gefürchtet.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Verben mit sich haben immer haben.",
+   "erklaerung": [
+    {
+     "fa": "فعل با sich همیشه haben می‌گیرد.",
+     "en": "Verbs with sich always take haben."
+    },
+    {
+     "de": "Er hat sich furchtbar gefürchtet.",
+     "fa": "خیلی ترسید.",
+     "en": "He was terribly frightened."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k18",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Waschbär ___ blitzschnell geflohen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Der Waschbär ist blitzschnell geflohen.",
+     "fa": "راکون مثل برق فرار کرد.",
+     "en": "The raccoon fled like lightning."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geflohen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k19",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Morgen ___ alle über die Geschichte gelacht.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sind",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die meisten Verben haben haben.",
+   "erklaerung": [
+    {
+     "fa": "بیشتر فعل‌ها haben می‌گیرند.",
+     "en": "Most verbs take haben."
+    },
+    {
+     "de": "Am Morgen haben alle über die Geschichte gelacht.",
+     "fa": "صبح همه به این ماجرا خندیدند.",
+     "en": "In the morning everyone laughed about the story."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "gelacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k20",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Direktorin ___ dem Wächter einen Kaffee gebracht.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Die Direktorin hat dem Wächter einen Kaffee gebracht.",
+     "fa": "مدیر برای نگهبان قهوه آورد.",
+     "en": "The director brought the watchman a coffee."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "gebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k21",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ noch zwei Jahre im Museum geblieben.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein und bleiben haben immer sein.",
+   "erklaerung": [
+    {
+     "fa": "sein و bleiben همیشه sein می‌گیرند.",
+     "en": "sein and bleiben always take sein."
+    },
+    {
+     "de": "Er ist noch zwei Jahre im Museum geblieben.",
+     "fa": "دو سال دیگر هم در موزه ماند.",
+     "en": "He stayed at the museum for another two years."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geblieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k22",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "fillBlank",
+   "promptDE": "haben oder sein? Ergänze das Hilfsverb.",
+   "promptFA": "فعل کمکی haben یا sein؟ بنویس.",
+   "promptEN": "haben or sein? Fill in the auxiliary.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und die Vase? Das Kleben ___ leider nicht gelungen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Und die Vase? Das Kleben ist leider nicht gelungen.",
+     "fa": "و گلدان؟ متأسفانه چسباندنش موفق نبود.",
+     "en": "And the vase? Unfortunately gluing it did not work."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gelungen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k23",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Motorrad, sehr schnell, fahren",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Das Motorrad'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Das Motorrad» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Das Motorrad'. Write the whole sentence.",
+    "correctAnswer": "Das Motorrad ist sehr schnell gefahren."
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Das Motorrad ist sehr schnell gefahren.",
+     "fa": "موتور خیلی تند رفت.",
+     "en": "The motorbike went very fast."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k24",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "mein Onkel, zehn Jahre lang, ein Taxi, fahren",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Mein Onkel'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Mein Onkel» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Mein Onkel'. Write the whole sentence.",
+    "correctAnswer": "Mein Onkel hat zehn Jahre lang ein Taxi gefahren."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Mein Onkel hat zehn Jahre lang ein Taxi gefahren.",
+     "fa": "عمویم ده سال راننده‌ی تاکسی بود.",
+     "en": "My uncle drove a taxi for ten years."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "ein Taxi=nAun"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k25",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Fass, vom Wagen, rollen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Das Fass'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Das Fass» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Das Fass'. Write the whole sentence.",
+    "correctAnswer": "Das Fass ist vom Wagen gerollt."
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Das Fass ist vom Wagen gerollt.",
+     "fa": "بشکه از گاری پایین غلتید.",
+     "en": "The barrel rolled off the cart."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gerollt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k26",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Arbeiter, das Fass, in den Keller, rollen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Die Arbeiter'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Die Arbeiter» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Die Arbeiter'. Write the whole sentence.",
+    "correctAnswer": "Die Arbeiter haben das Fass in den Keller gerollt."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Die Arbeiter haben das Fass in den Keller gerollt.",
+     "fa": "کارگرها بشکه را به زیرزمین غلتاندند.",
+     "en": "The workers rolled the barrel into the cellar."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl",
+    "das Fass=nAan"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k27",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Wunde, schnell, heilen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Die Wunde'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Die Wunde» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Die Wunde'. Write the whole sentence.",
+    "correctAnswer": "Die Wunde ist schnell geheilt."
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Die Wunde ist schnell geheilt.",
+     "fa": "زخم زود خوب شد.",
+     "en": "The wound healed quickly."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "geheilt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k28",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Ärztin, den Jungen, mit einer Salbe, heilen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Die Ärztin'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Die Ärztin» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Die Ärztin'. Write the whole sentence.",
+    "correctAnswer": "Die Ärztin hat den Jungen mit einer Salbe geheilt."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Die Ärztin hat den Jungen mit einer Salbe geheilt.",
+     "fa": "دکتر پسر را با یک پماد درمان کرد.",
+     "en": "The doctor cured the boy with an ointment."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "den Jungen=mAan"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k29",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Seil, plötzlich, reißen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Das Seil'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Das Seil» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Das Seil'. Write the whole sentence.",
+    "correctAnswer": "Das Seil ist plötzlich gerissen."
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Das Seil ist plötzlich gerissen.",
+     "fa": "طناب یکدفعه پاره شد.",
+     "en": "The rope suddenly snapped."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gerissen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k30",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "das Baby, ein Blatt, aus dem Buch, reißen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Das Baby'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Das Baby» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Das Baby'. Write the whole sentence.",
+    "correctAnswer": "Das Baby hat ein Blatt aus dem Buch gerissen."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Das Baby hat ein Blatt aus dem Buch gerissen.",
+     "fa": "نوزاد یک ورق از کتاب کند.",
+     "en": "The baby tore a page out of the book."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "ein Blatt=nAun"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k31",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Zahn, beim Essen, abbrechen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Der Zahn'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Der Zahn» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Der Zahn'. Write the whole sentence.",
+    "correctAnswer": "Der Zahn ist beim Essen abgebrochen."
+   },
+   "explanationAfterAnswerDE": "Neuer Zustand oder Ereignis ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حالت تازه یا اتفاق بدون مفعول: sein.",
+     "en": "A new state or an event without an object: sein."
+    },
+    {
+     "de": "Der Zahn ist beim Essen abgebrochen.",
+     "fa": "دندان موقع غذا شکست.",
+     "en": "The tooth broke off while eating."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "abgebrochen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k32",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Mannschaft, das Training, abbrechen",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Die Mannschaft'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Die Mannschaft» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Die Mannschaft'. Write the whole sentence.",
+    "correctAnswer": "Die Mannschaft hat das Training abgebrochen."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Die Mannschaft hat das Training abgebrochen.",
+     "fa": "تیم تمرین را نیمه‌کاره رها کرد.",
+     "en": "The team broke off the training session."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "das Training=nAan"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k33",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "die Läufer, pünktlich, starten",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Die Läufer'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Die Läufer» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Die Läufer'. Write the whole sentence.",
+    "correctAnswer": "Die Läufer sind pünktlich gestartet."
+   },
+   "explanationAfterAnswerDE": "Ortswechsel ohne Akkusativobjekt: sein.",
+   "erklaerung": [
+    {
+     "fa": "حرکت از جایی به جای دیگر بدون مفعول: sein.",
+     "en": "Movement to another place without an object: sein."
+    },
+    {
+     "de": "Die Läufer sind pünktlich gestartet.",
+     "fa": "دونده‌ها سر وقت شروع کردند.",
+     "en": "The runners started on time."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gestartet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-haben-oder-sein-genauer-k34",
+   "lessonSlug": "haben-oder-sein-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "der Fahrer, den Motor, starten",
+    "instructionDE": "Bilde einen Satz im Perfekt. Beginne mit 'Der Fahrer'. Schreib den ganzen Satz.",
+    "instructionFA": "یک جمله در Perfekt بساز و با «Der Fahrer» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the perfect. Start with 'Der Fahrer'. Write the whole sentence.",
+    "correctAnswer": "Der Fahrer hat den Motor gestartet."
+   },
+   "explanationAfterAnswerDE": "Mit Akkusativobjekt: immer haben.",
+   "erklaerung": [
+    {
+     "fa": "با مفعول Akkusativ همیشه haben.",
+     "en": "With an Akkusativ object: always haben."
+    },
+    {
+     "de": "Der Fahrer hat den Motor gestartet.",
+     "fa": "راننده موتور را روشن کرد.",
+     "en": "The driver started the engine."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl",
+    "den Motor=mAan"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k1",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "matching",
+   "promptDE": "Welcher Typ ist das Verb im Präteritum? Ordne zu.",
+   "promptFA": "فعل در Präteritum از کدام نوع است؟ وصل کن.",
+   "promptEN": "Which type is the verb in the simple past? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "reden",
+      "right": "regelmäßig"
+     },
+     {
+      "left": "laufen",
+      "right": "unregelmäßig"
+     },
+     {
+      "left": "denken",
+      "right": "gemischt"
+     },
+     {
+      "left": "öffnen",
+      "right": "regelmäßig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Drei Typen: lachte, schwieg, brachte.",
+   "erklaerung": [
+    {
+     "fa": "سه نوع: lachte، schwieg، brachte.",
+     "en": "Three types: lachte, schwieg, brachte."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k2",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "matching",
+   "promptDE": "Welcher Typ ist das Verb im Präteritum? Ordne zu.",
+   "promptFA": "فعل در Präteritum از کدام نوع است؟ وصل کن.",
+   "promptEN": "Which type is the verb in the simple past? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "schweigen",
+      "right": "unregelmäßig"
+     },
+     {
+      "left": "kennen",
+      "right": "gemischt"
+     },
+     {
+      "left": "zittern",
+      "right": "regelmäßig"
+     },
+     {
+      "left": "rufen",
+      "right": "unregelmäßig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Drei Typen: lachte, schwieg, brachte.",
+   "erklaerung": [
+    {
+     "fa": "سه نوع: lachte، schwieg، brachte.",
+     "en": "Three types: lachte, schwieg, brachte."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k3",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "matching",
+   "promptDE": "Wie heißt die er-Form im Präteritum? Ordne zu.",
+   "promptFA": "شکل er در Präteritum چیست؟ وصل کن.",
+   "promptEN": "What is the er form in the simple past? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "auftreten",
+      "right": "trat auf"
+     },
+     {
+      "left": "austeilen",
+      "right": "teilte aus"
+     },
+     {
+      "left": "aussteigen",
+      "right": "stieg aus"
+     },
+     {
+      "left": "ausbrennen",
+      "right": "brannte aus"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Drei Typen: lachte, schwieg, brachte.",
+   "erklaerung": [
+    {
+     "fa": "سه نوع: lachte، schwieg، brachte.",
+     "en": "Three types: lachte, schwieg, brachte."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k4",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "matching",
+   "promptDE": "Wie heißt die er-Form im Präteritum? Ordne zu.",
+   "promptFA": "شکل er در Präteritum چیست؟ وصل کن.",
+   "promptEN": "What is the er form in the simple past? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "ziehen",
+      "right": "zog"
+     },
+     {
+      "left": "leiden",
+      "right": "litt"
+     },
+     {
+      "left": "lügen",
+      "right": "log"
+     },
+     {
+      "left": "fliehen",
+      "right": "floh"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k5",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "matching",
+   "promptDE": "Wie heißt die er-Form im Präteritum? Ordne zu.",
+   "promptFA": "شکل er در Präteritum چیست؟ وصل کن.",
+   "promptEN": "What is the er form in the simple past? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "bieten",
+      "right": "bot"
+     },
+     {
+      "left": "beten",
+      "right": "betete"
+     },
+     {
+      "left": "bitten",
+      "right": "bat"
+     },
+     {
+      "left": "baden",
+      "right": "badete"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Drei Typen: lachte, schwieg, brachte.",
+   "erklaerung": [
+    {
+     "fa": "سه نوع: lachte، schwieg، brachte.",
+     "en": "Three types: lachte, schwieg, brachte."
+    }
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k6",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Schildkröte ___ langsam über eine Wiese. (gehen)",
+    "correctAnswer": "ging",
+    "alternatives": [
+     "gehte",
+     "gang"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Eine Schildkröte ging langsam über eine Wiese.",
+     "fa": "لاک‌پشتی آهسته از چمنزار رد می‌شد.",
+     "en": "A tortoise was walking slowly across a meadow."
+    }
+   ],
+   "symbole": [
+    "ging=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k7",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auf einem Ast ___ ein Rabe. (sitzen)",
+    "correctAnswer": "saß",
+    "alternatives": [
+     "sitzte",
+     "setzte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Auf einem Ast saß ein Rabe.",
+     "fa": "روی شاخه‌ای کلاغی نشسته بود.",
+     "en": "A raven was sitting on a branch."
+    }
+   ],
+   "symbole": [
+    "saß=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k8",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ laut über sie. (lachen)",
+    "correctAnswer": "lachte",
+    "alternatives": [
+     "lach",
+     "lachtete"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: Stamm + te. Nach d und t: ete.",
+   "erklaerung": [
+    {
+     "fa": "باقاعده: ریشه و te؛ بعد از d و t می‌شود ete.",
+     "en": "Regular: stem + te; after d and t ete."
+    },
+    {
+     "de": "Er lachte laut über sie.",
+     "fa": "بلند به او خندید.",
+     "en": "He laughed at her loudly."
+    }
+   ],
+   "symbole": [
+    "lachte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k9",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Warum bist du so langsam?“, ___ er. (rufen)",
+    "correctAnswer": "rief",
+    "alternatives": [
+     "rufte",
+     "ruf"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "„Warum bist du so langsam?“, rief er.",
+     "fa": "داد زد: «چرا این‌قدر کندی؟»",
+     "en": "\"Why are you so slow?\" he called."
+    }
+   ],
+   "symbole": [
+    "rief=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k10",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schildkröte ___ freundlich: „Ich habe Zeit.“ (antworten)",
+    "correctAnswer": "antwortete",
+    "alternatives": [
+     "antwortte",
+     "antwort"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: Stamm + te. Nach d und t: ete.",
+   "erklaerung": [
+    {
+     "fa": "باقاعده: ریشه و te؛ بعد از d و t می‌شود ete.",
+     "en": "Regular: stem + te; after d and t ete."
+    },
+    {
+     "de": "Die Schildkröte antwortete freundlich: „Ich habe Zeit.“",
+     "fa": "لاک‌پشت مهربان جواب داد: «وقت دارم.»",
+     "en": "The tortoise answered kindly: \"I have time.\""
+    }
+   ],
+   "symbole": [
+    "antwortete=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k11",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Rabe ___ nicht, was er sagen sollte. (wissen)",
+    "correctAnswer": "wusste",
+    "alternatives": [
+     "wisste",
+     "wissete"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gemischt: neuer Vokal und trotzdem te.",
+   "erklaerung": [
+    {
+     "fa": "ترکیبی: مصوت تازه، ولی با te.",
+     "en": "Mixed: new vowel, but still te."
+    },
+    {
+     "de": "Der Rabe wusste nicht, was er sagen sollte.",
+     "fa": "کلاغ نمی‌دانست چه بگوید.",
+     "en": "The raven did not know what to say."
+    }
+   ],
+   "symbole": [
+    "wusste=v.h.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k12",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da ___ der Himmel dunkel. (werden)",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "werdete",
+     "werdte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Da wurde der Himmel dunkel.",
+     "fa": "آسمان تاریک شد.",
+     "en": "Then the sky grew dark."
+    }
+   ],
+   "symbole": [
+    "der Himmel=mNan"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k13",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein starker Sturm ___ durch die Bäume. (blasen)",
+    "correctAnswer": "blies",
+    "alternatives": [
+     "blaste",
+     "blas"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Ein starker Sturm blies durch die Bäume.",
+     "fa": "طوفان شدیدی بین درخت‌ها می‌وزید.",
+     "en": "A strong storm blew through the trees."
+    }
+   ],
+   "symbole": [
+    "blies=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k14",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Rabe ___ vor Kälte. (zittern)",
+    "correctAnswer": "zitterte",
+    "alternatives": [
+     "zittrete",
+     "zitter"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: Stamm + te. Nach d und t: ete.",
+   "erklaerung": [
+    {
+     "fa": "باقاعده: ریشه و te؛ بعد از d و t می‌شود ete.",
+     "en": "Regular: stem + te; after d and t ete."
+    },
+    {
+     "de": "Der Rabe zitterte vor Kälte.",
+     "fa": "کلاغ از سرما می‌لرزید.",
+     "en": "The raven was shivering with cold."
+    }
+   ],
+   "symbole": [
+    "zitterte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k15",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er ___ sein Nest im Wind. (verlieren)",
+    "correctAnswer": "verlor",
+    "alternatives": [
+     "verlierte",
+     "verlorte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Er verlor sein Nest im Wind.",
+     "fa": "لانه‌اش را در باد از دست داد.",
+     "en": "He lost his nest in the wind."
+    }
+   ],
+   "symbole": [
+    "verlor=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k16",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Schildkröte ___ einfach den Kopf ein. (einziehen, nur der erste Teil)",
+    "correctAnswer": "zog",
+    "alternatives": [
+     "ziehte",
+     "zogte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Die Schildkröte zog einfach den Kopf ein.",
+     "fa": "لاک‌پشت فقط سرش را تو برد.",
+     "en": "The tortoise simply pulled in her head."
+    }
+   ],
+   "symbole": [
+    "den Kopf=mAan"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k17",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "„Jeder hat sein Haus“, ___ der Rabe. (denken)",
+    "correctAnswer": "dachte",
+    "alternatives": [
+     "denkte",
+     "dach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gemischt: neuer Vokal und trotzdem te.",
+   "erklaerung": [
+    {
+     "fa": "ترکیبی: مصوت تازه، ولی با te.",
+     "en": "Mixed: new vowel, but still te."
+    },
+    {
+     "de": "„Jeder hat sein Haus“, dachte der Rabe.",
+     "fa": "کلاغ فکر کرد: «هر کس خانه‌ی خودش را دارد.»",
+     "en": "\"Everyone has their own house,\" thought the raven."
+    }
+   ],
+   "symbole": [
+    "dachte=v.h.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k18",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am nächsten Morgen ___ er sich bei ihr. (entschuldigen)",
+    "correctAnswer": "entschuldigte",
+    "alternatives": [
+     "entschuldigt",
+     "entschuldigtete"
+    ]
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: Stamm + te. Nach d und t: ete.",
+   "erklaerung": [
+    {
+     "fa": "باقاعده: ریشه و te؛ بعد از d و t می‌شود ete.",
+     "en": "Regular: stem + te; after d and t ete."
+    },
+    {
+     "de": "Am nächsten Morgen entschuldigte er sich bei ihr.",
+     "fa": "صبح روز بعد از او عذرخواهی کرد.",
+     "en": "The next morning he apologised to her."
+    }
+   ],
+   "symbole": [
+    "entschuldigte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k19",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als Geschenk ___ er ihr ein Salatblatt. (bringen)",
+    "correctAnswer": "brachte",
+    "alternatives": [
+     "bringte",
+     "brach"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gemischt: neuer Vokal und trotzdem te.",
+   "erklaerung": [
+    {
+     "fa": "ترکیبی: مصوت تازه، ولی با te.",
+     "en": "Mixed: new vowel, but still te."
+    },
+    {
+     "de": "Als Geschenk brachte er ihr ein Salatblatt.",
+     "fa": "برایش یک برگ کاهو هدیه آورد.",
+     "en": "As a present he brought her a lettuce leaf."
+    }
+   ],
+   "symbole": [
+    "brachte=v.h.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k20",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seit diesem Tag ___ die beiden oft zusammen. (essen)",
+    "correctAnswer": "aßen",
+    "alternatives": [
+     "essten",
+     "aßten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Seit diesem Tag aßen die beiden oft zusammen.",
+     "fa": "از آن روز این دو بیشتر با هم غذا می‌خوردند.",
+     "en": "From that day on the two often ate together."
+    }
+   ],
+   "symbole": [
+    "aßen=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k21",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb im Präteritum (ein Wort).",
+   "promptFA": "فعل را در Präteritum بنویس (یک کلمه).",
+   "promptEN": "Fill in the verb in the simple past (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Und der Rabe ___ nie wieder schlecht über langsame Tiere. (sprechen)",
+    "correctAnswer": "sprach",
+    "alternatives": [
+     "sprechte",
+     "sprich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Und der Rabe sprach nie wieder schlecht über langsame Tiere.",
+     "fa": "و کلاغ دیگر هیچ‌وقت از حیوان‌های کند بد نگفت.",
+     "en": "And the raven never again spoke badly of slow animals."
+    }
+   ],
+   "symbole": [
+    "sprach=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k22",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Zug ist um neun abgefahren.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Der Zug fuhr um neun ab."
+   },
+   "explanationAfterAnswerDE": "Unregelmäßig: neuer Stamm, bei ich und er keine Endung.",
+   "erklaerung": [
+    {
+     "fa": "بی‌قاعده: ریشه‌ی تازه، برای ich و er بدون پسوند.",
+     "en": "Irregular: new stem, no ending for ich and er."
+    },
+    {
+     "de": "Der Zug fuhr um neun ab.",
+     "fa": "قطار ساعت نه حرکت کرد.",
+     "en": "The train left at nine."
+    }
+   ],
+   "symbole": [
+    "fuhr … ab=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k23",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle haben den Lehrer gekannt.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Alle kannten den Lehrer."
+   },
+   "explanationAfterAnswerDE": "Gemischt: neuer Vokal und trotzdem te.",
+   "erklaerung": [
+    {
+     "fa": "ترکیبی: مصوت تازه، ولی با te.",
+     "en": "Mixed: new vowel, but still te."
+    },
+    {
+     "de": "Alle kannten den Lehrer.",
+     "fa": "همه معلم را می‌شناختند.",
+     "en": "Everyone knew the teacher."
+    }
+   ],
+   "symbole": [
+    "kannten=v.h.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k24",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat die Briefe geöffnet.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Sie öffnete die Briefe."
+   },
+   "explanationAfterAnswerDE": "Regelmäßig: Stamm + te. Nach d und t: ete.",
+   "erklaerung": [
+    {
+     "fa": "باقاعده: ریشه و te؛ بعد از d و t می‌شود ete.",
+     "en": "Regular: stem + te; after d and t ete."
+    },
+    {
+     "de": "Sie öffnete die Briefe.",
+     "fa": "نامه‌ها را باز کرد.",
+     "en": "She opened the letters."
+    }
+   ],
+   "symbole": [
+    "öffnete=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k25",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Band trat in Graz auf.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Band ist in Graz aufgetreten."
+   },
+   "explanationAfterAnswerDE": "Perfekt: ist oder hat + Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt: ist یا hat و Partizip II.",
+     "en": "Perfect: ist or hat plus the participle."
+    },
+    {
+     "de": "Die Band ist in Graz aufgetreten.",
+     "fa": "گروه در گراتس اجرا کرد.",
+     "en": "The band performed in Graz."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "aufgetreten=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k26",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich dachte oft an dich.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe oft an dich gedacht."
+   },
+   "explanationAfterAnswerDE": "Perfekt: ist oder hat + Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt: ist یا hat و Partizip II.",
+     "en": "Perfect: ist or hat plus the participle."
+    },
+    {
+     "de": "Ich habe oft an dich gedacht.",
+     "fa": "زیاد به تو فکر کردم.",
+     "en": "I often thought of you."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl",
+    "gedacht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k27",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Gäste gingen nach Hause.",
+    "instructionDE": "Schreib den Satz im Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Plusquamperfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past perfect. Write the whole sentence.",
+    "correctAnswer": "Die Gäste waren nach Hause gegangen."
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: war oder hatte + Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "در Plusquamperfekt فقط فعل کمکی war یا hatte می‌شود.",
+     "en": "Plusquamperfekt: war or hatte plus the participle."
+    },
+    {
+     "de": "Die Gäste waren nach Hause gegangen.",
+     "fa": "مهمان‌ها به خانه رفته بودند.",
+     "en": "The guests had gone home."
+    }
+   ],
+   "symbole": [
+    "waren=v.wl.pt",
+    "gegangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k28",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er arbeitete die ganze Nacht.",
+    "instructionDE": "Schreib den Satz im Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Plusquamperfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past perfect. Write the whole sentence.",
+    "correctAnswer": "Er hatte die ganze Nacht gearbeitet."
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: war oder hatte + Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "در Plusquamperfekt فقط فعل کمکی war یا hatte می‌شود.",
+     "en": "Plusquamperfekt: war or hatte plus the participle."
+    },
+    {
+     "de": "Er hatte die ganze Nacht gearbeitet.",
+     "fa": "تمام شب کار کرده بود.",
+     "en": "He had worked all night."
+    }
+   ],
+   "symbole": [
+    "hatte=v.wl.pt",
+    "gearbeitet=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-praeteritum-drei-typen-k29",
+   "lessonSlug": "praeteritum-drei-typen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir hatten kein Glück.",
+    "instructionDE": "Schreib den Satz im Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Plusquamperfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the past perfect. Write the whole sentence.",
+    "correctAnswer": "Wir hatten kein Glück gehabt."
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: war oder hatte + Partizip II.",
+   "erklaerung": [
+    {
+     "fa": "در Plusquamperfekt فقط فعل کمکی war یا hatte می‌شود.",
+     "en": "Plusquamperfekt: war or hatte plus the participle."
+    },
+    {
+     "de": "Wir hatten kein Glück gehabt.",
+     "fa": "شانس نداشته بودیم.",
+     "en": "We had not had any luck."
+    }
+   ],
+   "symbole": [
+    "kein Glück=nAun"
    ]
   }
  ]

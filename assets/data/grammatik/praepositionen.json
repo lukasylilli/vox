@@ -10308,7 +10308,10 @@
     "ex-wfgl-7",
     "ex-wfgl-8",
     "ex-wfgl-9",
-    "ex-wfgl-10"
+    "ex-wfgl-10",
+    "ex-wortfamilie-praep-gleich-k1",
+    "ex-wortfamilie-praep-gleich-k2",
+    "ex-wortfamilie-praep-gleich-k3"
    ]
   },
   {
@@ -58186,6 +58189,114 @@
    ],
    "symbole": [
     "Aus meiner Sicht=praep_dativ+fDun"
+   ]
+  },
+  {
+   "id": "ex-wortfamilie-praep-gleich-k1",
+   "lessonSlug": "wortfamilie-praep-gleich",
+   "type": "matching",
+   "promptDE": "Welche Präposition passt? Ordne zu.",
+   "promptFA": "کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "antworten, die Antwort",
+      "right": "auf"
+     },
+     {
+      "left": "sich entscheiden, die Entscheidung",
+      "right": "für"
+     },
+     {
+      "left": "sich aufregen, aufgeregt",
+      "right": "über"
+     },
+     {
+      "left": "sich bemühen, bemüht",
+      "right": "um"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Nomen und Adjektiv haben hier dieselbe Präposition.",
+   "erklaerung": [
+    {
+     "fa": "فعل، اسم و صفت اینجا یک حرف اضافه دارند.",
+     "en": "Verb, noun and adjective share the same preposition here."
+    }
+   ]
+  },
+  {
+   "id": "ex-wortfamilie-praep-gleich-k2",
+   "lessonSlug": "wortfamilie-praep-gleich",
+   "type": "matching",
+   "promptDE": "Welche Präposition passt? Ordne zu.",
+   "promptFA": "کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sich erinnern, die Erinnerung",
+      "right": "an"
+     },
+     {
+      "left": "sich informieren, informiert",
+      "right": "über"
+     },
+     {
+      "left": "die Konzentration, konzentriert",
+      "right": "auf"
+     },
+     {
+      "left": "die Verantwortung, verantwortlich",
+      "right": "für"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Nomen und Adjektiv haben hier dieselbe Präposition.",
+   "erklaerung": [
+    {
+     "fa": "فعل، اسم و صفت اینجا یک حرف اضافه دارند.",
+     "en": "Verb, noun and adjective share the same preposition here."
+    }
+   ]
+  },
+  {
+   "id": "ex-wortfamilie-praep-gleich-k3",
+   "lessonSlug": "wortfamilie-praep-gleich",
+   "type": "matching",
+   "promptDE": "Welche Präposition passt? Ordne zu.",
+   "promptFA": "کدام حرف اضافه؟ وصل کن.",
+   "promptEN": "Which preposition fits? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "protestieren, der Protest",
+      "right": "gegen"
+     },
+     {
+      "left": "die Neugier, neugierig",
+      "right": "auf"
+     },
+     {
+      "left": "der Ärger, verärgert",
+      "right": "über"
+     },
+     {
+      "left": "sich sorgen, die Sorge",
+      "right": "um"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Verb, Nomen und Adjektiv haben hier dieselbe Präposition.",
+   "erklaerung": [
+    {
+     "fa": "فعل، اسم و صفت اینجا یک حرف اضافه دارند.",
+     "en": "Verb, noun and adjective share the same preposition here."
+    }
    ]
   }
  ]
