@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Artikel Rush - Studio Edition</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#091326;color:white;
+ font-family:system-ui,Arial,sans-serif;
+ display:flex;justify-content:center;min-height:100vh;
+ padding:18px;
+}
+.game{width:100%;max-width:540px}
+h1{text-align:center;font-size:30px;margin:8px}
+.sub{text-align:center;color:#94a3b8;font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:20px 0}
+.stat{background:#1b2b49;padding:12px;border-radius:12px;text-align:center;border:1px solid #334969}
+.stat small{display:block;color:#aabbd1}
+.stat b{font-size:22px}
+.arena{
+ position:relative;overflow:hidden;height:390px;
+ background:linear-gradient(#142d50,#10213b 65%,#263d55);
+ border:2px solid #425d80;border-radius:22px;
+ text-align:center;
+}
+.sky{position:absolute;inset:0;background:
+ radial-gradient(circle at 75% 15%,#ffffff22 1px,transparent 3px),
+ linear-gradient(180deg,#193c63,#152744 75%,#24394d)}
+.word-area{position:relative;z-index:2;padding-top:22px}
+.word{font-size:38px;font-weight:900;margin:5px}
+.label{font-size:11px;letter-spacing:4px;color:#93c5fd}
+.track{
+ position:absolute;bottom:0;left:0;width:100%;height:160px;
+ background:linear-gradient(180deg,#34485e,#111c2c);
+ clip-path:polygon(25% 0,75% 0,100% 100%,0 100%);
+}
+.lane{
+ position:absolute;left:50%;top:0;width:4px;height:100%;
+ background:repeating-linear-gradient(to bottom,#ffffff99 0 18px,transparent 18px 34px);
+}
+.gates{
+ position:absolute;top:170px;width:100%;display:flex;
+ justify-content:center;gap:8px;z-index:2;
+}
+.gate{
+ flex:1;max-width:105px;padding:12px 3px;
+ border-radius:10px;font-weight:900;font-size:16px;
+ box-shadow:0 5px #0005;
+}
+.der{background:#2875df}.die{background:#d83b7a}.das{background:#c78a19}
+.runner{
+ position:absolute;z-index:3;bottom:28px;left:50%;
+ width:100px;height:145px;
+ transform:translateX(-50%);
+ filter:drop-shadow(0 8px 5px #0008);
+}
+.runner svg{width:100%;height:100%;overflow:visible}
+.runner.running svg{animation:bounce .32s infinite alternate}
+@keyframes bounce{to{transform:translateY(-7px)}}
+.arm,.leg{transform-box:view-box}
+.arm-left{transform-origin:49px 65px;animation:armLeft .32s infinite alternate}
+.arm-right{transform-origin:53px 65px;animation:armRight .32s infinite alternate}
+.leg-left{transform-origin:50px 100px;animation:legLeft .32s infinite alternate}
+.leg-right{transform-origin:50px 100px;animation:legRight .32s infinite alternate}
+@keyframes armLeft{from{transform:rotate(35deg)}to{transform:rotate(-40deg)}}
+@keyframes armRight{from{transform:rotate(-40deg)}to{transform:rotate(35deg)}}
+@keyframes legLeft{from{transform:rotate(-35deg)}to{transform:rotate(40deg)}}
+@keyframes legRight{from{transform:rotate(40deg)}to{transform:rotate(-35deg)}}
+.speed{
+ position:absolute;inset:0;pointer-events:none;z-index:1;opacity:0;
+ background:repeating-linear-gradient(105deg,transparent 0 35px,#ffffff20 36px 38px,transparent 39px 70px);
+}
+.speed.on{opacity:1;animation:speed .25s infinite linear}
+@keyframes speed{to{background-position:0 50px}}
+.progress{height:8px;background:#334155;border-radius:10px;margin:10px 15px;overflow:hidden}
+.bar{height:100%;width:100%;background:#34d399;transition:width .1s}
+.feedback{position:relative;z-index:4;font-weight:900;height:25px;margin-top:8px}
+.controls{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:15px 0}
+button{border:0;cursor:pointer;font-weight:900;color:white;touch-action:manipulation}
+.choice{padding:18px 3px;border-radius:12px;font-size:19px;box-shadow:0 4px #0005}
+button:active{transform:translateY(3px)}
+.actions{display:flex;gap:8px}
+.action{background:#263b5b;padding:12px;border-radius:10px;flex:1}
+.overlay{
+ position:absolute;inset:0;z-index:10;
+ background:#081426ed;display:flex;align-items:center;
+ justify-content:center;padding:20px;
+}
+.panel{width:100%;max-width:330px;background:#1a2c49;border:1px solid #506888;border-radius:20px;padding:23px}
+.panel h2{font-size:27px;margin:5px}
+.panel p{color:#bdcce0;font-size:14px;line-height:1.6}
+.primary{width:100%;padding:15px;background:linear-gradient(120deg,#fbbf24,#f97316);color:#24190a;border-radius:12px;font-size:17px}
+select{width:100%;padding:11px;border-radius:9px;margin:8px 0 15px}
+.hidden{display:none!important}
+@media(max-width:380px){.arena{height:360px}.word{font-size:32px}.runner{width:85px;height:125px}}
+</style>
+</head>
+<body>
+<div class="game">
+<h1>🏁 ARTIKEL RUSH</h1>
+<div class="sub">STUDIO EDITION · GERMAN ARTICLE CHALLENGE</div>
+
+<div class="stats">
+ <div class="stat"><small>POINTS</small><b id="score">0</b></div>
+ <div class="stat"><small>COMBO 🔥</small><b id="combo">0</b></div>
+ <div class="stat"><small>LIVES</small><b id="lives">❤️❤️❤️</b></div>
+</div>
+
+<div class="arena" id="arena">
+ <div class="sky"></div>
+ <div class="speed" id="speed"></div>
+ <div class="word-area">
+  <div class="label">CHOOSE THE CORRECT ARTICLE</div>
+  <div class="word" id="word">Apfel</div>
+  <div class="progress"><div class="bar" id="bar"></div></div>
+ </div>
+ <div class="track"><div class="lane"></div></div>
+ <div class="gates">
+  <div class="gate der">DER</div>
+  <div class="gate die">DIE</div>
+  <div class="gate das">DAS</div>
+ </div>
+
+ <!-- Animated human runner -->
+ <div class="runner" id="runner">
+ <svg viewBox="0 0 100 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Legs -->
+  <g fill="none" stroke-linecap="round">
+   <path class="leg leg-left" d="M49 96 L35 116 L24 137" stroke="#e9b18b" stroke-width="12"/>
+   <path class="leg leg-right" d="M52 96 L65 116 L76 137" stroke="#e9b18b" stroke-width="12"/>
+   <path d="M24 137 L12 139" stroke="#f8fafc" stroke-width="9"/>
+   <path d="M76 137 L88 139" stroke="#f8fafc" stroke-width="9"/>
+  </g>
+  <!-- Body -->
+  <path d="M36 58 Q50 50 65 60 L61 103 Q50 111 39 103Z" fill="#ef4444"/>
+  <path d="M40 65 L59 65 L56 96 L43 96Z" fill="#dc2626"/>
+  <!-- Arms -->
+  <g fill="none" stroke-linecap="round">
+   <path class="arm arm-left" d="M39 64 L24 79 L17 66" stroke="#e9b18b" stroke-width="10"/>
+   <path class="arm arm-right" d="M62 64 L77 78 L83 63" stroke="#e9b18b" stroke-width="10"/>
+  </g>
+  <!-- Neck -->
+  <path d="M45 48 L45 61 L56 61 L55 48" fill="#d99c77"/>
+  <!-- Head -->
+  <circle cx="50" cy="35" r="18" fill="#e9b18b"/>
+  <!-- Hair -->
+  <path d="M32 34 Q29 13 49 14 Q69 12 68 35 L61 27 L58 22 Q47 30 33 27Z" fill="#35251e"/>
+  <!-- Face -->
+  <circle cx="44" cy="36" r="1.7" fill="#33231e"/>
+  <circle cx="57" cy="36" r="1.7" fill="#33231e"/>
+  <path d="M46 43 Q50 46 55 42" stroke="#9c5548" fill="none" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Shirt detail -->
+  <path d="M50 61 L50 99" stroke="#fca5a5" stroke-width="2"/>
+ </svg>
+ </div>
+ <div class="feedback" id="feedback">Ready to run?</div>
+
+ <div class="overlay" id="overlay">
+  <div class="panel">
+   <div style="font-size:43px">🏃‍♂️</div>
+   <h2 id="heading">ARTIKEL RUSH</h2>
+   <p id="description">Wähle den richtigen Artikel, bevor die Zeit abläuft. Baue deine Combo auf und werde zum Champion!</p>
+   <b>DIFFICULTY</b>
+   <select id="difficulty">
+    <option value="easy">Easy · 6 seconds</option>
+    <option value="normal" selected>Normal · 4.5 seconds</option>
+    <option value="hard">Pro · 3.2 seconds</option>
+   </select>
+   <button class="primary" id="start">START RUN</button>
+   <p style="text-align:center;font-size:11px">Keyboard: 1 / 2 / 3 · P: Pause</p>
+  </div>
+ </div>
+</div>
+
+<div class="controls">
+ <button class="choice der" data-answer="der">1 · DER</button>
+ <button class="choice die" data-answer="die">2 · DIE</button>
+ <button class="choice das" data-answer="das">3 · DAS</button>
+</div>
+<div class="actions">
+ <button class="action" id="pause">Ⅱ PAUSE</button>
+ <button class="action" id="restart">↻ RESTART</button>
+ <button class="action" id="sound">♫ SOUND ON</button>
+</div>
+<p class="sub">Made for German learners · Artikel Rush Studio</p>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+
+const words=[
+['Apfel','der'],['Banane','die'],['Buch','das'],
+['Tisch','der'],['Lampe','die'],['Fenster','das'],
+['Stuhl','der'],['Tür','die'],['Auto','das'],
+['Computer','der'],['Flasche','die'],['Mädchen','das'],
+['Hund','der'],['Katze','die'],['Haus','das'],
+['Löffel','der'],['Zeitung','die'],['Wasser','das'],
+['Bahnhof','der'],['Schule','die'],['Telefon','das'],
+['Garten','der'],['Musik','die'],['Brot','das'],
+['Schlüssel','der'],['Uhr','die'],['Bett','das'],
+['Kühlschrank','der'],['Tasche','die'],['Kino','das'],
+['Blume','die'],['Regen','der'],['Kind','das'],
+['Straße','die'],['Stift','der'],['Bild','das'],
+['Küche','die'],['Messer','das'],['Schrank','der'],
+['Sonne','die'],['Spiel','das'],['Bleistift','der'],
+['Woche','die'],['Zimmer','das'],['Morgen','der'],
+['Freiheit','die'],['Ergebnis','das'],['Patient','der'],
+['Pflege','die'],['Krankenhaus','das']
+];
+
+let deck=[],index=0,score=0,combo=0,bestCombo=0;
+let lives=3,level=1,limit=4.5,remaining=4.5;
+let active=false,paused=false,sound=true;
+let best=0,last=0,raf=0,audio=null;
+
+try{best=Number(localStorage.getItem('artikelRushBest')||0)}catch(e){}
+
+function shuffle(){
+ deck=[...words];
+ for(let i=deck.length-1;i>0;i--){
+  let j=Math.floor(Math.random()*(i+1));
+  [deck[i],deck[j]]=[deck[j],deck[i]];
+ }
+ index=0;
+}
+
+function beep(ok){
+ if(!sound)return;
+ try{
+  audio=audio||new(window.AudioContext||window.webkitAudioContext)();
+  const o=audio.createOscillator(),g=audio.createGain();
+  o.connect(g);g.connect(audio.destination);
+  o.frequency.value=ok?700:160;
+  g.gain.value=.07;
+  o.start();
+  g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+.2);
+  o.stop(audio.currentTime+.2);
+ }catch(e){}
+}
+
+function update(){
+ $('score').textContent=score;
+ $('combo').textContent=combo;
+ $('lives').textContent='❤️'.repeat(lives)+'🖤'.repeat(3-lives);
+}
+
+function nextWord(){
+ if(index>=deck.length)shuffle();
+ const item=deck[index++];
+ $('word').textContent=item[0];
+ remaining=limit;
+ $('feedback').textContent='Choose your answer!';
+ $('feedback').style.color='white';
+ $('runner').classList.add('running');
+ $('speed').classList.remove('on');
+}
+
+function start(){
+ score=0;combo=0;bestCombo=0;lives=3;level=1;
+ limit={easy:6,normal:4.5,hard:3.2}[$('difficulty').value];
+ active=true;paused=false;
+ shuffle();update();nextWord();
+ $('overlay').classList.add('hidden');
+ $('pause').textContent='Ⅱ PAUSE';
+ last=performance.now();
+ cancelAnimationFrame(raf);
+ raf=requestAnimationFrame(loop);
+}
+
+function endGame(){
+ active=false;
+ cancelAnimationFrame(raf);
+ $('runner').classList.remove('running');
+ if(score>best){
+  best=score;
+  try{localStorage.setItem('artikelRushBest',best)}catch(e){}
+ }
+ $('heading').textContent='RUN OVER!';
+ $('description').textContent=
+ `Points: ${score} · Best combo: ${bestCombo} · Level: ${level} · Record: ${best}`;
+ $('start').textContent='PLAY AGAIN';
+ $('overlay').classList.remove('hidden');
+}
+
+function answer(article){
+ if(!active||paused)return;
+ const correct=deck[index-1][1]===article;
+
+ if(correct){
+  combo++;
+  bestCombo=Math.max(bestCombo,combo);
+  score+=10+Math.min(combo,15)*2;
+  beep(true);
+  $('feedback').textContent=combo>=3?'🔥 COMBO x'+combo:'✓ RICHTIG!';
+  $('feedback').style.color='#4ade80';
+  $('speed').classList.add('on');
+  $('runner').style.filter='drop-shadow(0 0 12px #4ade80)';
+  if(combo%5===0){
+   score+=25;
+   $('feedback').textContent='⭐ BONUS +25!';
+  }
+  limit=Math.max(limit*.98,2.1);
+  if(combo%8===0)level++;
+ }else{
+  lives--;
+  combo=0;
+  beep(false);
+  $('feedback').textContent='✕ FALSCH! Richtig: '+deck[index-1][1].toUpperCase();
+  $('feedback').style.color='#fb7185';
+  $('runner').style.filter='drop-shadow(0 0 12px #fb7185)';
+  if(lives<=0){update();endGame();return}
+ }
+
+ update();
+ setTimeout(()=>{$('runner').style.filter=''},300);
+ nextWord();
+}
+
+function loop(t){
+ if(!active||paused)return;
+ const dt=Math.min(.06,(t-last)/1000);
+ last=t;
+ remaining-=dt;
+ $('bar').style.width=Math.max(0,remaining/limit*100)+'%';
+ $('bar').style.background=remaining/limit<.3?'#fb496d':'#34d399';
+
+ if(remaining<=0){
+  lives--;combo=0;update();
+  beep(false);
+  $('feedback').textContent='⌛ TOO SLOW!';
+  $('feedback').style.color='#fb7185';
+  if(lives<=0){endGame();return}
+  nextWord();
+ }
+ raf=requestAnimationFrame(loop);
+}
+
+$('start').onclick=start;
+$('restart').onclick=start;
+
+$('pause').onclick=()=>{
+ if(!active)return;
+ paused=!paused;
+ $('pause').textContent=paused?'▶ RESUME':'Ⅱ PAUSE';
+ if(paused){
+  cancelAnimationFrame(raf);
+  $('runner').classList.remove('running');
+  $('feedback').textContent='PAUSED';
+ }else{
+  $('runner').classList.add('running');
+  last=performance.now();
+  raf=requestAnimationFrame(loop);
+ }
+};
+
+$('sound').onclick=()=>{
+ sound=!sound;
+ $('sound').textContent=sound?'♫ SOUND ON':'♫ SOUND OFF';
+};
+
+document.querySelectorAll('[data-answer]').forEach(button=>{
+ button.addEventListener('click',()=>answer(button.dataset.answer));
+});
+
+document.addEventListener('keydown',e=>{
+ if(['1','2','3'].includes(e.key)){
+  e.preventDefault();
+  answer(['der','die','das'][Number(e.key)-1]);
+ }
+ if(e.key.toLowerCase()==='p'&&active)$('pause').click();
+});
+
+let sx=0,sy=0;
+$('arena').addEventListener('touchstart',e=>{
+ sx=e.changedTouches[0].clientX;
+ sy=e.changedTouches[0].clientY;
+},{passive:true});
+
+$('arena').addEventListener('touchend',e=>{
+ const dx=e.changedTouches[0].clientX-sx;
+ const dy=e.changedTouches[0].clientY-sy;
+ if(Math.max(Math.abs(dx),Math.abs(dy))>35){
+  answer(Math.abs(dx)>Math.abs(dy)?
+   (dx<0?'der':'das'):'die');
+ }
+},{passive:true});
+
+update();
+</script>
+</body>
+</html>
