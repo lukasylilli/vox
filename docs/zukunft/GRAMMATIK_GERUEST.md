@@ -99,6 +99,8 @@
 
 **مرحله‌ی ۴، دور ۲۶ ✅ (2027-01-02):** فصل‌های B25 تا B28 (حرف اضافه‌ی دلیل، نقل منبع، جای حرف اضافه، حرف اضافه‌ی رسمی). نه درس تازه: `aus-vor-wegen`، `infolge-angesichts-dank-mangels` (B25)؛ `laut-zufolge-nach-gemaess`، `hinsichtlich-bezueglich-entsprechend` (B26)؛ `praeposition-hinter-dem-nomen`، `zweiteilige-praepositionen`، `um-willen-halber-ungeachtet` (B27)؛ `zuliebe-zugunsten-mittels-zwecks`، `entgegen-ungeachtet-seitens-anstelle` (B28). B27 در کتاب B2·C1 است: درس اول و دوم B2، سومی (um … willen) C1. ۲۰۷ تمرین، بدون تصویر؛ هشت درس در دک Konnektoren.
 
+**مرحله‌ی ۴، دور ۲۷ ✅ (2027-01-02):** فصل‌های B29 تا B32 (معنی‌های حرف‌های اضافه، فعل‌ها با Nominativ، Akkusativ، Dativ و Genitiv). هفت درس تازه: `in-an-auf-viele-bedeutungen` · `ueber-unter-vor-viele-bedeutungen` (B29)؛ `um-bei-von-nach-viele-bedeutungen` · `aus-mit-zu-viele-bedeutungen` (B30)؛ `verb-verlangt-kasus` (B31، B2)؛ `verben-mit-genitiv`، `akkusativ-und-genitiv` (B32)؛ همه جز B31 سطح C1. `zwei-akkusative` (C1) یک بخش تازه گرفت: abfragen، angehen، fragen. **فرق با کتاب:** anhören در فهرست Doppelakkusativ کتاب است، ولی به معنی «از صدای کسی فهمیدن» Dativ + Akkusativ دارد (jemandem etwas anhören)؛ در اپ همین آمده. ۲۸۸ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۴ ✅ (2027-01-01):** فصل‌های B17 تا B20 (شکل‌های دیگر با معنی مجهول، مجهول بدون فاعل، کی مجهول ممکن است، حرف‌های اضافه‌ی دوحالته) کامل شد. چهار درس تازه: `bekommen-passiv`، `akkusativ-ohne-passiv` (C1)، `laender-mit-artikel`، `praepositionen-text-grafik` (B2). `nicht-passivfaehige-verben` از نو نوشته شد (قاعده‌ی قبلی «schlafen مجهول ندارد» با «Jetzt wird geschlafen!» نمی‌خواند). ۲۳۱ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۳ ✅ (2027-01-01):** فصل‌های B13 تا B16 (مقایسه و نتیجه‌ی غیرواقعی، مجهول در همه‌ی زمان‌ها، مجهول با فعل وجهی، جایگزین‌های مجهول) کامل شد. پنج درس تازه: `passiv-alle-zeiten`، `passiversatz-adjektive`، `passiversatz-zeiten` (B2)، `passiv-zeiten-genauer`، `passiv-mit-modalverb-genauer` (C1). از `passiv-mit-modalverb` شکل‌های C1 (Plusquamperfekt، Futur I، wollen ⇒ sollen) به درس C1 رفت. ۳۳۵ تمرین، بدون تصویر.
@@ -362,15 +364,15 @@
 | B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | ✅ | ✅ |
 | B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | ✅ | ✅ |
 | B28 | Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 | ✅ | ✅ | ✅ |
-| B29 | Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 | ✅ | خالی | [ ] |
-| B30 | Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 | ✅ | خالی | [ ] |
+| B29 | Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 | ✅ | ✅ | ✅ |
+| B30 | Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 | ✅ | ✅ | ✅ |
 
 #### B-5. Verben, Adjektive, Nomen und ihre Ergänzungen
 
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
-| B31 | Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | 86 | ✅ | ✅ | [ ] |
-| B32 | Verben mit Genitiv | C1 | 88 | ✅ | ✅ | [ ] |
+| B31 | Verben mit Nominativ, Akkusativ, Dativ | B2·C1 | 86 | ✅ | ✅ | ✅ |
+| B32 | Verben mit Genitiv | C1 | 88 | ✅ | ✅ | ✅ |
 | B33 | Verben, Nomen, Adjektive mit Präposition | B2 | 90 | ✅ | ✅ | [ ] |
 | B34 | Feste Präpositionen mit Akkusativ | B2 | 92 | ✅ | ✅ | [ ] |
 | B35 | Feste Präpositionen mit Dativ | B2 | 96 | ✅ | ✅ | [ ] |
@@ -630,9 +632,11 @@
 | B27 Präpositionen vor, hinter und um das Nomen | B2 | 76 تا 77 | `praeposition-hinter-dem-nomen` · `zweiteilige-praepositionen` (هر دو تازه، دور ۲۶) |
 | B27 Präpositionen vor, hinter und um das Nomen | C1 | 76 تا 77 | `um-willen-halber-ungeachtet` (تازه، دور ۲۶) |
 | B28 Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 تا 79 | `zuliebe-zugunsten-mittels-zwecks` · `entgegen-ungeachtet-seitens-anstelle` (تازه، دور ۲۶) |
-| B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
+| B29 Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 تا 81 | `in-an-auf-viele-bedeutungen` · `ueber-unter-vor-viele-bedeutungen` (هر دو تازه، دور ۲۷) |
+| B30 Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 تا 83 | `um-bei-von-nach-viele-bedeutungen` · `aus-mit-zu-viele-bedeutungen` (هر دو تازه، دور ۲۷) |
+| B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verb-verlangt-kasus` (تازه، دور ۲۷) · `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
-| B32 Verben mit Genitiv | C1 | 88 تا 89 | `reflexiv-gehoben` |
+| B32 Verben mit Genitiv | C1 | 88 تا 89 | `reflexiv-gehoben` · `verben-mit-genitiv` · `akkusativ-und-genitiv` (دو تای آخر تازه، دور ۲۷) |
 | B33 Verben, Nomen, Adjektive mit Präposition | B2 | 90 تا 91 | `adjektiv-praep-erste` (A2 ⇐ حالا B2) · `nomen-praep-erste` (A2 ⇐ حالا B2) · `adjektiv-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-praep-gruppen` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-dass` (B1 ⇐ حالا B2) · `nomen-adjektiv-praep-fehler` (B1 ⇐ حالا B2) · `adjektiv-praep-stellung` · `nomen-praep-objekt` · `verb-praep-gehoben` (C1 ⇐ حالا B2) · `nomen-adjektiv-praep-gehoben` (C1 ⇐ حالا B2) |
 | B34 Feste Präpositionen mit Akkusativ | B2 | 92 تا 95 | `verb-praep-gruppen-akkusativ` (B1 ⇐ حالا B2) · `verb-praep-bedeutung` · `wortfamilie-praep-gleich` (B1 ⇐ حالا B2) · `wortfamilie-praep-anders` (B1 ⇐ حالا B2) |
 | B35 Feste Präpositionen mit Dativ | B2 | 96 تا 97 | `verb-praep-gruppen-dativ` (B1 ⇐ حالا B2) |
@@ -843,6 +847,10 @@
 | **B26** | 28 | 0 | 47 |
 | **B27** | 27 | 0 | 75 |
 | **B28** | 28 | 0 | 46 |
+| **B29** | 54 | 0 | 94 |
+| **B30** | 47 | 0 | 89 |
+| **B31** | 114 | 47 | 149 |
+| **B32** | 76 | 12 | 97 |
 
 ### کتاب A: شمارش از روی صفحه
 

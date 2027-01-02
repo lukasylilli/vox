@@ -5836,6 +5836,56 @@
     },
     {
      "id": "block-4",
+     "headingDE": "Noch mehr: abfragen, angehen, fragen",
+     "headingFA": "بیشتر: abfragen، angehen، fragen",
+     "headingEN": "More: abfragen, angehen, fragen",
+     "bodyDE": "Ein Mensch ist bei diesen Verben immer dabei. Bei angehen und fragen ist der zweite oft nur nichts, etwas oder das. anhören gehört nicht dazu: Hier steht die Person im Dativ.",
+     "teile": [
+      {
+       "fa": "یکی از دو Akkusativ همیشه شخص است. دومی خیلی وقت‌ها فقط etwas، nichts یا das است:",
+       "en": "One of the two Akkusativ parts is always a person. The other is often just etwas, nichts or das:"
+      },
+      {
+       "de": "Ich wollte **dich etwas** fragen.",
+       "fa": "می‌خواستم چیزی از تو بپرسم.",
+       "en": "I wanted to ask you something.",
+       "symbole": [
+        "wollte=v.w.pt"
+       ]
+      },
+      {
+       "de": "Mein Gehalt geht **den Nachbarn nichts** an.",
+       "fa": "حقوق من به همسایه ربطی ندارد.",
+       "en": "My salary is none of the neighbour’s business.",
+       "symbole": [
+        "Mein Gehalt=nNun",
+        "den Nachbarn=mAan"
+       ]
+      },
+      {
+       "de": "Sie fragt **ihn die Hauptstädte** ab.",
+       "fa": "پایتخت‌ها را از او می‌پرسد.",
+       "en": "She is testing him on the capitals.",
+       "symbole": [
+        "die Hauptstädte=pAan"
+       ]
+      },
+      {
+       "fa": "ولی anhören به معنی «از صدای کسی فهمیدن» Dativ + Akkusativ دارد:",
+       "en": "But anhören, to tell from someone’s voice, takes Dativ + Akkusativ:"
+      },
+      {
+       "de": "Man hört **ihr den Akzent** an.",
+       "fa": "از حرف زدنش لهجه‌اش معلوم است.",
+       "en": "You can tell her accent from the way she speaks.",
+       "symbole": [
+        "den Akzent=mAan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
      "headingDE": "Anderer Kasus, andere Bedeutung",
      "headingFA": "حالت دیگر، معنی دیگر",
      "headingEN": "Different case, different meaning",
@@ -6020,7 +6070,8 @@
    ],
    "relatedSlugs": [
     "verbpaare-dativ-akkusativ",
-    "akkusativ-dativ-im-passiv"
+    "akkusativ-dativ-im-passiv",
+    "verb-verlangt-kasus"
    ],
    "exerciseSlugs": [
     "ex-zweiakk-1",
@@ -6031,7 +6082,19 @@
     "ex-zweiakk-6",
     "ex-zweiakk-7",
     "ex-zweiakk-8",
-    "ex-zweiakk-9"
+    "ex-zweiakk-9",
+    "ex-zwei-akkusative-k1",
+    "ex-zwei-akkusative-k2",
+    "ex-zwei-akkusative-k3",
+    "ex-zwei-akkusative-k4",
+    "ex-zwei-akkusative-k5",
+    "ex-zwei-akkusative-k6",
+    "ex-zwei-akkusative-k7",
+    "ex-zwei-akkusative-k8",
+    "ex-zwei-akkusative-k9",
+    "ex-zwei-akkusative-k10",
+    "ex-zwei-akkusative-k11",
+    "ex-zwei-akkusative-k12"
    ]
   },
   {
@@ -16373,6 +16436,1250 @@
     "ex-nvvtf-6",
     "ex-nvvtf-7",
     "ex-nvvtf-8"
+   ]
+  },
+  {
+   "id": "verb-verlangt-kasus",
+   "slug": "verb-verlangt-kasus",
+   "titleDE": "Sie ruft ihn an, aber er hört ihr nicht zu: Was verlangt das Verb?",
+   "titleFA": "هر فعل چه حالتی می‌خواهد؟ همه‌ی الگوها",
+   "titleEN": "Which case does the verb demand? All the patterns",
+   "levels": [
+    "B2"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Sechs Muster",
+     "headingFA": "شش الگو",
+     "headingEN": "Six patterns",
+     "bodyDE": "Das Verb legt fest, welche Teile im Satz stehen und in welchem Kasus. Ort und Zeit zählen nicht mit.",
+     "teile": [
+      {
+       "fa": "فعل تعیین می‌کند جمله چه بخش‌هایی دارد و هر کدام در چه حالتی است:",
+       "en": "The verb decides which parts the sentence has and in which case:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "husten",
+         "fa": "فقط Nominativ",
+         "en": "Nominativ only"
+        },
+        {
+         "de": "reparieren",
+         "fa": "Nominativ + Akkusativ",
+         "en": "Nominativ + Akkusativ"
+        },
+        {
+         "de": "misstrauen",
+         "fa": "Nominativ + Dativ",
+         "en": "Nominativ + Dativ"
+        },
+        {
+         "de": "empfehlen",
+         "fa": "Nominativ + Dativ + Akkusativ",
+         "en": "Nominativ + Dativ + Akkusativ"
+        },
+        {
+         "de": "nennen",
+         "fa": "Nominativ + Doppelakkusativ، کم‌یاب",
+         "en": "Nominativ + Doppelakkusativ, rare"
+        },
+        {
+         "de": "zweifeln an",
+         "fa": "همراه یک حرف اضافه",
+         "en": "with a preposition"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Nur Nominativ, manchmal zweimal",
+     "headingFA": "فقط Nominativ، گاهی دو بار",
+     "headingEN": "Nominativ only, sometimes twice",
+     "bodyDE": "Verben wie husten, wachsen und einschlafen brauchen nur das Subjekt. sein, werden und bleiben haben einen zweiten Nominativ: Beide Teile sind dieselbe Person oder Sache.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها مفعول ندارند:",
+       "en": "These verbs have no object:"
+      },
+      {
+       "de": "**Der Motor** brummt.",
+       "fa": "موتور صدا می‌دهد.",
+       "en": "The engine is humming.",
+       "symbole": [
+        "Der Motor=mNan"
+       ]
+      },
+      {
+       "fa": "با sein، werden و bleiben دو Nominativ می‌آید، چون هر دو یکی‌اند:",
+       "en": "sein, werden and bleiben take two Nominativ parts, because both are the same:"
+      },
+      {
+       "de": "**Tobias** bleibt **mein Freund**.",
+       "fa": "توبیاس دوست من می‌ماند.",
+       "en": "Tobias will stay my friend.",
+       "symbole": [
+        "mein Freund=mNun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Akkusativ: die größte Gruppe",
+     "headingFA": "Akkusativ: بزرگ‌ترین گروه",
+     "headingEN": "Akkusativ: the biggest group",
+     "bodyDE": "Die meisten Verben haben ein Objekt im Akkusativ, eine Person oder eine Sache. Im Zweifel ist der Akkusativ der beste Tipp.",
+     "teile": [
+      {
+       "fa": "بیشتر فعل‌ها Akkusativ می‌گیرند، چه آدم چه چیز:",
+       "en": "Most verbs take the Akkusativ, for people and things alike:"
+      },
+      {
+       "de": "Der Hund hat **den Briefträger** gebissen.",
+       "fa": "سگ پستچی را گاز گرفت.",
+       "en": "The dog bit the postman.",
+       "symbole": [
+        "Der Hund=mNan",
+        "den Briefträger=mAan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Nur Dativ: eine kleine Gruppe zum Lernen",
+     "headingFA": "فقط Dativ: گروهی کوچک برای حفظ کردن",
+     "headingEN": "Dativ only: a small group to memorise",
+     "bodyDE": "Ohne Logik: anrufen hat den Akkusativ, schreiben und zuhören den Dativ. Der Dativ ist fast immer ein Mensch oder ein Tier.",
+     "teile": [
+      {
+       "fa": "منطقی پشتش نیست؛ این فعل‌ها را باید حفظ کرد. Dativ تقریباً همیشه آدم یا حیوان است:",
+       "en": "There is no logic here; learn these verbs by heart. The Dativ is nearly always a person or an animal:"
+      },
+      {
+       "de": "Ich habe **sie** angerufen.",
+       "fa": "به او زنگ زدم.",
+       "en": "I called her."
+      },
+      {
+       "de": "Ich habe **ihr** lange zugehört.",
+       "fa": "مدت زیادی به حرفش گوش دادم.",
+       "en": "I listened to her for a long time."
+      },
+      {
+       "analyse": [
+        {
+         "de": "vertrauen",
+         "fa": "اعتماد کردن",
+         "en": "to trust"
+        },
+        {
+         "de": "misstrauen",
+         "fa": "بی‌اعتماد بودن",
+         "en": "to distrust"
+        },
+        {
+         "de": "gehorchen",
+         "fa": "اطاعت کردن",
+         "en": "to obey"
+        },
+        {
+         "de": "schaden",
+         "fa": "ضرر زدن",
+         "en": "to harm"
+        },
+        {
+         "de": "ähneln",
+         "fa": "شبیه بودن",
+         "en": "to resemble"
+        },
+        {
+         "de": "begegnen",
+         "fa": "برخوردن به",
+         "en": "to run into"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Die Sache ist das Subjekt",
+     "headingFA": "اینجا چیز فاعل است",
+     "headingEN": "Here the thing is the subject",
+     "bodyDE": "Bei fehlen, gehören, schmecken, passen, stehen, wehtun und gefallen steht die Sache im Nominativ und die Person im Dativ. Auf Persisch ist es oft umgekehrt.",
+     "teile": [
+      {
+       "fa": "در این فعل‌ها چیز فاعل است و شخص Dativ. با فارسی مقایسه کن:",
+       "en": "With these verbs the thing is the subject and the person is in the Dativ:"
+      },
+      {
+       "de": "**Die Berge** fehlen **mir**.",
+       "fa": "دلم برای کوه‌ها تنگ شده.",
+       "en": "I miss the mountains.",
+       "symbole": [
+        "Die Berge=pNan"
+       ]
+      },
+      {
+       "de": "Der Hut steht **dir** gut.",
+       "fa": "کلاه به تو می‌آید.",
+       "en": "The hat suits you.",
+       "symbole": [
+        "Der Hut=mNan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Dativ und Akkusativ: Person und Sache",
+     "headingFA": "Dativ و Akkusativ: شخص و چیز",
+     "headingEN": "Dativ and Akkusativ: person and thing",
+     "bodyDE": "Bei geben, leihen, empfehlen, vorlesen, stehlen und erlauben steht die Person im Dativ und die Sache im Akkusativ.",
+     "teile": [
+      {
+       "fa": "شخص Dativ، چیز Akkusativ:",
+       "en": "The person in the Dativ, the thing in the Akkusativ:"
+      },
+      {
+       "de": "Der Kellner empfiehlt **den Gästen** **den Fisch**.",
+       "fa": "گارسون به مهمان‌ها ماهی را پیشنهاد می‌کند.",
+       "en": "The waiter recommends the fish to the guests.",
+       "symbole": [
+        "Der Kellner=mNan",
+        "den Gästen=pDan",
+        "den Fisch=mAan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-7",
+     "headingDE": "Mit Präposition, allein oder zusätzlich",
+     "headingFA": "با حرف اضافه، تنها یا همراه حالت دیگر",
+     "headingEN": "With a preposition, alone or in addition",
+     "bodyDE": "Manche Verben haben nur eine Präposition (zweifeln an), andere dazu einen Akkusativ (warnen vor) oder einen Dativ (fehlen an).",
+     "teile": [
+      {
+       "fa": "حرف اضافه می‌تواند کنار Akkusativ یا Dativ بیاید:",
+       "en": "A preposition can come in addition to an Akkusativ or a Dativ:"
+      },
+      {
+       "de": "Sie warnt **ihn** **vor dem Glatteis**.",
+       "fa": "به او درباره‌ی یخ‌زدگی هشدار می‌دهد.",
+       "en": "She warns him about the ice.",
+       "symbole": [
+        "vor dem Glatteis=praep_wechsel+nDan"
+       ]
+      },
+      {
+       "de": "Es fehlt **ihm** **an** Mut.",
+       "fa": "جرئت ندارد.",
+       "en": "He lacks courage."
+      }
+     ]
+    },
+    {
+     "id": "block-8",
+     "headingDE": "Auch Adjektive haben den Dativ",
+     "headingFA": "صفت هم Dativ می‌گیرد",
+     "headingEN": "Adjectives take the Dativ too",
+     "bodyDE": "Mit sein + Adjektiv steht die Person oft im Dativ: dankbar, treu, ähnlich, böse, peinlich, egal.",
+     "teile": [
+      {
+       "fa": "با sein و این صفت‌ها شخص Dativ می‌شود:",
+       "en": "With sein and these adjectives the person is in the Dativ:"
+      },
+      {
+       "de": "Die Frage war **mir** peinlich.",
+       "fa": "آن سؤال برایم خجالت‌آور بود.",
+       "en": "I found the question embarrassing.",
+       "symbole": [
+        "Die Frage=fNan"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "jemandem dankbar sein",
+         "fa": "از کسی ممنون بودن",
+         "en": "to be grateful to someone"
+        },
+        {
+         "de": "jemandem böse sein",
+         "fa": "از کسی عصبانی بودن",
+         "en": "to be angry with someone"
+        },
+        {
+         "de": "jemandem egal sein",
+         "fa": "برای کسی مهم نبودن",
+         "en": "to be all the same to someone"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Die Muster im Überblick",
+     "titleFA": "الگوها در یک نگاه",
+     "titleEN": "The patterns at a glance",
+     "style": "simple",
+     "columns": [
+      "Muster",
+      "Beispiel",
+      "Weitere Verben"
+     ],
+     "rows": [
+      {
+       "rowLabel": "nur Nominativ",
+       "cells": [
+        "Das Baby hustet.",
+        "wachsen, bellen, einschlafen, verreisen"
+       ]
+      },
+      {
+       "rowLabel": "zweiter Nominativ",
+       "cells": [
+        "Sie wird Köchin.",
+        "sein, bleiben"
+       ]
+      },
+      {
+       "rowLabel": "+ Akkusativ",
+       "cells": [
+        "Er repariert den Zaun.",
+        "besitzen, besuchen, bearbeiten, heiraten"
+       ]
+      },
+      {
+       "rowLabel": "+ Dativ",
+       "cells": [
+        "Sie misstraut dem Händler.",
+        "begegnen, folgen, zuhören, ähneln"
+       ]
+      },
+      {
+       "rowLabel": "+ Dativ + Akkusativ",
+       "cells": [
+        "Er leiht mir den Anzug.",
+        "geben, stehlen, verbieten, vorlesen"
+       ]
+      },
+      {
+       "rowLabel": "+ Präposition",
+       "cells": [
+        "Ich zweifle an dem Plan.",
+        "warten auf, bitten um, warnen vor"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Lärm schadet den Vögeln.",
+     "meaningFA": "سروصدا به پرنده‌ها آسیب می‌زند.",
+     "meaningEN": "The noise harms the birds.",
+     "symbole": [
+      "Der Lärm=mNan",
+      "den Vögeln=pDan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Jemand hat meinem Onkel das Auto gestohlen.",
+     "meaningFA": "یک نفر ماشین عمویم را دزدیده.",
+     "meaningEN": "Somebody has stolen my uncle’s car.",
+     "symbole": [
+      "meinem Onkel=mDun",
+      "das Auto=nAan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Ihr Sohn wird Pilot.",
+     "meaningFA": "پسرش خلبان می‌شود.",
+     "meaningEN": "Her son is going to be a pilot.",
+     "symbole": [
+      "Ihr Sohn=mNun"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Diese Farbe steht dir wirklich gut.",
+     "meaningFA": "این رنگ واقعاً به تو می‌آید.",
+     "meaningEN": "This colour really suits you.",
+     "symbole": [
+      "Diese Farbe=fNqn"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich bin meiner Chefin sehr dankbar.",
+     "meaningFA": "از رئیسم خیلی ممنونم.",
+     "meaningEN": "I am very grateful to my boss.",
+     "symbole": [
+      "meiner Chefin=fDun"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Ärztin hat dem Patienten das Rauchen verboten.",
+     "meaningFA": "دکتر سیگار کشیدن را برای بیمار ممنوع کرد.",
+     "meaningEN": "The doctor has forbidden the patient to smoke.",
+     "symbole": [
+      "Die Ärztin=fNan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verb-und-ergaenzungen",
+    "verbpaare-dativ-akkusativ",
+    "dativ-oder-akkusativ",
+    "zwei-akkusative"
+   ],
+   "exerciseSlugs": [
+    "ex-verb-verlangt-kasus-k1",
+    "ex-verb-verlangt-kasus-k2",
+    "ex-verb-verlangt-kasus-k3",
+    "ex-verb-verlangt-kasus-k4",
+    "ex-verb-verlangt-kasus-k5",
+    "ex-verb-verlangt-kasus-k6",
+    "ex-verb-verlangt-kasus-k7",
+    "ex-verb-verlangt-kasus-k8",
+    "ex-verb-verlangt-kasus-k9",
+    "ex-verb-verlangt-kasus-k10",
+    "ex-verb-verlangt-kasus-k11",
+    "ex-verb-verlangt-kasus-k12",
+    "ex-verb-verlangt-kasus-k13",
+    "ex-verb-verlangt-kasus-k14",
+    "ex-verb-verlangt-kasus-k15",
+    "ex-verb-verlangt-kasus-k16",
+    "ex-verb-verlangt-kasus-k17",
+    "ex-verb-verlangt-kasus-k18",
+    "ex-verb-verlangt-kasus-k19",
+    "ex-verb-verlangt-kasus-k20",
+    "ex-verb-verlangt-kasus-k21",
+    "ex-verb-verlangt-kasus-k22",
+    "ex-verb-verlangt-kasus-k23",
+    "ex-verb-verlangt-kasus-k24",
+    "ex-verb-verlangt-kasus-k25",
+    "ex-verb-verlangt-kasus-k26",
+    "ex-verb-verlangt-kasus-k27",
+    "ex-verb-verlangt-kasus-k28",
+    "ex-verb-verlangt-kasus-k29",
+    "ex-verb-verlangt-kasus-k30",
+    "ex-verb-verlangt-kasus-k31",
+    "ex-verb-verlangt-kasus-k32",
+    "ex-verb-verlangt-kasus-k33",
+    "ex-verb-verlangt-kasus-k34",
+    "ex-verb-verlangt-kasus-k35",
+    "ex-verb-verlangt-kasus-k36",
+    "ex-verb-verlangt-kasus-k37",
+    "ex-verb-verlangt-kasus-k38",
+    "ex-verb-verlangt-kasus-k39",
+    "ex-verb-verlangt-kasus-k40",
+    "ex-verb-verlangt-kasus-k41",
+    "ex-verb-verlangt-kasus-k42",
+    "ex-verb-verlangt-kasus-k43",
+    "ex-verb-verlangt-kasus-k44",
+    "ex-verb-verlangt-kasus-k45",
+    "ex-verb-verlangt-kasus-k46",
+    "ex-verb-verlangt-kasus-k47",
+    "ex-verb-verlangt-kasus-k48",
+    "ex-verb-verlangt-kasus-k49",
+    "ex-verb-verlangt-kasus-k50",
+    "ex-verb-verlangt-kasus-k51",
+    "ex-verb-verlangt-kasus-k52",
+    "ex-verb-verlangt-kasus-k53",
+    "ex-verb-verlangt-kasus-k54",
+    "ex-verb-verlangt-kasus-k55",
+    "ex-verb-verlangt-kasus-k56",
+    "ex-verb-verlangt-kasus-k57",
+    "ex-verb-verlangt-kasus-k58",
+    "ex-verb-verlangt-kasus-k59",
+    "ex-verb-verlangt-kasus-k60",
+    "ex-verb-verlangt-kasus-k61",
+    "ex-verb-verlangt-kasus-k62",
+    "ex-verb-verlangt-kasus-k63"
+   ]
+  },
+  {
+   "id": "verben-mit-genitiv",
+   "slug": "verben-mit-genitiv",
+   "titleDE": "der Toten gedenken, sich eines Tricks bedienen: Verben mit Genitiv",
+   "titleFA": "یاد کردن، بهره گرفتن، نیاز داشتن: فعل‌های با Genitiv",
+   "titleEN": "To commemorate, to make use of, to require: verbs with the Genitiv",
+   "levels": [
+    "C1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Ein Objekt im Genitiv",
+     "headingFA": "مفعول در Genitiv",
+     "headingEN": "An object in the Genitiv",
+     "bodyDE": "Einige wenige Verben haben ein Objekt im Genitiv. Man liest sie in Zeitungen, Reden und Gesetzen, im Gespräch klingen sie sehr gehoben. Frage: Wessen?",
+     "teile": [
+      {
+       "fa": "چند فعل مفعول Genitiv دارند. در روزنامه، سخنرانی و قانون می‌آیند و در گفت‌وگو خیلی رسمی‌اند:",
+       "en": "A few verbs take a Genitiv object. You find them in newspapers, speeches and laws; in conversation they sound very formal:"
+      },
+      {
+       "de": "Das Dorf gedenkt **seines Gründers**.",
+       "fa": "روستا یاد بنیان‌گذارش را گرامی می‌دارد.",
+       "en": "The village commemorates its founder.",
+       "symbole": [
+        "Das Dorf=nNan",
+        "seines Gründers=mGun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "bedürfen und gedenken",
+     "headingFA": "bedürfen و gedenken",
+     "headingEN": "bedürfen and gedenken",
+     "bodyDE": "bedürfen: er bedarf, er bedurfte. gedenken: er gedachte. Menschen und Dinge passen an beide Stellen.",
+     "teile": [
+      {
+       "fa": "فاعل و مفعول می‌توانند آدم یا چیز باشند:",
+       "en": "Subject and object can be a person or a thing:"
+      },
+      {
+       "de": "Der Vertrag bedarf **einer Unterschrift**.",
+       "fa": "قرارداد به یک امضا نیاز دارد.",
+       "en": "The contract requires a signature.",
+       "symbole": [
+        "Der Vertrag=mNan",
+        "einer Unterschrift=fGun"
+       ]
+      },
+      {
+       "de": "Ein Kranker bedarf **des Trostes**.",
+       "fa": "بیمار به دلداری نیاز دارد.",
+       "en": "A sick person needs comfort.",
+       "symbole": [
+        "des Trostes=mGan"
+       ]
+      },
+      {
+       "analyse": [
+        {
+         "de": "bedürfen · bedurfte · hat bedurft",
+         "fa": "نیاز داشتن",
+         "en": "to require"
+        },
+        {
+         "de": "gedenken · gedachte · hat gedacht",
+         "fa": "یاد کسی را گرامی داشتن",
+         "en": "to commemorate"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Viele haben sich",
+     "headingFA": "خیلی‌هایشان sich دارند",
+     "headingEN": "Many have sich",
+     "bodyDE": "Die meisten Genitivverben sind reflexiv. sich steht im Akkusativ, die Sache im Genitiv.",
+     "teile": [
+      {
+       "fa": "بیشتر این فعل‌ها انعکاسی‌اند:",
+       "en": "Most of these verbs are reflexive:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "sich annehmen",
+         "fa": "رسیدگی کردن به",
+         "en": "to take care of"
+        },
+        {
+         "de": "sich bedienen",
+         "fa": "بهره گرفتن از",
+         "en": "to make use of"
+        },
+        {
+         "de": "sich bemächtigen",
+         "fa": "به زور گرفتن",
+         "en": "to seize"
+        },
+        {
+         "de": "sich enthalten",
+         "fa": "خودداری کردن از",
+         "en": "to refrain from"
+        },
+        {
+         "de": "sich erbarmen",
+         "fa": "دل سوزاندن برای",
+         "en": "to take pity on"
+        },
+        {
+         "de": "sich erfreuen",
+         "fa": "برخوردار بودن از",
+         "en": "to enjoy"
+        },
+        {
+         "de": "sich rühmen",
+         "fa": "به چیزی بالیدن",
+         "en": "to boast of"
+        },
+        {
+         "de": "sich schämen",
+         "fa": "خجالت کشیدن از",
+         "en": "to be ashamed of"
+        }
+       ]
+      },
+      {
+       "de": "Die Ärztin nimmt sich **des Falls** an.",
+       "fa": "پزشک به این مورد رسیدگی می‌کند.",
+       "en": "The doctor is taking on the case.",
+       "symbole": [
+        "Die Ärztin=fNan",
+        "des Falls=mGan"
+       ]
+      },
+      {
+       "de": "Niemand erbarmte sich **der Katze**.",
+       "fa": "هیچ‌کس دلش برای گربه نسوخت.",
+       "en": "Nobody took pity on the cat.",
+       "symbole": [
+        "der Katze=fGan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "So sagt man es heute",
+     "headingFA": "امروز این‌طور می‌گویند",
+     "headingEN": "How people say it today",
+     "bodyDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition statt des Genitivs.",
+     "teile": [
+      {
+       "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید:",
+       "en": "In everyday German people use a simple verb or a preposition:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "denken an",
+         "fa": "به‌جای gedenken",
+         "en": "instead of gedenken"
+        },
+        {
+         "de": "brauchen",
+         "fa": "به‌جای bedürfen",
+         "en": "instead of bedürfen"
+        },
+        {
+         "de": "benutzen",
+         "fa": "به‌جای sich bedienen",
+         "en": "instead of sich bedienen"
+        },
+        {
+         "de": "sich kümmern um",
+         "fa": "به‌جای sich annehmen",
+         "en": "instead of sich annehmen"
+        }
+       ]
+      },
+      {
+       "fa": "sich schämen هر دو را دارد؛ با für عادی‌تر است:",
+       "en": "sich schämen has both; für is more usual:"
+      },
+      {
+       "de": "Er schämt sich **seines Zorns**.",
+       "fa": "از خشمش شرمنده است.",
+       "en": "He is ashamed of his anger.",
+       "symbole": [
+        "seines Zorns=mGun"
+       ]
+      },
+      {
+       "de": "Er schämt sich **für seinen Zorn**.",
+       "fa": "به خاطر خشمش خجالت می‌کشد.",
+       "en": "He is ashamed of his anger.",
+       "symbole": [
+        "für seinen Zorn=praep_akkusativ+mAun"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Adjektive mit Genitiv",
+     "headingFA": "صفت‌های با Genitiv",
+     "headingEN": "Adjectives with the Genitiv",
+     "bodyDE": "Auch einige Adjektive mit sein haben den Genitiv: sich einer Sache bewusst sein, sich einer Sache sicher sein, einer Sache würdig sein.",
+     "teile": [
+      {
+       "fa": "چند صفت هم همراه sein مفعول Genitiv دارند:",
+       "en": "Some adjectives with sein also take the Genitiv:"
+      },
+      {
+       "de": "Sie ist sich **der Gefahr** bewusst.",
+       "fa": "از خطر آگاه است.",
+       "en": "She is aware of the danger.",
+       "symbole": [
+        "der Gefahr=fGan"
+       ]
+      },
+      {
+       "de": "Er war sich **seines Sieges** sicher.",
+       "fa": "از پیروزی‌اش مطمئن بود.",
+       "en": "He was sure of his victory.",
+       "symbole": [
+        "seines Sieges=mGun"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Gehoben und alltäglich",
+     "titleFA": "رسمی و روزمره",
+     "titleEN": "Formal and everyday",
+     "style": "simple",
+     "columns": [
+      "Gehoben",
+      "Alltäglich"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Wir gedenken der Toten.",
+       "cells": [
+        "Wir denken an die Toten."
+       ]
+      },
+      {
+       "rowLabel": "Das bedarf einer Erklärung.",
+       "cells": [
+        "Das braucht eine Erklärung."
+       ]
+      },
+      {
+       "rowLabel": "Sie bedient sich eines Tricks.",
+       "cells": [
+        "Sie benutzt einen Trick."
+       ]
+      },
+      {
+       "rowLabel": "Er nimmt sich des Gartens an.",
+       "cells": [
+        "Er kümmert sich um den Garten."
+       ]
+      },
+      {
+       "rowLabel": "Er rühmt sich seiner Erfolge.",
+       "cells": [
+        "Er gibt mit seinen Erfolgen an."
+       ]
+      },
+      {
+       "rowLabel": "Sie enthält sich des Alkohols.",
+       "cells": [
+        "Sie verzichtet auf Alkohol."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Gemeinde gedenkt heute der Opfer des Erdbebens.",
+     "meaningFA": "اهالی امروز یاد قربانیان زلزله را گرامی می‌دارند.",
+     "meaningEN": "Today the community commemorates the victims of the earthquake.",
+     "symbole": [
+      "Die Gemeinde=fNan",
+      "der Opfer=pGan",
+      "des Erdbebens=nGan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Gute Ideen bedürfen der Geduld.",
+     "meaningFA": "فکرهای خوب به صبر نیاز دارند.",
+     "meaningEN": "Good ideas require patience.",
+     "symbole": [
+      "der Geduld=fGan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Das alte Café erfreut sich neuer Beliebtheit.",
+     "meaningFA": "کافه‌ی قدیمی دوباره محبوب شده.",
+     "meaningEN": "The old café is enjoying new popularity.",
+     "symbole": [
+      "neuer Beliebtheit=fGen"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Sie nahm sich der verletzten Vögel an.",
+     "meaningFA": "از پرنده‌های زخمی مراقبت کرد.",
+     "meaningEN": "She took care of the injured birds.",
+     "symbole": [
+      "der Vögel=pGan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Er enthielt sich jeder Kritik.",
+     "meaningFA": "از هر انتقادی خودداری کرد.",
+     "meaningEN": "He refrained from any criticism.",
+     "symbole": [
+      "jeder Kritik=fGqn"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Siedler bemächtigten sich des Landes.",
+     "meaningFA": "مهاجران زمین را به زور گرفتند.",
+     "meaningEN": "The settlers seized the land.",
+     "symbole": [
+      "Die Siedler=pNan",
+      "des Landes=nGan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "reflexiv-gehoben",
+    "akkusativ-und-genitiv",
+    "genitiv-genauer"
+   ],
+   "exerciseSlugs": [
+    "ex-verben-mit-genitiv-k1",
+    "ex-verben-mit-genitiv-k2",
+    "ex-verben-mit-genitiv-k3",
+    "ex-verben-mit-genitiv-k4",
+    "ex-verben-mit-genitiv-k5",
+    "ex-verben-mit-genitiv-k6",
+    "ex-verben-mit-genitiv-k7",
+    "ex-verben-mit-genitiv-k8",
+    "ex-verben-mit-genitiv-k9",
+    "ex-verben-mit-genitiv-k10",
+    "ex-verben-mit-genitiv-k11",
+    "ex-verben-mit-genitiv-k12",
+    "ex-verben-mit-genitiv-k13",
+    "ex-verben-mit-genitiv-k14",
+    "ex-verben-mit-genitiv-k15",
+    "ex-verben-mit-genitiv-k16",
+    "ex-verben-mit-genitiv-k17",
+    "ex-verben-mit-genitiv-k18",
+    "ex-verben-mit-genitiv-k19",
+    "ex-verben-mit-genitiv-k20",
+    "ex-verben-mit-genitiv-k21",
+    "ex-verben-mit-genitiv-k22",
+    "ex-verben-mit-genitiv-k23",
+    "ex-verben-mit-genitiv-k24",
+    "ex-verben-mit-genitiv-k25",
+    "ex-verben-mit-genitiv-k26",
+    "ex-verben-mit-genitiv-k27",
+    "ex-verben-mit-genitiv-k28",
+    "ex-verben-mit-genitiv-k29",
+    "ex-verben-mit-genitiv-k30",
+    "ex-verben-mit-genitiv-k31",
+    "ex-verben-mit-genitiv-k32",
+    "ex-verben-mit-genitiv-k33",
+    "ex-verben-mit-genitiv-k34",
+    "ex-verben-mit-genitiv-k35",
+    "ex-verben-mit-genitiv-k36",
+    "ex-verben-mit-genitiv-k37",
+    "ex-verben-mit-genitiv-k38",
+    "ex-verben-mit-genitiv-k39"
+   ]
+  },
+  {
+   "id": "akkusativ-und-genitiv",
+   "slug": "akkusativ-und-genitiv",
+   "titleDE": "jemanden der Lüge beschuldigen: Akkusativ und Genitiv",
+   "titleFA": "متهم کردن کسی به دروغ: Akkusativ و Genitiv با هم",
+   "titleEN": "To accuse someone of lying: Akkusativ and Genitiv together",
+   "levels": [
+    "C1"
+   ],
+   "category": "verbergaenzungen",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Die Person im Akkusativ, die Sache im Genitiv",
+     "headingFA": "شخص Akkusativ، موضوع Genitiv",
+     "headingEN": "The person in the Akkusativ, the matter in the Genitiv",
+     "bodyDE": "Diese Verben haben zwei Objekte: eine Person im Akkusativ und eine Sache im Genitiv. Fragen: Wen? Wessen?",
+     "teile": [
+      {
+       "fa": "این فعل‌ها دو مفعول دارند. شخص همیشه Akkusativ است:",
+       "en": "These verbs have two objects. The person is always in the Akkusativ:"
+      },
+      {
+       "de": "Die Firma beschuldigt **ihn** **der Spionage**.",
+       "fa": "شرکت او را به جاسوسی متهم می‌کند.",
+       "en": "The company accuses him of spying.",
+       "symbole": [
+        "Die Firma=fNan",
+        "der Spionage=fGan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Polizei und Gericht",
+     "headingFA": "پلیس و دادگاه",
+     "headingEN": "Police and court",
+     "bodyDE": "Diese Verben gehören zur Sprache von Polizei und Gericht. anklagen ist trennbar.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها در زبان پلیس و دادگاه می‌آیند:",
+       "en": "These verbs belong to the language of police and courts:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "verdächtigen",
+         "fa": "مظنون بودن به",
+         "en": "to suspect"
+        },
+        {
+         "de": "beschuldigen",
+         "fa": "متهم کردن",
+         "en": "to accuse"
+        },
+        {
+         "de": "bezichtigen",
+         "fa": "متهم کردن، خیلی رسمی",
+         "en": "to accuse, very formal"
+        },
+        {
+         "de": "anklagen",
+         "fa": "در دادگاه متهم کردن",
+         "en": "to charge in court"
+        },
+        {
+         "de": "überführen",
+         "fa": "جرم کسی را ثابت کردن",
+         "en": "to prove someone guilty"
+        }
+       ]
+      },
+      {
+       "de": "Die Staatsanwältin klagt **den Banker** **der Untreue** an.",
+       "fa": "دادستان بانکدار را به خیانت در امانت متهم می‌کند.",
+       "en": "The prosecutor charges the banker with embezzlement.",
+       "symbole": [
+        "Die Staatsanwältin=fNan",
+        "den Banker=mAan",
+        "der Untreue=fGan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Amt, Pflicht und Freiheit",
+     "headingFA": "مقام، وظیفه و آزادی",
+     "headingEN": "Office, duty and freedom",
+     "bodyDE": "entheben: aus dem Amt entfernen. entbinden: von einer Pflicht befreien. berauben: etwas wegnehmen. Hier verliert die Person etwas.",
+     "teile": [
+      {
+       "fa": "در این گروه شخص چیزی را از دست می‌دهد یا از آن آزاد می‌شود:",
+       "en": "In this group the person loses something or is released from it:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "entheben",
+         "fa": "برکنار کردن",
+         "en": "to remove from office"
+        },
+        {
+         "de": "entbinden",
+         "fa": "از وظیفه‌ای معاف کردن",
+         "en": "to release from a duty"
+        },
+        {
+         "de": "berauben",
+         "fa": "محروم کردن",
+         "en": "to deprive"
+        }
+       ]
+      },
+      {
+       "de": "Man enthob **die Direktorin** **ihres Amtes**.",
+       "fa": "مدیر را از سمتش برکنار کردند.",
+       "en": "The director was removed from office.",
+       "symbole": [
+        "die Direktorin=fAan",
+        "ihres Amtes=nGun"
+       ]
+      },
+      {
+       "de": "Das Licht beraubte **mich** **des Schlafs**.",
+       "fa": "نور خواب را از من گرفت.",
+       "en": "The light robbed me of my sleep.",
+       "symbole": [
+        "Das Licht=nNan",
+        "des Schlafs=mGan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Passiv bleibt der Genitiv",
+     "headingFA": "در مجهول Genitiv می‌ماند",
+     "headingEN": "The Genitiv stays in the passive",
+     "bodyDE": "Der Akkusativ wird zum Nominativ, der Genitiv ändert sich nicht. So liest man diese Verben am häufigsten.",
+     "teile": [
+      {
+       "fa": "شخص Nominativ می‌شود، Genitiv عوض نمی‌شود:",
+       "en": "The person becomes Nominativ, the Genitiv does not change:"
+      },
+      {
+       "de": "Man verdächtigt **den Koch** des Diebstahls.",
+       "fa": "به آشپز مظنون‌اند که دزدی کرده.",
+       "en": "They suspect the cook of theft.",
+       "symbole": [
+        "den Koch=mAan",
+        "des Diebstahls=mGan"
+       ]
+      },
+      {
+       "de": "**Der Koch** wird des Diebstahls verdächtigt.",
+       "fa": "آشپز مظنون به دزدی است.",
+       "en": "The cook is suspected of theft.",
+       "symbole": [
+        "Der Koch=mNan",
+        "des Diebstahls=mGan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Einfacher gesagt",
+     "headingFA": "ساده‌تر",
+     "headingEN": "Put more simply",
+     "bodyDE": "Oft gibt es eine modernere Form mit Präposition oder mit einem anderen Verb: wegen Betrugs anklagen, von der Pflicht entbinden.",
+     "teile": [
+      {
+       "fa": "شکل‌های امروزی‌تر با حرف اضافه:",
+       "en": "More modern versions with a preposition:"
+      },
+      {
+       "de": "Er wurde **wegen** Untreue angeklagt.",
+       "fa": "به خاطر خیانت در امانت محاکمه شد.",
+       "en": "He was charged with embezzlement.",
+       "symbole": [
+        "wegen=praep_genitiv"
+       ]
+      },
+      {
+       "de": "Der Chef entbindet sie **von dieser Aufgabe**.",
+       "fa": "رئیس او را از این وظیفه معاف می‌کند.",
+       "en": "The boss releases her from this task.",
+       "symbole": [
+        "Der Chef=mNan",
+        "von=praep_dativ"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wen? Wessen?",
+     "titleFA": "چه کسی را؟ از چه چیزی؟",
+     "titleEN": "Whom? Of what?",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Wen? (Akkusativ)",
+      "Wessen? (Genitiv)"
+     ],
+     "rows": [
+      {
+       "rowLabel": "verdächtigen",
+       "cells": [
+        "den Fahrer",
+        "des Diebstahls"
+       ]
+      },
+      {
+       "rowLabel": "beschuldigen",
+       "cells": [
+        "die Nachbarin",
+        "der Lüge"
+       ]
+      },
+      {
+       "rowLabel": "anklagen",
+       "cells": [
+        "den Banker",
+        "der Untreue"
+       ]
+      },
+      {
+       "rowLabel": "überführen",
+       "cells": [
+        "die Täterin",
+        "der Tat"
+       ]
+      },
+      {
+       "rowLabel": "entheben",
+       "cells": [
+        "den Minister",
+        "seines Amtes"
+       ]
+      },
+      {
+       "rowLabel": "entbinden",
+       "cells": [
+        "den Zeugen",
+        "der Schweigepflicht"
+       ]
+      },
+      {
+       "rowLabel": "berauben",
+       "cells": [
+        "das Volk",
+        "seiner Freiheit"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Der Kunde beschuldigte den Verkäufer der Lüge.",
+     "meaningFA": "مشتری فروشنده را به دروغ‌گویی متهم کرد.",
+     "meaningEN": "The customer accused the salesman of lying.",
+     "symbole": [
+      "Der Kunde=mNan",
+      "den Verkäufer=mAan",
+      "der Lüge=fGan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Die Ministerin wurde ihres Amtes enthoben.",
+     "meaningFA": "وزیر از سمتش برکنار شد.",
+     "meaningEN": "The minister was removed from office.",
+     "symbole": [
+      "Die Ministerin=fNan",
+      "ihres Amtes=nGun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Nebel beraubte uns der Aussicht.",
+     "meaningFA": "مه نگذاشت منظره را ببینیم.",
+     "meaningEN": "The fog deprived us of the view.",
+     "symbole": [
+      "Der Nebel=mNan",
+      "der Aussicht=fGan"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Eine Kamera überführte den Täter der Brandstiftung.",
+     "meaningFA": "یک دوربین ثابت کرد که آتش را او روشن کرده.",
+     "meaningEN": "A camera proved the culprit guilty of arson.",
+     "symbole": [
+      "Eine Kamera=fNun",
+      "den Täter=mAan",
+      "der Brandstiftung=fGan"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie entband ihren Anwalt der Schweigepflicht.",
+     "meaningFA": "وکیلش را از وظیفه‌ی رازداری معاف کرد.",
+     "meaningEN": "She released her lawyer from his duty of confidentiality.",
+     "symbole": [
+      "ihren Anwalt=mAun",
+      "der Schweigepflicht=fGan"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Zu Unrecht wurde er des Verrats bezichtigt.",
+     "meaningFA": "به ناحق به خیانت متهم شد.",
+     "meaningEN": "He was wrongly accused of treason.",
+     "symbole": [
+      "des Verrats=mGan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "verben-mit-genitiv",
+    "zwei-akkusative",
+    "passiv-ohne-subjekt"
+   ],
+   "exerciseSlugs": [
+    "ex-akkusativ-und-genitiv-k1",
+    "ex-akkusativ-und-genitiv-k2",
+    "ex-akkusativ-und-genitiv-k3",
+    "ex-akkusativ-und-genitiv-k4",
+    "ex-akkusativ-und-genitiv-k5",
+    "ex-akkusativ-und-genitiv-k6",
+    "ex-akkusativ-und-genitiv-k7",
+    "ex-akkusativ-und-genitiv-k8",
+    "ex-akkusativ-und-genitiv-k9",
+    "ex-akkusativ-und-genitiv-k10",
+    "ex-akkusativ-und-genitiv-k11",
+    "ex-akkusativ-und-genitiv-k12",
+    "ex-akkusativ-und-genitiv-k13",
+    "ex-akkusativ-und-genitiv-k14",
+    "ex-akkusativ-und-genitiv-k15",
+    "ex-akkusativ-und-genitiv-k16",
+    "ex-akkusativ-und-genitiv-k17",
+    "ex-akkusativ-und-genitiv-k18",
+    "ex-akkusativ-und-genitiv-k19",
+    "ex-akkusativ-und-genitiv-k20",
+    "ex-akkusativ-und-genitiv-k21",
+    "ex-akkusativ-und-genitiv-k22",
+    "ex-akkusativ-und-genitiv-k23",
+    "ex-akkusativ-und-genitiv-k24",
+    "ex-akkusativ-und-genitiv-k25",
+    "ex-akkusativ-und-genitiv-k26",
+    "ex-akkusativ-und-genitiv-k27",
+    "ex-akkusativ-und-genitiv-k28",
+    "ex-akkusativ-und-genitiv-k29",
+    "ex-akkusativ-und-genitiv-k30",
+    "ex-akkusativ-und-genitiv-k31",
+    "ex-akkusativ-und-genitiv-k32",
+    "ex-akkusativ-und-genitiv-k33",
+    "ex-akkusativ-und-genitiv-k34",
+    "ex-akkusativ-und-genitiv-k35",
+    "ex-akkusativ-und-genitiv-k36"
    ]
   }
  ],
@@ -39497,6 +40804,4852 @@
    ],
    "symbole": [
     "ist=v.wl"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k1",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "husten",
+      "right": "nur Nominativ"
+     },
+     {
+      "left": "reparieren",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "misstrauen",
+      "right": "Dativ"
+     },
+     {
+      "left": "empfehlen",
+      "right": "Dativ + Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k2",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "besitzen",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "begegnen",
+      "right": "Dativ"
+     },
+     {
+      "left": "leihen",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "wachsen",
+      "right": "nur Nominativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k3",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "zuhören",
+      "right": "Dativ"
+     },
+     {
+      "left": "bearbeiten",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "vorlesen",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "bellen",
+      "right": "nur Nominativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k4",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "verbieten",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "ähneln",
+      "right": "Dativ"
+     },
+     {
+      "left": "einschlafen",
+      "right": "nur Nominativ"
+     },
+     {
+      "left": "besuchen",
+      "right": "Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k5",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gehorchen",
+      "right": "Dativ"
+     },
+     {
+      "left": "schicken",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "verreisen",
+      "right": "nur Nominativ"
+     },
+     {
+      "left": "beneiden",
+      "right": "Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k6",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "schaden",
+      "right": "Dativ"
+     },
+     {
+      "left": "stehlen",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "ertrinken",
+      "right": "nur Nominativ"
+     },
+     {
+      "left": "mögen",
+      "right": "Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k7",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "erlauben",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "folgen",
+      "right": "Dativ"
+     },
+     {
+      "left": "treffen",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "erfrieren",
+      "right": "nur Nominativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k8",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gratulieren",
+      "right": "Dativ"
+     },
+     {
+      "left": "beibringen",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "kennen",
+      "right": "Akkusativ"
+     },
+     {
+      "left": "niesen",
+      "right": "nur Nominativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Verb bestimmt den Kasus. Lerne es mit seinen Ergänzungen.",
+   "erklaerung": [
+    {
+     "fa": "فعل حالت را تعیین می‌کند؛ آن را با حالتش یاد بگیر.",
+     "en": "The verb decides the case; learn it together with its case."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k9",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir vermissen unseren Hund. (fehlen)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Unser Hund'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Unser Hund» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Unser Hund'. Write the whole sentence.",
+    "correctAnswer": "Unser Hund fehlt uns."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Unser Hund fehlt uns.",
+     "fa": "دلمان برای سگمان تنگ شده.",
+     "en": "We miss our dog."
+    }
+   ],
+   "symbole": [
+    "Unser Hund=mNun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k10",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das ist mein Fahrrad. (gehören)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Das Fahrrad'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Das Fahrrad» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Das Fahrrad'. Write the whole sentence.",
+    "correctAnswer": "Das Fahrrad gehört mir."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Das Fahrrad gehört mir.",
+     "fa": "دوچرخه مال من است.",
+     "en": "The bicycle belongs to me."
+    }
+   ],
+   "symbole": [
+    "Das Fahrrad=nNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k11",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich finde die Suppe lecker. (schmecken)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Die Suppe'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Die Suppe» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Die Suppe'. Write the whole sentence.",
+    "correctAnswer": "Die Suppe schmeckt mir."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Die Suppe schmeckt mir.",
+     "fa": "سوپ به نظرم خوشمزه است.",
+     "en": "I like the taste of the soup."
+    }
+   ],
+   "symbole": [
+    "Die Suppe=fNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k12",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie hat Schmerzen im Rücken. (wehtun)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Der Rücken'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Der Rücken» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Der Rücken'. Write the whole sentence.",
+    "correctAnswer": "Der Rücken tut ihr weh."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Der Rücken tut ihr weh.",
+     "fa": "کمرش درد می‌کند.",
+     "en": "Her back hurts."
+    }
+   ],
+   "symbole": [
+    "Der Rücken=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k13",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er mag den Film. (gefallen)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Der Film'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Der Film» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Der Film'. Write the whole sentence.",
+    "correctAnswer": "Der Film gefällt ihm."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Der Film gefällt ihm.",
+     "fa": "از فیلم خوشش می‌آید.",
+     "en": "He likes the film."
+    }
+   ],
+   "symbole": [
+    "Der Film=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k14",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Du siehst mit diesem Hut gut aus. (stehen)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Dieser Hut'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Dieser Hut» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Dieser Hut'. Write the whole sentence.",
+    "correctAnswer": "Dieser Hut steht dir gut."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Dieser Hut steht dir gut.",
+     "fa": "این کلاه به تو می‌آید.",
+     "en": "This hat suits you."
+    }
+   ],
+   "symbole": [
+    "Dieser Hut=mNqn"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k15",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir haben am Montag Zeit. (passen)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Der Montag'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Der Montag» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Der Montag'. Write the whole sentence.",
+    "correctAnswer": "Der Montag passt uns."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Der Montag passt uns.",
+     "fa": "دوشنبه برای ما مناسب است.",
+     "en": "Monday suits us."
+    }
+   ],
+   "symbole": [
+    "Der Montag=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k16",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zucker ist schlecht für die Zähne. (schaden)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Zucker'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Zucker» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Zucker'. Write the whole sentence.",
+    "correctAnswer": "Zucker schadet den Zähnen."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Zucker schadet den Zähnen.",
+     "fa": "شکر به دندان‌ها ضرر می‌زند.",
+     "en": "Sugar harms the teeth."
+    }
+   ],
+   "symbole": [
+    "den Zähnen=pDan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k17",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Paul sieht fast so aus wie sein Onkel. (ähneln)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Paul'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Paul» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Paul'. Write the whole sentence.",
+    "correctAnswer": "Paul ähnelt seinem Onkel."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Paul ähnelt seinem Onkel.",
+     "fa": "پاول شبیه عمویش است.",
+     "en": "Paul resembles his uncle."
+    }
+   ],
+   "symbole": [
+    "seinem Onkel=mDun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k18",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich fühle mich heute besser. (gehen)",
+    "instructionDE": "Benutze das Verb in Klammern. Beginne mit 'Heute geht es'. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را به کار ببر و با «Heute geht es» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets. Start with 'Heute geht es'. Write the whole sentence.",
+    "correctAnswer": "Heute geht es mir besser."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Heute geht es mir besser.",
+     "fa": "امروز حالم بهتر است.",
+     "en": "I am feeling better today."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k19",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "besuchen: der Enkel, die Oma",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Der Enkel besucht die Oma."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Der Enkel besucht die Oma.",
+     "fa": "نوه به دیدن مادربزرگ می‌رود.",
+     "en": "The grandson visits his grandma."
+    }
+   ],
+   "symbole": [
+    "Der Enkel=mNan",
+    "die Oma=fAan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k20",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "mitbringen: er, die Oma, ein Kuchen",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Er bringt der Oma einen Kuchen mit."
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Er bringt der Oma einen Kuchen mit.",
+     "fa": "برای مادربزرگ یک کیک می‌برد.",
+     "en": "He brings grandma a cake."
+    }
+   ],
+   "symbole": [
+    "der Oma=fDan",
+    "einen Kuchen=mAun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k21",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "danken: die Oma, der Junge",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Die Oma dankt dem Jungen."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Die Oma dankt dem Jungen.",
+     "fa": "مادربزرگ از پسر تشکر می‌کند.",
+     "en": "Grandma thanks the boy."
+    }
+   ],
+   "symbole": [
+    "Die Oma=fNan",
+    "dem Jungen=mDan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k22",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "zeigen: sie (Singular), der Junge, ein altes Foto",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Sie zeigt dem Jungen ein altes Foto."
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Sie zeigt dem Jungen ein altes Foto.",
+     "fa": "یک عکس قدیمی به پسر نشان می‌دهد.",
+     "en": "She shows the boy an old photo."
+    }
+   ],
+   "symbole": [
+    "dem Jungen=mDan",
+    "ein altes Foto=nAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k23",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "fragen: der Enkel, seine Oma",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Der Enkel fragt seine Oma."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Der Enkel fragt seine Oma.",
+     "fa": "نوه از مادربزرگش می‌پرسد.",
+     "en": "The grandson asks his grandma."
+    }
+   ],
+   "symbole": [
+    "Der Enkel=mNan",
+    "seine Oma=fAun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k24",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "zuhören: er, die alte Frau",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Er hört der alten Frau zu."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Er hört der alten Frau zu.",
+     "fa": "به حرف زن پیر گوش می‌دهد.",
+     "en": "He listens to the old woman."
+    }
+   ],
+   "symbole": [
+    "der alten Frau=fDaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k25",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "gefallen: die Geschichte, der Enkel",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Die Geschichte gefällt dem Enkel."
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Die Geschichte gefällt dem Enkel.",
+     "fa": "نوه از داستان خوشش می‌آید.",
+     "en": "The grandson likes the story."
+    }
+   ],
+   "symbole": [
+    "Die Geschichte=fNan",
+    "dem Enkel=mDan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k26",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "schenken: die Oma, der Enkel, der alte Fotoapparat",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Die Oma schenkt dem Enkel den alten Fotoapparat."
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Die Oma schenkt dem Enkel den alten Fotoapparat.",
+     "fa": "مادربزرگ دوربین قدیمی را به نوه هدیه می‌دهد.",
+     "en": "Grandma gives the grandson the old camera."
+    }
+   ],
+   "symbole": [
+    "dem Enkel=mDan",
+    "den alten Fotoapparat=mAaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k27",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "umarmen: der Junge, seine Oma",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Der Junge umarmt seine Oma."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Der Junge umarmt seine Oma.",
+     "fa": "پسر مادربزرگش را بغل می‌کند.",
+     "en": "The boy hugs his grandma."
+    }
+   ],
+   "symbole": [
+    "Der Junge=mNan",
+    "seine Oma=fAun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k28",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "warnen vor: die Oma, der Enkel, der starke Regen",
+    "instructionDE": "Bilde einen Satz im Präsens. Beginne mit dem ersten Nomen oder Pronomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präsens بساز. با اولین اسم یا ضمیر شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the present. Start with the first noun or pronoun. Write the whole sentence.",
+    "correctAnswer": "Die Oma warnt den Enkel vor dem starken Regen."
+   },
+   "explanationAfterAnswerDE": "Hier kommt zum Objekt noch eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کنار مفعول یک حرف اضافه هم می‌آید.",
+     "en": "Here there is a preposition in addition to the object."
+    },
+    {
+     "de": "Die Oma warnt den Enkel vor dem starken Regen.",
+     "fa": "مادربزرگ به نوه درباره‌ی باران شدید هشدار می‌دهد.",
+     "en": "Grandma warns the grandson about the heavy rain."
+    }
+   ],
+   "symbole": [
+    "den Enkel=mAan",
+    "vor dem starken Regen=praep_wechsel+mDaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k29",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder hatte sich ___ alten Wohnwagen gekauft. (ein, m)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Mein Bruder hatte sich einen alten Wohnwagen gekauft.",
+     "fa": "برادرم یک کاروان قدیمی خریده بود.",
+     "en": "My brother had bought an old caravan."
+    }
+   ],
+   "symbole": [
+    "einen alten Wohnwagen=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k30",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er wollte ___ das Meer zeigen. (wir)",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "wir",
+     "unser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Er wollte uns das Meer zeigen.",
+     "fa": "می‌خواست دریا را به ما نشان بدهد.",
+     "en": "He wanted to show us the sea."
+    }
+   ],
+   "symbole": [
+    "das Meer=nAan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k31",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ Wagen war schon dreißig Jahre alt. (bestimmter Artikel)",
+    "correctAnswer": "Der",
+    "alternatives": [
+     "Den",
+     "Dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ. sein und werden haben zwei Nominative.",
+   "erklaerung": [
+    {
+     "fa": "فاعل Nominativ است؛ sein و werden دو Nominativ دارند.",
+     "en": "The subject is in the Nominativ; sein and werden have two."
+    },
+    {
+     "de": "Der Wagen war schon dreißig Jahre alt.",
+     "fa": "ماشین سی‌ساله بود.",
+     "en": "The vehicle was already thirty years old."
+    }
+   ],
+   "symbole": [
+    "Der Wagen=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k32",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich half ___ beim Packen. (er)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Ich half ihm beim Packen.",
+     "fa": "در بستن وسایل کمکش کردم.",
+     "en": "I helped him pack."
+    }
+   ],
+   "symbole": [
+    "beim Packen=praep_artikel_dativ:n+nDv"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k33",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Unsere Eltern gaben uns ___ großen Korb mit. (ein, m)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Unsere Eltern gaben uns einen großen Korb mit.",
+     "fa": "پدر و مادرمان یک سبد بزرگ همراهمان کردند.",
+     "en": "Our parents gave us a big basket to take along."
+    }
+   ],
+   "symbole": [
+    "einen großen Korb=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k34",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir dankten ___ für das Essen. (sie, Plural)",
+    "correctAnswer": "ihnen",
+    "alternatives": [
+     "sie",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Wir dankten ihnen für das Essen.",
+     "fa": "به خاطر غذا از آن‌ها تشکر کردیم.",
+     "en": "We thanked them for the food."
+    }
+   ],
+   "symbole": [
+    "für das Essen=praep_akkusativ+nAan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k35",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend fanden wir ___ ruhigen Platz am See. (ein, m)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Am Abend fanden wir einen ruhigen Platz am See.",
+     "fa": "شب یک جای آرام کنار دریاچه پیدا کردیم.",
+     "en": "In the evening we found a quiet spot by the lake."
+    }
+   ],
+   "symbole": [
+    "einen ruhigen Platz=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k36",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Platz gehörte ___ alten Bauern. (ein, m)",
+    "correctAnswer": "einem",
+    "alternatives": [
+     "einen",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Der Platz gehörte einem alten Bauern.",
+     "fa": "آنجا مال یک کشاورز پیر بود.",
+     "en": "The place belonged to an old farmer."
+    }
+   ],
+   "symbole": [
+    "Der Platz=mNan",
+    "einem alten Bauern=mDuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k37",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir fragten ___ nach dem Preis. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Wir fragten ihn nach dem Preis.",
+     "fa": "قیمت را از او پرسیدیم.",
+     "en": "We asked him about the price."
+    }
+   ],
+   "symbole": [
+    "nach dem Preis=praep_dativ+mDan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k38",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er antwortete ___ sehr freundlich. (wir)",
+    "correctAnswer": "uns",
+    "alternatives": [
+     "wir",
+     "unser"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Er antwortete uns sehr freundlich.",
+     "fa": "خیلی دوستانه به ما جواب داد.",
+     "en": "He answered us in a very friendly way."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k39",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sein Hund folgte ___ bis zum Wasser. (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Sein Hund folgte mir bis zum Wasser.",
+     "fa": "سگش تا کنار آب دنبالم آمد.",
+     "en": "His dog followed me to the water."
+    }
+   ],
+   "symbole": [
+    "Sein Hund=mNun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k40",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In der Nacht weckte ___ ein lauter Donner. (ich)",
+    "correctAnswer": "mich",
+    "alternatives": [
+     "mir",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "In der Nacht weckte mich ein lauter Donner.",
+     "fa": "نصف‌شب رعد بلندی بیدارم کرد.",
+     "en": "A loud clap of thunder woke me in the night."
+    }
+   ],
+   "symbole": [
+    "ein lauter Donner=mNuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k41",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Regen hatte ___ ganzen Boden aufgeweicht. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Der Regen hatte den ganzen Boden aufgeweicht.",
+     "fa": "باران همه‌ی زمین را نرم کرده بود.",
+     "en": "The rain had softened the whole ground."
+    }
+   ],
+   "symbole": [
+    "den ganzen Boden=mAaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k42",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meiner Schwester fehlte plötzlich ___ linker Schuh. (Possessivartikel zu: sie)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "ihren",
+     "ihrem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Meiner Schwester fehlte plötzlich ihr linker Schuh.",
+     "fa": "یکدفعه کفش چپ خواهرم نبود.",
+     "en": "Suddenly my sister’s left shoe was missing."
+    }
+   ],
+   "symbole": [
+    "Meiner Schwester=fDun",
+    "ihr linker Schuh=mNuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k43",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Bauer lieh uns ___ trockene Decke. (ein, f)",
+    "correctAnswer": "eine",
+    "alternatives": [
+     "einer",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Der Bauer lieh uns eine trockene Decke.",
+     "fa": "کشاورز یک پتوی خشک به ما قرض داد.",
+     "en": "The farmer lent us a dry blanket."
+    }
+   ],
+   "symbole": [
+    "eine trockene Decke=fAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k44",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seine Frau kochte ___ Gästen einen heißen Tee. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "die",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Seine Frau kochte den Gästen einen heißen Tee.",
+     "fa": "زنش برای مهمان‌ها چای داغ درست کرد.",
+     "en": "His wife made the guests some hot tea."
+    }
+   ],
+   "symbole": [
+    "den Gästen=pDan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k45",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Tee schmeckte ___ Jüngsten von uns nicht. (bestimmter Artikel, m)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Sache ist das Subjekt, die Person steht im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "چیز فاعل است و شخص در Dativ می‌آید.",
+     "en": "The thing is the subject, the person is in the Dativ."
+    },
+    {
+     "de": "Der Tee schmeckte dem Jüngsten von uns nicht.",
+     "fa": "کوچک‌ترین نفرمان چای را دوست نداشت.",
+     "en": "The youngest of us did not like the tea."
+    }
+   ],
+   "symbole": [
+    "Der Tee=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k46",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Morgen sah ich ___ ersten Sonnenstrahl. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Am Morgen sah ich den ersten Sonnenstrahl.",
+     "fa": "صبح اولین پرتو آفتاب را دیدم.",
+     "en": "In the morning I saw the first ray of sunlight."
+    }
+   ],
+   "symbole": [
+    "den Sonnenstrahl=mAan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k47",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Auch ___ Fahrer hatte kaum geschlafen. (bestimmter Artikel)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "den",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ. sein und werden haben zwei Nominative.",
+   "erklaerung": [
+    {
+     "fa": "فاعل Nominativ است؛ sein و werden دو Nominativ دارند.",
+     "en": "The subject is in the Nominativ; sein and werden have two."
+    },
+    {
+     "de": "Auch der Fahrer hatte kaum geschlafen.",
+     "fa": "راننده هم تقریباً نخوابیده بود.",
+     "en": "The driver had hardly slept either."
+    }
+   ],
+   "symbole": [
+    "der Fahrer=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k48",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotzdem vertrauten wir ___ alten Wagen. (bestimmter Artikel)",
+    "correctAnswer": "dem",
+    "alternatives": [
+     "den",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Trotzdem vertrauten wir dem alten Wagen.",
+     "fa": "با این حال به ماشین قدیمی اعتماد داشتیم.",
+     "en": "We still trusted the old vehicle."
+    }
+   ],
+   "symbole": [
+    "dem alten Wagen=mDaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k49",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Bruder startete ___ Motor. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Mein Bruder startete den Motor.",
+     "fa": "برادرم موتور را روشن کرد.",
+     "en": "My brother started the engine."
+    }
+   ],
+   "symbole": [
+    "den Motor=mAan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k50",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Doch der Motor machte ___ einzigen Ton. (kein, m)",
+    "correctAnswer": "keinen",
+    "alternatives": [
+     "kein",
+     "keinem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Doch der Motor machte keinen einzigen Ton.",
+     "fa": "ولی موتور حتی یک صدا هم نداد.",
+     "en": "But the engine did not make a single sound."
+    }
+   ],
+   "symbole": [
+    "keinen einzigen Ton=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k51",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da begegnete uns ___ junger Mechaniker. (unbestimmter Artikel)",
+    "correctAnswer": "ein",
+    "alternatives": [
+     "einen",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat nur den Dativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل فقط Dativ می‌گیرد.",
+     "en": "This verb takes only the Dativ."
+    },
+    {
+     "de": "Da begegnete uns ein junger Mechaniker.",
+     "fa": "آنجا به یک مکانیک جوان برخوردیم.",
+     "en": "Then we came across a young mechanic."
+    }
+   ],
+   "symbole": [
+    "ein junger Mechaniker=mNuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k52",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er reparierte ___ alten Motor in zehn Minuten. (unser)",
+    "correctAnswer": "unseren",
+    "alternatives": [
+     "unser",
+     "unserem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Er reparierte unseren alten Motor in zehn Minuten.",
+     "fa": "موتور قدیمی‌مان را در ده دقیقه درست کرد.",
+     "en": "He repaired our old engine in ten minutes."
+    }
+   ],
+   "symbole": [
+    "unseren alten Motor=mAuen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k53",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wir wollten ___ Geld geben. (er)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Dativ, die Sache im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص Dativ است و چیز Akkusativ.",
+     "en": "The person is in the Dativ, the thing in the Akkusativ."
+    },
+    {
+     "de": "Wir wollten ihm Geld geben.",
+     "fa": "می‌خواستیم به او پول بدهیم.",
+     "en": "We wanted to give him money."
+    }
+   ],
+   "symbole": [
+    "wollten=v.wo"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k54",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber er nahm nur ___ Apfel. (ein, m)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "ein",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Aber er nahm nur einen Apfel.",
+     "fa": "ولی فقط یک سیب برداشت.",
+     "en": "But he only took an apple."
+    }
+   ],
+   "symbole": [
+    "einen Apfel=mAun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k55",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Seit diesem Tag ist er ___ bester Freund. (Possessivartikel zu: wir)",
+    "correctAnswer": "unser",
+    "alternatives": [
+     "unseren",
+     "unserem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ. sein und werden haben zwei Nominative.",
+   "erklaerung": [
+    {
+     "fa": "فاعل Nominativ است؛ sein و werden دو Nominativ دارند.",
+     "en": "The subject is in the Nominativ; sein and werden have two."
+    },
+    {
+     "de": "Seit diesem Tag ist er unser bester Freund.",
+     "fa": "از آن روز بهترین دوست ماست.",
+     "en": "Since that day he has been our best friend."
+    }
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k56",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nur ___ Hund des Bauern vermisse ich noch. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "der",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Nur den Hund des Bauern vermisse ich noch.",
+     "fa": "فقط دلم هنوز برای سگ کشاورز تنگ است.",
+     "en": "The only one I still miss is the farmer’s dog."
+    }
+   ],
+   "symbole": [
+    "den Hund=mAan",
+    "des Bauern=mGan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k57",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Nachbarin hat mir geholfen, ich bin ___ sehr dankbar. (sie, Singular)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei diesem Adjektiv steht die Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "با این صفت شخص در Dativ می‌آید.",
+     "en": "With this adjective the person is in the Dativ."
+    },
+    {
+     "de": "Meine Nachbarin hat mir geholfen, ich bin ihr sehr dankbar.",
+     "fa": "همسایه‌ام کمکم کرد، خیلی از او ممنونم.",
+     "en": "My neighbour helped me; I am very grateful to her."
+    }
+   ],
+   "symbole": [
+    "Meine Nachbarin=fNun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k58",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Fehler ist ___ sehr peinlich. (ich)",
+    "correctAnswer": "mir",
+    "alternatives": [
+     "mich",
+     "ich"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei diesem Adjektiv steht die Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "با این صفت شخص در Dativ می‌آید.",
+     "en": "With this adjective the person is in the Dativ."
+    },
+    {
+     "de": "Der Fehler ist mir sehr peinlich.",
+     "fa": "این اشتباه برایم خیلی خجالت‌آور است.",
+     "en": "I am very embarrassed about the mistake."
+    }
+   ],
+   "symbole": [
+    "Der Fehler=mNan"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k59",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Kleine ist ___ Vater sehr ähnlich. (ihr)",
+    "correctAnswer": "ihrem",
+    "alternatives": [
+     "ihren",
+     "ihr"
+    ]
+   },
+   "explanationAfterAnswerDE": "Bei diesem Adjektiv steht die Person im Dativ.",
+   "erklaerung": [
+    {
+     "fa": "با این صفت شخص در Dativ می‌آید.",
+     "en": "With this adjective the person is in the Dativ."
+    },
+    {
+     "de": "Die Kleine ist ihrem Vater sehr ähnlich.",
+     "fa": "دختر کوچولو خیلی شبیه پدرش است.",
+     "en": "The little girl is very like her father."
+    }
+   ],
+   "symbole": [
+    "ihrem Vater=mDun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k60",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dem neuen Kollegen fehlt es noch ___ Erfahrung. (Präposition)",
+    "correctAnswer": "an",
+    "alternatives": [
+     "für",
+     "von"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hier kommt zum Objekt noch eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کنار مفعول یک حرف اضافه هم می‌آید.",
+     "en": "Here there is a preposition in addition to the object."
+    },
+    {
+     "de": "Dem neuen Kollegen fehlt es noch an Erfahrung.",
+     "fa": "همکار تازه هنوز تجربه کم دارد.",
+     "en": "The new colleague still lacks experience."
+    }
+   ],
+   "symbole": [
+    "Dem neuen Kollegen=mDaen"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k61",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bittet ___ um einen Rat. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hier kommt zum Objekt noch eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "اینجا کنار مفعول یک حرف اضافه هم می‌آید.",
+     "en": "Here there is a preposition in addition to the object."
+    },
+    {
+     "de": "Sie bittet ihn um einen Rat.",
+     "fa": "از او راهنمایی می‌خواهد.",
+     "en": "She asks him for advice."
+    }
+   ],
+   "symbole": [
+    "um einen Rat=praep_akkusativ+mAun"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k62",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ich rufe dich morgen an.",
+     "Ich rufe dir morgen an.",
+     "Ich rufe zu dir morgen an."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Akkusativ دارد.",
+     "en": "This verb takes an Akkusativ object."
+    },
+    {
+     "de": "Ich rufe dich morgen an.",
+     "fa": "فردا به تو زنگ می‌زنم.",
+     "en": "I’ll call you tomorrow."
+    }
+   ],
+   "symbole": [
+    "rufe … an=v.w.t"
+   ]
+  },
+  {
+   "id": "ex-verb-verlangt-kasus-k63",
+   "lessonSlug": "verb-verlangt-kasus",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Ihr Bruder wird einen guten Koch.",
+     "Ihr Bruder wird ein guter Koch.",
+     "Ihr Bruder wird einem guten Koch."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Das Subjekt steht im Nominativ. sein und werden haben zwei Nominative.",
+   "erklaerung": [
+    {
+     "fa": "فاعل Nominativ است؛ sein و werden دو Nominativ دارند.",
+     "en": "The subject is in the Nominativ; sein and werden have two."
+    },
+    {
+     "de": "Ihr Bruder wird ein guter Koch.",
+     "fa": "برادرش آشپز خوبی می‌شود.",
+     "en": "Her brother is going to be a good cook."
+    }
+   ],
+   "symbole": [
+    "ein guter Koch=mNuen"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k1",
+   "lessonSlug": "zwei-akkusative",
+   "type": "matching",
+   "promptDE": "Wie viele Ergänzungen kann das Verb höchstens haben? Ordne zu.",
+   "promptFA": "هر فعل حداکثر چه حالت‌هایی می‌گیرد؟ وصل کن.",
+   "promptEN": "Which cases can the verb take at most? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "lehren",
+      "right": "Doppelakkusativ"
+     },
+     {
+      "left": "beibringen",
+      "right": "Dativ + Akkusativ"
+     },
+     {
+      "left": "schimpfen",
+      "right": "Doppelakkusativ"
+     },
+     {
+      "left": "erklären",
+      "right": "Dativ + Akkusativ"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    }
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k2",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "abfragen: die Trainerin, der Kandidat, die Hauptstädte",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Trainerin fragte den Kandidaten die Hauptstädte ab."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Die Trainerin fragte den Kandidaten die Hauptstädte ab.",
+     "fa": "مربی پایتخت‌ها را از شرکت‌کننده پرسید.",
+     "en": "The coach tested the contestant on the capitals."
+    }
+   ],
+   "symbole": [
+    "den Kandidaten=mAan",
+    "die Hauptstädte=pAan"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k3",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "kosten: der Streit, die Firma, ein Vermögen",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der Streit kostete die Firma ein Vermögen."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Der Streit kostete die Firma ein Vermögen.",
+     "fa": "دعوا برای شرکت خیلی گران تمام شد.",
+     "en": "The dispute cost the company a fortune."
+    }
+   ],
+   "symbole": [
+    "Der Streit=mNan",
+    "ein Vermögen=nAun"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k4",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "nennen: die Kinder, der Hund, ein Faulpelz",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Kinder nannten den Hund einen Faulpelz."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Die Kinder nannten den Hund einen Faulpelz.",
+     "fa": "بچه‌ها سگ را تنبل صدا زدند.",
+     "en": "The children called the dog a lazybones."
+    }
+   ],
+   "symbole": [
+    "den Hund=mAan",
+    "einen Faulpelz=mAun"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k5",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "lehren: der Großvater, das Mädchen, das Schachspiel",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der Großvater lehrte das Mädchen das Schachspiel."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Der Großvater lehrte das Mädchen das Schachspiel.",
+     "fa": "پدربزرگ به دختر شطرنج یاد داد.",
+     "en": "Grandfather taught the girl to play chess."
+    }
+   ],
+   "symbole": [
+    "Der Großvater=mNan",
+    "das Mädchen=nAan"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k6",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "schimpfen: der Fahrer, der Radfahrer, ein Idiot",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der Fahrer schimpfte den Radfahrer einen Idioten."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Der Fahrer schimpfte den Radfahrer einen Idioten.",
+     "fa": "راننده به دوچرخه‌سوار گفت احمق.",
+     "en": "The driver called the cyclist an idiot."
+    }
+   ],
+   "symbole": [
+    "den Radfahrer=mAan",
+    "einen Idioten=mAun"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k7",
+   "lessonSlug": "zwei-akkusative",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "angehen: das Problem, der Nachbar, nichts",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Das Problem ging den Nachbarn nichts an."
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Das Problem ging den Nachbarn nichts an.",
+     "fa": "این مشکل به همسایه ربطی نداشت.",
+     "en": "The problem was none of the neighbour’s business."
+    }
+   ],
+   "symbole": [
+    "Das Problem=nNan",
+    "den Nachbarn=mAan"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k8",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Privatleben geht ___ nichts an. (ihr)",
+    "correctAnswer": "euch",
+    "alternatives": [
+     "ihr",
+     "euer"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Mein Privatleben geht euch nichts an.",
+     "fa": "زندگی خصوصی من به شما ربطی ندارد.",
+     "en": "My private life is none of your business."
+    }
+   ],
+   "symbole": [
+    "Mein Privatleben=nNun"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k9",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Darf ich ___ etwas fragen? (du)",
+    "correctAnswer": "dich",
+    "alternatives": [
+     "dir",
+     "du"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Darf ich dich etwas fragen?",
+     "fa": "می‌توانم چیزی از تو بپرسم؟",
+     "en": "May I ask you something?"
+    }
+   ],
+   "symbole": [
+    "Darf=v.wo"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k10",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie nannte ihren Bruder ___ Angeber. (ein)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "einem",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Person und Sache stehen beide im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "هر دو مفعول Akkusativ‌اند و یکی همیشه شخص است.",
+     "en": "Both objects are in the Akkusativ; one of them is always a person."
+    },
+    {
+     "de": "Sie nannte ihren Bruder einen Angeber.",
+     "fa": "برادرش را خودنما خواند.",
+     "en": "She called her brother a show-off."
+    }
+   ],
+   "symbole": [
+    "ihren Bruder=mAun",
+    "einen Angeber=mAun"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k11",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man hört ___ den Ärger an. (sie, Singular)",
+    "correctAnswer": "ihr",
+    "alternatives": [
+     "sie",
+     "ihre"
+    ]
+   },
+   "explanationAfterAnswerDE": "beibringen und anhören haben den Dativ der Person und den Akkusativ der Sache.",
+   "erklaerung": [
+    {
+     "fa": "در beibringen و anhören شخص Dativ است و چیز Akkusativ.",
+     "en": "beibringen and anhören take the person in the Dativ and the thing in the Akkusativ."
+    },
+    {
+     "de": "Man hört ihr den Ärger an.",
+     "fa": "از صدایش معلوم است که عصبانی است.",
+     "en": "You can hear the anger in her voice."
+    }
+   ],
+   "symbole": [
+    "den Ärger=mAan"
+   ]
+  },
+  {
+   "id": "ex-zwei-akkusative-k12",
+   "lessonSlug": "zwei-akkusative",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich bringe ___ das Tanzen bei. (er)",
+    "correctAnswer": "ihm",
+    "alternatives": [
+     "ihn",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "beibringen und anhören haben den Dativ der Person und den Akkusativ der Sache.",
+   "erklaerung": [
+    {
+     "fa": "در beibringen و anhören شخص Dativ است و چیز Akkusativ.",
+     "en": "beibringen and anhören take the person in the Dativ and the thing in the Akkusativ."
+    },
+    {
+     "de": "Ich bringe ihm das Tanzen bei.",
+     "fa": "به او رقصیدن یاد می‌دهم.",
+     "en": "I am teaching him to dance."
+    }
+   ],
+   "symbole": [
+    "das Tanzen=nAav"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k1",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "matching",
+   "promptDE": "Wie sagt man es im Alltag? Ordne zu.",
+   "promptFA": "در زندگی روزمره چه می‌گویند؟ وصل کن.",
+   "promptEN": "How do people say it in everyday German? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "gedenken",
+      "right": "denken an"
+     },
+     {
+      "left": "bedürfen",
+      "right": "brauchen"
+     },
+     {
+      "left": "sich bedienen",
+      "right": "benutzen"
+     },
+     {
+      "left": "sich annehmen",
+      "right": "sich kümmern um"
+     },
+     {
+      "left": "sich enthalten",
+      "right": "verzichten auf"
+     },
+     {
+      "left": "sich rühmen",
+      "right": "angeben mit"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    }
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k2",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Jahrestag ___ die Stadt der Toten.",
+    "correctAnswer": "gedenkt",
+    "alternatives": [
+     "bedarf",
+     "bedient"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Am Jahrestag gedenkt die Stadt der Toten.",
+     "fa": "شهر در سالگرد یاد کشته‌ها را گرامی می‌دارد.",
+     "en": "On the anniversary the town commemorates the dead."
+    }
+   ],
+   "symbole": [
+    "die Stadt=fNan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k3",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diese Entscheidung ___ einer guten Begründung.",
+    "correctAnswer": "bedarf",
+    "alternatives": [
+     "gedenkt",
+     "enthält"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Diese Entscheidung bedarf einer guten Begründung.",
+     "fa": "این تصمیم به دلیل خوبی نیاز دارد.",
+     "en": "This decision requires a good reason."
+    }
+   ],
+   "symbole": [
+    "Diese Entscheidung=fNqn",
+    "einer guten Begründung=fGuen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k4",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der neue Park ___ sich großer Beliebtheit.",
+    "correctAnswer": "erfreut",
+    "alternatives": [
+     "bedient",
+     "enthält"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Der neue Park erfreut sich großer Beliebtheit.",
+     "fa": "پارک تازه خیلی محبوب است.",
+     "en": "The new park enjoys great popularity."
+    }
+   ],
+   "symbole": [
+    "Der neue Park=mNaen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k5",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Rednerin ___ sich einfacher Bilder.",
+    "correctAnswer": "bedient",
+    "alternatives": [
+     "bedarf",
+     "gedenkt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Die Rednerin bedient sich einfacher Bilder.",
+     "fa": "سخنران از تصویرهای ساده بهره می‌گیرد.",
+     "en": "The speaker makes use of simple images."
+    }
+   ],
+   "symbole": [
+    "Die Rednerin=fNan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k6",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Drei Mitglieder ___ sich der Stimme.",
+    "correctAnswer": "enthielten",
+    "alternatives": [
+     "erfreuten",
+     "bedienten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Drei Mitglieder enthielten sich der Stimme.",
+     "fa": "سه عضو رأی ممتنع دادند.",
+     "en": "Three members abstained."
+    }
+   ],
+   "symbole": [
+    "der Stimme=fGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k7",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Nachbar hat sich der alten Katze ___.",
+    "correctAnswer": "angenommen",
+    "alternatives": [
+     "bedient",
+     "enthalten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Ein Nachbar hat sich der alten Katze angenommen.",
+     "fa": "یک همسایه نگهداری از گربه‌ی پیر را به عهده گرفته.",
+     "en": "A neighbour has taken in the old cat."
+    }
+   ],
+   "symbole": [
+    "der alten Katze=fGaen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k8",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Rebellen haben sich des Senders ___.",
+    "correctAnswer": "bemächtigt",
+    "alternatives": [
+     "enthalten",
+     "geschämt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Die Rebellen haben sich des Senders bemächtigt.",
+     "fa": "شورشی‌ها ایستگاه پخش را گرفته‌اند.",
+     "en": "The rebels have seized the radio station."
+    }
+   ],
+   "symbole": [
+    "des Senders=mGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k9",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bitte ___ Sie sich des kleinen Hundes!",
+    "correctAnswer": "erbarmen",
+    "alternatives": [
+     "enthalten",
+     "rühmen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Bitte erbarmen Sie sich des kleinen Hundes!",
+     "fa": "لطفاً به این سگ کوچولو رحم کنید!",
+     "en": "Please take pity on the little dog!"
+    }
+   ],
+   "symbole": [
+    "des kleinen Hundes=mGaen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k10",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Großvater erfreute sich lange ___ Gesundheit. (gut)",
+    "correctAnswer": "guter",
+    "alternatives": [
+     "gute",
+     "gutes"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Mein Großvater erfreute sich lange guter Gesundheit.",
+     "fa": "پدربزرگم مدت‌ها سالم و سرحال بود.",
+     "en": "My grandfather enjoyed good health for a long time."
+    }
+   ],
+   "symbole": [
+    "Mein Großvater=mNun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k11",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Beim Essen gedachten wir ___ Jahre in Wien. (sein)",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Beim Essen gedachten wir seiner Jahre in Wien.",
+     "fa": "سر غذا یاد سال‌های او در وین کردیم.",
+     "en": "At dinner we remembered his years in Vienna."
+    }
+   ],
+   "symbole": [
+    "seiner Jahre=pGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k12",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sein altes Klavier bedurfte ___ Reparatur. (ein)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Sein altes Klavier bedurfte einer Reparatur.",
+     "fa": "پیانوی قدیمی‌اش به تعمیر نیاز داشت.",
+     "en": "His old piano required a repair."
+    }
+   ],
+   "symbole": [
+    "einer Reparatur=fGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k13",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Cousine nahm sich ___ Instruments an. (bestimmter Artikel)",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Meine Cousine nahm sich des Instruments an.",
+     "fa": "دخترخاله‌ام به فکر ساز افتاد و به آن رسید.",
+     "en": "My cousin took care of the instrument."
+    }
+   ],
+   "symbole": [
+    "des Instruments=nGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k14",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie bediente sich ___ erfahrenen Handwerkers. (ein)",
+    "correctAnswer": "eines",
+    "alternatives": [
+     "einem",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Sie bediente sich eines erfahrenen Handwerkers.",
+     "fa": "از یک استادکار باتجربه کمک گرفت.",
+     "en": "She made use of an experienced craftsman."
+    }
+   ],
+   "symbole": [
+    "eines erfahrenen Handwerkers=mGuen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k15",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Familie enthielt sich ___ Kommentars. (ein)",
+    "correctAnswer": "eines",
+    "alternatives": [
+     "einem",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Die Familie enthielt sich eines Kommentars.",
+     "fa": "خانواده نظری نداد.",
+     "en": "The family refrained from commenting."
+    }
+   ],
+   "symbole": [
+    "eines Kommentars=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k16",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mein Onkel schämte sich später ___ Worte. (sein)",
+    "correctAnswer": "seiner",
+    "alternatives": [
+     "seine",
+     "seinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Mein Onkel schämte sich später seiner Worte.",
+     "fa": "عمویم بعداً از حرف‌هایش شرمنده شد.",
+     "en": "My uncle was later ashamed of his words."
+    }
+   ],
+   "symbole": [
+    "seiner Worte=pGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k17",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Meine Cousine rühmte sich ___ Erfolgs. (ihr)",
+    "correctAnswer": "ihres",
+    "alternatives": [
+     "ihrem",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Meine Cousine rühmte sich ihres Erfolgs.",
+     "fa": "دخترخاله‌ام به موفقیتش می‌بالید.",
+     "en": "My cousin boasted of her success."
+    }
+   ],
+   "symbole": [
+    "ihres Erfolgs=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k18",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Niemand erbarmte sich ___ kaputten Stuhls. (bestimmter Artikel)",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Niemand erbarmte sich des kaputten Stuhls.",
+     "fa": "هیچ‌کس به داد صندلی شکسته نرسید.",
+     "en": "Nobody took pity on the broken chair."
+    }
+   ],
+   "symbole": [
+    "des kaputten Stuhls=mGaen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k19",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Fremde Leute bemächtigten sich ___ Hauses. (bestimmter Artikel)",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Fremde Leute bemächtigten sich des Hauses.",
+     "fa": "غریبه‌ها خانه را به زور گرفتند.",
+     "en": "Strangers seized the house."
+    }
+   ],
+   "symbole": [
+    "des Hauses=nGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k20",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "So ein Streit bedarf ___ Hilfe eines Anwalts. (bestimmter Artikel)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "So ein Streit bedarf der Hilfe eines Anwalts.",
+     "fa": "چنین دعوایی به کمک وکیل نیاز دارد.",
+     "en": "A dispute like this requires the help of a lawyer."
+    }
+   ],
+   "symbole": [
+    "der Hilfe=fGan",
+    "eines Anwalts=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k21",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich war mir ___ Problems nicht bewusst. (bestimmter Artikel)",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "das"
+    ]
+   },
+   "explanationAfterAnswerDE": "sicher, bewusst und würdig stehen mit dem Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "صفت‌های sicher، bewusst و würdig با Genitiv می‌آیند.",
+     "en": "sicher, bewusst and würdig take the Genitiv."
+    },
+    {
+     "de": "Ich war mir des Problems nicht bewusst.",
+     "fa": "از این مشکل خبر نداشتم.",
+     "en": "I was not aware of the problem."
+    }
+   ],
+   "symbole": [
+    "des Problems=nGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k22",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Läuferin ist sich ___ Sieges sicher. (ihr)",
+    "correctAnswer": "ihres",
+    "alternatives": [
+     "ihrem",
+     "ihren"
+    ]
+   },
+   "explanationAfterAnswerDE": "sicher, bewusst und würdig stehen mit dem Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "صفت‌های sicher، bewusst و würdig با Genitiv می‌آیند.",
+     "en": "sicher, bewusst and würdig take the Genitiv."
+    },
+    {
+     "de": "Die Läuferin ist sich ihres Sieges sicher.",
+     "fa": "دونده از پیروزی‌اش مطمئن است.",
+     "en": "The runner is sure of her victory."
+    }
+   ],
+   "symbole": [
+    "ihres Sieges=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k23",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Lügner ist dieses ___ nicht würdig. (Amt)",
+    "correctAnswer": "Amtes",
+    "alternatives": [
+     "Amt",
+     "Ämter"
+    ]
+   },
+   "explanationAfterAnswerDE": "sicher, bewusst und würdig stehen mit dem Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "صفت‌های sicher، bewusst و würdig با Genitiv می‌آیند.",
+     "en": "sicher, bewusst and würdig take the Genitiv."
+    },
+    {
+     "de": "Ein Lügner ist dieses Amtes nicht würdig.",
+     "fa": "آدم دروغگو لایق این مقام نیست.",
+     "en": "A liar is not worthy of this office."
+    }
+   ],
+   "symbole": [
+    "dieses Amtes=nGqn"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k24",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Jedes Kind bedarf ___ Menschen, der ihm zuhört. (ein)",
+    "correctAnswer": "eines",
+    "alternatives": [
+     "einem",
+     "einen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Jedes Kind bedarf eines Menschen, der ihm zuhört.",
+     "fa": "هر بچه‌ای به کسی نیاز دارد که به حرفش گوش بدهد.",
+     "en": "Every child needs someone who listens."
+    }
+   ],
+   "symbole": [
+    "eines Menschen=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k25",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Firma rühmt sich ___ langen Geschichte. (ihr)",
+    "correctAnswer": "ihrer",
+    "alternatives": [
+     "ihre",
+     "ihrem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Die Firma rühmt sich ihrer langen Geschichte.",
+     "fa": "شرکت به تاریخ طولانی‌اش می‌بالد.",
+     "en": "The company prides itself on its long history."
+    }
+   ],
+   "symbole": [
+    "ihrer langen Geschichte=fGuen"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k26",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie gedachte ihrer Lehrerin. (denken an)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Sie dachte an ihre Lehrerin."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Sie dachte an ihre Lehrerin.",
+     "fa": "به یاد معلمش افتاد.",
+     "en": "She thought of her teacher."
+    }
+   ],
+   "symbole": [
+    "an ihre Lehrerin=praep_wechsel+fAun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k27",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er bediente sich einer Leiter. (benutzen)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Er benutzte eine Leiter."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Er benutzte eine Leiter.",
+     "fa": "از یک نردبان استفاده کرد.",
+     "en": "He used a ladder."
+    }
+   ],
+   "symbole": [
+    "eine Leiter=fAun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k28",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alte Bäume bedürfen der Pflege. (brauchen, ohne Artikel)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Alte Bäume brauchen Pflege."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Alte Bäume brauchen Pflege.",
+     "fa": "درخت‌های پیر به مراقبت نیاز دارند.",
+     "en": "Old trees need care."
+    }
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k29",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Verein nahm sich der Flüchtlinge an. (sich kümmern um)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Verein kümmerte sich um die Flüchtlinge."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Der Verein kümmerte sich um die Flüchtlinge.",
+     "fa": "انجمن به پناهنده‌ها رسیدگی کرد.",
+     "en": "The association looked after the refugees."
+    }
+   ],
+   "symbole": [
+    "um die Flüchtlinge=praep_akkusativ+pAan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k30",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er schämte sich seiner Angst. (sich schämen für)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Er schämte sich für seine Angst."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Er schämte sich für seine Angst.",
+     "fa": "از ترسش خجالت کشید.",
+     "en": "He was ashamed of his fear."
+    }
+   ],
+   "symbole": [
+    "für seine Angst=praep_akkusativ+fAun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k31",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er rühmt sich seiner Siege. (stolz sein auf)",
+    "instructionDE": "Sag es moderner, mit dem Ausdruck in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "امروزی‌تر بگو، با عبارت داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it in modern German with the expression in brackets. Write the whole sentence.",
+    "correctAnswer": "Er ist stolz auf seine Siege."
+   },
+   "explanationAfterAnswerDE": "Im Alltag nimmt man ein einfaches Verb oder eine Präposition.",
+   "erklaerung": [
+    {
+     "fa": "در زندگی روزمره فعل ساده یا حرف اضافه می‌آید.",
+     "en": "Everyday German uses a simple verb or a preposition."
+    },
+    {
+     "de": "Er ist stolz auf seine Siege.",
+     "fa": "به پیروزی‌هایش افتخار می‌کند.",
+     "en": "He is proud of his victories."
+    }
+   ],
+   "symbole": [
+    "auf seine Siege=praep_wechsel+pAun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k32",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Das Kind braucht einen Arzt. (bedürfen)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Das Kind bedarf eines Arztes."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Das Kind bedarf eines Arztes.",
+     "fa": "بچه به دکتر نیاز دارد.",
+     "en": "The child needs a doctor."
+    }
+   ],
+   "symbole": [
+    "eines Arztes=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k33",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Zwei Länder stimmten nicht ab. (sich der Stimme enthalten)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Zwei Länder enthielten sich der Stimme."
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Zwei Länder enthielten sich der Stimme.",
+     "fa": "دو کشور رأی ممتنع دادند.",
+     "en": "Two countries abstained."
+    }
+   ],
+   "symbole": [
+    "der Stimme=fGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k34",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Eine Nachbarin kümmerte sich um den Garten. (sich annehmen)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Eine Nachbarin nahm sich des Gartens an."
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Eine Nachbarin nahm sich des Gartens an.",
+     "fa": "یک همسایه به باغ رسیدگی کرد.",
+     "en": "A neighbour took care of the garden."
+    }
+   ],
+   "symbole": [
+    "des Gartens=mGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k35",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er gab mit seinem Reichtum an. (sich rühmen)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Er rühmte sich seines Reichtums."
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Er rühmte sich seines Reichtums.",
+     "fa": "به ثروتش می‌بالید.",
+     "en": "He boasted of his wealth."
+    }
+   ],
+   "symbole": [
+    "seines Reichtums=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k36",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Autor benutzt einen Trick. (sich bedienen)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Der Autor bedient sich eines Tricks."
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Der Autor bedient sich eines Tricks.",
+     "fa": "نویسنده از یک ترفند بهره می‌گیرد.",
+     "en": "The author makes use of a trick."
+    }
+   ],
+   "symbole": [
+    "eines Tricks=mGun"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k37",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir denken heute an den Dichter. (gedenken)",
+    "instructionDE": "Sag es gehoben, mit dem Genitivverb in Klammern. Schreib den ganzen Satz.",
+    "instructionFA": "رسمی بگو، با فعل Genitiv داخل پرانتز. کل جمله را بنویس.",
+    "instructionEN": "Say it formally with the Genitiv verb in brackets. Write the whole sentence.",
+    "correctAnswer": "Wir gedenken heute des Dichters."
+   },
+   "explanationAfterAnswerDE": "Dieses Verb hat ein Objekt im Genitiv. Frage: Wessen?",
+   "erklaerung": [
+    {
+     "fa": "این فعل مفعول Genitiv دارد.",
+     "en": "This verb takes an object in the Genitiv."
+    },
+    {
+     "de": "Wir gedenken heute des Dichters.",
+     "fa": "امروز یاد شاعر را گرامی می‌داریم.",
+     "en": "Today we commemorate the poet."
+    }
+   ],
+   "symbole": [
+    "des Dichters=mGan"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k38",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Die",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Die",
+   "promptEN": "Put the words in order. Start with: Die",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "Regierung",
+     "Stellungnahme",
+     "sich",
+     "jeder",
+     "Die",
+     "enthält"
+    ],
+    "correctSentence": "Die Regierung enthält sich jeder Stellungnahme."
+   },
+   "explanationAfterAnswerDE": "Diese Genitivverben sind reflexiv: sich + Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها انعکاسی‌اند: sich و یک Genitiv.",
+     "en": "These verbs are reflexive: sich plus a Genitiv."
+    },
+    {
+     "de": "Die Regierung enthält sich jeder Stellungnahme.",
+     "fa": "دولت از هر اظهارنظری خودداری می‌کند.",
+     "en": "The government is refraining from any statement."
+    }
+   ],
+   "symbole": [
+    "jeder Stellungnahme=fGqn"
+   ]
+  },
+  {
+   "id": "ex-verben-mit-genitiv-k39",
+   "lessonSlug": "verben-mit-genitiv",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "war",
+     "Der",
+     "sich",
+     "der",
+     "bewusst",
+     "Pilot",
+     "Gefahr"
+    ],
+    "correctSentence": "Der Pilot war sich der Gefahr bewusst."
+   },
+   "explanationAfterAnswerDE": "sicher, bewusst und würdig stehen mit dem Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "صفت‌های sicher، bewusst و würdig با Genitiv می‌آیند.",
+     "en": "sicher, bewusst and würdig take the Genitiv."
+    },
+    {
+     "de": "Der Pilot war sich der Gefahr bewusst.",
+     "fa": "خلبان از خطر آگاه بود.",
+     "en": "The pilot was aware of the danger."
+    }
+   ],
+   "symbole": [
+    "der Gefahr=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k1",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "matching",
+   "promptDE": "Was bedeutet das Verb? Ordne zu.",
+   "promptFA": "هر فعل یعنی چه؟ وصل کن.",
+   "promptEN": "What does the verb mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "überführen",
+      "right": "die Schuld beweisen"
+     },
+     {
+      "left": "entheben",
+      "right": "aus dem Amt entfernen"
+     },
+     {
+      "left": "verdächtigen",
+      "right": "für schuldig halten"
+     },
+     {
+      "left": "entbinden",
+      "right": "von einer Pflicht befreien"
+     },
+     {
+      "left": "berauben",
+      "right": "etwas wegnehmen"
+     },
+     {
+      "left": "anklagen",
+      "right": "vor Gericht bringen"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    }
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k2",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit einem Foto hat der Detektiv den Dieb der Tat ___.",
+    "correctAnswer": "überführt",
+    "alternatives": [
+     "entbunden",
+     "enthoben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Mit einem Foto hat der Detektiv den Dieb der Tat überführt.",
+     "fa": "کارآگاه با یک عکس جرم دزد را ثابت کرد.",
+     "en": "The detective proved the thief’s guilt with a photo."
+    }
+   ],
+   "symbole": [
+    "den Dieb=mAan",
+    "der Tat=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k3",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nach dem Skandal wurde der Chef seines Amtes ___.",
+    "correctAnswer": "enthoben",
+    "alternatives": [
+     "überführt",
+     "bezichtigt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Nach dem Skandal wurde der Chef seines Amtes enthoben.",
+     "fa": "رئیس بعد از رسوایی از سمتش برکنار شد.",
+     "en": "After the scandal the boss was removed from office."
+    }
+   ],
+   "symbole": [
+    "der Chef=mNan",
+    "seines Amtes=nGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k4",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Patient hat den Arzt der Schweigepflicht ___.",
+    "correctAnswer": "entbunden",
+    "alternatives": [
+     "verdächtigt",
+     "überführt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Der Patient hat den Arzt der Schweigepflicht entbunden.",
+     "fa": "بیمار پزشک را از رازداری معاف کرد.",
+     "en": "The patient released the doctor from confidentiality."
+    }
+   ],
+   "symbole": [
+    "den Arzt=mAan",
+    "der Schweigepflicht=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k5",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Das Hochhaus hat uns der schönen Aussicht ___.",
+    "correctAnswer": "beraubt",
+    "alternatives": [
+     "angeklagt",
+     "beschuldigt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Das Hochhaus hat uns der schönen Aussicht beraubt.",
+     "fa": "برج منظره‌ی قشنگ را از ما گرفت.",
+     "en": "The tower block has robbed us of the lovely view."
+    }
+   ],
+   "symbole": [
+    "Das Hochhaus=nNan",
+    "der schönen Aussicht=fGaen"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k6",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vor Gericht wurde die Managerin der Untreue ___.",
+    "correctAnswer": "angeklagt",
+    "alternatives": [
+     "enthoben",
+     "beraubt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Vor Gericht wurde die Managerin der Untreue angeklagt.",
+     "fa": "مدیر در دادگاه به خیانت در امانت متهم شد.",
+     "en": "The manager was charged with embezzlement in court."
+    }
+   ],
+   "symbole": [
+    "die Managerin=fNan",
+    "der Untreue=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k7",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze das Verb.",
+   "promptFA": "فعل را بنویس.",
+   "promptEN": "Fill in the verb.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne Beweise darfst du keinen Kollegen des Diebstahls ___.",
+    "correctAnswer": "beschuldigen",
+    "alternatives": [
+     "entbinden",
+     "entheben"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Ohne Beweise darfst du keinen Kollegen des Diebstahls beschuldigen.",
+     "fa": "بدون مدرک حق نداری همکاری را به دزدی متهم کنی.",
+     "en": "Without proof you must not accuse a colleague of theft."
+    }
+   ],
+   "symbole": [
+    "des Diebstahls=mGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k8",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "verdächtigen: die Chefin, der Fahrer, der Diebstahl",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Chefin verdächtigte den Fahrer des Diebstahls."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Chefin verdächtigte den Fahrer des Diebstahls.",
+     "fa": "رئیس به راننده مظنون بود که دزدی کرده.",
+     "en": "The boss suspected the driver of theft."
+    }
+   ],
+   "symbole": [
+    "den Fahrer=mAan",
+    "des Diebstahls=mGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k9",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "beschuldigen: der Reporter, die Ministerin, die Bestechung",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der Reporter beschuldigte die Ministerin der Bestechung."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Der Reporter beschuldigte die Ministerin der Bestechung.",
+     "fa": "خبرنگار وزیر را به رشوه متهم کرد.",
+     "en": "The reporter accused the minister of bribery."
+    }
+   ],
+   "symbole": [
+    "die Ministerin=fAan",
+    "der Bestechung=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k10",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "bezichtigen: die Schwester, der Bruder, die Lüge",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Schwester bezichtigte den Bruder der Lüge."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Schwester bezichtigte den Bruder der Lüge.",
+     "fa": "خواهر برادر را به دروغ‌گویی متهم کرد.",
+     "en": "The sister accused her brother of lying."
+    }
+   ],
+   "symbole": [
+    "den Bruder=mAan",
+    "der Lüge=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k11",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "anklagen: die Staatsanwältin, der Chemiker, die Giftmischerei",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Staatsanwältin klagte den Chemiker der Giftmischerei an."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Staatsanwältin klagte den Chemiker der Giftmischerei an.",
+     "fa": "دادستان شیمی‌دان را به ساختن سم متهم کرد.",
+     "en": "The prosecutor charged the chemist with poisoning."
+    }
+   ],
+   "symbole": [
+    "den Chemiker=mAan",
+    "der Giftmischerei=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k12",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "überführen: die Kommissarin, der Täter, die Brandstiftung",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Die Kommissarin überführte den Täter der Brandstiftung."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Kommissarin überführte den Täter der Brandstiftung.",
+     "fa": "بازرس ثابت کرد که مجرم آتش را روشن کرده.",
+     "en": "The inspector proved the culprit guilty of arson."
+    }
+   ],
+   "symbole": [
+    "den Täter=mAan",
+    "der Brandstiftung=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k13",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "entheben: der König, der General, seine Aufgaben",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der König enthob den General seiner Aufgaben."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Der König enthob den General seiner Aufgaben.",
+     "fa": "پادشاه ژنرال را از وظیفه‌هایش برکنار کرد.",
+     "en": "The king relieved the general of his duties."
+    }
+   ],
+   "symbole": [
+    "den General=mAan",
+    "seiner Aufgaben=pGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k14",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "entbinden: das Gericht, der Anwalt, die Schweigepflicht",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Das Gericht entband den Anwalt der Schweigepflicht."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Das Gericht entband den Anwalt der Schweigepflicht.",
+     "fa": "دادگاه وکیل را از رازداری معاف کرد.",
+     "en": "The court released the lawyer from confidentiality."
+    }
+   ],
+   "symbole": [
+    "den Anwalt=mAan",
+    "der Schweigepflicht=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k15",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "berauben: der Krieg, die Kinder, ihre Jugend",
+    "instructionDE": "Bilde einen Satz im Präteritum. Beginne mit dem ersten Nomen. Schreib den ganzen Satz.",
+    "instructionFA": "با این کلمه‌ها یک جمله در Präteritum بساز. با اولین اسم شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a sentence in the simple past. Start with the first noun. Write the whole sentence.",
+    "correctAnswer": "Der Krieg beraubte die Kinder ihrer Jugend."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Der Krieg beraubte die Kinder ihrer Jugend.",
+     "fa": "جنگ جوانی بچه‌ها را از آن‌ها گرفت.",
+     "en": "The war robbed the children of their youth."
+    }
+   ],
+   "symbole": [
+    "die Kinder=pAan",
+    "ihrer Jugend=fGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k16",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man verdächtigte die Köchin des Diebstahls.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Die Köchin wurde des Diebstahls verdächtigt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Die Köchin wurde des Diebstahls verdächtigt.",
+     "fa": "آشپز مظنون به دزدی بود.",
+     "en": "The cook was suspected of theft."
+    }
+   ],
+   "symbole": [
+    "Die Köchin=fNan",
+    "des Diebstahls=mGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k17",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man beschuldigte den Trainer der Bestechung.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Der Trainer wurde der Bestechung beschuldigt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Trainer wurde der Bestechung beschuldigt.",
+     "fa": "مربی به رشوه متهم شد.",
+     "en": "The coach was accused of bribery."
+    }
+   ],
+   "symbole": [
+    "Der Trainer=mNan",
+    "der Bestechung=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k18",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man bezichtigte den Zeugen der Lüge.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Der Zeuge wurde der Lüge bezichtigt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Zeuge wurde der Lüge bezichtigt.",
+     "fa": "شاهد به دروغ‌گویی متهم شد.",
+     "en": "The witness was accused of lying."
+    }
+   ],
+   "symbole": [
+    "Der Zeuge=mNan",
+    "der Lüge=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k19",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man klagte die Agentin der Sabotage an.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Die Agentin wurde der Sabotage angeklagt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Die Agentin wurde der Sabotage angeklagt.",
+     "fa": "مأمور به خرابکاری متهم شد.",
+     "en": "The agent was charged with sabotage."
+    }
+   ],
+   "symbole": [
+    "Die Agentin=fNan",
+    "der Sabotage=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k20",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man überführte den Fälscher der Tat.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Der Fälscher wurde der Tat überführt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Fälscher wurde der Tat überführt.",
+     "fa": "جرم جاعل ثابت شد.",
+     "en": "The forger was proved guilty of the crime."
+    }
+   ],
+   "symbole": [
+    "Der Fälscher=mNan",
+    "der Tat=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k21",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man enthob den Kapitän seiner Aufgaben.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Der Kapitän wurde seiner Aufgaben enthoben."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Kapitän wurde seiner Aufgaben enthoben.",
+     "fa": "ناخدا از وظیفه‌هایش برکنار شد.",
+     "en": "The captain was relieved of his duties."
+    }
+   ],
+   "symbole": [
+    "Der Kapitän=mNan",
+    "seiner Aufgaben=pGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k22",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man entband die Pflegerin der Schweigepflicht.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Die Pflegerin wurde der Schweigepflicht entbunden."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Die Pflegerin wurde der Schweigepflicht entbunden.",
+     "fa": "پرستار از رازداری معاف شد.",
+     "en": "The nurse was released from confidentiality."
+    }
+   ],
+   "symbole": [
+    "Die Pflegerin=fNan",
+    "der Schweigepflicht=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k23",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man beraubte das Volk seiner Freiheit.",
+    "instructionDE": "Setze den Satz ins Passiv (Präteritum), ohne 'von'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به مجهول (Präteritum) ببر، بدون «von». کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the passive (simple past), without 'von'. Write the whole sentence.",
+    "correctAnswer": "Das Volk wurde seiner Freiheit beraubt."
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Das Volk wurde seiner Freiheit beraubt.",
+     "fa": "آزادی مردم گرفته شد.",
+     "en": "The people were deprived of their freedom."
+    }
+   ],
+   "symbole": [
+    "Das Volk=nNan",
+    "seiner Freiheit=fGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k24",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zu Unrecht beschuldigte man ___ der Spionage. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Zu Unrecht beschuldigte man ihn der Spionage.",
+     "fa": "به ناحق او را به جاسوسی متهم کردند.",
+     "en": "He was wrongly accused of spying."
+    }
+   ],
+   "symbole": [
+    "der Spionage=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k25",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Polizei verdächtigt ___ jungen Mann. (ein)",
+    "correctAnswer": "einen",
+    "alternatives": [
+     "einem",
+     "ein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Polizei verdächtigt einen jungen Mann.",
+     "fa": "پلیس به مرد جوانی مظنون است.",
+     "en": "The police suspect a young man."
+    }
+   ],
+   "symbole": [
+    "einen jungen Mann=mAuen"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k26",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Minister wurde ___ Amtes enthoben. (sein)",
+    "correctAnswer": "seines",
+    "alternatives": [
+     "seinem",
+     "seinen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Minister wurde seines Amtes enthoben.",
+     "fa": "وزیر از سمتش برکنار شد.",
+     "en": "The minister was removed from his office."
+    }
+   ],
+   "symbole": [
+    "Der Minister=mNan",
+    "seines Amtes=nGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k27",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die lange Krankheit beraubte ___ aller Kraft. (Pronomen für: meine Tante)",
+    "correctAnswer": "sie",
+    "alternatives": [
+     "ihr",
+     "ihnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die lange Krankheit beraubte sie aller Kraft.",
+     "fa": "بیماری طولانی همه‌ی نیرویش را گرفت.",
+     "en": "The long illness robbed her of all her strength."
+    }
+   ],
+   "symbole": [
+    "Die lange Krankheit=fNaen"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k28",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Zeugin wurde ___ Falschaussage überführt. (ein)",
+    "correctAnswer": "einer",
+    "alternatives": [
+     "eine",
+     "einem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Die Zeugin wurde einer Falschaussage überführt.",
+     "fa": "ثابت شد که شاهد دروغ گفته.",
+     "en": "The witness was proved to have given false evidence."
+    }
+   ],
+   "symbole": [
+    "einer Falschaussage=fGun"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k29",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Gärtner wurde ___ Giftmordes angeklagt. (bestimmter Artikel)",
+    "correctAnswer": "des",
+    "alternatives": [
+     "dem",
+     "den"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Passiv wird die Person zum Nominativ, der Genitiv bleibt.",
+   "erklaerung": [
+    {
+     "fa": "در مجهول شخص Nominativ می‌شود و Genitiv می‌ماند.",
+     "en": "In the passive the person becomes Nominativ and the Genitiv stays."
+    },
+    {
+     "de": "Der Gärtner wurde des Giftmordes angeklagt.",
+     "fa": "باغبان به قتل با سم متهم شد.",
+     "en": "The gardener was charged with murder by poison."
+    }
+   ],
+   "symbole": [
+    "Der Gärtner=mNan",
+    "des Giftmordes=mGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k30",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Mutter entband ihren Sohn ___ Pflicht, sie jeden Tag anzurufen. (bestimmter Artikel)",
+    "correctAnswer": "der",
+    "alternatives": [
+     "die",
+     "dem"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Mutter entband ihren Sohn der Pflicht, sie jeden Tag anzurufen.",
+     "fa": "مادر پسرش را از وظیفه‌ی هر روز زنگ زدن معاف کرد.",
+     "en": "The mother released her son from the duty of calling her every day."
+    }
+   ],
+   "symbole": [
+    "ihren Sohn=mAun",
+    "der Pflicht=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k31",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form.",
+   "promptFA": "شکل درست را بنویس.",
+   "promptEN": "Fill in the correct form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eine Nachricht überführte ___ Fahrer der Lüge. (bestimmter Artikel)",
+    "correctAnswer": "den",
+    "alternatives": [
+     "dem",
+     "der"
+    ]
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Eine Nachricht überführte den Fahrer der Lüge.",
+     "fa": "یک پیام ثابت کرد که راننده دروغ گفته.",
+     "en": "A message proved that the driver had lied."
+    }
+   ],
+   "symbole": [
+    "den Fahrer=mAan",
+    "der Lüge=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k32",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Mieter glaubten, dass der Hausmeister gestohlen hatte. (verdächtigen, der Diebstahl)",
+    "instructionDE": "Benutze das Verb in Klammern mit Akkusativ und Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را با Akkusativ و Genitiv به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets with Akkusativ and Genitiv. Write the whole sentence.",
+    "correctAnswer": "Die Mieter verdächtigten den Hausmeister des Diebstahls."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Mieter verdächtigten den Hausmeister des Diebstahls.",
+     "fa": "مستأجرها به سرایدار مظنون بودند که دزدی کرده.",
+     "en": "The tenants suspected the caretaker of theft."
+    }
+   ],
+   "symbole": [
+    "den Hausmeister=mAan",
+    "des Diebstahls=mGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k33",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man nahm der Direktorin alle Aufgaben weg. (entheben)",
+    "instructionDE": "Benutze das Verb in Klammern mit Akkusativ und Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را با Akkusativ و Genitiv به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets with Akkusativ and Genitiv. Write the whole sentence.",
+    "correctAnswer": "Man enthob die Direktorin aller Aufgaben."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Man enthob die Direktorin aller Aufgaben.",
+     "fa": "همه‌ی وظیفه‌های مدیر را از او گرفتند.",
+     "en": "The director was relieved of all duties."
+    }
+   ],
+   "symbole": [
+    "die Direktorin=fAan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k34",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Zeitung sagte, dass der Trainer gelogen hatte. (beschuldigen, die Lüge)",
+    "instructionDE": "Benutze das Verb in Klammern mit Akkusativ und Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را با Akkusativ و Genitiv به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets with Akkusativ and Genitiv. Write the whole sentence.",
+    "correctAnswer": "Die Zeitung beschuldigte den Trainer der Lüge."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Zeitung beschuldigte den Trainer der Lüge.",
+     "fa": "روزنامه مربی را به دروغ‌گویی متهم کرد.",
+     "en": "The newspaper accused the coach of lying."
+    }
+   ],
+   "symbole": [
+    "den Trainer=mAan",
+    "der Lüge=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k35",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Polizei bewies der Frau die Tat. (überführen)",
+    "instructionDE": "Benutze das Verb in Klammern mit Akkusativ und Genitiv. Schreib den ganzen Satz.",
+    "instructionFA": "فعل داخل پرانتز را با Akkusativ و Genitiv به کار ببر. کل جمله را بنویس.",
+    "instructionEN": "Use the verb in brackets with Akkusativ and Genitiv. Write the whole sentence.",
+    "correctAnswer": "Die Polizei überführte die Frau der Tat."
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Polizei überführte die Frau der Tat.",
+     "fa": "پلیس جرم زن را ثابت کرد.",
+     "en": "The police proved the woman guilty of the crime."
+    }
+   ],
+   "symbole": [
+    "die Frau=fAan",
+    "der Tat=fGan"
+   ]
+  },
+  {
+   "id": "ex-akkusativ-und-genitiv-k36",
+   "lessonSlug": "akkusativ-und-genitiv",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Die Lehrerin beschuldigte ihr der Lüge.",
+     "Die Lehrerin beschuldigte sie der Lüge.",
+     "Die Lehrerin beschuldigte sie die Lüge."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Wen? Die Person steht im Akkusativ. Wessen? Die Sache steht im Genitiv.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ و موضوع در Genitiv می‌آید.",
+     "en": "The person is in the Akkusativ, the matter in the Genitiv."
+    },
+    {
+     "de": "Die Lehrerin beschuldigte sie der Lüge.",
+     "fa": "معلم او را به دروغ‌گویی متهم کرد.",
+     "en": "The teacher accused her of lying."
+    }
+   ],
+   "symbole": [
+    "der Lüge=fGan"
    ]
   }
  ]
