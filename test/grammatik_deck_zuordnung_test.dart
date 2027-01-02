@@ -41,6 +41,7 @@ const _ohneDeck = {
   'fragewoerter',
   'futur-1',
   'futur-2',
+  'futur-vermuten-versprechen',
   'genitiv',
   'genitiv-genauer',
   'genus-endungen',

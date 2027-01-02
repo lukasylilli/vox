@@ -99,6 +99,8 @@
 
 **مرحله‌ی ۴، دور ۲۶ ✅ (2027-01-02):** فصل‌های B25 تا B28 (حرف اضافه‌ی دلیل، نقل منبع، جای حرف اضافه، حرف اضافه‌ی رسمی). نه درس تازه: `aus-vor-wegen`، `infolge-angesichts-dank-mangels` (B25)؛ `laut-zufolge-nach-gemaess`، `hinsichtlich-bezueglich-entsprechend` (B26)؛ `praeposition-hinter-dem-nomen`، `zweiteilige-praepositionen`، `um-willen-halber-ungeachtet` (B27)؛ `zuliebe-zugunsten-mittels-zwecks`، `entgegen-ungeachtet-seitens-anstelle` (B28). B27 در کتاب B2·C1 است: درس اول و دوم B2، سومی (um … willen) C1. ۲۰۷ تمرین، بدون تصویر؛ هشت درس در دک Konnektoren.
 
+**مرحله‌ی ۴، دور ۲۹ ✅ (2027-01-02):** فصل‌های B37 تا B40 (Perfekt با فعل وجهی، sehen، hören و lassen؛ کاربرد زمان‌های گذشته؛ Futur؛ همه‌ی زمان‌ها). پنج درس تازه: `sehen-hoeren-lassen-perfekt` (B37، C1)، `vergangenheit-welche-zeit` و `nachdem-plusquamperfekt` (B38، B2)، `futur-vermuten-versprechen` (B39، B2)، `alle-zeiten-genauer` (B40، C1). `modalverben-vertiefung` (möchte در گذشته) و `futur-2-genauer` (Futur II یا Perfekt) هر کدام یک بخش و تمرین تازه گرفتند. ۱۷۱ تمرین، بدون تصویر.
+
 **مرحله‌ی ۴، دور ۲۸ ✅ (2027-01-02):** فصل‌های B33 تا B36 (فعل، اسم و صفت با حرف اضافه، ساخت زمان‌های گذشته). شش درس تازه، همه B2: `darauf-worauf-genauer` (B33)؛ `akkusativ-praep-bedeutung` · `an-akkusativ-oder-dativ` (B34)؛ `dativ-praep-bedeutung` (B35)؛ `haben-oder-sein-genauer` · `praeteritum-drei-typen` (B36). `verb-praep-bedeutung` ۱۰ تمرین و `wortfamilie-praep-gleich` ۳ تمرین وصل‌کردنی (۱۲ جفت) تازه گرفت. ۲۰۸ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۷ ✅ (2027-01-02):** فصل‌های B29 تا B32 (معنی‌های حرف‌های اضافه، فعل‌ها با Nominativ، Akkusativ، Dativ و Genitiv). هفت درس تازه: `in-an-auf-viele-bedeutungen` · `ueber-unter-vor-viele-bedeutungen` (B29)؛ `um-bei-von-nach-viele-bedeutungen` · `aus-mit-zu-viele-bedeutungen` (B30)؛ `verb-verlangt-kasus` (B31، B2)؛ `verben-mit-genitiv`، `akkusativ-und-genitiv` (B32)؛ همه جز B31 سطح C1. `zwei-akkusative` (C1) یک بخش تازه گرفت: abfragen، angehen، fragen. **فرق با کتاب:** anhören در فهرست Doppelakkusativ کتاب است، ولی به معنی «از صدای کسی فهمیدن» Dativ + Akkusativ دارد (jemandem etwas anhören)؛ در اپ همین آمده. ۲۸۸ تمرین، بدون تصویر.
@@ -384,10 +386,10 @@
 | فصل | موضوع | سطح | صفحه‌ی کتاب | م۱ | م۲ | م۴ |
 |---|---|---|---|---|---|---|
 | B36 | Vergangenheitszeiten: Bildung | B2 | 98 | ✅ | ✅ | ✅ |
-| B37 | Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | 100 | ✅ | ✅ | [ ] |
-| B38 | Vergangenheitszeiten: Gebrauch | B2 | 102 | ✅ | ✅ | [ ] |
-| B39 | Futur: Vermutung und Zukunft | B2·C1 | 104 | ✅ | ✅ | [ ] |
-| B40 | Alle Zeiten im Überblick | C1 | 106 | ✅ | ✅ | [ ] |
+| B37 | Perfekt mit Modalverben, sehen, hören, lassen | B2·C1 | 100 | ✅ | ✅ | ✅ |
+| B38 | Vergangenheitszeiten: Gebrauch | B2 | 102 | ✅ | ✅ | ✅ |
+| B39 | Futur: Vermutung und Zukunft | B2·C1 | 104 | ✅ | ✅ | ✅ |
+| B40 | Alle Zeiten im Überblick | C1 | 106 | ✅ | ✅ | ✅ |
 
 #### B-7. Modalverben, lassen und (un)trennbare Verben
 
@@ -644,10 +646,11 @@
 | B35 Feste Präpositionen mit Dativ | B2 | 96 تا 97 | `verb-praep-gruppen-dativ` (B1 ⇐ حالا B2) · `dativ-praep-bedeutung` (تازه، دور ۲۸) |
 | B36 Vergangenheitszeiten: Bildung | B2 | 98 تا 99 | `perfekt-haben-und-sein` · `stark-oder-schwach` · `plusquamperfekt-genauer` · `haben-oder-sein-genauer` · `praeteritum-drei-typen` (تازه، دور ۲۸) |
 | B37 Perfekt mit Modalverben, sehen, hören, lassen | B2 | 100 تا 101 | `modalverben-vertiefung` (B1 ⇐ حالا B2) |
-| B37 Perfekt mit Modalverben, sehen, hören, lassen | C1 | 100 تا 101 | `modalverben-verbalkomplex` (C2 ⇐ حالا C1) |
-| B38 Vergangenheitszeiten: Gebrauch | B2 | 102 تا 103 | `tempusformen-ueberblick` (B1 ⇐ حالا B2) |
+| B37 Perfekt mit Modalverben, sehen, hören, lassen | C1 | 100 تا 101 | `modalverben-verbalkomplex` (C2 ⇐ حالا C1) · `sehen-hoeren-lassen-perfekt` (تازه، دور ۲۹) |
+| B38 Vergangenheitszeiten: Gebrauch | B2 | 102 تا 103 | `tempusformen-ueberblick` (B1 ⇐ حالا B2) · `vergangenheit-welche-zeit` · `nachdem-plusquamperfekt` (تازه، دور ۲۹) |
+| B39 Futur: Vermutung und Zukunft | B2 | 104 تا 105 | `futur-vermuten-versprechen` (تازه، دور ۲۹) |
 | B39 Futur: Vermutung und Zukunft | C1 | 104 تا 105 | `futur-2` (B2 ⇐ حالا C1) · `futur-2-genauer` |
-| B40 Alle Zeiten im Überblick | C1 | 106 تا 107 | `tempusformen-genauer` (B2 ⇐ حالا C1) |
+| B40 Alle Zeiten im Überblick | C1 | 106 تا 107 | `tempusformen-genauer` (B2 ⇐ حالا C1) · `alle-zeiten-genauer` (تازه، دور ۲۹) |
 | B41 Modalverben: Grundbedeutung | B2 | 110 تا 113 | `brauchen-statt-muessen` (B1 ⇐ حالا B2) · `modalverben-ersatzformen` (C1 ⇐ حالا B2) |
 | B42 Modalverben: Vermutung über jetzt | B2 | 114 تا 115 | `modalverben-vermutung` (C1 ⇐ حالا B2) |
 | B43 Modalverben: Vermutung über früher | C1 | 116 تا 117 | `modalverben-vermutung-vergangenheit` (تازه، نیمه‌ی دوم) |
@@ -857,6 +860,10 @@
 | **B34** | 145 | 59 | 185 |
 | **B35** | 59 | 15 | 69 |
 | **B36** | 88 | 35 | 131 |
+| **B37** | 43 | 30 | 72 |
+| **B38** | 80 | 12 | 83 |
+| **B39** | 42 | 22 | 66 |
+| **B40** | 70 | 10 | 71 |
 
 ### کتاب A: شمارش از روی صفحه
 

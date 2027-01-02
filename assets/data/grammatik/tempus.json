@@ -3946,6 +3946,37 @@
        ]
       }
      ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Futur II oder Perfekt?",
+     "headingFA": "Futur II یا Perfekt؟",
+     "headingEN": "Futur II or perfect?",
+     "bodyDE": "Das Perfekt ersetzt im Alltag oft das Futur II. Dann hilft die Zeitangabe: bis morgen, wenn, sobald. Dasselbe Perfekt kann also Vergangenes, jetzt Fertiges oder später Fertiges meinen.",
+     "teile": [
+      {
+       "fa": "در زندگی روزمره Perfekt جای Futur II را می‌گیرد. قید زمان می‌گوید کار کی تمام می‌شود:",
+       "en": "In everyday German the perfect replaces Futur II. The time phrase shows when something is finished:"
+      },
+      {
+       "de": "Sobald ich das Geld gespart **habe**, kaufe ich das Rad.",
+       "fa": "به محض این‌که پول را پس‌انداز کنم، دوچرخه را می‌خرم.",
+       "en": "As soon as I have saved the money, I will buy the bike.",
+       "symbole": [
+        "Sobald=konnektor_unterordnend",
+        "gespart=v.k.p2"
+       ]
+      },
+      {
+       "de": "Sobald ich das Geld **gespart haben werde**, kaufe ich das Rad.",
+       "fa": "به محض این‌که پول را پس‌انداز کرده باشم، دوچرخه را می‌خرم.",
+       "en": "As soon as I will have saved the money, I will buy the bike.",
+       "symbole": [
+        "Sobald=konnektor_unterordnend",
+        "gespart=v.k.p2"
+       ]
+      }
+     ]
     }
    ],
    "examples": [
@@ -4072,7 +4103,23 @@
     "ex-futur-2-genauer-5",
     "ex-futur-2-genauer-6",
     "ex-futur-2-genauer-7",
-    "ex-futur-2-genauer-8"
+    "ex-futur-2-genauer-8",
+    "ex-futur-2-genauer-k1",
+    "ex-futur-2-genauer-k2",
+    "ex-futur-2-genauer-k3",
+    "ex-futur-2-genauer-k4",
+    "ex-futur-2-genauer-k5",
+    "ex-futur-2-genauer-k6",
+    "ex-futur-2-genauer-k7",
+    "ex-futur-2-genauer-k8",
+    "ex-futur-2-genauer-k9",
+    "ex-futur-2-genauer-k10",
+    "ex-futur-2-genauer-k11",
+    "ex-futur-2-genauer-k12",
+    "ex-futur-2-genauer-k13",
+    "ex-futur-2-genauer-k14",
+    "ex-futur-2-genauer-k15",
+    "ex-futur-2-genauer-k16"
    ]
   },
   {
@@ -4868,6 +4915,1287 @@
     "ex-praeteritum-drei-typen-k27",
     "ex-praeteritum-drei-typen-k28",
     "ex-praeteritum-drei-typen-k29"
+   ]
+  },
+  {
+   "id": "vergangenheit-welche-zeit",
+   "slug": "vergangenheit-welche-zeit",
+   "titleDE": "Ich habe ihn getroffen, aber er hatte keine Zeit: Welche Vergangenheit passt?",
+   "titleFA": "کدام زمان گذشته؟ در گفت‌وگو، ایمیل، روزنامه و داستان",
+   "titleEN": "Which past tense fits? In talk, emails, newspapers and stories",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Gespräch, E-Mail, Brief: Perfekt",
+     "headingFA": "گفت‌وگو، ایمیل، نامه: Perfekt",
+     "headingEN": "Talk, email, letter: perfect",
+     "bodyDE": "Wer erzählt oder einer bekannten Person schreibt, nimmt für die meisten Verben das Perfekt.",
+     "teile": [
+      {
+       "fa": "وقتی تعریف می‌کنی یا به کسی پیام می‌دهی:",
+       "en": "When you tell someone something or send a message:"
+      },
+      {
+       "de": "Gestern **habe** ich im Bus meine alte Lehrerin **getroffen**.",
+       "fa": "دیروز در اتوبوس معلم قدیمی‌ام را دیدم.",
+       "en": "Yesterday I met my old teacher on the bus.",
+       "symbole": [
+        "habe=v.wl",
+        "getroffen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Geschichte, Zeitung, Bericht: Präteritum",
+     "headingFA": "داستان، روزنامه، گزارش: Präteritum",
+     "headingEN": "Story, newspaper, report: simple past",
+     "bodyDE": "In geschriebenen Texten, die etwas berichten oder erzählen, steht meistens das Präteritum.",
+     "teile": [
+      {
+       "fa": "در متن نوشته‌شده که چیزی را گزارش یا روایت می‌کند:",
+       "en": "In written texts that report or narrate:"
+      },
+      {
+       "de": "Der Minister **eröffnete** am Montag die neue Brücke.",
+       "fa": "وزیر دوشنبه پل تازه را افتتاح کرد.",
+       "en": "The minister opened the new bridge on Monday.",
+       "symbole": [
+        "Der Minister=mNan",
+        "eröffnete=v.k.pt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Immer lieber Präteritum: war, hatte, wurde, musste",
+     "headingFA": "همیشه بهتر است: war، hatte، wurde، musste",
+     "headingEN": "Always rather: war, hatte, wurde, musste",
+     "bodyDE": "sein, haben, werden und die Modalverben stehen auch im Gespräch meistens im Präteritum.",
+     "teile": [
+      {
+       "fa": "این فعل‌ها حتی در گفت‌وگو هم در Präteritum می‌آیند:",
+       "en": "These verbs are in the simple past even in conversation:"
+      },
+      {
+       "de": "Ich **wollte** kommen, aber ich **hatte** Fieber.",
+       "fa": "می‌خواستم بیایم، ولی تب داشتم.",
+       "en": "I wanted to come, but I had a fever.",
+       "symbole": [
+        "wollte=v.wo",
+        "hatte=v.w.pt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Auch möglich: es gab, es ging, ich dachte, ich wusste",
+     "headingFA": "این‌ها هم می‌شود: es gab، ich wusste",
+     "headingEN": "Also possible: es gab, ich wusste",
+     "bodyDE": "Einige sehr häufige Verben hört man auch im Gespräch oft im Präteritum: es gab, es ging, ich dachte, ich wusste, ich fand, es stand.",
+     "teile": [
+      {
+       "fa": "چند فعل خیلی رایج در گفت‌وگو هم با Präteritum شنیده می‌شوند:",
+       "en": "Some very frequent verbs are also heard in the simple past:"
+      },
+      {
+       "de": "Schon so spät? Ich **dachte**, es ist erst acht.",
+       "fa": "این‌قدر دیر شده؟ فکر می‌کردم تازه ساعت هشت است.",
+       "en": "So late already? I thought it was only eight.",
+       "symbole": [
+        "dachte=v.h.pt"
+       ]
+      },
+      {
+       "de": "Es **gab** leider keinen Kuchen mehr.",
+       "fa": "متأسفانه دیگر کیک نبود.",
+       "en": "Unfortunately there was no cake left.",
+       "symbole": [
+        "gab=v.w.pt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Gemischt in einem Text",
+     "headingFA": "ترکیب در یک متن",
+     "headingEN": "Mixed in one text",
+     "bodyDE": "In einer E-Mail wechseln die Formen ganz natürlich: Vollverben im Perfekt, war, hatte und Modalverben im Präteritum. Nur Präteritum klingt in einer Nachricht an Freunde steif.",
+     "teile": [
+      {
+       "fa": "در پیام به دوست، همه را در Präteritum نوشتن خشک به نظر می‌آید:",
+       "en": "In a message to a friend, only simple past sounds stiff:"
+      },
+      {
+       "de": "Ich **war** im Kino und **habe** danach Lena **angerufen**.",
+       "fa": "سینما بودم و بعد به لنا زنگ زدم.",
+       "en": "I was at the cinema and then called Lena.",
+       "symbole": [
+        "war=v.w.pt",
+        "angerufen=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Wo steht welche Form?",
+     "titleFA": "کجا کدام شکل؟",
+     "titleEN": "Which form where?",
+     "style": "simple",
+     "columns": [
+      "Situation",
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Gespräch, Nachricht, E-Mail",
+       "cells": [
+        "Perfekt",
+        "Wir haben lange geredet."
+       ]
+      },
+      {
+       "rowLabel": "Roman, Märchen",
+       "cells": [
+        "Präteritum",
+        "Sie redeten die ganze Nacht."
+       ]
+      },
+      {
+       "rowLabel": "Zeitung, Bericht",
+       "cells": [
+        "Präteritum",
+        "Die Polizei sperrte die Straße."
+       ]
+      },
+      {
+       "rowLabel": "überall: sein, haben, werden",
+       "cells": [
+        "Präteritum",
+        "Es wurde spät."
+       ]
+      },
+      {
+       "rowLabel": "überall: Modalverben",
+       "cells": [
+        "Präteritum",
+        "Er durfte nicht mit."
+       ]
+      },
+      {
+       "rowLabel": "oft auch im Gespräch",
+       "cells": [
+        "Präteritum",
+        "es gab, ich dachte, ich wusste"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Hast du schon mit deinem Chef gesprochen?",
+     "meaningFA": "با رئیست حرف زدی؟",
+     "meaningEN": "Have you spoken to your boss yet?",
+     "symbole": [
+      "Hast=v.wl",
+      "gesprochen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Am Abend brach in der Fabrik ein Feuer aus.",
+     "meaningFA": "شب در کارخانه آتش‌سوزی شد.",
+     "meaningEN": "In the evening a fire broke out at the factory.",
+     "symbole": [
+      "ein Feuer=nNun",
+      "brach … aus=v.w.t"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Wir mussten lachen, weil er so ernst war.",
+     "meaningFA": "خنده‌مان گرفت، چون خیلی جدی بود.",
+     "meaningEN": "We had to laugh because he was so serious.",
+     "symbole": [
+      "mussten=v.wo",
+      "war=v.w.pt"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Ich wusste nicht, dass du Gitarre spielst.",
+     "meaningFA": "نمی‌دانستم گیتار می‌زنی.",
+     "meaningEN": "I did not know that you play the guitar.",
+     "symbole": [
+      "wusste=v.h.pt"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Es wurde dunkel, und wir haben den Weg nicht mehr gefunden.",
+     "meaningFA": "هوا تاریک شد و دیگر راه را پیدا نکردیم.",
+     "meaningEN": "It got dark and we could not find the way any more.",
+     "symbole": [
+      "den Weg=mAan",
+      "gefunden=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Der alte König regierte vierzig Jahre.",
+     "meaningFA": "پادشاه پیر چهل سال حکومت کرد.",
+     "meaningEN": "The old king ruled for forty years.",
+     "symbole": [
+      "Der alte König=mNaen",
+      "regierte=v.k.pt"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "perfekt-oder-praeteritum",
+    "tempusformen-ueberblick",
+    "nachdem-plusquamperfekt"
+   ],
+   "exerciseSlugs": [
+    "ex-vergangenheit-welche-zeit-k1",
+    "ex-vergangenheit-welche-zeit-k2",
+    "ex-vergangenheit-welche-zeit-k3",
+    "ex-vergangenheit-welche-zeit-k4",
+    "ex-vergangenheit-welche-zeit-k5",
+    "ex-vergangenheit-welche-zeit-k6",
+    "ex-vergangenheit-welche-zeit-k7",
+    "ex-vergangenheit-welche-zeit-k8",
+    "ex-vergangenheit-welche-zeit-k9",
+    "ex-vergangenheit-welche-zeit-k10",
+    "ex-vergangenheit-welche-zeit-k11",
+    "ex-vergangenheit-welche-zeit-k12",
+    "ex-vergangenheit-welche-zeit-k13",
+    "ex-vergangenheit-welche-zeit-k14",
+    "ex-vergangenheit-welche-zeit-k15",
+    "ex-vergangenheit-welche-zeit-k16",
+    "ex-vergangenheit-welche-zeit-k17",
+    "ex-vergangenheit-welche-zeit-k18",
+    "ex-vergangenheit-welche-zeit-k19",
+    "ex-vergangenheit-welche-zeit-k20",
+    "ex-vergangenheit-welche-zeit-k21",
+    "ex-vergangenheit-welche-zeit-k22",
+    "ex-vergangenheit-welche-zeit-k23",
+    "ex-vergangenheit-welche-zeit-k24",
+    "ex-vergangenheit-welche-zeit-k25",
+    "ex-vergangenheit-welche-zeit-k26",
+    "ex-vergangenheit-welche-zeit-k27",
+    "ex-vergangenheit-welche-zeit-k28",
+    "ex-vergangenheit-welche-zeit-k29",
+    "ex-vergangenheit-welche-zeit-k30",
+    "ex-vergangenheit-welche-zeit-k31",
+    "ex-vergangenheit-welche-zeit-k32",
+    "ex-vergangenheit-welche-zeit-k33",
+    "ex-vergangenheit-welche-zeit-k34",
+    "ex-vergangenheit-welche-zeit-k35",
+    "ex-vergangenheit-welche-zeit-k36",
+    "ex-vergangenheit-welche-zeit-k37",
+    "ex-vergangenheit-welche-zeit-k38",
+    "ex-vergangenheit-welche-zeit-k39"
+   ]
+  },
+  {
+   "id": "nachdem-plusquamperfekt",
+   "slug": "nachdem-plusquamperfekt",
+   "titleDE": "Nachdem wir gegessen hatten, gingen wir los: das Plusquamperfekt im Text",
+   "titleFA": "کاربرد Plusquamperfekt در متن و با nachdem",
+   "titleEN": "Using the Plusquamperfekt in texts and with nachdem",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Immer mit einer zweiten Handlung",
+     "headingFA": "همیشه همراه یک کار دوم",
+     "headingEN": "Always with a second action",
+     "bodyDE": "Das Plusquamperfekt zeigt: Das war vorher. Ohne eine zweite Handlung in der Vergangenheit steht es nicht.",
+     "teile": [
+      {
+       "fa": "یعنی «قبل از آن». تنها نمی‌آید، همیشه کار دیگری هم در گذشته هست:",
+       "en": "It means before that. It never stands alone; there is always another past action:"
+      },
+      {
+       "de": "Das Eis war weg: Die Kinder **hatten** alles **gegessen**.",
+       "fa": "بستنی تمام شده بود: بچه‌ها همه را خورده بودند.",
+       "en": "The ice cream was gone: the children had eaten it all.",
+       "symbole": [
+        "Die Kinder=pNan",
+        "gegessen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "nachdem: Hier muss es stehen",
+     "headingFA": "با nachdem حتماً لازم است",
+     "headingEN": "With nachdem it is required",
+     "bodyDE": "Hauptsatz im Präteritum oder Perfekt ⇒ nachdem-Satz im Plusquamperfekt. Hauptsatz im Präsens oder Futur ⇒ nachdem-Satz im Perfekt.",
+     "teile": [
+      {
+       "fa": "اگر جمله‌ی اصلی گذشته باشد، جمله‌ی nachdem یک پله عقب‌تر می‌رود:",
+       "en": "If the main clause is in the past, the nachdem clause goes one step further back:"
+      },
+      {
+       "de": "**Nachdem** sie den Brief gelesen **hatte**, war sie erleichtert.",
+       "fa": "بعد از این‌که نامه را خواند، خیالش راحت شد.",
+       "en": "After she had read the letter, she was relieved.",
+       "symbole": [
+        "Nachdem=konnektor_unterordnend",
+        "den Brief=mAan",
+        "gelesen=v.w.p2"
+       ]
+      },
+      {
+       "fa": "اگر جمله‌ی اصلی حال باشد، Perfekt می‌آید:",
+       "en": "If the main clause is in the present, use the perfect:"
+      },
+      {
+       "de": "Nachdem ich geduscht **habe**, frühstücke ich.",
+       "fa": "بعد از دوش صبحانه می‌خورم.",
+       "en": "After I have showered I have breakfast.",
+       "symbole": [
+        "Nachdem=konnektor_unterordnend",
+        "geduscht=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "bevor, als, weil: oft frei",
+     "headingFA": "با bevor، als و weil بیشتر آزاد",
+     "headingEN": "bevor, als, weil: often free",
+     "bodyDE": "Ist die Reihenfolge klar, nimmt man auch Perfekt oder Präteritum. Das Plusquamperfekt macht die Reihenfolge nur deutlicher.",
+     "teile": [
+      {
+       "fa": "وقتی ترتیب روشن است، زمان‌های دیگر هم درست‌اند:",
+       "en": "When the order is clear, other tenses are fine too:"
+      },
+      {
+       "de": "Er **hatte** lange geübt, bevor er auftrat.",
+       "fa": "قبل از اجرا مدت زیادی تمرین کرده بود.",
+       "en": "He had practised for a long time before he performed.",
+       "symbole": [
+        "bevor=konnektor_unterordnend",
+        "geübt=v.k.p2"
+       ]
+      },
+      {
+       "de": "Er **hat** lange geübt, bevor er aufgetreten ist.",
+       "fa": "قبل از اجرا مدت زیادی تمرین کرد.",
+       "en": "He practised for a long time before he performed.",
+       "symbole": [
+        "bevor=konnektor_unterordnend",
+        "geübt=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Passiv: war … worden",
+     "headingFA": "در مجهول: war … worden",
+     "headingEN": "In the passive: war … worden",
+     "bodyDE": "Auch im Passiv geht man einen Schritt zurück: wurde gebaut ⇒ war gebaut worden.",
+     "teile": [
+      {
+       "fa": "مجهول هم یک پله عقب می‌رود:",
+       "en": "The passive goes one step back too:"
+      },
+      {
+       "de": "Nachdem das Museum renoviert **worden war**, kamen mehr Besucher.",
+       "fa": "بعد از بازسازی موزه بازدیدکننده‌ی بیشتری آمد.",
+       "en": "After the museum had been renovated, more visitors came.",
+       "symbole": [
+        "Nachdem=konnektor_unterordnend",
+        "das Museum=nNan",
+        "renoviert=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Nicht zu oft",
+     "headingFA": "زیاد استفاده نکن",
+     "headingEN": "Not too often",
+     "bodyDE": "In einer Geschichte steht das Plusquamperfekt am Anfang für die Vorgeschichte, danach geht es im Präteritum weiter.",
+     "teile": [
+      {
+       "fa": "اول پیش‌زمینه را می‌گوید، بعد داستان با Präteritum ادامه پیدا می‌کند:",
+       "en": "It gives the background first, then the story goes on in the simple past:"
+      },
+      {
+       "de": "Es **hatte** die ganze Nacht **geschneit**. Am Morgen war alles weiß.",
+       "fa": "تمام شب برف باریده بود. صبح همه جا سفید بود.",
+       "en": "It had snowed all night. In the morning everything was white.",
+       "symbole": [
+        "geschneit=v.k.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "nachdem: Welche Zeit wohin?",
+     "titleFA": "با nachdem کدام زمان کجا؟",
+     "titleEN": "nachdem: which tense where?",
+     "style": "simple",
+     "columns": [
+      "nachdem-Satz",
+      "Hauptsatz",
+      "Beispiel"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "Präteritum",
+        "Nachdem er bezahlt hatte, ging er."
+       ]
+      },
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "Perfekt",
+        "Nachdem er bezahlt hatte, ist er gegangen."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Präsens",
+        "Nachdem er bezahlt hat, geht er."
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "Futur I",
+        "Nachdem er bezahlt hat, wird er gehen."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Nachdem der Regen aufgehört hatte, kamen die Schnecken heraus.",
+     "meaningFA": "بعد از بند آمدن باران حلزون‌ها بیرون آمدند.",
+     "meaningEN": "After the rain had stopped the snails came out.",
+     "symbole": [
+      "Nachdem=konnektor_unterordnend",
+      "der Regen=mNan",
+      "aufgehört=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Sie war müde, weil sie schlecht geschlafen hatte.",
+     "meaningFA": "خسته بود، چون بد خوابیده بود.",
+     "meaningEN": "She was tired because she had slept badly.",
+     "symbole": [
+      "weil=konnektor_unterordnend",
+      "geschlafen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Als die Polizei kam, waren die Diebe schon geflohen.",
+     "meaningFA": "وقتی پلیس آمد، دزدها فرار کرده بودند.",
+     "meaningEN": "When the police came the thieves had already fled.",
+     "symbole": [
+      "Als=konnektor_unterordnend",
+      "geflohen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Nachdem wir umgezogen waren, haben wir einen Hund gekauft.",
+     "meaningFA": "بعد از اسباب‌کشی یک سگ خریدیم.",
+     "meaningEN": "After we had moved we bought a dog.",
+     "symbole": [
+      "umgezogen=v.w.p2",
+      "einen Hund=mAun"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Vorher hatte niemand von diesem Dorf gehört.",
+     "meaningFA": "قبل از آن هیچ‌کس اسم این روستا را نشنیده بود.",
+     "meaningEN": "Before that nobody had heard of this village.",
+     "symbole": [
+      "von diesem Dorf=praep_dativ+nDqn",
+      "gehört=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Die Brücke war gerade erst gebaut worden, als das Hochwasser kam.",
+     "meaningFA": "پل تازه ساخته شده بود که سیل آمد.",
+     "meaningEN": "The bridge had only just been built when the flood came.",
+     "symbole": [
+      "Die Brücke=fNan",
+      "gebaut=v.k.p2"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "plusquamperfekt",
+    "plusquamperfekt-genauer",
+    "vergangenheit-welche-zeit"
+   ],
+   "exerciseSlugs": [
+    "ex-nachdem-plusquamperfekt-k1",
+    "ex-nachdem-plusquamperfekt-k2",
+    "ex-nachdem-plusquamperfekt-k3",
+    "ex-nachdem-plusquamperfekt-k4",
+    "ex-nachdem-plusquamperfekt-k5",
+    "ex-nachdem-plusquamperfekt-k6",
+    "ex-nachdem-plusquamperfekt-k7",
+    "ex-nachdem-plusquamperfekt-k8",
+    "ex-nachdem-plusquamperfekt-k9",
+    "ex-nachdem-plusquamperfekt-k10",
+    "ex-nachdem-plusquamperfekt-k11",
+    "ex-nachdem-plusquamperfekt-k12",
+    "ex-nachdem-plusquamperfekt-k13",
+    "ex-nachdem-plusquamperfekt-k14",
+    "ex-nachdem-plusquamperfekt-k15",
+    "ex-nachdem-plusquamperfekt-k16",
+    "ex-nachdem-plusquamperfekt-k17",
+    "ex-nachdem-plusquamperfekt-k18",
+    "ex-nachdem-plusquamperfekt-k19",
+    "ex-nachdem-plusquamperfekt-k20",
+    "ex-nachdem-plusquamperfekt-k21",
+    "ex-nachdem-plusquamperfekt-k22",
+    "ex-nachdem-plusquamperfekt-k23"
+   ]
+  },
+  {
+   "id": "futur-vermuten-versprechen",
+   "slug": "futur-vermuten-versprechen",
+   "titleDE": "Das wird schon klappen: vermuten, versprechen, voraussagen mit Futur I",
+   "titleFA": "حدس، قول و پیش‌بینی با Futur I",
+   "titleEN": "Guessing, promising and predicting with Futur I",
+   "levels": [
+    "B2"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Vermuten: über jetzt und später",
+     "headingFA": "حدس زدن: درباره‌ی الان و بعد",
+     "headingEN": "Guessing: about now and later",
+     "bodyDE": "Im Alltag drückt werden + Infinitiv meistens eine Vermutung aus. Wörter wie wohl, wahrscheinlich, sicher zeigen, wie sicher man ist.",
+     "teile": [
+      {
+       "fa": "در زندگی روزمره Futur I بیشتر یک حدس است، حتی درباره‌ی همین الان:",
+       "en": "In everyday German Futur I is mostly a guess, even about right now:"
+      },
+      {
+       "de": "Es klingelt. Das **wird** der Postbote **sein**.",
+       "fa": "زنگ می‌زنند. حتماً پستچی است.",
+       "en": "The doorbell is ringing. That will be the postman.",
+       "symbole": [
+        "wird=v.wl",
+        "der Postbote=mNan"
+       ]
+      },
+      {
+       "de": "Sie **werden** wohl schon **schlafen**.",
+       "fa": "احتمالاً خوابیده‌اند.",
+       "en": "They are probably asleep already.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Versprechen",
+     "headingFA": "قول دادن",
+     "headingEN": "Promising",
+     "bodyDE": "Mit ich oder wir ist das Futur oft ein Versprechen.",
+     "teile": [
+      {
+       "fa": "با ich و wir معمولاً قول است:",
+       "en": "With ich and wir it is often a promise:"
+      },
+      {
+       "de": "Ich **werde** dir jeden Tag **schreiben**.",
+       "fa": "هر روز برایت می‌نویسم.",
+       "en": "I will write to you every day.",
+       "symbole": [
+        "werde=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Voraussagen",
+     "headingFA": "پیش‌بینی کردن",
+     "headingEN": "Predicting",
+     "bodyDE": "Was sagt man über die Welt von morgen? Hier steht das Futur auch ohne wohl.",
+     "teile": [
+      {
+       "fa": "حرف زدن درباره‌ی دنیای فردا:",
+       "en": "Talking about the world of tomorrow:"
+      },
+      {
+       "de": "In fünfzig Jahren **werden** Autos ohne Fahrer **fahren**.",
+       "fa": "پنجاه سال دیگر ماشین‌ها بدون راننده می‌روند.",
+       "en": "In fifty years cars will drive without a driver.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Offiziell: Nachrichten und Reden",
+     "headingFA": "رسمی: خبر و سخنرانی",
+     "headingEN": "Official: news and speeches",
+     "bodyDE": "In Nachrichten und Ankündigungen steht für die Zukunft das Futur I.",
+     "teile": [
+      {
+       "fa": "خبرها و اعلام‌های رسمی:",
+       "en": "News and official announcements:"
+      },
+      {
+       "de": "Der Präsident **wird** am Dienstag nach Oslo **reisen**.",
+       "fa": "رئیس‌جمهور سه‌شنبه به اسلو سفر می‌کند.",
+       "en": "The president will travel to Oslo on Tuesday.",
+       "symbole": [
+        "Der Präsident=mNan",
+        "wird=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Alltag: lieber Präsens",
+     "headingFA": "روزمره: بهتر است Präsens",
+     "headingEN": "Everyday: rather the present",
+     "bodyDE": "Für normale Pläne nimmt man das Präsens mit einer Zeitangabe. Mit Modalverb oder Passiv stehen am Ende zwei Verben: wird bleiben müssen, wird ersetzt werden.",
+     "teile": [
+      {
+       "fa": "برای برنامه‌ی عادی، Präsens با زمان کافی است:",
+       "en": "For normal plans the present with a time phrase is enough:"
+      },
+      {
+       "de": "Morgen **gehe** ich zum Friseur.",
+       "fa": "فردا به آرایشگاه می‌روم.",
+       "en": "Tomorrow I am going to the hairdresser.",
+       "symbole": [
+        "gehe=v.w",
+        "zum Friseur=praep_artikel_dativ:m+mDn"
+       ]
+      },
+      {
+       "fa": "با فعل وجهی یا مجهول، دو فعل آخر می‌آید:",
+       "en": "With a modal verb or the passive two verbs come at the end:"
+      },
+      {
+       "de": "Wir **werden** länger **bleiben müssen**.",
+       "fa": "مجبور می‌شویم بیشتر بمانیم.",
+       "en": "We will have to stay longer.",
+       "symbole": [
+        "werden=v.wl"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Was bedeutet werden + Infinitiv?",
+     "titleFA": "معنی werden و Infinitiv",
+     "titleEN": "What does werden + infinitive mean?",
+     "style": "simple",
+     "columns": [
+      "Bedeutung",
+      "Beispiel",
+      "Hinweis"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Vermutung",
+       "cells": [
+        "Er wird im Garten sein.",
+        "wohl, sicher, wahrscheinlich"
+       ]
+      },
+      {
+       "rowLabel": "Versprechen",
+       "cells": [
+        "Ich werde aufpassen.",
+        "ich, wir"
+       ]
+      },
+      {
+       "rowLabel": "Voraussage",
+       "cells": [
+        "Das Wasser wird knapp werden.",
+        "in zehn Jahren"
+       ]
+      },
+      {
+       "rowLabel": "offizielle Ankündigung",
+       "cells": [
+        "Der Zug wird heute nicht halten.",
+        "Nachrichten, Durchsagen"
+       ]
+      },
+      {
+       "rowLabel": "Plan im Alltag",
+       "cells": [
+        "Morgen koche ich.",
+        "Präsens + Zeitangabe"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Oma wird wahrscheinlich wieder zu viel kochen.",
+     "meaningFA": "مادربزرگ احتمالاً باز زیادی غذا می‌پزد.",
+     "meaningEN": "Grandma will probably cook too much again.",
+     "symbole": [
+      "wird=v.wl"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir werden euch nie vergessen.",
+     "meaningFA": "هیچ‌وقت شما را فراموش نمی‌کنیم.",
+     "meaningEN": "We will never forget you.",
+     "symbole": [
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Gletscher werden weiter schmelzen.",
+     "meaningFA": "یخچال‌های طبیعی باز هم آب می‌شوند.",
+     "meaningEN": "The glaciers will go on melting.",
+     "symbole": [
+      "Die Gletscher=pNan",
+      "werden=v.wl"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Die Fähre wird heute eine Stunde später ablegen.",
+     "meaningFA": "کشتی امروز یک ساعت دیرتر حرکت می‌کند.",
+     "meaningEN": "The ferry will leave an hour later today.",
+     "symbole": [
+      "Die Fähre=fNan",
+      "wird=v.wl"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Am Wochenende streichen wir die Küche.",
+     "meaningFA": "آخر هفته آشپزخانه را رنگ می‌کنیم.",
+     "meaningEN": "We are painting the kitchen at the weekend.",
+     "symbole": [
+      "Am Wochenende=praep_artikel_dativ:n+nDn",
+      "die Küche=fAan"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Das alte Rathaus wird bald abgerissen werden.",
+     "meaningFA": "ساختمان قدیمی شهرداری به‌زودی خراب می‌شود.",
+     "meaningEN": "The old town hall will soon be demolished.",
+     "symbole": [
+      "Das alte Rathaus=nNaen",
+      "abgerissen=v.w.p2"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "futur-1",
+    "futur-2",
+    "tempusformen-ueberblick"
+   ],
+   "exerciseSlugs": [
+    "ex-futur-vermuten-versprechen-k1",
+    "ex-futur-vermuten-versprechen-k2",
+    "ex-futur-vermuten-versprechen-k3",
+    "ex-futur-vermuten-versprechen-k4",
+    "ex-futur-vermuten-versprechen-k5",
+    "ex-futur-vermuten-versprechen-k6",
+    "ex-futur-vermuten-versprechen-k7",
+    "ex-futur-vermuten-versprechen-k8",
+    "ex-futur-vermuten-versprechen-k9",
+    "ex-futur-vermuten-versprechen-k10",
+    "ex-futur-vermuten-versprechen-k11",
+    "ex-futur-vermuten-versprechen-k12",
+    "ex-futur-vermuten-versprechen-k13",
+    "ex-futur-vermuten-versprechen-k14",
+    "ex-futur-vermuten-versprechen-k15",
+    "ex-futur-vermuten-versprechen-k16"
+   ]
+  },
+  {
+   "id": "alle-zeiten-genauer",
+   "slug": "alle-zeiten-genauer",
+   "titleDE": "ging, war gegangen, wird gegangen sein: alle Zeiten auf einen Blick",
+   "titleFA": "همه‌ی زمان‌ها در یک نگاه: شکل، کاربرد، مجهول، فعل وجهی و Konjunktiv",
+   "titleEN": "All the tenses at a glance: form, use, passive, modals and Konjunktiv",
+   "levels": [
+    "C1"
+   ],
+   "category": "tempus",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Sechs Zeiten, drei Hilfsverben",
+     "headingFA": "شش زمان، سه فعل کمکی",
+     "headingEN": "Six tenses, three auxiliaries",
+     "bodyDE": "Präsens und Präteritum bestehen aus einem Verb. Die anderen vier Zeiten brauchen haben, sein oder werden.",
+     "teile": [
+      {
+       "fa": "فقط Präsens و Präteritum یک فعل دارند؛ بقیه فعل کمکی می‌خواهند:",
+       "en": "Only Präsens and Präteritum have one verb; the others need an auxiliary:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "ich gehe",
+         "fa": "Präsens",
+         "en": "Präsens"
+        },
+        {
+         "de": "ich ging",
+         "fa": "Präteritum",
+         "en": "Präteritum"
+        },
+        {
+         "de": "ich bin gegangen",
+         "fa": "Perfekt",
+         "en": "Perfekt"
+        },
+        {
+         "de": "ich war gegangen",
+         "fa": "Plusquamperfekt",
+         "en": "Plusquamperfekt"
+        },
+        {
+         "de": "ich werde gehen",
+         "fa": "Futur I",
+         "en": "Futur I"
+        },
+        {
+         "de": "ich werde gegangen sein",
+         "fa": "Futur II",
+         "en": "Futur II"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Präsens: mehr als jetzt",
+     "headingFA": "Präsens: بیشتر از «الان»",
+     "headingEN": "Präsens: more than now",
+     "bodyDE": "Das Präsens steht für jetzt, für immer Gültiges, für die nahe Zukunft und für lebendig erzählte Geschichte (historisches Präsens).",
+     "teile": [
+      {
+       "fa": "چیزی که همیشه درست است:",
+       "en": "Something that is always true:"
+      },
+      {
+       "de": "Wasser **kocht** bei 100 Grad.",
+       "fa": "آب در ۱۰۰ درجه می‌جوشد.",
+       "en": "Water boils at 100 degrees.",
+       "symbole": [
+        "kocht=v.k"
+       ]
+      },
+      {
+       "fa": "روایت زنده‌ی گذشته:",
+       "en": "Telling the past vividly:"
+      },
+      {
+       "de": "1912 **sinkt** die Titanic.",
+       "fa": "در ۱۹۱۲ تایتانیک غرق می‌شود.",
+       "en": "In 1912 the Titanic sinks.",
+       "symbole": [
+        "sinkt=v.w"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Futur I mit du: ein strenger Befehl",
+     "headingFA": "Futur I با du: دستور جدی",
+     "headingEN": "Futur I with du: a strict order",
+     "bodyDE": "Mit du oder ihr und fester Stimme ist das Futur I kein Plan, sondern eine Aufforderung.",
+     "teile": [
+      {
+       "fa": "با لحن محکم یعنی دستور، نه پیش‌بینی:",
+       "en": "In a firm voice this is an order, not a prediction:"
+      },
+      {
+       "de": "Du **wirst** dich jetzt sofort **entschuldigen**!",
+       "fa": "همین الان عذرخواهی می‌کنی!",
+       "en": "You will apologise right now!",
+       "symbole": [
+        "wirst=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Passiv: überall werden",
+     "headingFA": "مجهول: همه جا werden",
+     "headingEN": "Passive: werden everywhere",
+     "bodyDE": "Das Passiv geht durch alle Zeiten. Im Perfekt, Plusquamperfekt und Futur II heißt es worden.",
+     "teile": [
+      {
+       "fa": "در زمان‌های کامل‌شده worden می‌آید:",
+       "en": "In the completed tenses you find worden:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er wird gefragt",
+         "fa": "Präsens",
+         "en": "Präsens"
+        },
+        {
+         "de": "er wurde gefragt",
+         "fa": "Präteritum",
+         "en": "Präteritum"
+        },
+        {
+         "de": "er ist gefragt worden",
+         "fa": "Perfekt",
+         "en": "Perfekt"
+        },
+        {
+         "de": "er war gefragt worden",
+         "fa": "Plusquamperfekt",
+         "en": "Plusquamperfekt"
+        },
+        {
+         "de": "er wird gefragt werden",
+         "fa": "Futur I",
+         "en": "Futur I"
+        },
+        {
+         "de": "er wird gefragt worden sein",
+         "fa": "Futur II",
+         "en": "Futur II"
+        }
+       ]
+      },
+      {
+       "de": "Der Zeuge **war** schon **gefragt worden**.",
+       "fa": "از شاهد قبلاً سؤال شده بود.",
+       "en": "The witness had already been asked.",
+       "symbole": [
+        "Der Zeuge=mNan",
+        "gefragt=v.k.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Modalverb: zwei Infinitive",
+     "headingFA": "فعل وجهی: دو Infinitiv",
+     "headingEN": "Modal verbs: two infinitives",
+     "bodyDE": "Perfekt und Plusquamperfekt haben zwei Infinitive, ebenso das Futur I. Das Futur II mit Modalverb benutzt man kaum.",
+     "teile": [
+      {
+       "fa": "با فعل وجهی به جای Partizip دو Infinitiv می‌آید:",
+       "en": "With a modal verb two infinitives replace the participle:"
+      },
+      {
+       "analyse": [
+        {
+         "de": "er will helfen",
+         "fa": "Präsens",
+         "en": "Präsens"
+        },
+        {
+         "de": "er wollte helfen",
+         "fa": "Präteritum",
+         "en": "Präteritum"
+        },
+        {
+         "de": "er hat helfen wollen",
+         "fa": "Perfekt",
+         "en": "Perfekt"
+        },
+        {
+         "de": "er hatte helfen wollen",
+         "fa": "Plusquamperfekt",
+         "en": "Plusquamperfekt"
+        },
+        {
+         "de": "er wird helfen wollen",
+         "fa": "Futur I",
+         "en": "Futur I"
+        }
+       ]
+      },
+      {
+       "de": "Er **hat** uns **helfen wollen**.",
+       "fa": "می‌خواست به ما کمک کند.",
+       "en": "He wanted to help us.",
+       "symbole": [
+        "hat=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-6",
+     "headingDE": "Konjunktiv: nur eine Vergangenheit",
+     "headingFA": "Konjunktiv: فقط یک گذشته",
+     "headingEN": "Konjunktiv: only one past",
+     "bodyDE": "Präteritum, Perfekt und Plusquamperfekt werden im Konjunktiv zu einer einzigen Form: hätte oder wäre + Partizip II (Konjunktiv II), habe oder sei + Partizip II (Konjunktiv I).",
+     "teile": [
+      {
+       "fa": "هر سه گذشته در Konjunktiv یک شکل دارند:",
+       "en": "All three past tenses become one form in the Konjunktiv:"
+      },
+      {
+       "de": "An ihrer Stelle **wäre** ich auch **gegangen**.",
+       "fa": "اگر جای او بودم، من هم می‌رفتم.",
+       "en": "In her place I would have left too.",
+       "symbole": [
+        "An ihrer Stelle=praep_wechsel+fDun",
+        "gegangen=v.w.p2"
+       ]
+      },
+      {
+       "de": "Er sagt, er **sei** zu Fuß **gegangen**.",
+       "fa": "می‌گوید پیاده رفته است.",
+       "en": "He says that he walked.",
+       "symbole": [
+        "gegangen=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Eine Person, alle Zeiten",
+     "titleFA": "یک شخص، همه‌ی زمان‌ها",
+     "titleEN": "One person, all tenses",
+     "style": "simple",
+     "columns": [
+      "Zeit",
+      "Aktiv",
+      "Passiv",
+      "Mit Modalverb",
+      "Gebrauch"
+     ],
+     "rows": [
+      {
+       "rowLabel": "Plusquamperfekt",
+       "cells": [
+        "sie hatte gerufen",
+        "sie war gerufen worden",
+        "sie hatte rufen müssen",
+        "vor der Vergangenheit"
+       ]
+      },
+      {
+       "rowLabel": "Präteritum",
+       "cells": [
+        "sie rief",
+        "sie wurde gerufen",
+        "sie musste rufen",
+        "Texte, Hilfsverben, Modalverben"
+       ]
+      },
+      {
+       "rowLabel": "Perfekt",
+       "cells": [
+        "sie hat gerufen",
+        "sie ist gerufen worden",
+        "sie hat rufen müssen",
+        "Gespräch, E-Mail"
+       ]
+      },
+      {
+       "rowLabel": "Präsens",
+       "cells": [
+        "sie ruft",
+        "sie wird gerufen",
+        "sie muss rufen",
+        "jetzt, immer, bald"
+       ]
+      },
+      {
+       "rowLabel": "Futur I",
+       "cells": [
+        "sie wird rufen",
+        "sie wird gerufen werden",
+        "sie wird rufen müssen",
+        "Vermutung, Versprechen, offiziell"
+       ]
+      },
+      {
+       "rowLabel": "Futur II",
+       "cells": [
+        "sie wird gerufen haben",
+        "sie wird gerufen worden sein",
+        "(kaum)",
+        "Vermutung über früher, dann fertig"
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Die Erde dreht sich um die Sonne.",
+     "meaningFA": "زمین دور خورشید می‌چرخد.",
+     "meaningEN": "The earth revolves around the sun.",
+     "symbole": [
+      "Die Erde=fNan",
+      "um die Sonne=praep_akkusativ+fAan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Ihr werdet jetzt euer Zimmer aufräumen!",
+     "meaningFA": "همین الان اتاقتان را مرتب می‌کنید!",
+     "meaningEN": "You will tidy your room now!",
+     "symbole": [
+      "werdet=v.wl",
+      "euer Zimmer=nAun"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Der Brief wird nicht angekommen sein.",
+     "meaningFA": "نامه احتمالاً نرسیده است.",
+     "meaningEN": "The letter probably has not arrived.",
+     "symbole": [
+      "Der Brief=mNan",
+      "wird=v.wl"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Alle Karten waren schon verkauft worden.",
+     "meaningFA": "همه‌ی بلیت‌ها فروخته شده بود.",
+     "meaningEN": "All the tickets had already been sold.",
+     "symbole": [
+      "verkauft=v.k.p2"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Sie hätte nicht so lange warten müssen.",
+     "meaningFA": "لازم نبود این‌قدر صبر کند.",
+     "meaningEN": "She need not have waited so long.",
+     "symbole": [
+      "hätte=v.w.k2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Niemand wird diese Aufgabe übernehmen wollen.",
+     "meaningFA": "هیچ‌کس نخواهد خواست این کار را به عهده بگیرد.",
+     "meaningEN": "Nobody will want to take on this task.",
+     "symbole": [
+      "diese Aufgabe=fAqn",
+      "wird=v.wl"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "tempusformen-ueberblick",
+    "tempusformen-genauer",
+    "passiv-alle-zeiten"
+   ],
+   "exerciseSlugs": [
+    "ex-alle-zeiten-genauer-k1",
+    "ex-alle-zeiten-genauer-k2",
+    "ex-alle-zeiten-genauer-k3",
+    "ex-alle-zeiten-genauer-k4",
+    "ex-alle-zeiten-genauer-k5",
+    "ex-alle-zeiten-genauer-k6",
+    "ex-alle-zeiten-genauer-k7",
+    "ex-alle-zeiten-genauer-k8",
+    "ex-alle-zeiten-genauer-k9",
+    "ex-alle-zeiten-genauer-k10",
+    "ex-alle-zeiten-genauer-k11",
+    "ex-alle-zeiten-genauer-k12",
+    "ex-alle-zeiten-genauer-k13",
+    "ex-alle-zeiten-genauer-k14",
+    "ex-alle-zeiten-genauer-k15",
+    "ex-alle-zeiten-genauer-k16",
+    "ex-alle-zeiten-genauer-k17",
+    "ex-alle-zeiten-genauer-k18",
+    "ex-alle-zeiten-genauer-k19",
+    "ex-alle-zeiten-genauer-k20",
+    "ex-alle-zeiten-genauer-k21",
+    "ex-alle-zeiten-genauer-k22",
+    "ex-alle-zeiten-genauer-k23",
+    "ex-alle-zeiten-genauer-k24",
+    "ex-alle-zeiten-genauer-k25",
+    "ex-alle-zeiten-genauer-k26",
+    "ex-alle-zeiten-genauer-k27",
+    "ex-alle-zeiten-genauer-k28",
+    "ex-alle-zeiten-genauer-k29",
+    "ex-alle-zeiten-genauer-k30",
+    "ex-alle-zeiten-genauer-k31",
+    "ex-alle-zeiten-genauer-k32",
+    "ex-alle-zeiten-genauer-k33",
+    "ex-alle-zeiten-genauer-k34",
+    "ex-alle-zeiten-genauer-k35"
    ]
   }
  ],
@@ -17288,7 +18616,7 @@
     }
    ],
    "symbole": [
-    "waren=v.wl.pt",
+    "waren=v.w.pt",
     "gegangen=v.w.p2"
    ]
   },
@@ -17320,7 +18648,7 @@
     }
    ],
    "symbole": [
-    "hatte=v.wl.pt",
+    "hatte=v.w.pt",
     "gearbeitet=v.k.p2"
    ]
   },
@@ -17353,6 +18681,4172 @@
    ],
    "symbole": [
     "kein Glück=nAun"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k1",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "matching",
+   "promptDE": "Wo passt welche Zeit? Ordne zu.",
+   "promptFA": "کدام زمان کجا؟ وصل کن.",
+   "promptEN": "Which tense fits where? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Roman",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Nachricht an eine Freundin",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Zeitungsbericht",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Erzählen beim Essen",
+      "right": "Perfekt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k2",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "matching",
+   "promptDE": "Wo passt welche Zeit? Ordne zu.",
+   "promptFA": "کدام زمان کجا؟ وصل کن.",
+   "promptEN": "Which tense fits where? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Gespräch: kaufen",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Gespräch: müssen",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Gespräch: sein",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Gespräch: treffen",
+      "right": "Perfekt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k3",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "matching",
+   "promptDE": "Wo passt welche Zeit? Ordne zu.",
+   "promptFA": "کدام زمان کجا؟ وصل کن.",
+   "promptEN": "Which tense fits where? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Märchen",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Anruf bei der Oma",
+      "right": "Perfekt"
+     },
+     {
+      "left": "Polizeibericht",
+      "right": "Präteritum"
+     },
+     {
+      "left": "Chat",
+      "right": "Perfekt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    }
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k4",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du, mein erster Tag im Café! Ich ___ so aufgeregt! (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "bin gewesen",
+     "wurde"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Du, mein erster Tag im Café! Ich war so aufgeregt!",
+     "fa": "وای، اولین روزم در کافه! خیلی هیجان داشتم!",
+     "en": "Hey, my first day at the café! I was so excited!"
+    }
+   ],
+   "symbole": [
+    "mein erster Tag=mNuen"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k5",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zuerst hat mir die Chefin alles ___. (erklären)",
+    "correctAnswer": "erklärt",
+    "alternatives": [
+     "erklärte",
+     "erklären"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Zuerst hat mir die Chefin alles erklärt.",
+     "fa": "اول رئیس همه چیز را برایم توضیح داد.",
+     "en": "First the boss explained everything to me."
+    }
+   ],
+   "symbole": [
+    "die Chefin=fNan",
+    "erklärt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k6",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann ___ ich drei Tassen auf einmal tragen. (müssen)",
+    "correctAnswer": "musste",
+    "alternatives": [
+     "gemusst",
+     "müsste"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Dann musste ich drei Tassen auf einmal tragen.",
+     "fa": "بعد مجبور شدم سه فنجان را با هم ببرم.",
+     "en": "Then I had to carry three cups at once."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k7",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Natürlich ist mir eine ___. (hinunterfallen)",
+    "correctAnswer": "hinuntergefallen",
+    "alternatives": [
+     "hinunterfiel",
+     "hinunterfallen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Natürlich ist mir eine hinuntergefallen.",
+     "fa": "معلوم است که یکی از دستم افتاد.",
+     "en": "Of course I dropped one."
+    }
+   ],
+   "symbole": [
+    "hinuntergefallen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k8",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Gast ___ ganz nass. (werden)",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "geworden",
+     "werdete"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Ein Gast wurde ganz nass.",
+     "fa": "یک مشتری کاملاً خیس شد.",
+     "en": "One customer got completely wet."
+    }
+   ],
+   "symbole": [
+    "Ein Gast=mNun"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k9",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe mich hundertmal ___. (entschuldigen)",
+    "correctAnswer": "entschuldigt",
+    "alternatives": [
+     "entschuldigte",
+     "entschuldigen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Ich habe mich hundertmal entschuldigt.",
+     "fa": "صد بار عذرخواهی کردم.",
+     "en": "I apologised a hundred times."
+    }
+   ],
+   "symbole": [
+    "entschuldigt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k10",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Zum Glück ___ er viel Humor. (haben)",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "habe",
+     "gehabt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Zum Glück hatte er viel Humor.",
+     "fa": "خوشبختانه آدم شوخی بود.",
+     "en": "Luckily he had a good sense of humour."
+    }
+   ],
+   "symbole": [
+    "hatte=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k11",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Nachmittag ___ noch eine Schulklasse gekommen.",
+    "correctAnswer": "ist",
+    "alternatives": [
+     "hat",
+     "wird"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Am Nachmittag ist noch eine Schulklasse gekommen.",
+     "fa": "بعدازظهر یک کلاس مدرسه هم آمد.",
+     "en": "In the afternoon a school class came too."
+    }
+   ],
+   "symbole": [
+    "eine Schulklasse=fNun",
+    "gekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k12",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da ___ es schon keinen Kuchen mehr. (geben)",
+    "correctAnswer": "gab",
+    "alternatives": [
+     "gibte",
+     "gegeben"
+    ]
+   },
+   "explanationAfterAnswerDE": "es gab, ich wusste, ich dachte hört man auch im Gespräch.",
+   "erklaerung": [
+    {
+     "fa": "شکل‌های es gab، ich wusste و ich dachte در گفت‌وگو هم می‌آیند.",
+     "en": "es gab, ich wusste and ich dachte are also heard in conversation."
+    },
+    {
+     "de": "Da gab es schon keinen Kuchen mehr.",
+     "fa": "آن موقع دیگر کیک نبود.",
+     "en": "By then there was no cake left."
+    }
+   ],
+   "symbole": [
+    "gab=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k13",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Trotzdem haben alle ___. (lachen)",
+    "correctAnswer": "gelacht",
+    "alternatives": [
+     "lachten",
+     "lachen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Trotzdem haben alle gelacht.",
+     "fa": "با این حال همه خندیدند.",
+     "en": "Everyone laughed anyway."
+    }
+   ],
+   "symbole": [
+    "gelacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k14",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Abend ___ ich nur noch schlafen. (wollen)",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "gewollt",
+     "wolle"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Am Abend wollte ich nur noch schlafen.",
+     "fa": "شب فقط می‌خواستم بخوابم.",
+     "en": "In the evening I only wanted to sleep."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k15",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Es ___ einmal eine arme Müllerin. (sein)",
+    "correctAnswer": "war",
+    "alternatives": [
+     "wurde",
+     "ist gewesen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Es war einmal eine arme Müllerin.",
+     "fa": "یکی بود یکی نبود، یک آسیابان فقیر بود.",
+     "en": "Once upon a time there was a poor miller."
+    }
+   ],
+   "symbole": [
+    "eine arme Müllerin=fNuen"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k16",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ allein am Waldrand. (leben)",
+    "correctAnswer": "lebte",
+    "alternatives": [
+     "lebt",
+     "hat gelebt"
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Sie lebte allein am Waldrand.",
+     "fa": "تنها کنار جنگل زندگی می‌کرد.",
+     "en": "She lived alone at the edge of the forest."
+    }
+   ],
+   "symbole": [
+    "lebte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k17",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Eines Abends ___ ein Wolf an ihre Tür. (klopfen)",
+    "correctAnswer": "klopfte",
+    "alternatives": [
+     "klopft",
+     "hat geklopft"
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Eines Abends klopfte ein Wolf an ihre Tür.",
+     "fa": "یک شب گرگی در زد.",
+     "en": "One evening a wolf knocked at her door."
+    }
+   ],
+   "symbole": [
+    "ein Wolf=mNun",
+    "klopfte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k18",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie ___ ihn ins Haus und gab ihm Brot. (lassen)",
+    "correctAnswer": "ließ",
+    "alternatives": [
+     "lasste",
+     "hat gelassen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Sie ließ ihn ins Haus und gab ihm Brot.",
+     "fa": "او را به خانه راه داد و به او نان داد.",
+     "en": "She let him into the house and gave him bread."
+    }
+   ],
+   "symbole": [
+    "ließ=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k19",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Da ___ der Wolf: „Du hast ein gutes Herz.“ (sprechen)",
+    "correctAnswer": "sprach",
+    "alternatives": [
+     "sprechte",
+     "hat gesprochen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Da sprach der Wolf: „Du hast ein gutes Herz.“",
+     "fa": "گرگ گفت: «قلب خوبی داری.»",
+     "en": "Then the wolf spoke: \"You have a good heart.\""
+    }
+   ],
+   "symbole": [
+    "der Wolf=mNan",
+    "sprach=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k20",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich sah dich gestern nicht im Training.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe dich gestern nicht im Training gesehen."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Ich habe dich gestern nicht im Training gesehen.",
+     "fa": "دیروز تو را در تمرین ندیدم.",
+     "en": "I did not see you at training yesterday."
+    }
+   ],
+   "symbole": [
+    "gesehen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k21",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Alle fragten nach dir.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Alle haben nach dir gefragt."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Alle haben nach dir gefragt.",
+     "fa": "همه سراغت را گرفتند.",
+     "en": "Everyone asked about you."
+    }
+   ],
+   "symbole": [
+    "gefragt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k22",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir liefen zehn Runden.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir sind zehn Runden gelaufen."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Wir sind zehn Runden gelaufen.",
+     "fa": "ده دور دویدیم.",
+     "en": "We ran ten laps."
+    }
+   ],
+   "symbole": [
+    "sind=v.wl",
+    "gelaufen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k23",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Danach trank ich mit Ina einen Tee.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Danach habe ich mit Ina einen Tee getrunken."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Danach habe ich mit Ina einen Tee getrunken.",
+     "fa": "بعدش با اینا چای خوردم.",
+     "en": "Afterwards I had a tea with Ina."
+    }
+   ],
+   "symbole": [
+    "einen Tee=mAun",
+    "getrunken=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k24",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie erzählte mir von ihrer neuen Wohnung.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Sie hat mir von ihrer neuen Wohnung erzählt."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Sie hat mir von ihrer neuen Wohnung erzählt.",
+     "fa": "از خانه‌ی تازه‌اش برایم گفت.",
+     "en": "She told me about her new flat."
+    }
+   ],
+   "symbole": [
+    "erzählt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k25",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Am Abend las ich noch ein bisschen.",
+    "instructionDE": "Der Satz steht in einer Nachricht an einen Freund. Schreib ihn im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در پیام به یک دوست است. آن را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence is in a message to a friend. Put it into the perfect. Write the whole sentence.",
+    "correctAnswer": "Am Abend habe ich noch ein bisschen gelesen."
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Am Abend habe ich noch ein bisschen gelesen.",
+     "fa": "شب کمی هم کتاب خواندم.",
+     "en": "In the evening I read for a bit."
+    }
+   ],
+   "symbole": [
+    "gelesen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k26",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ein Bär hat am Montag ein Dorf besucht.",
+    "instructionDE": "Der Satz kommt in die Zeitung. Schreib ihn im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در روزنامه چاپ می‌شود. آن را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence goes into the newspaper. Put it into the simple past. Write the whole sentence.",
+    "correctAnswer": "Ein Bär besuchte am Montag ein Dorf."
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Ein Bär besuchte am Montag ein Dorf.",
+     "fa": "یک خرس دوشنبه به روستایی سر زد.",
+     "en": "On Monday a bear visited a village."
+    }
+   ],
+   "symbole": [
+    "Ein Bär=mNun",
+    "besuchte=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k27",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat in einem Garten Äpfel gefressen.",
+    "instructionDE": "Der Satz kommt in die Zeitung. Schreib ihn im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در روزنامه چاپ می‌شود. آن را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence goes into the newspaper. Put it into the simple past. Write the whole sentence.",
+    "correctAnswer": "Er fraß in einem Garten Äpfel."
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Er fraß in einem Garten Äpfel.",
+     "fa": "در باغی سیب خورد.",
+     "en": "It ate apples in a garden."
+    }
+   ],
+   "symbole": [
+    "fraß=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k28",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Viele Leute haben Fotos gemacht.",
+    "instructionDE": "Der Satz kommt in die Zeitung. Schreib ihn im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در روزنامه چاپ می‌شود. آن را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence goes into the newspaper. Put it into the simple past. Write the whole sentence.",
+    "correctAnswer": "Viele Leute machten Fotos."
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Viele Leute machten Fotos.",
+     "fa": "خیلی‌ها عکس گرفتند.",
+     "en": "Many people took photos."
+    }
+   ],
+   "symbole": [
+    "machten=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k29",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Polizei hat die Straße gesperrt.",
+    "instructionDE": "Der Satz kommt in die Zeitung. Schreib ihn im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در روزنامه چاپ می‌شود. آن را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence goes into the newspaper. Put it into the simple past. Write the whole sentence.",
+    "correctAnswer": "Die Polizei sperrte die Straße."
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Die Polizei sperrte die Straße.",
+     "fa": "پلیس خیابان را بست.",
+     "en": "The police closed the road."
+    }
+   ],
+   "symbole": [
+    "sperrte=v.k.pt",
+    "die Straße=fAan"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k30",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Am Abend ist das Tier in den Wald gelaufen.",
+    "instructionDE": "Der Satz kommt in die Zeitung. Schreib ihn im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "این جمله در روزنامه چاپ می‌شود. آن را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "The sentence goes into the newspaper. Put it into the simple past. Write the whole sentence.",
+    "correctAnswer": "Am Abend lief das Tier in den Wald."
+   },
+   "explanationAfterAnswerDE": "Geschichte, Zeitung, Bericht: Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "داستان، روزنامه، گزارش: Präteritum.",
+     "en": "Story, newspaper, report: simple past."
+    },
+    {
+     "de": "Am Abend lief das Tier in den Wald.",
+     "fa": "شب حیوان به جنگل رفت.",
+     "en": "In the evening the animal ran into the forest."
+    }
+   ],
+   "symbole": [
+    "lief=v.w.pt",
+    "in den Wald=praep_wechsel+mAan"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k31",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Was hast du am Wochenende ___? (machen)",
+    "correctAnswer": "gemacht",
+    "alternatives": [
+     "machtest",
+     "machen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Was hast du am Wochenende gemacht?",
+     "fa": "آخر هفته چه کار کردی؟",
+     "en": "What did you do at the weekend?"
+    }
+   ],
+   "symbole": [
+    "gemacht=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k32",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___ auf den Flohmarkt gegangen.",
+    "correctAnswer": "bin",
+    "alternatives": [
+     "habe",
+     "wurde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Ich bin auf den Flohmarkt gegangen.",
+     "fa": "رفتم بازار دست‌دوم.",
+     "en": "I went to the flea market."
+    }
+   ],
+   "symbole": [
+    "bin=v.wl"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k33",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "___ es dort etwas Schönes? (geben)",
+    "correctAnswer": "Gab",
+    "alternatives": [
+     "Gibte",
+     "Gebt"
+    ]
+   },
+   "explanationAfterAnswerDE": "es gab, ich wusste, ich dachte hört man auch im Gespräch.",
+   "erklaerung": [
+    {
+     "fa": "شکل‌های es gab، ich wusste و ich dachte در گفت‌وگو هم می‌آیند.",
+     "en": "es gab, ich wusste and ich dachte are also heard in conversation."
+    },
+    {
+     "de": "Gab es dort etwas Schönes?",
+     "fa": "آنجا چیز قشنگی بود؟",
+     "en": "Was there anything nice there?"
+    }
+   ],
+   "symbole": [
+    "Gab=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k34",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ja, ich ___ eigentlich nur schauen. (wollen)",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "wolle",
+     "gewollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Ja, ich wollte eigentlich nur schauen.",
+     "fa": "آره، راستش فقط می‌خواستم نگاه کنم.",
+     "en": "Yes, I actually only wanted to look."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k35",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Dann habe ich eine alte Kamera ___. (finden)",
+    "correctAnswer": "gefunden",
+    "alternatives": [
+     "fand",
+     "finden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Dann habe ich eine alte Kamera gefunden.",
+     "fa": "بعد یک دوربین قدیمی پیدا کردم.",
+     "en": "Then I found an old camera."
+    }
+   ],
+   "symbole": [
+    "eine alte Kamera=fAuen",
+    "gefunden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k36",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die ___ nur zehn Euro kosten. (sollen)",
+    "correctAnswer": "sollte",
+    "alternatives": [
+     "sollt",
+     "gesollt"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Die sollte nur zehn Euro kosten.",
+     "fa": "قرار بود فقط ده یورو باشد.",
+     "en": "It was only supposed to cost ten euros."
+    }
+   ],
+   "symbole": [
+    "sollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k37",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich ___, sie ist kaputt. (denken)",
+    "correctAnswer": "dachte",
+    "alternatives": [
+     "denkte",
+     "gedacht"
+    ]
+   },
+   "explanationAfterAnswerDE": "es gab, ich wusste, ich dachte hört man auch im Gespräch.",
+   "erklaerung": [
+    {
+     "fa": "شکل‌های es gab، ich wusste و ich dachte در گفت‌وگو هم می‌آیند.",
+     "en": "es gab, ich wusste and ich dachte are also heard in conversation."
+    },
+    {
+     "de": "Ich dachte, sie ist kaputt.",
+     "fa": "فکر کردم خراب است.",
+     "en": "I thought it was broken."
+    }
+   ],
+   "symbole": [
+    "dachte=v.h.pt"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k38",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Aber der Verkäufer hat mir alles ___. (zeigen)",
+    "correctAnswer": "gezeigt",
+    "alternatives": [
+     "zeigte",
+     "zeigen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Gespräch, Nachricht, E-Mail: Vollverben im Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "گفت‌وگو، پیام و ایمیل: فعل‌های معمولی در Perfekt.",
+     "en": "Talk, message, email: ordinary verbs in the perfect."
+    },
+    {
+     "de": "Aber der Verkäufer hat mir alles gezeigt.",
+     "fa": "ولی فروشنده همه چیز را نشانم داد.",
+     "en": "But the seller showed me everything."
+    }
+   ],
+   "symbole": [
+    "gezeigt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-vergangenheit-welche-zeit-k39",
+   "lessonSlug": "vergangenheit-welche-zeit",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die passende Form (Präteritum oder Perfekt). Achte auf den Text.",
+   "promptFA": "شکل مناسب را بنویس (Präteritum یا Perfekt). به نوع متن توجه کن.",
+   "promptEN": "Fill in the form that fits (simple past or perfect). Pay attention to the text type.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Am Ende ___ es ziemlich spät. (werden)",
+    "correctAnswer": "wurde",
+    "alternatives": [
+     "geworden",
+     "werdete"
+    ]
+   },
+   "explanationAfterAnswerDE": "sein, haben, werden und Modalverben: überall lieber Präteritum.",
+   "erklaerung": [
+    {
+     "fa": "این فعل‌ها همه جا بهتر است در Präteritum باشند: sein، haben، werden و فعل‌های وجهی.",
+     "en": "sein, haben, werden and modal verbs: rather the simple past everywhere."
+    },
+    {
+     "de": "Am Ende wurde es ziemlich spät.",
+     "fa": "آخرش خیلی دیر شد.",
+     "en": "In the end it got quite late."
+    }
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k1",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe den Herd ausgemacht. Ich bin aus dem Haus gegangen.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich den Herd ausgemacht hatte, bin ich aus dem Haus gegangen."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem ich den Herd ausgemacht hatte, bin ich aus dem Haus gegangen.",
+     "fa": "بعد از خاموش کردن اجاق از خانه بیرون رفتم.",
+     "en": "After I had turned off the cooker I left the house."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k2",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin ins Auto gestiegen. Mir ist mein Koffer eingefallen.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich ins Auto gestiegen war, ist mir mein Koffer eingefallen."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem ich ins Auto gestiegen war, ist mir mein Koffer eingefallen.",
+     "fa": "بعد از سوار شدن یاد چمدانم افتادم.",
+     "en": "After I had got into the car I remembered my suitcase."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k3",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich habe den Koffer geholt. Ich habe die Tür abgeschlossen.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem ich den Koffer geholt hatte, habe ich die Tür abgeschlossen."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem ich den Koffer geholt hatte, habe ich die Tür abgeschlossen.",
+     "fa": "بعد از آوردن چمدان در را قفل کردم.",
+     "en": "After I had fetched the suitcase I locked the door."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k4",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind zwei Stunden gefahren. Wir haben eine Pause gemacht.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem wir zwei Stunden gefahren waren, haben wir eine Pause gemacht."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem wir zwei Stunden gefahren waren, haben wir eine Pause gemacht.",
+     "fa": "بعد از دو ساعت رانندگی استراحت کردیم.",
+     "en": "After we had driven for two hours we took a break."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k5",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sind angekommen. Das Gewitter hat begonnen.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem wir angekommen waren, hat das Gewitter begonnen."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem wir angekommen waren, hat das Gewitter begonnen.",
+     "fa": "بعد از رسیدن ما رعدوبرق شروع شد.",
+     "en": "After we had arrived the thunderstorm began."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k6",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Regen hat aufgehört. Wir sind schwimmen gegangen.",
+    "instructionDE": "Verbinde die Sätze mit 'nachdem' (Plusquamperfekt). Beginne mit 'Nachdem'. Schreib den ganzen Satz.",
+    "instructionFA": "جمله‌ها را با «nachdem» وصل کن (Plusquamperfekt). با «Nachdem» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Join the sentences with 'nachdem' (Plusquamperfekt). Start with 'Nachdem'. Write the whole sentence.",
+    "correctAnswer": "Nachdem der Regen aufgehört hatte, sind wir schwimmen gegangen."
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem der Regen aufgehört hatte, sind wir schwimmen gegangen.",
+     "fa": "بعد از بند آمدن باران رفتیم شنا.",
+     "en": "After the rain had stopped we went swimming."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k7",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem er die Zeitung gelesen ___, rief er seinen Bruder an.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "hat",
+     "war"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem er die Zeitung gelesen hatte, rief er seinen Bruder an.",
+     "fa": "بعد از خواندن روزنامه به برادرش زنگ زد.",
+     "en": "After he had read the newspaper he called his brother."
+    }
+   ],
+   "symbole": [
+    "die Zeitung=fAan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k8",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem ich eingekauft ___, koche ich.",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hatte",
+     "bin"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz im Präsens oder Futur: nachdem + Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی حال یا آینده است: بعد از nachdem می‌آید Perfekt.",
+     "en": "Main clause in the present or future: nachdem plus perfect."
+    },
+    {
+     "de": "Nachdem ich eingekauft habe, koche ich.",
+     "fa": "بعد از خرید غذا درست می‌کنم.",
+     "en": "After I have done the shopping I cook."
+    }
+   ],
+   "symbole": [
+    "Nachdem=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k9",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem die Gäste gegangen ___, räumten wir auf.",
+    "correctAnswer": "waren",
+    "alternatives": [
+     "sind",
+     "hatten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem die Gäste gegangen waren, räumten wir auf.",
+     "fa": "بعد از رفتن مهمان‌ها مرتب کردیم.",
+     "en": "After the guests had left we tidied up."
+    }
+   ],
+   "symbole": [
+    "die Gäste=pNan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k10",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem du den Antrag ausgefüllt ___, wirst du einen Termin bekommen.",
+    "correctAnswer": "hast",
+    "alternatives": [
+     "hattest",
+     "bist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz im Präsens oder Futur: nachdem + Perfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی حال یا آینده است: بعد از nachdem می‌آید Perfekt.",
+     "en": "Main clause in the present or future: nachdem plus perfect."
+    },
+    {
+     "de": "Nachdem du den Antrag ausgefüllt hast, wirst du einen Termin bekommen.",
+     "fa": "بعد از پر کردن درخواست، وقت می‌گیری.",
+     "en": "After you have filled in the application you will get an appointment."
+    }
+   ],
+   "symbole": [
+    "den Antrag=mAan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k11",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Tür blieb zu: Der Besitzer ___ in Rente gegangen.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "hat",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Die Tür blieb zu: Der Besitzer war in Rente gegangen.",
+     "fa": "در بسته ماند: صاحب مغازه بازنشسته شده بود.",
+     "en": "The door stayed shut: the owner had retired."
+    }
+   ],
+   "symbole": [
+    "Der Besitzer=mNan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k12",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie weinte, weil sie ihren Ring verloren ___.",
+    "correctAnswer": "hatte",
+    "alternatives": [
+     "war",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Sie weinte, weil sie ihren Ring verloren hatte.",
+     "fa": "گریه می‌کرد، چون انگشترش را گم کرده بود.",
+     "en": "She was crying because she had lost her ring."
+    }
+   ],
+   "symbole": [
+    "ihren Ring=mAun"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k13",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Als wir ins Theater kamen, hatte das Stück schon ___. (beginnen)",
+    "correctAnswer": "begonnen",
+    "alternatives": [
+     "begann",
+     "beginnen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Als wir ins Theater kamen, hatte das Stück schon begonnen.",
+     "fa": "وقتی به تئاتر رسیدیم نمایش شروع شده بود.",
+     "en": "When we got to the theatre the play had already begun."
+    }
+   ],
+   "symbole": [
+    "begonnen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k14",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ein Tischler ___ 1932 seine erste Holzente. (bauen)",
+    "correctAnswer": "baute",
+    "alternatives": [
+     "hatte gebaut",
+     "baut"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Ein Tischler baute 1932 seine erste Holzente.",
+     "fa": "نجاری در ۱۹۳۲ اولین اردک چوبی‌اش را ساخت.",
+     "en": "In 1932 a carpenter built his first wooden duck."
+    }
+   ],
+   "symbole": [
+    "Ein Tischler=mNun",
+    "baute=v.k.pt"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k15",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Vorher hatte er nur Möbel ___. (herstellen)",
+    "correctAnswer": "hergestellt",
+    "alternatives": [
+     "herstellte",
+     "herstellen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Vorher hatte er nur Möbel hergestellt.",
+     "fa": "قبل از آن فقط مبل ساخته بود.",
+     "en": "Before that he had only made furniture."
+    }
+   ],
+   "symbole": [
+    "hergestellt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k16",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem die Ente ein Erfolg geworden ___, stellte er Helfer ein.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "ist",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem die Ente ein Erfolg geworden war, stellte er Helfer ein.",
+     "fa": "بعد از موفق شدن اردک، کمک استخدام کرد.",
+     "en": "After the duck had become a success he hired helpers."
+    }
+   ],
+   "symbole": [
+    "die Ente=fNan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k17",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem tausend Enten verkauft ___ waren, kaufte er eine Maschine.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: war + Partizip II + worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: war، Partizip II و worden.",
+     "en": "Passive: war + participle + worden."
+    },
+    {
+     "de": "Nachdem tausend Enten verkauft worden waren, kaufte er eine Maschine.",
+     "fa": "بعد از فروش هزار اردک یک دستگاه خرید.",
+     "en": "After a thousand ducks had been sold he bought a machine."
+    }
+   ],
+   "symbole": [
+    "verkauft=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k18",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Nachdem die Werkstatt abgebrannt ___, begann er noch einmal von vorn.",
+    "correctAnswer": "war",
+    "alternatives": [
+     "wurde",
+     "hatte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: war + Partizip II + worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: war، Partizip II و worden.",
+     "en": "Passive: war + participle + worden."
+    },
+    {
+     "de": "Nachdem die Werkstatt abgebrannt war, begann er noch einmal von vorn.",
+     "fa": "بعد از سوختن کارگاه دوباره از اول شروع کرد.",
+     "en": "After the workshop had burned down he started all over again."
+    }
+   ],
+   "symbole": [
+    "die Werkstatt=fNan"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k19",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Später ___ seine Tochter die Firma. (übernehmen)",
+    "correctAnswer": "übernahm",
+    "alternatives": [
+     "übernehmte",
+     "übernommen"
+    ]
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Später übernahm seine Tochter die Firma.",
+     "fa": "بعداً دخترش شرکت را به عهده گرفت.",
+     "en": "Later his daughter took over the company."
+    }
+   ],
+   "symbole": [
+    "seine Tochter=fNun",
+    "übernahm=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k20",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die erste Ente ist in einem Museum. Sie war jahrelang vergessen ___.",
+    "correctAnswer": "worden",
+    "alternatives": [
+     "geworden",
+     "wurden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: war + Partizip II + worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: war، Partizip II و worden.",
+     "en": "Passive: war + participle + worden."
+    },
+    {
+     "de": "Die erste Ente ist in einem Museum. Sie war jahrelang vergessen worden.",
+     "fa": "اولین اردک در موزه است. سال‌ها فراموش شده بود.",
+     "en": "The first duck is in a museum. It had been forgotten for years."
+    }
+   ],
+   "symbole": [
+    "Die erste Ente=fNaen"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k21",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Nachdem sie packte, rief sie ein Taxi.",
+     "Nachdem sie gepackt hat, rief sie ein Taxi.",
+     "Nachdem sie gepackt hatte, rief sie ein Taxi."
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Hauptsatz in der Vergangenheit: nachdem + Plusquamperfekt.",
+   "erklaerung": [
+    {
+     "fa": "جمله‌ی اصلی گذشته است: بعد از nachdem همیشه Plusquamperfekt.",
+     "en": "Main clause in the past: nachdem plus Plusquamperfekt."
+    },
+    {
+     "de": "Nachdem sie gepackt hatte, rief sie ein Taxi.",
+     "fa": "بعد از بستن چمدان تاکسی صدا زد.",
+     "en": "After she had packed she called a taxi."
+    }
+   ],
+   "symbole": [
+    "ein Taxi=nAun"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k22",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Gestern hatte ich einen Kuchen gebacken.",
+     "Gestern habe ich einen Kuchen gebacken.",
+     "Gestern hatte ich einen Kuchen gebackt."
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Gestern habe ich einen Kuchen gebacken.",
+     "fa": "دیروز یک کیک پختم.",
+     "en": "Yesterday I baked a cake."
+    }
+   ],
+   "symbole": [
+    "einen Kuchen=mAun"
+   ]
+  },
+  {
+   "id": "ex-nachdem-plusquamperfekt-k23",
+   "lessonSlug": "nachdem-plusquamperfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Der",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Der",
+   "promptEN": "Put the words in order. Start with: Der",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "abgefahren",
+     "Bus",
+     "Der",
+     "schon",
+     "war"
+    ],
+    "correctSentence": "Der Bus war schon abgefahren."
+   },
+   "explanationAfterAnswerDE": "Plusquamperfekt: hatte oder war + Partizip II, für das, was vorher war.",
+   "erklaerung": [
+    {
+     "fa": "Plusquamperfekt برای کاری است که قبل‌تر بوده: hatte یا war.",
+     "en": "Plusquamperfekt is for what came before: hatte or war plus participle."
+    },
+    {
+     "de": "Der Bus war schon abgefahren.",
+     "fa": "اتوبوس رفته بود.",
+     "en": "The bus had already left."
+    }
+   ],
+   "symbole": [
+    "Der Bus=mNan"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k1",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "matching",
+   "promptDE": "Was bedeutet das Futur hier? Ordne zu.",
+   "promptFA": "Futur اینجا چه معنی‌ای دارد؟ وصل کن.",
+   "promptEN": "What does Futur mean here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Er wird wohl schlafen.",
+      "right": "Vermutung"
+     },
+     {
+      "left": "Ich werde dir helfen, versprochen!",
+      "right": "Versprechen"
+     },
+     {
+      "left": "In 50 Jahren wird niemand mehr Bargeld haben.",
+      "right": "Voraussage"
+     },
+     {
+      "left": "Die Kanzlerin wird um 18 Uhr sprechen.",
+      "right": "offizielle Ankündigung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k2",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "matching",
+   "promptDE": "Was bedeutet das Futur hier? Ordne zu.",
+   "promptFA": "Futur اینجا چه معنی‌ای دارد؟ وصل کن.",
+   "promptEN": "What does Futur mean here? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Das wird stimmen.",
+      "right": "Vermutung"
+     },
+     {
+      "left": "Wir werden dich besuchen, ganz sicher!",
+      "right": "Versprechen"
+     },
+     {
+      "left": "Roboter werden unsere Häuser bauen.",
+      "right": "Voraussage"
+     },
+     {
+      "left": "Der Zug wird heute nicht in Lindau halten.",
+      "right": "offizielle Ankündigung"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k3",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich vermute, dass der Bus Verspätung hat.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Der Bus'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Der Bus» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Der Bus'. Write the whole sentence.",
+    "correctAnswer": "Der Bus wird Verspätung haben."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    },
+    {
+     "de": "Der Bus wird Verspätung haben.",
+     "fa": "حتماً اتوبوس تأخیر دارد.",
+     "en": "The bus is probably late."
+    }
+   ],
+   "symbole": [
+    "Der Bus=mNan",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k4",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wahrscheinlich sind die Kinder im Garten.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Die Kinder'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Die Kinder» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Die Kinder'. Write the whole sentence.",
+    "correctAnswer": "Die Kinder werden im Garten sein."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    },
+    {
+     "de": "Die Kinder werden im Garten sein.",
+     "fa": "بچه‌ها احتمالاً در باغ‌اند.",
+     "en": "The children are probably in the garden."
+    }
+   ],
+   "symbole": [
+    "Die Kinder=pNan",
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k5",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich nehme an, dass Paul das Geschenk mitbringt.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Paul'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Paul» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Paul'. Write the whole sentence.",
+    "correctAnswer": "Paul wird das Geschenk mitbringen."
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    },
+    {
+     "de": "Paul wird das Geschenk mitbringen.",
+     "fa": "فکر کنم پاول هدیه را بیاورد.",
+     "en": "I assume Paul will bring the present."
+    }
+   ],
+   "symbole": [
+    "das Geschenk=nAan",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k6",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich glaube, dass wir umsteigen müssen.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Wir'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Wir» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Wir'. Write the whole sentence.",
+    "correctAnswer": "Wir werden umsteigen müssen."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb oder Passiv stehen zwei Verben am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی یا مجهول دو فعل آخر می‌آید.",
+     "en": "With a modal verb or the passive two verbs go at the end."
+    },
+    {
+     "de": "Wir werden umsteigen müssen.",
+     "fa": "فکر کنم باید خط عوض کنیم.",
+     "en": "I think we will have to change trains."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k7",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verspreche, dass ich jeden Abend anrufe.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Ich'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Ich» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Ich'. Write the whole sentence.",
+    "correctAnswer": "Ich werde jeden Abend anrufen."
+   },
+   "explanationAfterAnswerDE": "Versprechen: ich werde, wir werden + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "قول: ich werde یا wir werden و Infinitiv.",
+     "en": "Promise: ich werde or wir werden plus infinitive."
+    },
+    {
+     "de": "Ich werde jeden Abend anrufen.",
+     "fa": "هر شب زنگ می‌زنم.",
+     "en": "I will call every evening."
+    }
+   ],
+   "symbole": [
+    "werde=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k8",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir versprechen euch, dass wir gut auf die Katze aufpassen.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Wir'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Wir» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Wir'. Write the whole sentence.",
+    "correctAnswer": "Wir werden gut auf die Katze aufpassen."
+   },
+   "explanationAfterAnswerDE": "Versprechen: ich werde, wir werden + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "قول: ich werde یا wir werden و Infinitiv.",
+     "en": "Promise: ich werde or wir werden plus infinitive."
+    },
+    {
+     "de": "Wir werden gut auf die Katze aufpassen.",
+     "fa": "خوب از گربه مراقبت می‌کنیم.",
+     "en": "We will take good care of the cat."
+    }
+   ],
+   "symbole": [
+    "auf die Katze=praep_wechsel+fAan"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k9",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verspreche dir, dass du nicht warten musst.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Du'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Du» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Du'. Write the whole sentence.",
+    "correctAnswer": "Du wirst nicht warten müssen."
+   },
+   "explanationAfterAnswerDE": "Versprechen: ich werde, wir werden + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "قول: ich werde یا wir werden و Infinitiv.",
+     "en": "Promise: ich werde or wir werden plus infinitive."
+    },
+    {
+     "de": "Du wirst nicht warten müssen.",
+     "fa": "لازم نیست منتظر بمانی.",
+     "en": "You will not have to wait."
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k10",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich verspreche, dass ich nie wieder lüge.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Ich'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Ich» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Ich'. Write the whole sentence.",
+    "correctAnswer": "Ich werde nie wieder lügen."
+   },
+   "explanationAfterAnswerDE": "Versprechen: ich werde, wir werden + Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "قول: ich werde یا wir werden و Infinitiv.",
+     "en": "Promise: ich werde or wir werden plus infinitive."
+    },
+    {
+     "de": "Ich werde nie wieder lügen.",
+     "fa": "دیگر هیچ‌وقت دروغ نمی‌گویم.",
+     "en": "I will never lie again."
+    }
+   ],
+   "symbole": [
+    "werde=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k11",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in zwanzig Jahren, alle, weniger arbeiten",
+    "instructionDE": "Bilde eine Voraussage mit werden. Beginne mit der Zeitangabe. Schreib den ganzen Satz.",
+    "instructionFA": "با werden یک پیش‌بینی بساز. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a prediction with werden. Start with the time phrase. Write the whole sentence.",
+    "correctAnswer": "In zwanzig Jahren werden alle weniger arbeiten."
+   },
+   "explanationAfterAnswerDE": "Voraussage: werden auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیش‌بینی: werden در جای دوم، Infinitiv آخر.",
+     "en": "Prediction: werden in position 2, infinitive at the end."
+    },
+    {
+     "de": "In zwanzig Jahren werden alle weniger arbeiten.",
+     "fa": "بیست سال دیگر همه کمتر کار می‌کنند.",
+     "en": "In twenty years everyone will work less."
+    }
+   ],
+   "symbole": [
+    "werden=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k12",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "bald, die Menschen, zum Mars fliegen",
+    "instructionDE": "Bilde eine Voraussage mit werden. Beginne mit der Zeitangabe. Schreib den ganzen Satz.",
+    "instructionFA": "با werden یک پیش‌بینی بساز. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a prediction with werden. Start with the time phrase. Write the whole sentence.",
+    "correctAnswer": "Bald werden die Menschen zum Mars fliegen."
+   },
+   "explanationAfterAnswerDE": "Voraussage: werden auf Position 2, Infinitiv am Ende.",
+   "erklaerung": [
+    {
+     "fa": "پیش‌بینی: werden در جای دوم، Infinitiv آخر.",
+     "en": "Prediction: werden in position 2, infinitive at the end."
+    },
+    {
+     "de": "Bald werden die Menschen zum Mars fliegen.",
+     "fa": "به‌زودی آدم‌ها به مریخ پرواز می‌کنند.",
+     "en": "Soon people will fly to Mars."
+    }
+   ],
+   "symbole": [
+    "die Menschen=pNan"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k13",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in zehn Jahren, diese Arbeit, von Maschinen gemacht werden",
+    "instructionDE": "Bilde eine Voraussage mit werden. Beginne mit der Zeitangabe. Schreib den ganzen Satz.",
+    "instructionFA": "با werden یک پیش‌بینی بساز. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a prediction with werden. Start with the time phrase. Write the whole sentence.",
+    "correctAnswer": "In zehn Jahren wird diese Arbeit von Maschinen gemacht werden."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb oder Passiv stehen zwei Verben am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی یا مجهول دو فعل آخر می‌آید.",
+     "en": "With a modal verb or the passive two verbs go at the end."
+    },
+    {
+     "de": "In zehn Jahren wird diese Arbeit von Maschinen gemacht werden.",
+     "fa": "ده سال دیگر این کار را ماشین‌ها انجام می‌دهند.",
+     "en": "In ten years this work will be done by machines."
+    }
+   ],
+   "symbole": [
+    "diese Arbeit=fNqn"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k14",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "in Zukunft, man, in Sekunden übersetzen können",
+    "instructionDE": "Bilde eine Voraussage mit werden. Beginne mit der Zeitangabe. Schreib den ganzen Satz.",
+    "instructionFA": "با werden یک پیش‌بینی بساز. با زمان شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Make a prediction with werden. Start with the time phrase. Write the whole sentence.",
+    "correctAnswer": "In Zukunft wird man in Sekunden übersetzen können."
+   },
+   "explanationAfterAnswerDE": "Mit Modalverb oder Passiv stehen zwei Verben am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل وجهی یا مجهول دو فعل آخر می‌آید.",
+     "en": "With a modal verb or the passive two verbs go at the end."
+    },
+    {
+     "de": "In Zukunft wird man in Sekunden übersetzen können.",
+     "fa": "در آینده می‌شود در چند ثانیه ترجمه کرد.",
+     "en": "In future it will be possible to translate in seconds."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k15",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "multipleChoice",
+   "promptDE": "„Am Freitag gehe ich zum Zahnarzt.“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eine Vermutung",
+     "einen Befehl",
+     "einen normalen Plan"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Normale Pläne: Präsens + Zeitangabe.",
+   "erklaerung": [
+    {
+     "fa": "برنامه‌های عادی: Präsens با زمان.",
+     "en": "Normal plans: present plus time phrase."
+    },
+    {
+     "de": "Am Freitag gehe ich zum Zahnarzt.",
+     "fa": "جمعه پیش دندان‌پزشک می‌روم.",
+     "en": "On Friday I am going to the dentist."
+    }
+   ],
+   "symbole": [
+    "zum Zahnarzt=praep_artikel_dativ:m+mDn"
+   ]
+  },
+  {
+   "id": "ex-futur-vermuten-versprechen-k16",
+   "lessonSlug": "futur-vermuten-versprechen",
+   "type": "multipleChoice",
+   "promptDE": "„Sie wird wohl im Büro sein.“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "ein Versprechen",
+     "einen normalen Plan",
+     "eine Vermutung"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Vermutung: werden + Infinitiv, oft mit wohl oder wahrscheinlich.",
+   "erklaerung": [
+    {
+     "fa": "حدس: werden و Infinitiv، خیلی وقت‌ها با wohl.",
+     "en": "Guess: werden plus infinitive, often with wohl."
+    },
+    {
+     "de": "Sie wird wohl im Büro sein.",
+     "fa": "احتمالاً در دفتر است.",
+     "en": "She is probably at the office."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k1",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wahrscheinlich hat Nora den Termin vergessen.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Nora'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Nora» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Nora'. Write the whole sentence.",
+    "correctAnswer": "Nora wird den Termin vergessen haben."
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Nora wird den Termin vergessen haben.",
+     "fa": "حتماً نورا قرار را فراموش کرده.",
+     "en": "Nora has probably forgotten the appointment."
+    }
+   ],
+   "symbole": [
+    "den Termin=mAan",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k2",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich vermute, dass der Film langweilig war.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Der Film'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Der Film» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Der Film'. Write the whole sentence.",
+    "correctAnswer": "Der Film wird langweilig gewesen sein."
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Der Film wird langweilig gewesen sein.",
+     "fa": "حتماً فیلم کسل‌کننده بوده.",
+     "en": "The film was probably boring."
+    }
+   ],
+   "symbole": [
+    "Der Film=mNan",
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k3",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich denke, dass die Gäste schon gegangen sind.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Die Gäste'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Die Gäste» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Die Gäste'. Write the whole sentence.",
+    "correctAnswer": "Die Gäste werden schon gegangen sein."
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Die Gäste werden schon gegangen sein.",
+     "fa": "فکر کنم مهمان‌ها رفته باشند.",
+     "en": "The guests have probably already left."
+    }
+   ],
+   "symbole": [
+    "gegangen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k4",
+   "lessonSlug": "futur-2-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Bestimmt ist das Rad gestohlen worden.",
+    "instructionDE": "Sag dasselbe mit werden. Beginne mit 'Das Rad'. Schreib den ganzen Satz.",
+    "instructionFA": "همین را با werden بگو. با «Das Rad» شروع کن. کل جمله را بنویس.",
+    "instructionEN": "Say the same with werden. Start with 'Das Rad'. Write the whole sentence.",
+    "correctAnswer": "Das Rad wird gestohlen worden sein."
+   },
+   "explanationAfterAnswerDE": "Passiv: wird + Partizip II + worden sein.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: wird، Partizip II و worden sein.",
+     "en": "Passive: wird plus participle plus worden sein."
+    },
+    {
+     "de": "Das Rad wird gestohlen worden sein.",
+     "fa": "حتماً دوچرخه را دزدیده‌اند.",
+     "en": "The bike has probably been stolen."
+    }
+   ],
+   "symbole": [
+    "Das Rad=nNan",
+    "gestohlen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k5",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "In dreißig Jahren ___ die meisten Menschen in Städten wohnen.",
+    "correctAnswer": "werden",
+    "alternatives": [
+     "wird",
+     "sind"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur I: für jetzt oder später. Futur II: schon fertig.",
+   "erklaerung": [
+    {
+     "fa": "Futur I برای الان یا بعد؛ Futur II برای کار تمام‌شده.",
+     "en": "Futur I: now or later. Futur II: already finished."
+    },
+    {
+     "de": "In dreißig Jahren werden die meisten Menschen in Städten wohnen.",
+     "fa": "سی سال دیگر بیشتر آدم‌ها در شهر زندگی می‌کنند.",
+     "en": "In thirty years most people will live in cities."
+    }
+   ],
+   "symbole": [
+    "die Menschen=pNan"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k6",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bis dahin wird man viele neue Häuser gebaut ___.",
+    "correctAnswer": "haben",
+    "alternatives": [
+     "sein",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Bis dahin wird man viele neue Häuser gebaut haben.",
+     "fa": "تا آن موقع خانه‌های زیادی ساخته شده است.",
+     "en": "By then many new houses will have been built."
+    }
+   ],
+   "symbole": [
+    "gebaut=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k7",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Bis 2050 werden viele Tierarten ausgestorben ___.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "haben",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Bis 2050 werden viele Tierarten ausgestorben sein.",
+     "fa": "تا ۲۰۵۰ گونه‌های زیادی منقرض شده‌اند.",
+     "en": "By 2050 many species will have died out."
+    }
+   ],
+   "symbole": [
+    "ausgestorben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k8",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Hafen wird bis dahin geschlossen worden ___.",
+    "correctAnswer": "sein",
+    "alternatives": [
+     "haben",
+     "werden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: wird + Partizip II + worden sein.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: wird، Partizip II و worden sein.",
+     "en": "Passive: wird plus participle plus worden sein."
+    },
+    {
+     "de": "Der Hafen wird bis dahin geschlossen worden sein.",
+     "fa": "بندر تا آن موقع بسته شده است.",
+     "en": "The harbour will have been closed by then."
+    }
+   ],
+   "symbole": [
+    "Der Hafen=mNan"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k9",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Die Busse werden dann ohne Fahrer ___. (fährt)",
+    "correctAnswer": "fahren",
+    "alternatives": [
+     "gefahren",
+     "fuhren"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur I: für jetzt oder später. Futur II: schon fertig.",
+   "erklaerung": [
+    {
+     "fa": "Futur I برای الان یا بعد؛ Futur II برای کار تمام‌شده.",
+     "en": "Futur I: now or later. Futur II: already finished."
+    },
+    {
+     "de": "Die Busse werden dann ohne Fahrer fahren.",
+     "fa": "آن وقت اتوبوس‌ها بدون راننده می‌روند.",
+     "en": "The buses will then run without drivers."
+    }
+   ],
+   "symbole": [
+    "Die Busse=pNan"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k10",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sobald man die Ursache ___ haben wird, wird man ein Mittel suchen. (finden)",
+    "correctAnswer": "gefunden",
+    "alternatives": [
+     "finden",
+     "fand"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Sobald man die Ursache gefunden haben wird, wird man ein Mittel suchen.",
+     "fa": "به محض پیدا شدن علت، دنبال درمان می‌گردند.",
+     "en": "As soon as the cause has been found, people will look for a remedy."
+    }
+   ],
+   "symbole": [
+    "gefunden=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k11",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er geht nicht ans Telefon. Er wird es nicht ___ haben. (hören)",
+    "correctAnswer": "gehört",
+    "alternatives": [
+     "hören",
+     "hörte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur II: werden + Partizip II + haben oder sein.",
+   "erklaerung": [
+    {
+     "fa": "Futur II: werden، Partizip II و haben یا sein.",
+     "en": "Futur II: werden plus participle plus haben or sein."
+    },
+    {
+     "de": "Er geht nicht ans Telefon. Er wird es nicht gehört haben.",
+     "fa": "گوشی را برنمی‌دارد. حتماً نشنیده.",
+     "en": "He is not answering the phone. He probably has not heard it."
+    }
+   ],
+   "symbole": [
+    "gehört=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k12",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Keine Sorge, in einer Woche ___ das jeder vergessen.",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "ist",
+     "wurde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Perfekt zeigt: Es ist fertig. Wann, sagt der Kontext.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt می‌گوید کار تمام است؛ کی، از متن معلوم می‌شود.",
+     "en": "The perfect says that it is finished; the context says when."
+    },
+    {
+     "de": "Keine Sorge, in einer Woche hat das jeder vergessen.",
+     "fa": "نگران نباش، یک هفته‌ی دیگر همه فراموش کرده‌اند.",
+     "en": "Don’t worry, in a week everyone will have forgotten it."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k13",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Wenn ihr erst einmal umgezogen ___, wird alles leichter.",
+    "correctAnswer": "seid",
+    "alternatives": [
+     "habt",
+     "werdet"
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Perfekt zeigt: Es ist fertig. Wann, sagt der Kontext.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt می‌گوید کار تمام است؛ کی، از متن معلوم می‌شود.",
+     "en": "The perfect says that it is finished; the context says when."
+    },
+    {
+     "de": "Wenn ihr erst einmal umgezogen seid, wird alles leichter.",
+     "fa": "وقتی اسباب‌کشی کنید همه چیز آسان‌تر می‌شود.",
+     "en": "Once you have moved everything will get easier."
+    }
+   ],
+   "symbole": [
+    "umgezogen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k14",
+   "lessonSlug": "futur-2-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Umzug ___ anstrengend werden, aber wir schaffen das.",
+    "correctAnswer": "wird",
+    "alternatives": [
+     "hat",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Futur I: für jetzt oder später. Futur II: schon fertig.",
+   "erklaerung": [
+    {
+     "fa": "Futur I برای الان یا بعد؛ Futur II برای کار تمام‌شده.",
+     "en": "Futur I: now or later. Futur II: already finished."
+    },
+    {
+     "de": "Der Umzug wird anstrengend werden, aber wir schaffen das.",
+     "fa": "اسباب‌کشی سخت خواهد بود، ولی از پسش برمی‌آییم.",
+     "en": "The move will be exhausting, but we will manage."
+    }
+   ],
+   "symbole": [
+    "Der Umzug=mNan"
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k15",
+   "lessonSlug": "futur-2-genauer",
+   "type": "matching",
+   "promptDE": "Wann ist es fertig? Was meint das Perfekt? Ordne zu.",
+   "promptFA": "کار کی تمام شده؟ منظور Perfekt چیست؟ وصل کن.",
+   "promptEN": "When is it finished? What does the perfect mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Gestern habe ich Tom gesehen.",
+      "right": "früher"
+     },
+     {
+      "left": "Wenn ich gegessen habe, rufe ich dich an.",
+      "right": "später"
+     },
+     {
+      "left": "Ich habe meinen Schlüssel gefunden, hier ist er!",
+      "right": "jetzt fertig"
+     },
+     {
+      "left": "Bis morgen habe ich das gelernt.",
+      "right": "dann fertig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Perfekt zeigt: Es ist fertig. Wann, sagt der Kontext.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt می‌گوید کار تمام است؛ کی، از متن معلوم می‌شود.",
+     "en": "The perfect says that it is finished; the context says when."
+    }
+   ]
+  },
+  {
+   "id": "ex-futur-2-genauer-k16",
+   "lessonSlug": "futur-2-genauer",
+   "type": "matching",
+   "promptDE": "Wann ist es fertig? Was meint das Perfekt? Ordne zu.",
+   "promptFA": "کار کی تمام شده؟ منظور Perfekt چیست؟ وصل کن.",
+   "promptEN": "When is it finished? What does the perfect mean? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Letzte Woche hat es geschneit.",
+      "right": "früher"
+     },
+     {
+      "left": "Sobald du unterschrieben hast, gehört das Auto dir.",
+      "right": "später"
+     },
+     {
+      "left": "Ich bin fertig, ich habe alles geputzt.",
+      "right": "jetzt fertig"
+     },
+     {
+      "left": "In einer Stunde haben wir das geschafft.",
+      "right": "dann fertig"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Das Perfekt zeigt: Es ist fertig. Wann, sagt der Kontext.",
+   "erklaerung": [
+    {
+     "fa": "Perfekt می‌گوید کار تمام است؛ کی، از متن معلوم می‌شود.",
+     "en": "The perfect says that it is finished; the context says when."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k1",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sie flog",
+      "right": "Präteritum"
+     },
+     {
+      "left": "sie war geflogen",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "sie ist geflogen",
+      "right": "Perfekt"
+     },
+     {
+      "left": "sie wird geflogen sein",
+      "right": "Futur II"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k2",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er hatte gewusst",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "er wird wissen",
+      "right": "Futur I"
+     },
+     {
+      "left": "er weiß",
+      "right": "Präsens"
+     },
+     {
+      "left": "er wusste",
+      "right": "Präteritum"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k3",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "es wird bezahlt",
+      "right": "Präsens"
+     },
+     {
+      "left": "es ist bezahlt worden",
+      "right": "Perfekt"
+     },
+     {
+      "left": "es wurde bezahlt",
+      "right": "Präteritum"
+     },
+     {
+      "left": "es war bezahlt worden",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "es wird bezahlt werden",
+      "right": "Futur I"
+     },
+     {
+      "left": "es wird bezahlt worden sein",
+      "right": "Futur II"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k4",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "sie hat singen wollen",
+      "right": "Perfekt"
+     },
+     {
+      "left": "sie wollte singen",
+      "right": "Präteritum"
+     },
+     {
+      "left": "sie hatte singen wollen",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "sie wird singen wollen",
+      "right": "Futur I"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Modalverb: statt Partizip zwei Infinitive.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی: به جای Partizip دو Infinitiv.",
+     "en": "Modal verb: two infinitives instead of a participle."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k5",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "er hätte gefragt",
+      "right": "Konjunktiv II Vergangenheit"
+     },
+     {
+      "left": "er würde fragen",
+      "right": "Konjunktiv II Gegenwart"
+     },
+     {
+      "left": "er habe gefragt",
+      "right": "Konjunktiv I Vergangenheit"
+     },
+     {
+      "left": "er frage",
+      "right": "Konjunktiv I Gegenwart"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k6",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt den Salat mit.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Sie brachte den Salat mit."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Sie brachte den Salat mit.",
+     "fa": "سالاد را با خودش آورد.",
+     "en": "She brought the salad."
+    }
+   ],
+   "symbole": [
+    "den Salat=mAan"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k7",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt den Salat mit.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Sie hat den Salat mitgebracht."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Sie hat den Salat mitgebracht.",
+     "fa": "سالاد را با خودش آورد.",
+     "en": "She brought the salad."
+    }
+   ],
+   "symbole": [
+    "mitgebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k8",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt den Salat mit.",
+    "instructionDE": "Setze den Satz ins Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Plusquamperfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Plusquamperfekt. Write the whole sentence.",
+    "correctAnswer": "Sie hatte den Salat mitgebracht."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Sie hatte den Salat mitgebracht.",
+     "fa": "سالاد را با خودش آورده بود.",
+     "en": "She had brought the salad."
+    }
+   ],
+   "symbole": [
+    "mitgebracht=v.h.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k9",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt den Salat mit.",
+    "instructionDE": "Setze den Satz ins Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur I ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur I. Write the whole sentence.",
+    "correctAnswer": "Sie wird den Salat mitbringen."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Sie wird den Salat mitbringen.",
+     "fa": "سالاد را با خودش می‌آورد.",
+     "en": "She will bring the salad."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k10",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie bringt den Salat mit.",
+    "instructionDE": "Setze den Satz ins Futur II. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur II ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur II. Write the whole sentence.",
+    "correctAnswer": "Sie wird den Salat mitgebracht haben."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Sie wird den Salat mitgebracht haben.",
+     "fa": "حتماً سالاد را با خودش آورده.",
+     "en": "She will have brought the salad."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k11",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er fährt allein nach Bern.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Er fuhr allein nach Bern."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Er fuhr allein nach Bern.",
+     "fa": "تنها به برن رفت.",
+     "en": "He drove to Bern alone."
+    }
+   ],
+   "symbole": [
+    "fuhr=v.w.pt"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k12",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er fährt allein nach Bern.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Er ist allein nach Bern gefahren."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Er ist allein nach Bern gefahren.",
+     "fa": "تنها به برن رفت.",
+     "en": "He drove to Bern alone."
+    }
+   ],
+   "symbole": [
+    "ist=v.wl",
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k13",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er fährt allein nach Bern.",
+    "instructionDE": "Setze den Satz ins Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Plusquamperfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Plusquamperfekt. Write the whole sentence.",
+    "correctAnswer": "Er war allein nach Bern gefahren."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Er war allein nach Bern gefahren.",
+     "fa": "تنها به برن رفته بود.",
+     "en": "He had driven to Bern alone."
+    }
+   ],
+   "symbole": [
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k14",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er fährt allein nach Bern.",
+    "instructionDE": "Setze den Satz ins Futur II. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur II ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur II. Write the whole sentence.",
+    "correctAnswer": "Er wird allein nach Bern gefahren sein."
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    },
+    {
+     "de": "Er wird allein nach Bern gefahren sein.",
+     "fa": "حتماً تنها به برن رفته.",
+     "en": "He will have driven to Bern alone."
+    }
+   ],
+   "symbole": [
+    "gefahren=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k15",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Baum wird gefällt.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Der Baum wurde gefällt."
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    },
+    {
+     "de": "Der Baum wurde gefällt.",
+     "fa": "درخت قطع شد.",
+     "en": "The tree was cut down."
+    }
+   ],
+   "symbole": [
+    "Der Baum=mNan",
+    "gefällt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k16",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Baum wird gefällt.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Der Baum ist gefällt worden."
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    },
+    {
+     "de": "Der Baum ist gefällt worden.",
+     "fa": "درخت قطع شد.",
+     "en": "The tree has been cut down."
+    }
+   ],
+   "symbole": [
+    "Der Baum=mNan",
+    "gefällt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k17",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Baum wird gefällt.",
+    "instructionDE": "Setze den Satz ins Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Plusquamperfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Plusquamperfekt. Write the whole sentence.",
+    "correctAnswer": "Der Baum war gefällt worden."
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    },
+    {
+     "de": "Der Baum war gefällt worden.",
+     "fa": "درخت قطع شده بود.",
+     "en": "The tree had been cut down."
+    }
+   ],
+   "symbole": [
+    "Der Baum=mNan",
+    "gefällt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k18",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Baum wird gefällt.",
+    "instructionDE": "Setze den Satz ins Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur I ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur I. Write the whole sentence.",
+    "correctAnswer": "Der Baum wird gefällt werden."
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    },
+    {
+     "de": "Der Baum wird gefällt werden.",
+     "fa": "درخت قطع خواهد شد.",
+     "en": "The tree will be cut down."
+    }
+   ],
+   "symbole": [
+    "Der Baum=mNan",
+    "gefällt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k19",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Baum wird gefällt.",
+    "instructionDE": "Setze den Satz ins Futur II. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur II ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur II. Write the whole sentence.",
+    "correctAnswer": "Der Baum wird gefällt worden sein."
+   },
+   "explanationAfterAnswerDE": "Passiv: werden in allen Zeiten, nach dem Partizip worden.",
+   "erklaerung": [
+    {
+     "fa": "مجهول: werden در همه‌ی زمان‌ها، بعد از Partizip می‌شود worden.",
+     "en": "Passive: werden in all tenses; after a participle worden."
+    },
+    {
+     "de": "Der Baum wird gefällt worden sein.",
+     "fa": "حتماً درخت قطع شده.",
+     "en": "The tree will have been cut down."
+    }
+   ],
+   "symbole": [
+    "Der Baum=mNan",
+    "gefällt=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k20",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man darf hier parken.",
+    "instructionDE": "Setze den Satz ins Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Präteritum ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Präteritum. Write the whole sentence.",
+    "correctAnswer": "Man durfte hier parken."
+   },
+   "explanationAfterAnswerDE": "Modalverb: statt Partizip zwei Infinitive.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی: به جای Partizip دو Infinitiv.",
+     "en": "Modal verb: two infinitives instead of a participle."
+    },
+    {
+     "de": "Man durfte hier parken.",
+     "fa": "اینجا می‌شد پارک کرد.",
+     "en": "You were allowed to park here."
+    }
+   ],
+   "symbole": [
+    "durfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k21",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man darf hier parken.",
+    "instructionDE": "Setze den Satz ins Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Perfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Perfekt. Write the whole sentence.",
+    "correctAnswer": "Man hat hier parken dürfen."
+   },
+   "explanationAfterAnswerDE": "Modalverb: statt Partizip zwei Infinitive.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی: به جای Partizip دو Infinitiv.",
+     "en": "Modal verb: two infinitives instead of a participle."
+    },
+    {
+     "de": "Man hat hier parken dürfen.",
+     "fa": "اینجا می‌شد پارک کرد.",
+     "en": "You were allowed to park here."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k22",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man darf hier parken.",
+    "instructionDE": "Setze den Satz ins Plusquamperfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Plusquamperfekt ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Plusquamperfekt. Write the whole sentence.",
+    "correctAnswer": "Man hatte hier parken dürfen."
+   },
+   "explanationAfterAnswerDE": "Modalverb: statt Partizip zwei Infinitive.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی: به جای Partizip دو Infinitiv.",
+     "en": "Modal verb: two infinitives instead of a participle."
+    },
+    {
+     "de": "Man hatte hier parken dürfen.",
+     "fa": "اینجا می‌شده پارک کرد.",
+     "en": "You had been allowed to park here."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k23",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Man darf hier parken.",
+    "instructionDE": "Setze den Satz ins Futur I. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را به Futur I ببر. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the Futur I. Write the whole sentence.",
+    "correctAnswer": "Man wird hier parken dürfen."
+   },
+   "explanationAfterAnswerDE": "Modalverb: statt Partizip zwei Infinitive.",
+   "erklaerung": [
+    {
+     "fa": "فعل وجهی: به جای Partizip دو Infinitiv.",
+     "en": "Modal verb: two infinitives instead of a participle."
+    },
+    {
+     "de": "Man wird hier parken dürfen.",
+     "fa": "اینجا می‌شود پارک کرد.",
+     "en": "You will be allowed to park here."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k24",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Mara hatte schlecht geschlafen.",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "Sie stand im Bad und suchte ihre Brille.",
+      "right": "Präteritum"
+     },
+     {
+      "left": "„Wo ist sie nur?“",
+      "right": "Präsens"
+     },
+     {
+      "left": "„Hast du sie gesehen?“",
+      "right": "Perfekt"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k25",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "„Sie wird im Auto liegen.“",
+      "right": "Futur I"
+     },
+     {
+      "left": "„Ich würde dort suchen.“",
+      "right": "Konjunktiv II Gegenwart"
+     },
+     {
+      "left": "„Du hättest früher fragen können.“",
+      "right": "Konjunktiv II Vergangenheit"
+     },
+     {
+      "left": "Ihr Mann lachte.",
+      "right": "Präteritum"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k26",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "matching",
+   "promptDE": "Welche Zeit ist das? Ordne zu.",
+   "promptFA": "این کدام زمان است؟ وصل کن.",
+   "promptEN": "Which tense is it? Match.",
+   "payload": {
+    "type": "matching",
+    "pairs": [
+     {
+      "left": "Die Brille war in den Koffer gefallen.",
+      "right": "Plusquamperfekt"
+     },
+     {
+      "left": "„Ich habe sie gefunden!“",
+      "right": "Perfekt"
+     },
+     {
+      "left": "„Das wird dir wieder passieren.“",
+      "right": "Futur I"
+     },
+     {
+      "left": "„Aber ich mag dich trotzdem.“",
+      "right": "Präsens"
+     }
+    ]
+   },
+   "explanationAfterAnswerDE": "Schau auf das Hilfsverb: hatte/war, habe/bin oder werde.",
+   "erklaerung": [
+    {
+     "fa": "به فعل کمکی نگاه کن: hatte یا war، habe یا bin، werde.",
+     "en": "Look at the auxiliary: hatte/war, habe/bin or werde."
+    }
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k27",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Eis schwimmt auf dem Wasser.“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "etwas, was gerade passiert",
+     "etwas, was immer gilt",
+     "eine Vermutung"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Präsens auch für immer Gültiges und lebendige Geschichte, Futur mit du als Befehl.",
+   "erklaerung": [
+    {
+     "fa": "Präsens برای حقیقت همیشگی و روایت زنده هم هست؛ Futur با du می‌تواند دستور باشد.",
+     "en": "The present is also for general truths and vivid history; Futur with du can be an order."
+    },
+    {
+     "de": "Eis schwimmt auf dem Wasser.",
+     "fa": "یخ روی آب شناور می‌ماند.",
+     "en": "Ice floats on water."
+    }
+   ],
+   "symbole": [
+    "auf dem Wasser=praep_wechsel+nDan"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k28",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„1969 betritt der erste Mensch den Mond.“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "etwas aus der Geschichte, lebendig erzählt",
+     "etwas, was jetzt passiert",
+     "einen Plan für morgen"
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Präsens auch für immer Gültiges und lebendige Geschichte, Futur mit du als Befehl.",
+   "erklaerung": [
+    {
+     "fa": "Präsens برای حقیقت همیشگی و روایت زنده هم هست؛ Futur با du می‌تواند دستور باشد.",
+     "en": "The present is also for general truths and vivid history; Futur with du can be an order."
+    },
+    {
+     "de": "1969 betritt der erste Mensch den Mond.",
+     "fa": "در ۱۹۶۹ اولین انسان پا روی ماه می‌گذارد.",
+     "en": "In 1969 the first human sets foot on the moon."
+    }
+   ],
+   "symbole": [
+    "der erste Mensch=mNaen",
+    "den Mond=mAan"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k29",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Du wirst jetzt ins Bett gehen!“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "eine Vermutung",
+     "ein Versprechen",
+     "einen strengen Befehl"
+    ],
+    "correctIndex": 2
+   },
+   "explanationAfterAnswerDE": "Präsens auch für immer Gültiges und lebendige Geschichte, Futur mit du als Befehl.",
+   "erklaerung": [
+    {
+     "fa": "Präsens برای حقیقت همیشگی و روایت زنده هم هست؛ Futur با du می‌تواند دستور باشد.",
+     "en": "The present is also for general truths and vivid history; Futur with du can be an order."
+    },
+    {
+     "de": "Du wirst jetzt ins Bett gehen!",
+     "fa": "همین الان می‌روی به رختخواب!",
+     "en": "You will go to bed now!"
+    }
+   ],
+   "symbole": [
+    "wirst=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k30",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "multipleChoice",
+   "promptDE": "„Er wird sich geirrt haben.“ Was drückt der Satz aus?",
+   "promptFA": "این جمله چه چیزی را می‌گوید؟",
+   "promptEN": "What does the sentence express?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "einen Plan",
+     "eine Vermutung über früher",
+     "einen Befehl"
+    ],
+    "correctIndex": 1
+   },
+   "explanationAfterAnswerDE": "Präsens auch für immer Gültiges und lebendige Geschichte, Futur mit du als Befehl.",
+   "erklaerung": [
+    {
+     "fa": "Präsens برای حقیقت همیشگی و روایت زنده هم هست؛ Futur با du می‌تواند دستور باشد.",
+     "en": "The present is also for general truths and vivid history; Futur with du can be an order."
+    },
+    {
+     "de": "Er wird sich geirrt haben.",
+     "fa": "حتماً اشتباه کرده.",
+     "en": "He must have been mistaken."
+    }
+   ],
+   "symbole": [
+    "wird=v.wl"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k31",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Er sagt, er ___ den Brief schon geschickt. (haben, Konjunktiv I)",
+    "correctAnswer": "habe",
+    "alternatives": [
+     "hatte",
+     "hätten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    },
+    {
+     "de": "Er sagt, er habe den Brief schon geschickt.",
+     "fa": "می‌گوید نامه را فرستاده است.",
+     "en": "He says he has already sent the letter."
+    }
+   ],
+   "symbole": [
+    "den Brief=mAan"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k32",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Sie erzählte, sie ___ zu Fuß gekommen. (sein, Konjunktiv I)",
+    "correctAnswer": "sei",
+    "alternatives": [
+     "war",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    },
+    {
+     "de": "Sie erzählte, sie sei zu Fuß gekommen.",
+     "fa": "گفت پیاده آمده است.",
+     "en": "She said she had come on foot."
+    }
+   ],
+   "symbole": [
+    "gekommen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k33",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ohne dich ___ ich den Flug versäumt. (haben, Konjunktiv II)",
+    "correctAnswer": "hätte",
+    "alternatives": [
+     "hatte",
+     "würde"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    },
+    {
+     "de": "Ohne dich hätte ich den Flug versäumt.",
+     "fa": "بدون تو به پرواز نمی‌رسیدم.",
+     "en": "Without you I would have missed the flight."
+    }
+   ],
+   "symbole": [
+    "den Flug=mAan"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k34",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Mit mehr Zeit ___ wir länger geblieben. (sein, Konjunktiv II)",
+    "correctAnswer": "wären",
+    "alternatives": [
+     "waren",
+     "würden"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    },
+    {
+     "de": "Mit mehr Zeit wären wir länger geblieben.",
+     "fa": "با وقت بیشتر، بیشتر می‌ماندیم.",
+     "en": "With more time we would have stayed longer."
+    }
+   ],
+   "symbole": [
+    "geblieben=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-alle-zeiten-genauer-k35",
+   "lessonSlug": "alle-zeiten-genauer",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die Verbform.",
+   "promptFA": "شکل فعل را بنویس.",
+   "promptEN": "Fill in the verb form.",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Du hättest mich ruhig fragen ___. (kann)",
+    "correctAnswer": "können",
+    "alternatives": [
+     "gekonnt",
+     "konntest"
+    ]
+   },
+   "explanationAfterAnswerDE": "Konjunktiv: Es gibt nur eine Vergangenheit.",
+   "erklaerung": [
+    {
+     "fa": "Konjunktiv فقط یک گذشته دارد.",
+     "en": "Konjunktiv has only one past."
+    },
+    {
+     "de": "Du hättest mich ruhig fragen können.",
+     "fa": "خب می‌توانستی از من بپرسی.",
+     "en": "You could have asked me."
+    }
+   ],
+   "symbole": [
+    "hättest=v.w.k2"
    ]
   }
  ]

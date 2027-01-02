@@ -2011,6 +2011,35 @@
     },
     {
      "id": "block-3",
+     "headingDE": "möchte hat keine Vergangenheit",
+     "headingFA": "möchte شکل گذشته ندارد",
+     "headingEN": "möchte has no past form",
+     "bodyDE": "Für die Vergangenheit nimmt man wollen: wollte oder hat … wollen.",
+     "teile": [
+      {
+       "fa": "به جایش wollen می‌آید:",
+       "en": "Use wollen instead:"
+      },
+      {
+       "de": "Heute **möchte** ich tanzen, gestern **wollte** ich schlafen.",
+       "fa": "امروز می‌خواهم برقصم، دیروز می‌خواستم بخوابم.",
+       "en": "Today I would like to dance; yesterday I wanted to sleep.",
+       "symbole": [
+        "wollte=v.wo"
+       ]
+      },
+      {
+       "de": "Ich **habe** gestern nur **schlafen wollen**.",
+       "fa": "دیروز فقط می‌خواستم بخوابم.",
+       "en": "Yesterday I only wanted to sleep.",
+       "symbole": [
+        "habe=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
      "headingDE": "Plusquamperfekt und Futur I",
      "headingFA": "Plusquamperfekt و Futur I",
      "headingEN": "Past perfect and future",
@@ -2059,7 +2088,7 @@
      ]
     },
     {
-     "id": "block-4",
+     "id": "block-5",
      "headingDE": "Nur ein Verb ist konjugiert",
      "headingFA": "فقط یک فعل صرف می‌شود",
      "headingEN": "Only one verb is conjugated",
@@ -2291,7 +2320,24 @@
     "ex-mvzei-3",
     "ex-mvzei-4",
     "ex-mvzei-5",
-    "ex-mvzei-6"
+    "ex-mvzei-6",
+    "ex-modalverben-vertiefung-k1",
+    "ex-modalverben-vertiefung-k2",
+    "ex-modalverben-vertiefung-k3",
+    "ex-modalverben-vertiefung-k4",
+    "ex-modalverben-vertiefung-k5",
+    "ex-modalverben-vertiefung-k6",
+    "ex-modalverben-vertiefung-k7",
+    "ex-modalverben-vertiefung-k8",
+    "ex-modalverben-vertiefung-k9",
+    "ex-modalverben-vertiefung-k10",
+    "ex-modalverben-vertiefung-k11",
+    "ex-modalverben-vertiefung-k12",
+    "ex-modalverben-vertiefung-k13",
+    "ex-modalverben-vertiefung-k14",
+    "ex-modalverben-vertiefung-k15",
+    "ex-modalverben-vertiefung-k16",
+    "ex-modalverben-vertiefung-k17"
    ]
   },
   {
@@ -26369,6 +26415,303 @@
     "ex-an-aus-weg-dabei-k41",
     "ex-an-aus-weg-dabei-k42",
     "ex-an-aus-weg-dabei-k43"
+   ]
+  },
+  {
+   "id": "sehen-hoeren-lassen-perfekt",
+   "slug": "sehen-hoeren-lassen-perfekt",
+   "titleDE": "Ich habe ihn singen hören: Perfekt mit sehen, hören und lassen",
+   "titleFA": "Perfekt با sehen، hören و lassen",
+   "titleEN": "The perfect with sehen, hören and lassen",
+   "levels": [
+    "C1"
+   ],
+   "category": "verben",
+   "parentSlug": null,
+   "explanationBlocks": [
+    {
+     "id": "block-1",
+     "headingDE": "Zwei Infinitive statt Partizip",
+     "headingFA": "دو Infinitiv به جای Partizip",
+     "headingEN": "Two infinitives instead of a participle",
+     "bodyDE": "Haben sehen, hören und lassen ein zweites Verb, bilden sie das Perfekt wie die Modalverben: haben + Infinitiv + Infinitiv.",
+     "teile": [
+      {
+       "fa": "اگر کنار این سه فعل یک فعل دیگر باشد، Perfekt مثل فعل‌های وجهی ساخته می‌شود:",
+       "en": "If these three verbs come with another verb, the perfect is formed as with modal verbs:"
+      },
+      {
+       "de": "Ich **habe** ihn **singen hören**.",
+       "fa": "آواز خواندنش را شنیدم.",
+       "en": "I heard him singing.",
+       "symbole": [
+        "habe=v.wl"
+       ]
+      },
+      {
+       "de": "Wir **haben** den Zug **abfahren sehen**.",
+       "fa": "رفتن قطار را دیدیم.",
+       "en": "We saw the train leave.",
+       "symbole": [
+        "haben=v.wl",
+        "den Zug=mAan"
+       ]
+      },
+      {
+       "de": "Sie **hat** das Fenster **reparieren lassen**.",
+       "fa": "پنجره را داد تعمیر کنند.",
+       "en": "She had the window repaired.",
+       "symbole": [
+        "hat=v.wl",
+        "das Fenster=nAan"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-2",
+     "headingDE": "Allein: normales Partizip",
+     "headingFA": "تنها: Partizip معمولی",
+     "headingEN": "Alone: a normal participle",
+     "bodyDE": "Ohne zweites Verb heißt es gesehen, gehört, gelassen.",
+     "teile": [
+      {
+       "fa": "بدون فعل دوم، Partizip معمولی می‌آید:",
+       "en": "Without a second verb you use the normal participle:"
+      },
+      {
+       "de": "Ich habe das Lied schon oft **gehört**.",
+       "fa": "این آهنگ را زیاد شنیده‌ام.",
+       "en": "I have often heard the song.",
+       "symbole": [
+        "das Lied=nAan",
+        "gehört=v.k.p2"
+       ]
+      },
+      {
+       "de": "Er hat den Schlüssel im Auto **gelassen**.",
+       "fa": "کلید را در ماشین جا گذاشت.",
+       "en": "He left the key in the car.",
+       "symbole": [
+        "den Schlüssel=mAan",
+        "gelassen=v.w.p2"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-3",
+     "headingDE": "Wer tut etwas? Akkusativ",
+     "headingFA": "چه کسی کار را می‌کند؟ Akkusativ",
+     "headingEN": "Who does it? Akkusativ",
+     "bodyDE": "Die Person, die man sieht, hört oder etwas tun lässt, steht im Akkusativ.",
+     "teile": [
+      {
+       "fa": "شخصی که می‌بینی یا می‌شنوی در Akkusativ است:",
+       "en": "The person you see or hear is in the Akkusativ:"
+      },
+      {
+       "de": "Niemand hat **den Dieb** kommen hören.",
+       "fa": "هیچ‌کس صدای آمدن دزد را نشنید.",
+       "en": "Nobody heard the thief coming.",
+       "symbole": [
+        "den Dieb=mAan",
+        "hat=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-4",
+     "headingDE": "Im Nebensatz: haben vor den Infinitiven",
+     "headingFA": "در جمله‌ی فرعی: haben قبل از دو Infinitiv",
+     "headingEN": "In a clause: haben before the infinitives",
+     "bodyDE": "Stehen am Ende zwei Infinitive, rückt das konjugierte Verb davor: …, weil sie das Kind hat weinen hören.",
+     "teile": [
+      {
+       "fa": "فعل صرف‌شده این بار آخر نمی‌آید، قبل از دو Infinitiv می‌ایستد:",
+       "en": "This time the conjugated verb does not come last but before the two infinitives:"
+      },
+      {
+       "de": "Sie wachte auf, weil sie das Kind **hat** weinen hören.",
+       "fa": "بیدار شد، چون صدای گریه‌ی بچه را شنید.",
+       "en": "She woke up because she heard the child crying.",
+       "symbole": [
+        "weil=konnektor_unterordnend",
+        "hat=v.wl"
+       ]
+      },
+      {
+       "de": "Er ist froh, dass er sich **hat** beraten lassen.",
+       "fa": "خوشحال است که مشورت گرفت.",
+       "en": "He is glad that he got advice.",
+       "symbole": [
+        "dass=konnektor_unterordnend",
+        "hat=v.wl"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "block-5",
+     "headingDE": "Mündlich oft Präteritum",
+     "headingFA": "در گفتار بیشتر ساده‌تر",
+     "headingEN": "Often simpler in speech",
+     "bodyDE": "Diese langen Formen sind korrekt, aber selten. Oft sagt man lieber: Ich hörte ihn singen. Oder: Ich habe gehört, wie er gesungen hat.",
+     "teile": [
+      {
+       "fa": "این شکل‌های بلند درست‌اند ولی کم می‌آیند. جایگزین رایج با wie:",
+       "en": "These long forms are correct but not frequent. A common alternative with wie:"
+      },
+      {
+       "de": "Ich habe gehört, **wie** er gesungen hat.",
+       "fa": "شنیدم که آواز می‌خواند.",
+       "en": "I heard him singing.",
+       "symbole": [
+        "wie=konnektor_unterordnend",
+        "gesungen=v.w.p2"
+       ]
+      }
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "id": "table-1",
+     "titleDE": "Mit und ohne zweites Verb",
+     "titleFA": "با فعل دوم و بدون آن",
+     "titleEN": "With and without a second verb",
+     "style": "simple",
+     "columns": [
+      "Verb",
+      "Allein",
+      "Mit zweitem Verb"
+     ],
+     "rows": [
+      {
+       "rowLabel": "sehen",
+       "cells": [
+        "Ich habe ihn gesehen.",
+        "Ich habe ihn tanzen sehen."
+       ]
+      },
+      {
+       "rowLabel": "hören",
+       "cells": [
+        "Ich habe sie gehört.",
+        "Ich habe sie lachen hören."
+       ]
+      },
+      {
+       "rowLabel": "lassen",
+       "cells": [
+        "Ich habe das Rad dort gelassen.",
+        "Ich habe das Rad prüfen lassen."
+       ]
+      },
+      {
+       "rowLabel": "müssen",
+       "cells": [
+        "Ich habe gemusst.",
+        "Ich habe umsteigen müssen."
+       ]
+      }
+     ]
+    }
+   ],
+   "examples": [
+    {
+     "id": "ex-1",
+     "german": "Hast du den Hund bellen hören?",
+     "meaningFA": "صدای پارس سگ را شنیدی؟",
+     "meaningEN": "Did you hear the dog barking?",
+     "symbole": [
+      "Hast=v.wl",
+      "den Hund=mAan"
+     ]
+    },
+    {
+     "id": "ex-2",
+     "german": "Wir haben uns die Pizza nach Hause bringen lassen.",
+     "meaningFA": "پیتزا را سفارش دادیم به خانه بیاورند.",
+     "meaningEN": "We had the pizza delivered to our home.",
+     "symbole": [
+      "haben=v.wl",
+      "die Pizza=fAan"
+     ]
+    },
+    {
+     "id": "ex-3",
+     "german": "Die Nachbarin hat den Unfall kommen sehen.",
+     "meaningFA": "همسایه پیش‌بینی کرده بود که تصادف می‌شود.",
+     "meaningEN": "The neighbour saw the accident coming.",
+     "symbole": [
+      "Die Nachbarin=fNan",
+      "den Unfall=mAan"
+     ]
+    },
+    {
+     "id": "ex-4",
+     "german": "Seine Mutter hat ihn nie allein reisen lassen.",
+     "meaningFA": "مادرش هیچ‌وقت نگذاشت تنها سفر کند.",
+     "meaningEN": "His mother never let him travel alone.",
+     "symbole": [
+      "Seine Mutter=fNun",
+      "hat=v.wl"
+     ]
+    },
+    {
+     "id": "ex-5",
+     "german": "Ich habe meinen Schirm im Café gelassen.",
+     "meaningFA": "چترم را در کافه جا گذاشتم.",
+     "meaningEN": "I left my umbrella in the café.",
+     "symbole": [
+      "meinen Schirm=mAun",
+      "gelassen=v.w.p2"
+     ]
+    },
+    {
+     "id": "ex-6",
+     "german": "Es war still, sodass wir die Uhr haben ticken hören.",
+     "meaningFA": "آن‌قدر ساکت بود که تیک‌تاک ساعت را شنیدیم.",
+     "meaningEN": "It was so quiet that we heard the clock ticking.",
+     "symbole": [
+      "sodass=konnektor_unterordnend",
+      "die Uhr=fAan"
+     ]
+    }
+   ],
+   "relatedSlugs": [
+    "modalverben-vertiefung",
+    "modalverben-verbalkomplex",
+    "lassen"
+   ],
+   "exerciseSlugs": [
+    "ex-sehen-hoeren-lassen-perfekt-k1",
+    "ex-sehen-hoeren-lassen-perfekt-k2",
+    "ex-sehen-hoeren-lassen-perfekt-k3",
+    "ex-sehen-hoeren-lassen-perfekt-k4",
+    "ex-sehen-hoeren-lassen-perfekt-k5",
+    "ex-sehen-hoeren-lassen-perfekt-k6",
+    "ex-sehen-hoeren-lassen-perfekt-k7",
+    "ex-sehen-hoeren-lassen-perfekt-k8",
+    "ex-sehen-hoeren-lassen-perfekt-k9",
+    "ex-sehen-hoeren-lassen-perfekt-k10",
+    "ex-sehen-hoeren-lassen-perfekt-k11",
+    "ex-sehen-hoeren-lassen-perfekt-k12",
+    "ex-sehen-hoeren-lassen-perfekt-k13",
+    "ex-sehen-hoeren-lassen-perfekt-k14",
+    "ex-sehen-hoeren-lassen-perfekt-k15",
+    "ex-sehen-hoeren-lassen-perfekt-k16",
+    "ex-sehen-hoeren-lassen-perfekt-k17",
+    "ex-sehen-hoeren-lassen-perfekt-k18",
+    "ex-sehen-hoeren-lassen-perfekt-k19",
+    "ex-sehen-hoeren-lassen-perfekt-k20",
+    "ex-sehen-hoeren-lassen-perfekt-k21",
+    "ex-sehen-hoeren-lassen-perfekt-k22",
+    "ex-sehen-hoeren-lassen-perfekt-k23",
+    "ex-sehen-hoeren-lassen-perfekt-k24",
+    "ex-sehen-hoeren-lassen-perfekt-k25"
    ]
   }
  ],
@@ -72206,6 +72549,1342 @@
      "fa": "روی این صندلی راحت می‌شود نشست.",
      "en": "This chair is comfortable to sit on."
     }
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k1",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Früher durfte man am Strand Feuer machen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Früher hat man am Strand Feuer machen dürfen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Früher hat man am Strand Feuer machen dürfen.",
+     "fa": "قبلاً می‌شد در ساحل آتش روشن کرد.",
+     "en": "You used to be allowed to light fires on the beach."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k2",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Gäste konnten draußen sitzen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Gäste haben draußen sitzen können."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Die Gäste haben draußen sitzen können.",
+     "fa": "مهمان‌ها توانستند بیرون بنشینند.",
+     "en": "The guests were able to sit outside."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k3",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Wirt musste die Terrasse schließen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Der Wirt hat die Terrasse schließen müssen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Der Wirt hat die Terrasse schließen müssen.",
+     "fa": "صاحب رستوران مجبور شد تراس را ببندد.",
+     "en": "The landlord had to close the terrace."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k4",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Niemand wollte drinnen essen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Niemand hat drinnen essen wollen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Niemand hat drinnen essen wollen.",
+     "fa": "هیچ‌کس نمی‌خواست داخل غذا بخورد.",
+     "en": "Nobody wanted to eat inside."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k5",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir sollten leise sprechen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben leise sprechen sollen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Wir haben leise sprechen sollen.",
+     "fa": "قرار بود آهسته حرف بزنیم.",
+     "en": "We were supposed to speak quietly."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k6",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ben hat sein Zimmer aufräumen müssen.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Ben musste sein Zimmer aufräumen."
+   },
+   "explanationAfterAnswerDE": "Im Präteritum ist es einfacher: nur das Modalverb ist konjugiert.",
+   "erklaerung": [
+    {
+     "fa": "در Präteritum ساده‌تر است: فقط فعل وجهی صرف می‌شود.",
+     "en": "In the simple past it is easier: only the modal verb is conjugated."
+    },
+    {
+     "de": "Ben musste sein Zimmer aufräumen.",
+     "fa": "بن مجبور شد اتاقش را مرتب کند.",
+     "en": "Ben had to tidy his room."
+    }
+   ],
+   "symbole": [
+    "musste=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k7",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat lieber Fußball spielen wollen.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Er wollte lieber Fußball spielen."
+   },
+   "explanationAfterAnswerDE": "Im Präteritum ist es einfacher: nur das Modalverb ist konjugiert.",
+   "erklaerung": [
+    {
+     "fa": "در Präteritum ساده‌تر است: فقط فعل وجهی صرف می‌شود.",
+     "en": "In the simple past it is easier: only the modal verb is conjugated."
+    },
+    {
+     "de": "Er wollte lieber Fußball spielen.",
+     "fa": "ترجیح می‌داد فوتبال بازی کند.",
+     "en": "He would rather have played football."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k8",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Er hat seinen Ball nicht finden können.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Er konnte seinen Ball nicht finden."
+   },
+   "explanationAfterAnswerDE": "Im Präteritum ist es einfacher: nur das Modalverb ist konjugiert.",
+   "erklaerung": [
+    {
+     "fa": "در Präteritum ساده‌تر است: فقط فعل وجهی صرف می‌شود.",
+     "en": "In the simple past it is easier: only the modal verb is conjugated."
+    },
+    {
+     "de": "Er konnte seinen Ball nicht finden.",
+     "fa": "نتوانست توپش را پیدا کند.",
+     "en": "He could not find his ball."
+    }
+   ],
+   "symbole": [
+    "konnte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k9",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Am Abend hat er länger aufbleiben dürfen.",
+    "instructionDE": "Schreib den Satz im Präteritum. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Präteritum بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the simple past. Write the whole sentence.",
+    "correctAnswer": "Am Abend durfte er länger aufbleiben."
+   },
+   "explanationAfterAnswerDE": "Im Präteritum ist es einfacher: nur das Modalverb ist konjugiert.",
+   "erklaerung": [
+    {
+     "fa": "در Präteritum ساده‌تر است: فقط فعل وجهی صرف می‌شود.",
+     "en": "In the simple past it is easier: only the modal verb is conjugated."
+    },
+    {
+     "de": "Am Abend durfte er länger aufbleiben.",
+     "fa": "شب اجازه داشت بیشتر بیدار بماند.",
+     "en": "In the evening he was allowed to stay up longer."
+    }
+   ],
+   "symbole": [
+    "durfte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k10",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Kinder wollten das nicht.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Die Kinder haben das nicht gewollt."
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: normales Partizip mit ge-.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: Partizip معمولی با ge.",
+     "en": "Without a second verb: the normal participle with ge."
+    },
+    {
+     "de": "Die Kinder haben das nicht gewollt.",
+     "fa": "بچه‌ها این را نمی‌خواستند.",
+     "en": "The children did not want that."
+    }
+   ],
+   "symbole": [
+    "Die Kinder=pNan"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k11",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich musste einfach.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe einfach gemusst."
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: normales Partizip mit ge-.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: Partizip معمولی با ge.",
+     "en": "Without a second verb: the normal participle with ge."
+    },
+    {
+     "de": "Ich habe einfach gemusst.",
+     "fa": "مجبور بودم.",
+     "en": "I simply had to."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k12",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie konnte das Gedicht auswendig.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Sie hat das Gedicht auswendig gekonnt."
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: normales Partizip mit ge-.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: Partizip معمولی با ge.",
+     "en": "Without a second verb: the normal participle with ge."
+    },
+    {
+     "de": "Sie hat das Gedicht auswendig gekonnt.",
+     "fa": "شعر را از حفظ بلد بود.",
+     "en": "She knew the poem by heart."
+    }
+   ],
+   "symbole": [
+    "das Gedicht=nAan"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k13",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Durftest du das?",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Hast du das gedurft?"
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: normales Partizip mit ge-.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: Partizip معمولی با ge.",
+     "en": "Without a second verb: the normal participle with ge."
+    },
+    {
+     "de": "Hast du das gedurft?",
+     "fa": "اجازه‌ی این کار را داشتی؟",
+     "en": "Were you allowed to do that?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k14",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe den Text nicht verstehen ___, er war zu schwer. (kann)",
+    "correctAnswer": "können",
+    "alternatives": [
+     "gekonnt",
+     "konnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Ich habe den Text nicht verstehen können, er war zu schwer.",
+     "fa": "متن را نفهمیدم، زیادی سخت بود.",
+     "en": "I was unable to understand the text; it was too difficult."
+    }
+   ],
+   "symbole": [
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k15",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Den Trick habe ich schon als Kind ___. (können)",
+    "correctAnswer": "gekonnt",
+    "alternatives": [
+     "können",
+     "konnte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: normales Partizip mit ge-.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: Partizip معمولی با ge.",
+     "en": "Without a second verb: the normal participle with ge."
+    },
+    {
+     "de": "Den Trick habe ich schon als Kind gekonnt.",
+     "fa": "این شعبده را از بچگی بلد بودم.",
+     "en": "I already knew that trick as a child."
+    }
+   ],
+   "symbole": [
+    "Den Trick=mAan"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k16",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Heute möchte sie allein sein, aber gestern ___ sie tanzen gehen.",
+    "correctAnswer": "wollte",
+    "alternatives": [
+     "mochte",
+     "möchte sie"
+    ]
+   },
+   "explanationAfterAnswerDE": "möchte hat keine Vergangenheit: Man nimmt wollen.",
+   "erklaerung": [
+    {
+     "fa": "möchte گذشته ندارد؛ wollen می‌آید.",
+     "en": "möchte has no past; use wollen."
+    },
+    {
+     "de": "Heute möchte sie allein sein, aber gestern wollte sie tanzen gehen.",
+     "fa": "امروز می‌خواهد تنها باشد، ولی دیروز می‌خواست برود رقص.",
+     "en": "Today she would like to be alone, but yesterday she wanted to go dancing."
+    }
+   ],
+   "symbole": [
+    "wollte=v.wo"
+   ]
+  },
+  {
+   "id": "ex-modalverben-vertiefung-k17",
+   "lessonSlug": "modalverben-vertiefung",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Gestern haben wir bis Mitternacht arbeiten ___. (muss)",
+    "correctAnswer": "müssen",
+    "alternatives": [
+     "gemusst",
+     "mussten"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb: haben + Infinitiv + Modalverb im Infinitiv.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم: haben و دو Infinitiv.",
+     "en": "With a second verb: haben plus two infinitives."
+    },
+    {
+     "de": "Gestern haben wir bis Mitternacht arbeiten müssen.",
+     "fa": "دیشب مجبور شدیم تا نیمه‌شب کار کنیم.",
+     "en": "Last night we had to work until midnight."
+    }
+   ],
+   "symbole": [
+    "haben=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k1",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich sehe den Postboten kommen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe den Postboten kommen sehen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Ich habe den Postboten kommen sehen.",
+     "fa": "آمدن پستچی را دیدم.",
+     "en": "I saw the postman coming."
+    }
+   ],
+   "symbole": [
+    "den Postboten=mAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k2",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir hören die Nachbarn streiten.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben die Nachbarn streiten hören."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Wir haben die Nachbarn streiten hören.",
+     "fa": "صدای دعوای همسایه‌ها را شنیدیم.",
+     "en": "We heard the neighbours arguing."
+    }
+   ],
+   "symbole": [
+    "die Nachbarn=pAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k3",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Vater lässt die Kinder schlafen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Der Vater hat die Kinder schlafen lassen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Der Vater hat die Kinder schlafen lassen.",
+     "fa": "پدر گذاشت بچه‌ها بخوابند.",
+     "en": "The father let the children sleep."
+    }
+   ],
+   "symbole": [
+    "Der Vater=mNan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k4",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie lässt sich die Haare schneiden.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Sie hat sich die Haare schneiden lassen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Sie hat sich die Haare schneiden lassen.",
+     "fa": "موهایش را کوتاه کرد (پیش آرایشگر).",
+     "en": "She had her hair cut."
+    }
+   ],
+   "symbole": [
+    "die Haare=pAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k5",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Niemand sieht den Ball ins Tor rollen.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Niemand hat den Ball ins Tor rollen sehen."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Niemand hat den Ball ins Tor rollen sehen.",
+     "fa": "هیچ‌کس ندید توپ توی دروازه برود.",
+     "en": "Nobody saw the ball roll into the goal."
+    }
+   ],
+   "symbole": [
+    "den Ball=mAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k6",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Hörst du das Telefon klingeln?",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Hast du das Telefon klingeln hören?"
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Hast du das Telefon klingeln hören?",
+     "fa": "صدای زنگ تلفن را شنیدی؟",
+     "en": "Did you hear the phone ringing?"
+    }
+   ],
+   "symbole": [
+    "das Telefon=nAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k7",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich lasse den Hund zu Hause.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Ich habe den Hund zu Hause gelassen."
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: gesehen, gehört, gelassen.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: gesehen، gehört، gelassen.",
+     "en": "Without a second verb: gesehen, gehört, gelassen."
+    },
+    {
+     "de": "Ich habe den Hund zu Hause gelassen.",
+     "fa": "سگ را در خانه گذاشتم.",
+     "en": "I left the dog at home."
+    }
+   ],
+   "symbole": [
+    "den Hund=mAan",
+    "gelassen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k8",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Wir hören die Nachrichten.",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Wir haben die Nachrichten gehört."
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: gesehen, gehört, gelassen.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: gesehen، gehört، gelassen.",
+     "en": "Without a second verb: gesehen, gehört, gelassen."
+    },
+    {
+     "de": "Wir haben die Nachrichten gehört.",
+     "fa": "اخبار را گوش دادیم.",
+     "en": "We listened to the news."
+    }
+   ],
+   "symbole": [
+    "gehört=v.k.p2"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k9",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Siehst du den Regenbogen?",
+    "instructionDE": "Schreib den Satz im Perfekt. Schreib den ganzen Satz.",
+    "instructionFA": "جمله را در Perfekt بنویس. کل جمله را بنویس.",
+    "instructionEN": "Put the sentence into the perfect. Write the whole sentence.",
+    "correctAnswer": "Hast du den Regenbogen gesehen?"
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: gesehen, gehört, gelassen.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: gesehen، gehört، gelassen.",
+     "en": "Without a second verb: gesehen, gehört, gelassen."
+    },
+    {
+     "de": "Hast du den Regenbogen gesehen?",
+     "fa": "رنگین‌کمان را دیدی؟",
+     "en": "Did you see the rainbow?"
+    }
+   ],
+   "symbole": [
+    "den Regenbogen=mAan",
+    "gesehen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k10",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Ich bin froh. Ich habe mich überreden lassen.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'dass'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «dass» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'dass'. Write the whole sentence.",
+    "correctAnswer": "Ich bin froh, dass ich mich habe überreden lassen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Ich bin froh, dass ich mich habe überreden lassen.",
+     "fa": "خوشحالم که قانع شدم.",
+     "en": "I am glad that I let myself be persuaded."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend",
+    "habe=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k11",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Mina lacht. Sie hat mich unter der Dusche singen hören.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'weil'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «weil» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'weil'. Write the whole sentence.",
+    "correctAnswer": "Mina lacht, weil sie mich unter der Dusche hat singen hören."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Mina lacht, weil sie mich unter der Dusche hat singen hören.",
+     "fa": "مینا می‌خندد، چون شنید زیر دوش آواز می‌خوانم.",
+     "en": "Mina is laughing because she heard me singing in the shower."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k12",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Sie ist müde. Sie hat lange lernen müssen.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'weil'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «weil» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'weil'. Write the whole sentence.",
+    "correctAnswer": "Sie ist müde, weil sie lange hat lernen müssen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Sie ist müde, weil sie lange hat lernen müssen.",
+     "fa": "خسته است، چون مجبور بود زیاد درس بخواند.",
+     "en": "She is tired because she had to study for a long time."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k13",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Es ist schade. Sie hat nicht mitkommen wollen.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'dass'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «dass» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'dass'. Write the whole sentence.",
+    "correctAnswer": "Es ist schade, dass sie nicht hat mitkommen wollen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Es ist schade, dass sie nicht hat mitkommen wollen.",
+     "fa": "حیف که نخواست با ما بیاید.",
+     "en": "It is a pity that she did not want to come along."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k14",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Die Küche ist sauber. Niemand hat putzen wollen.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'obwohl'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «obwohl» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'obwohl'. Write the whole sentence.",
+    "correctAnswer": "Die Küche ist sauber, obwohl niemand hat putzen wollen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Die Küche ist sauber, obwohl niemand hat putzen wollen.",
+     "fa": "آشپزخانه تمیز است، با این‌که هیچ‌کس نخواست تمیز کند.",
+     "en": "The kitchen is clean although nobody wanted to clean it."
+    }
+   ],
+   "symbole": [
+    "obwohl=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k15",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "transform",
+   "promptDE": "Forme den Satz um.",
+   "promptFA": "جمله را تغییر بده.",
+   "promptEN": "Rewrite the sentence.",
+   "payload": {
+    "type": "transform",
+    "sourceSentence": "Der Vermieter ist zufrieden. Er hat die Heizung prüfen lassen.",
+    "instructionDE": "Mach aus dem zweiten Satz einen Nebensatz mit 'weil'. Schreib den ganzen Satz.",
+    "instructionFA": "از جمله‌ی دوم یک جمله‌ی فرعی با «weil» بساز. کل جمله را بنویس.",
+    "instructionEN": "Turn the second sentence into a clause with 'weil'. Write the whole sentence.",
+    "correctAnswer": "Der Vermieter ist zufrieden, weil er die Heizung hat prüfen lassen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Der Vermieter ist zufrieden, weil er die Heizung hat prüfen lassen.",
+     "fa": "صاحب‌خانه راضی است، چون شوفاژ را داده بررسی کنند.",
+     "en": "The landlord is satisfied because he has had the heating checked."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k16",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Hast du jemanden rufen ___? (hört)",
+    "correctAnswer": "hören",
+    "alternatives": [
+     "gehört",
+     "hörte"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Hast du jemanden rufen hören?",
+     "fa": "صدای کسی را شنیدی که صدا بزند؟",
+     "en": "Did you hear someone calling?"
+    }
+   ],
+   "symbole": [
+    "Hast=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k17",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Den Regenschirm habe ich im Zug ___. (lassen)",
+    "correctAnswer": "gelassen",
+    "alternatives": [
+     "lassen",
+     "ließ"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: gesehen, gehört, gelassen.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: gesehen، gehört، gelassen.",
+     "en": "Without a second verb: gesehen, gehört, gelassen."
+    },
+    {
+     "de": "Den Regenschirm habe ich im Zug gelassen.",
+     "fa": "چتر را در قطار جا گذاشتم.",
+     "en": "I left the umbrella on the train."
+    }
+   ],
+   "symbole": [
+    "Den Regenschirm=mAan",
+    "gelassen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k18",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Der Chef hat uns früher gehen ___. (lässt)",
+    "correctAnswer": "lassen",
+    "alternatives": [
+     "gelassen",
+     "ließ"
+    ]
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Der Chef hat uns früher gehen lassen.",
+     "fa": "رئیس گذاشت زودتر برویم.",
+     "en": "The boss let us leave earlier."
+    }
+   ],
+   "symbole": [
+    "Der Chef=mNan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k19",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Diesen Film habe ich dreimal ___. (sehen)",
+    "correctAnswer": "gesehen",
+    "alternatives": [
+     "sehen",
+     "sah"
+    ]
+   },
+   "explanationAfterAnswerDE": "Ohne zweites Verb: gesehen, gehört, gelassen.",
+   "erklaerung": [
+    {
+     "fa": "بدون فعل دوم: gesehen، gehört، gelassen.",
+     "en": "Without a second verb: gesehen, gehört, gelassen."
+    },
+    {
+     "de": "Diesen Film habe ich dreimal gesehen.",
+     "fa": "این فیلم را سه بار دیده‌ام.",
+     "en": "I have seen this film three times."
+    }
+   ],
+   "symbole": [
+    "Diesen Film=mAqn",
+    "gesehen=v.w.p2"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k20",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich habe ___ Bruder schnarchen hören. (mein)",
+    "correctAnswer": "meinen",
+    "alternatives": [
+     "meinem",
+     "mein"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ می‌آید.",
+     "en": "The person is in the Akkusativ."
+    },
+    {
+     "de": "Ich habe meinen Bruder schnarchen hören.",
+     "fa": "صدای خروپف برادرم را شنیدم.",
+     "en": "I heard my brother snoring."
+    }
+   ],
+   "symbole": [
+    "meinen Bruder=mAun"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k21",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Man hat ___ nicht ausreden lassen. (er)",
+    "correctAnswer": "ihn",
+    "alternatives": [
+     "ihm",
+     "er"
+    ]
+   },
+   "explanationAfterAnswerDE": "Die Person steht im Akkusativ.",
+   "erklaerung": [
+    {
+     "fa": "شخص در Akkusativ می‌آید.",
+     "en": "The person is in the Akkusativ."
+    },
+    {
+     "de": "Man hat ihn nicht ausreden lassen.",
+     "fa": "نگذاشتند حرفش را تمام کند.",
+     "en": "They did not let him finish speaking."
+    }
+   ],
+   "symbole": [
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k22",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "fillBlank",
+   "promptDE": "Ergänze die richtige Form (ein Wort).",
+   "promptFA": "شکل درست را بنویس (یک کلمه).",
+   "promptEN": "Fill in the correct form (one word).",
+   "payload": {
+    "type": "fillBlank",
+    "sentenceWithBlank": "Ich weiß, dass er den Schaden ___ kommen sehen. (haben)",
+    "correctAnswer": "hat",
+    "alternatives": [
+     "haben",
+     "ist"
+    ]
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Ich weiß, dass er den Schaden hat kommen sehen.",
+     "fa": "می‌دانم که خسارت را پیش‌بینی کرده بود.",
+     "en": "I know that he saw the damage coming."
+    }
+   ],
+   "symbole": [
+    "dass=konnektor_unterordnend",
+    "hat=v.wl"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k23",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "multipleChoice",
+   "promptDE": "Welcher Satz ist richtig?",
+   "promptFA": "کدام جمله درست است؟",
+   "promptEN": "Which sentence is correct?",
+   "payload": {
+    "type": "multipleChoice",
+    "options": [
+     "Er ist sauer, weil man ihn hat warten lassen.",
+     "Er ist sauer, weil man ihn warten lassen hat.",
+     "Er ist sauer, weil man ihn hat warten gelassen."
+    ],
+    "correctIndex": 0
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Er ist sauer, weil man ihn hat warten lassen.",
+     "fa": "دلخور است، چون منتظرش گذاشتند.",
+     "en": "He is annoyed because he was kept waiting."
+    }
+   ],
+   "symbole": [
+    "weil=konnektor_unterordnend"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k24",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Wir",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Wir",
+   "promptEN": "Put the words in order. Start with: Wir",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "die",
+     "hören",
+     "singen",
+     "Wir",
+     "Vögel",
+     "haben"
+    ],
+    "correctSentence": "Wir haben die Vögel singen hören."
+   },
+   "explanationAfterAnswerDE": "Mit zweitem Verb stehen zwei Infinitive am Ende.",
+   "erklaerung": [
+    {
+     "fa": "با فعل دوم، دو Infinitiv آخر جمله می‌آید.",
+     "en": "With a second verb two infinitives go at the end."
+    },
+    {
+     "de": "Wir haben die Vögel singen hören.",
+     "fa": "آواز پرنده‌ها را شنیدیم.",
+     "en": "We heard the birds singing."
+    }
+   ],
+   "symbole": [
+    "die Vögel=pAan"
+   ]
+  },
+  {
+   "id": "ex-sehen-hoeren-lassen-perfekt-k25",
+   "lessonSlug": "sehen-hoeren-lassen-perfekt",
+   "type": "wordOrder",
+   "promptDE": "Bilde einen Satz. Beginne mit: Ich",
+   "promptFA": "جمله را بچین. با این کلمه شروع کن: Ich",
+   "promptEN": "Put the words in order. Start with: Ich",
+   "payload": {
+    "type": "wordOrder",
+    "shuffledWords": [
+     "hat",
+     "Ich",
+     "waschen",
+     "glaube",
+     "dass",
+     "das",
+     "lassen",
+     "sie",
+     "Auto"
+    ],
+    "correctSentence": "Ich glaube, dass sie das Auto hat waschen lassen."
+   },
+   "explanationAfterAnswerDE": "Im Nebensatz steht haben vor den zwei Infinitiven.",
+   "erklaerung": [
+    {
+     "fa": "در جمله‌ی فرعی haben قبل از دو Infinitiv می‌آید.",
+     "en": "In a clause haben goes before the two infinitives."
+    },
+    {
+     "de": "Ich glaube, dass sie das Auto hat waschen lassen.",
+     "fa": "فکر می‌کنم داده ماشین را بشویند.",
+     "en": "I think that she has had the car washed."
+    }
+   ],
+   "symbole": [
+    "das Auto=nAan"
    ]
   }
  ]
