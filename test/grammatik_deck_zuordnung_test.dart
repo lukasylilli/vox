@@ -103,6 +103,7 @@ const _ohneDeck = {
   'zahlwoerter',
   'zustandspassiv',
   'zustandspassiv-genauer',
+  'zweiteilige-praepositionen',
 };
 
 /// Ordner, deren Lektionen immer in dieses Deck gehören.

@@ -97,6 +97,8 @@
 
 **مرحله‌ی ۴، دور ۲۵ ✅ (2027-01-02):** فصل‌های B21 تا B24 (حرف‌های اضافه‌ی مکان و زمان) که خالی بودند ساخته شد. نه درس تازه، همه B2: `wo-wohin-woher`، `in-der-sonne-auf-dem-amt` (B21)؛ `oberhalb-jenseits-inmitten`، `durch-gegen-um-von-aus`، `entlang-gegenueber-bis-zu` (B22)؛ `wann-am-im-um-auf-bei`، `vor-nach-in-seit` (B23)؛ `ab-von-an-bis-zum`، `innerhalb-ueber-lang-als-mit` (B24). ۲۷۹ تمرین، بدون تصویر.
 
+**مرحله‌ی ۴، دور ۲۶ ✅ (2027-01-02):** فصل‌های B25 تا B28 (حرف اضافه‌ی دلیل، نقل منبع، جای حرف اضافه، حرف اضافه‌ی رسمی). نه درس تازه: `aus-vor-wegen`، `infolge-angesichts-dank-mangels` (B25)؛ `laut-zufolge-nach-gemaess`، `hinsichtlich-bezueglich-entsprechend` (B26)؛ `praeposition-hinter-dem-nomen`، `zweiteilige-praepositionen`، `um-willen-halber-ungeachtet` (B27)؛ `zuliebe-zugunsten-mittels-zwecks`، `entgegen-ungeachtet-seitens-anstelle` (B28). B27 در کتاب B2·C1 است: درس اول و دوم B2، سومی (um … willen) C1. ۲۰۷ تمرین، بدون تصویر؛ هشت درس در دک Konnektoren.
+
 **مرحله‌ی ۴، دور ۲۴ ✅ (2027-01-01):** فصل‌های B17 تا B20 (شکل‌های دیگر با معنی مجهول، مجهول بدون فاعل، کی مجهول ممکن است، حرف‌های اضافه‌ی دوحالته) کامل شد. چهار درس تازه: `bekommen-passiv`، `akkusativ-ohne-passiv` (C1)، `laender-mit-artikel`، `praepositionen-text-grafik` (B2). `nicht-passivfaehige-verben` از نو نوشته شد (قاعده‌ی قبلی «schlafen مجهول ندارد» با «Jetzt wird geschlafen!» نمی‌خواند). ۲۳۱ تمرین، بدون تصویر.
 
 **مرحله‌ی ۴، دور ۲۳ ✅ (2027-01-01):** فصل‌های B13 تا B16 (مقایسه و نتیجه‌ی غیرواقعی، مجهول در همه‌ی زمان‌ها، مجهول با فعل وجهی، جایگزین‌های مجهول) کامل شد. پنج درس تازه: `passiv-alle-zeiten`، `passiversatz-adjektive`، `passiversatz-zeiten` (B2)، `passiv-zeiten-genauer`، `passiv-mit-modalverb-genauer` (C1). از `passiv-mit-modalverb` شکل‌های C1 (Plusquamperfekt، Futur I، wollen ⇒ sollen) به درس C1 رفت. ۳۳۵ تمرین، بدون تصویر.
@@ -356,10 +358,10 @@
 | B22 | Weitere lokale Präpositionen | B2 | 66 | ✅ | ✅ | ✅ |
 | B23 | Wichtige temporale Präpositionen | B2 | 68 | ✅ | ✅ | ✅ |
 | B24 | Weitere temporale Präpositionen | B2 | 70 | ✅ | ✅ | ✅ |
-| B25 | Kausale Präpositionen | B2 | 72 | ✅ | ✅ | [ ] |
-| B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | خالی | [ ] |
-| B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | خالی | [ ] |
-| B28 | Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 | ✅ | خالی | [ ] |
+| B25 | Kausale Präpositionen | B2 | 72 | ✅ | ✅ | ✅ |
+| B26 | Präpositionen für Redewiedergabe und Bezug | C1 | 74 | ✅ | ✅ | ✅ |
+| B27 | Präpositionen vor, hinter und um das Nomen | B2·C1 | 76 | ✅ | ✅ | ✅ |
+| B28 | Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 | ✅ | ✅ | ✅ |
 | B29 | Bedeutungen von in, an, auf, über, unter, vor | C1 | 80 | ✅ | خالی | [ ] |
 | B30 | Bedeutungen von um, bei, von, nach, aus, mit, zu | C1 | 82 | ✅ | خالی | [ ] |
 
@@ -623,7 +625,11 @@
 | B22 Weitere lokale Präpositionen | B2 | 66 تا 67 | `oberhalb-jenseits-inmitten` · `durch-gegen-um-von-aus` · `entlang-gegenueber-bis-zu` (هر سه تازه، دور ۲۵) |
 | B23 Wichtige temporale Präpositionen | B2 | 68 تا 69 | `wann-am-im-um-auf-bei` · `vor-nach-in-seit` (هر دو تازه، دور ۲۵) |
 | B24 Weitere temporale Präpositionen | B2 | 70 تا 71 | `ab-von-an-bis-zum` · `innerhalb-ueber-lang-als-mit` (هر دو تازه، دور ۲۵) |
-| B25 Kausale Präpositionen | B2 | 72 تا 73 | `praepositionen-genitiv-genauer` |
+| B25 Kausale Präpositionen | B2 | 72 تا 73 | `praepositionen-genitiv-genauer` · `aus-vor-wegen` · `infolge-angesichts-dank-mangels` (دو تای آخر تازه، دور ۲۶) |
+| B26 Präpositionen für Redewiedergabe und Bezug | C1 | 74 تا 75 | `laut-zufolge-nach-gemaess` · `hinsichtlich-bezueglich-entsprechend` (تازه، دور ۲۶) |
+| B27 Präpositionen vor, hinter und um das Nomen | B2 | 76 تا 77 | `praeposition-hinter-dem-nomen` · `zweiteilige-praepositionen` (هر دو تازه، دور ۲۶) |
+| B27 Präpositionen vor, hinter und um das Nomen | C1 | 76 تا 77 | `um-willen-halber-ungeachtet` (تازه، دور ۲۶) |
+| B28 Präpositionen mit durchsichtiger Bedeutung (mittels, zuliebe) | C1 | 78 تا 79 | `zuliebe-zugunsten-mittels-zwecks` · `entgegen-ungeachtet-seitens-anstelle` (تازه، دور ۲۶) |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | B2 | 86 تا 87 | `verbpaare-dativ-akkusativ` (B1 ⇐ حالا B2) · `dativverben-mit-praefix` · `freier-dativ` |
 | B31 Verben mit Nominativ, Akkusativ, Dativ | C1 | 86 تا 87 | `zwei-akkusative` |
 | B32 Verben mit Genitiv | C1 | 88 تا 89 | `reflexiv-gehoben` |
@@ -833,6 +839,10 @@
 | **B22** | 39 | 0 | 83 |
 | **B23** | 69 | 0 | 74 |
 | **B24** | 58 | 0 | 67 |
+| **B25** | 57 | 11 | 80 |
+| **B26** | 28 | 0 | 47 |
+| **B27** | 27 | 0 | 75 |
+| **B28** | 28 | 0 | 46 |
 
 ### کتاب A: شمارش از روی صفحه
 
